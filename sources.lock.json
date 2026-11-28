@@ -13987,17 +13987,47 @@
       "fullName": "mzggr0914/sidewire",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-28T15:35:39.179Z",
-        "lastSuccessAt": "2026-11-28T15:35:39.179Z",
+        "lastAttemptAt": "2026-11-28T15:53:13.945Z",
+        "lastSuccessAt": "2026-11-28T15:53:13.945Z",
         "message": null,
         "status": "ok"
       },
       "id": "sidewire",
       "installationId": 173815563,
-      "maxStableVersionCode": 36,
-      "maxVersionCode": 36,
+      "maxStableVersionCode": 37,
+      "maxVersionCode": 37,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:67f7470fea7b0307fbbf4964fc28d352688ab0d276db82cc42bec0adfb19f7ab",
+            "id": 805107667,
+            "name": "SideWire-KernelSU-v1.2.0-arm64.zip",
+            "sha256": "67f7470fea7b0307fbbf4964fc28d352688ab0d276db82cc42bec0adfb19f7ab",
+            "size": 1212305,
+            "url": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.0/SideWire-KernelSU-v1.2.0-arm64.zip"
+          },
+          "body": "## Upgrading from v1.1.0\n\nThe `clipboard push` and `clipboard pull` commands have been removed. Use `sidewire clipboard set \"text\"` to write Android clipboard text and `sidewire clipboard get` to read it on stdout. Scripts that previously synchronized the PC clipboard need to read or write the PC clipboard themselves.\n\n## What's new\n\n- Windows Terminal shows ordinary shell input and Enter immediately. Tab completion uses the device, and interactive programs and password prompts keep using the Android PTY.\n- Korean text, emoji and multiline pastes are preserved. A session-scoped CPU wake lock and short activity frames keep active wireless shells responsive.\n- File pulls handle short reads correctly. The WebUI responds more quickly when restarting the daemon, and pairing PIN generation stops if the random source fails.\n\nUpdate both the KernelSU module and desktop CLI, then restart the PC server. In the default outbound setup, keep `sidewire server` running in one terminal and run `sidewire shell` in another. On updated peers, `sidewire doctor` reports protocol `1.4` and the `interactive-shell` capability.\n\n[Full changelog](https://github.com/mzggr0914/sidewire/compare/v1.1.0...v1.2.0)",
+          "htmlUrl": "https://github.com/mzggr0914/sidewire/releases/tag/v1.2.0",
+          "immutable": true,
+          "name": "SideWire v1.2.0",
+          "prerelease": false,
+          "prop": {
+            "author": "SideWire contributors",
+            "description": "Secure native Android bridge with PTY, clipboard, file transfer, multi-device control, app tools, and TCP forwarding.",
+            "id": "sidewire",
+            "name": "SideWire",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/sidewire/update.json",
+            "version": "1.2.0",
+            "versionCode": "37"
+          },
+          "publishedAt": "2026-11-28T15:52:56Z",
+          "releaseId": 461670633,
+          "tag": "v1.2.0",
+          "tagCommit": "6bfa647d4298a553f80d4b57b7203f8bc0858c98",
+          "version": "1.2.0",
+          "versionCode": 37
+        },
         {
           "asset": {
             "digest": "sha256:e3c63a7743a30b47f520cbd09d0cba2d18832dd0136bd70d21886ee3aed2ff98",
@@ -14238,36 +14268,41 @@
         "452163106": {
           "checkedAt": "2026-11-20T01:38:24.668Z",
           "ok": true
+        },
+        "461670633": {
+          "checkedAt": "2026-11-28T15:53:13.945Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:e3c63a7743a30b47f520cbd09d0cba2d18832dd0136bd70d21886ee3aed2ff98",
-          "id": 770004599,
-          "name": "SideWire-KernelSU-v1.1.0-arm64.zip",
-          "sha256": "e3c63a7743a30b47f520cbd09d0cba2d18832dd0136bd70d21886ee3aed2ff98",
-          "size": 1178399,
-          "url": "https://github.com/mzggr0914/sidewire/releases/download/v1.1.0/SideWire-KernelSU-v1.1.0-arm64.zip"
+          "digest": "sha256:67f7470fea7b0307fbbf4964fc28d352688ab0d276db82cc42bec0adfb19f7ab",
+          "id": 805107667,
+          "name": "SideWire-KernelSU-v1.2.0-arm64.zip",
+          "sha256": "67f7470fea7b0307fbbf4964fc28d352688ab0d276db82cc42bec0adfb19f7ab",
+          "size": 1212305,
+          "url": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.0/SideWire-KernelSU-v1.2.0-arm64.zip"
         },
-        "body": "**Full Changelog**: https://github.com/mzggr0914/sidewire/compare/v1.0.8...v1.1.0",
-        "htmlUrl": "https://github.com/mzggr0914/sidewire/releases/tag/v1.1.0",
+        "body": "## Upgrading from v1.1.0\n\nThe `clipboard push` and `clipboard pull` commands have been removed. Use `sidewire clipboard set \"text\"` to write Android clipboard text and `sidewire clipboard get` to read it on stdout. Scripts that previously synchronized the PC clipboard need to read or write the PC clipboard themselves.\n\n## What's new\n\n- Windows Terminal shows ordinary shell input and Enter immediately. Tab completion uses the device, and interactive programs and password prompts keep using the Android PTY.\n- Korean text, emoji and multiline pastes are preserved. A session-scoped CPU wake lock and short activity frames keep active wireless shells responsive.\n- File pulls handle short reads correctly. The WebUI responds more quickly when restarting the daemon, and pairing PIN generation stops if the random source fails.\n\nUpdate both the KernelSU module and desktop CLI, then restart the PC server. In the default outbound setup, keep `sidewire server` running in one terminal and run `sidewire shell` in another. On updated peers, `sidewire doctor` reports protocol `1.4` and the `interactive-shell` capability.\n\n[Full changelog](https://github.com/mzggr0914/sidewire/compare/v1.1.0...v1.2.0)",
+        "htmlUrl": "https://github.com/mzggr0914/sidewire/releases/tag/v1.2.0",
         "immutable": true,
-        "name": "SideWire v1.1.0",
+        "name": "SideWire v1.2.0",
         "prerelease": false,
         "prop": {
           "author": "SideWire contributors",
           "description": "Secure native Android bridge with PTY, clipboard, file transfer, multi-device control, app tools, and TCP forwarding.",
           "id": "sidewire",
           "name": "SideWire",
-          "version": "1.1.0",
-          "versionCode": "36"
+          "updateJson": "https://modules.kernelsu.org/api/v1/modules/sidewire/update.json",
+          "version": "1.2.0",
+          "versionCode": "37"
         },
-        "publishedAt": "2026-11-20T01:37:59Z",
-        "releaseId": 452163106,
-        "tag": "v1.1.0",
-        "tagCommit": "e8778753562c154b86935bf81aea3783bc329b0a",
-        "version": "1.1.0",
-        "versionCode": 36
+        "publishedAt": "2026-11-28T15:52:56Z",
+        "releaseId": 461670633,
+        "tag": "v1.2.0",
+        "tagCommit": "6bfa647d4298a553f80d4b57b7203f8bc0858c98",
+        "version": "1.2.0",
+        "versionCode": 37
       },
       "stars": {
         "count": 48,
