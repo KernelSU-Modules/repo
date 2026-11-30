@@ -4314,8 +4314,8 @@
         "versionCode": 2026112601
       },
       "stars": {
-        "count": 81,
-        "fetchedAt": "2026-11-28T03:18:21.279Z",
+        "count": 82,
+        "fetchedAt": "2026-11-30T04:40:12.274Z",
         "fullName": "Eikeitsu/QSC-Battery",
         "repositoryId": 1302628725,
         "verified": "self"
@@ -5280,8 +5280,8 @@
         "versionCode": 10600
       },
       "stars": {
-        "count": 13,
-        "fetchedAt": "2026-11-24T17:16:35.339Z",
+        "count": 14,
+        "fetchedAt": "2026-11-30T04:40:12.274Z",
         "fullName": "Infiniti151/acc-with-webui",
         "repositoryId": 1296470014,
         "verified": "self"
@@ -9046,7 +9046,7 @@
     "hypercool": {
       "content": {
         "blobs": {
-          "README.md": "116f272408c46ffc4494e49b004a9fea402ff483",
+          "README.md": "fa821a18cb4aeab7164363dc28569889f2b3fc7e",
           "banner.jpg": "e5d921c5ffb52fb78b4d09bc9e87d03d96675e2f",
           "docs/badges/android.svg": "8d00e779e4cb8df999628edb7b6f3403eb0ca81b",
           "docs/badges/downloads.svg": "b64a569b840cde1c1a255f7582b777f5246a2e9f",
@@ -9071,10 +9071,10 @@
           "icon.png": "ef54eccb2e57b4a3f6a4000205c2d1a2f88e9803",
           "module.yaml": "463e61ec7a937a827698f1e8ad7e0ce14475ecec"
         },
-        "commit": "1449515501023d340890858caa9950fee4fd6d32",
-        "fetchedAt": "2026-11-29T16:35:50.650Z",
+        "commit": "e3ff2ba86925f0256c1d54a327be1015be95a649",
+        "fetchedAt": "2026-11-30T04:40:12.274Z",
         "files": {
-          "README.md": "540b6ccec2708166dcac2c03cda3c744afe45d32fa9f99e2e1587ef0558dc971",
+          "README.md": "5e32f8e7ccac2c27718aac1ea5da6b7eba03e0c1e3a837434030448a361697ef",
           "banner.jpg": "c0f56903a89ab462a8e3538ff81b7d459122834e5c41aae827261000b4fc843b",
           "docs/badges/android.svg": "62165f0be274f220066fb6cd66ce591e767341853a3158cf0074be578c5277b1",
           "docs/badges/downloads.svg": "33f51d796d7b1d5c2760f68a57fa8653fe47976d9dc40a02b758b9a2a7cd23c1",
@@ -9105,8 +9105,8 @@
       "fullName": "yudharn/HyperCool",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-29T16:35:50.650Z",
-        "lastSuccessAt": "2026-11-29T16:35:50.650Z",
+        "lastAttemptAt": "2026-11-30T04:40:12.274Z",
+        "lastSuccessAt": "2026-11-30T04:40:12.274Z",
         "message": null,
         "status": "ok"
       },
@@ -9572,8 +9572,8 @@
         "versionCode": 242
       },
       "stars": {
-        "count": 40,
-        "fetchedAt": "2026-11-29T16:35:50.650Z",
+        "count": 41,
+        "fetchedAt": "2026-11-30T04:40:12.274Z",
         "fullName": "yudharn/HyperCool",
         "repositoryId": 1446403674,
         "verified": "self"
@@ -16099,17 +16099,47 @@
       "fullName": "XiaoTong6666/zygisk_fusehide",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-30T03:12:30.540Z",
-        "lastSuccessAt": "2026-11-30T03:12:30.540Z",
+        "lastAttemptAt": "2026-11-30T04:40:12.274Z",
+        "lastSuccessAt": "2026-11-30T04:40:12.274Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisk_fusehide",
       "installationId": 170178853,
-      "maxStableVersionCode": 224,
-      "maxVersionCode": 224,
+      "maxStableVersionCode": 225,
+      "maxVersionCode": 225,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:6a63e7c0a4d8f48285d3f60e73efe8e66e97af3a50bdee35083ea63fcb42f71f",
+            "id": 811143641,
+            "name": "FuseHide-1.225_225-d458642-release.zip",
+            "sha256": "6a63e7c0a4d8f48285d3f60e73efe8e66e97af3a50bdee35083ea63fcb42f71f",
+            "size": 7952922,
+            "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v225-d458642/FuseHide-1.225_225-d458642-release.zip"
+          },
+          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.225`\n- **VersionCode:** `225`\n- **Commit:** [`d458642`](https://github.com/XiaoTong6666/FuseHide/commit/d458642ea7c7ca7088e14397dc086856471e109b)\n- **Build time:** `5m 12s`\n- **SHA256:** `6a63e7c0a4d8f48285d3f60e73efe8e66e97af3a50bdee35083ea63fcb42f71f`\n\n## Message\n\n```text\nrefactor(runtime): serialize config reloads and guard initialization, Meow\n\n统一 Java Runtime 的启动与广播注册生命周期，限制重复初始化，跟踪注册所有权并在失败时回滚。\n\n通过单工作线程和请求代际串行处理配置更新，合并等待中的请求，拒绝过期回调，保留配置快照、解锁重试及实际生效确认语义。\n\n补充 Application 获取兜底与广播请求清理，保持 JNI ABI 和 Native FUSE 策略不变。\n\n```\n",
+          "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v225-d458642",
+          "immutable": true,
+          "name": "1.225",
+          "prerelease": false,
+          "prop": {
+            "author": "XiaoTong",
+            "description": "Hide /sdcard paths per-UID in the MediaProvider FUSE daemon via Zygisk",
+            "id": "zygisk_fusehide",
+            "name": "Zygisk - FuseHide",
+            "updateJson": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/pages/fusehide_zygisk.json",
+            "version": "1.225 (225-d458642-release)",
+            "versionCode": "225"
+          },
+          "publishedAt": "2026-11-30T04:39:47Z",
+          "releaseId": 462922735,
+          "tag": "v225-d458642",
+          "tagCommit": "ef29cced1ab287722e6ba4b3206bfdc5a77b927c",
+          "version": "1.225 (225-d458642-release)",
+          "versionCode": 225
+        },
         {
           "asset": {
             "digest": "sha256:81fdb077964277e5717e47bea89b65ad10a46badbbcd9d05c76bbd9c0451933c",
@@ -16379,36 +16409,6 @@
           "tagCommit": "74134055c4e605805ca0ba477346d573ecd236a6",
           "version": "1.215 (215-d21bd79-release)",
           "versionCode": 215
-        },
-        {
-          "asset": {
-            "digest": "sha256:6a781d59125b629f61b2c381d4bbd0f85a2bd39bb1cda31d35448c7539ec6f5e",
-            "id": 771126684,
-            "name": "FuseHide-1.214_214-15b30cf-release.zip",
-            "sha256": "6a781d59125b629f61b2c381d4bbd0f85a2bd39bb1cda31d35448c7539ec6f5e",
-            "size": 7759570,
-            "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v214-15b30cf/FuseHide-1.214_214-15b30cf-release.zip"
-          },
-          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.214`\n- **VersionCode:** `214`\n- **Commit:** [`15b30cf`](https://github.com/XiaoTong6666/FuseHide/commit/15b30cf78c3f831d5d64eca7edd9acef7aadea3e)\n- **Build time:** `6m 08s`\n- **SHA256:** `6a781d59125b629f61b2c381d4bbd0f85a2bd39bb1cda31d35448c7539ec6f5e`\n\n## Message\n\n```text\nfix(config): retry sync after unlock when snapshot is stale, Meow\n\n```\n",
-          "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v214-15b30cf",
-          "immutable": true,
-          "name": "1.214",
-          "prerelease": false,
-          "prop": {
-            "author": "XiaoTong",
-            "description": "Hide /sdcard paths per-UID in the MediaProvider FUSE daemon via Zygisk",
-            "id": "zygisk_fusehide",
-            "name": "Zygisk - FuseHide",
-            "updateJson": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/pages/fusehide_zygisk.json",
-            "version": "1.214 (214-15b30cf-release)",
-            "versionCode": "214"
-          },
-          "publishedAt": "2026-11-20T08:57:39Z",
-          "releaseId": 452463455,
-          "tag": "v214-15b30cf",
-          "tagCommit": "fd54b7eb52d329ca79ba3d105810ca7b92e6000d",
-          "version": "1.214 (214-15b30cf-release)",
-          "versionCode": 214
         }
       ],
       "repositoryId": 1417162951,
@@ -16538,21 +16538,25 @@
         "462871566": {
           "checkedAt": "2026-11-30T03:12:30.540Z",
           "ok": true
+        },
+        "462922735": {
+          "checkedAt": "2026-11-30T04:40:12.274Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:81fdb077964277e5717e47bea89b65ad10a46badbbcd9d05c76bbd9c0451933c",
-          "id": 810894166,
-          "name": "FuseHide-1.224_224-f5141f6-release.zip",
-          "sha256": "81fdb077964277e5717e47bea89b65ad10a46badbbcd9d05c76bbd9c0451933c",
+          "digest": "sha256:6a63e7c0a4d8f48285d3f60e73efe8e66e97af3a50bdee35083ea63fcb42f71f",
+          "id": 811143641,
+          "name": "FuseHide-1.225_225-d458642-release.zip",
+          "sha256": "6a63e7c0a4d8f48285d3f60e73efe8e66e97af3a50bdee35083ea63fcb42f71f",
           "size": 7952922,
-          "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v224-f5141f6/FuseHide-1.224_224-f5141f6-release.zip"
+          "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v225-d458642/FuseHide-1.225_225-d458642-release.zip"
         },
-        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.224`\n- **VersionCode:** `224`\n- **Commit:** [`f5141f6`](https://github.com/XiaoTong6666/FuseHide/commit/f5141f66c302fd098394a43456d7e40e0d5736a4)\n- **Build time:** `5m 44s`\n- **SHA256:** `81fdb077964277e5717e47bea89b65ad10a46badbbcd9d05c76bbd9c0451933c`\n\n## Message\n\n```text\nrefactor(runtime): share injected Java runtime, Meow\n\n抽取 MediaProviderRuntime 和 ConfigReloadHelper，统一 LSPosed 与 Zygisk 的广播、配置加载和重试逻辑，保留宿主入口及 JNI ABI。\n\n```\n",
-        "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v224-f5141f6",
+        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.225`\n- **VersionCode:** `225`\n- **Commit:** [`d458642`](https://github.com/XiaoTong6666/FuseHide/commit/d458642ea7c7ca7088e14397dc086856471e109b)\n- **Build time:** `5m 12s`\n- **SHA256:** `6a63e7c0a4d8f48285d3f60e73efe8e66e97af3a50bdee35083ea63fcb42f71f`\n\n## Message\n\n```text\nrefactor(runtime): serialize config reloads and guard initialization, Meow\n\n统一 Java Runtime 的启动与广播注册生命周期，限制重复初始化，跟踪注册所有权并在失败时回滚。\n\n通过单工作线程和请求代际串行处理配置更新，合并等待中的请求，拒绝过期回调，保留配置快照、解锁重试及实际生效确认语义。\n\n补充 Application 获取兜底与广播请求清理，保持 JNI ABI 和 Native FUSE 策略不变。\n\n```\n",
+        "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v225-d458642",
         "immutable": true,
-        "name": "1.224",
+        "name": "1.225",
         "prerelease": false,
         "prop": {
           "author": "XiaoTong",
@@ -16560,15 +16564,15 @@
           "id": "zygisk_fusehide",
           "name": "Zygisk - FuseHide",
           "updateJson": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/pages/fusehide_zygisk.json",
-          "version": "1.224 (224-f5141f6-release)",
-          "versionCode": "224"
+          "version": "1.225 (225-d458642-release)",
+          "versionCode": "225"
         },
-        "publishedAt": "2026-11-30T03:12:07Z",
-        "releaseId": 462871566,
-        "tag": "v224-f5141f6",
-        "tagCommit": "e4e22f5c60a8454a2270c08bda4ab32d8fb08d31",
-        "version": "1.224 (224-f5141f6-release)",
-        "versionCode": 224
+        "publishedAt": "2026-11-30T04:39:47Z",
+        "releaseId": 462922735,
+        "tag": "v225-d458642",
+        "tagCommit": "ef29cced1ab287722e6ba4b3206bfdc5a77b927c",
+        "version": "1.225 (225-d458642-release)",
+        "versionCode": 225
       },
       "stars": {
         "count": 38,
