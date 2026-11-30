@@ -9105,17 +9105,48 @@
       "fullName": "yudharn/HyperCool",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-30T04:40:12.274Z",
-        "lastSuccessAt": "2026-11-30T04:40:12.274Z",
+        "lastAttemptAt": "2026-11-30T04:58:48.100Z",
+        "lastSuccessAt": "2026-11-30T04:58:48.100Z",
         "message": null,
         "status": "ok"
       },
       "id": "hypercool",
       "installationId": 179696560,
-      "maxStableVersionCode": 242,
-      "maxVersionCode": 242,
+      "maxStableVersionCode": 250,
+      "maxVersionCode": 250,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d7818984794ec37b2b6ba8c295e10f56216ded1a96b8a8dc56104c4082a660b1",
+            "id": 811196322,
+            "name": "HyperCool_v2.5.0.zip",
+            "sha256": "d7818984794ec37b2b6ba8c295e10f56216ded1a96b8a8dc56104c4082a660b1",
+            "size": 444000,
+            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.0/HyperCool_v2.5.0.zip"
+          },
+          "body": "\n- New: Wake lock hunter (`wl_hunt`, `wl_hunt_min`) — an app holding a wake lock too long with the screen off loses it until screen-on. Never music, navigation, calls or protected apps.\n- New: Alarm hunter (`alarm_hunt`, `alarm_hunt_rate`) — apps waking the phone too often go to the rare bucket until opened. Clock, calendar and protected apps never.\n- New: Low-battery mode (`low_bat`) — Battery Saver, Data Saver, idle apps to rare and background closed in 4 steps as the battery runs low; all put back on the charger.\n- New: Night Battery Saver (`night_saver`) — Battery Saver between the hours you pick, on battery.\n- New: Heat guard extras — hold busy background apps (`heat_guard_bg`), stop app optimizing on the charger (`heat_guard_dex`), Battery Saver when hot with the screen off (`heat_guard_saver`).\n- New: Fewer alarms in Doze (`alarm_quota`), background drain monitor (`drain_monitor`), clean the not-optimized list (`dozewl_clean`), hibernate never-used apps (`app_hib`), Fast Pair off (`fastpair_off`), slower screen-off Bluetooth scans (`ble_soff`), exact alarms off in Block background apps (`bg_block_exact`).\n- New: Battery history shows hours at 40/45 °C and capacity measured from charges; Battery health adds learned capacity and state of health; drain line shows asleep %.\n- Changed: Heat guard and Cooler charging are no longer experimental.\n- Changed: GPU starts at its lowest level after idle (`gpu_idle_low`), perfmgr off, huge pages off, smaller trace buffer, MTU probing.\n- Changed: Quick presets moved under Recent activity; Max battery adds the new switches; Cool gaming retuned for games (GPU throttling off, no GPU/bus cap, bypass charging).\n- Changed: WebUI grouped by purpose with jump buttons, New tags, shorter explanations, HyperCool colour from the logo.\n- Changed: Recent activity and the bug report include the new features.\n- Fixed: \"Applies after restart\" stuck on Lower refresh rate for chosen apps.\n- No new keeper: everything runs in the existing keepers or once at boot.\n\n",
+          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.0",
+          "immutable": true,
+          "name": "HyperCool v2.5.0",
+          "prerelease": false,
+          "prop": {
+            "author": "Yudharn",
+            "banner": "banner.jpg",
+            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
+            "id": "hypercool",
+            "name": "HyperCool - Heat & Battery Fix",
+            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
+            "version": "v2.5.0",
+            "versionCode": "250"
+          },
+          "publishedAt": "2026-11-30T04:58:29Z",
+          "releaseId": 462933779,
+          "tag": "v2.5.0",
+          "tagCommit": "1e58080ba53c58028c00328516c4ed1eaa8643d8",
+          "version": "v2.5.0",
+          "versionCode": 250
+        },
         {
           "asset": {
             "digest": "sha256:61526471272aad72a2e98b1bfd0259a7a615774e9ca11f8767b83418365a6b79",
@@ -9394,37 +9425,6 @@
           "tagCommit": "0d20119b5738075f6265f3cbace0530da654cd53",
           "version": "v2.3.3",
           "versionCode": 233
-        },
-        {
-          "asset": {
-            "digest": "sha256:cd1fd75d8882375544974a129ee4647dae6fccc04f60e26f53b3f6fbf73c40b7",
-            "id": 750979363,
-            "name": "HyperCool_v2.3.2.zip",
-            "sha256": "cd1fd75d8882375544974a129ee4647dae6fccc04f60e26f53b3f6fbf73c40b7",
-            "size": 334072,
-            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.3.2/HyperCool_v2.3.2.zip"
-          },
-          "body": "\n- Fixed: Mobile data and NFC off during screen-off is more reliable now: call detection checks every SIM slot, tethering is detected from the current state instead of the event log, NFC \"turning\" is handled while restoring, and radios are saved before switching with failed switches undone.\n- WebUI: the Mono theme title is bold.\n\n",
-          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.3.2",
-          "immutable": true,
-          "name": "HyperCool v2.3.2",
-          "prerelease": false,
-          "prop": {
-            "author": "Yudharn",
-            "banner": "banner.jpg",
-            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
-            "id": "hypercool",
-            "name": "HyperCool - Heat & Battery Fix",
-            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-            "version": "v2.3.2",
-            "versionCode": "232"
-          },
-          "publishedAt": "2026-11-15T12:46:12Z",
-          "releaseId": 446055641,
-          "tag": "v2.3.2",
-          "tagCommit": "25861e7e3cd13e240c51ef304fcfac7f12f57a59",
-          "version": "v2.3.2",
-          "versionCode": 232
         }
       ],
       "repositoryId": 1446403674,
@@ -9538,21 +9538,25 @@
         "460619152": {
           "checkedAt": "2026-11-27T13:13:01.217Z",
           "ok": true
+        },
+        "462933779": {
+          "checkedAt": "2026-11-30T04:58:48.100Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:61526471272aad72a2e98b1bfd0259a7a615774e9ca11f8767b83418365a6b79",
-          "id": 800551750,
-          "name": "HyperCool_v2.4.2.zip",
-          "sha256": "61526471272aad72a2e98b1bfd0259a7a615774e9ca11f8767b83418365a6b79",
-          "size": 424059,
-          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.4.2/HyperCool_v2.4.2.zip"
+          "digest": "sha256:d7818984794ec37b2b6ba8c295e10f56216ded1a96b8a8dc56104c4082a660b1",
+          "id": 811196322,
+          "name": "HyperCool_v2.5.0.zip",
+          "sha256": "d7818984794ec37b2b6ba8c295e10f56216ded1a96b8a8dc56104c4082a660b1",
+          "size": 444000,
+          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.0/HyperCool_v2.5.0.zip"
         },
-        "body": "\n- Fixed: Bluetooth and NFC are put back reliably after a screen-off. The radio restore read its save file on stdin, so a `settings get` inside the loop could consume the next line: the Bluetooth entry after Location and the NFC entry after mobile data were skipped, and the emptied save file lost them, leaving those radios off. The save files are now read on fd 3, so every entry is handled; the same fix covers the fallback used at boot, on Revert and when the module is disabled.\n- Fixed: Heat guard's `settings get` no longer reads the keeper's stdin.\n\n",
-        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.4.2",
+        "body": "\n- New: Wake lock hunter (`wl_hunt`, `wl_hunt_min`) — an app holding a wake lock too long with the screen off loses it until screen-on. Never music, navigation, calls or protected apps.\n- New: Alarm hunter (`alarm_hunt`, `alarm_hunt_rate`) — apps waking the phone too often go to the rare bucket until opened. Clock, calendar and protected apps never.\n- New: Low-battery mode (`low_bat`) — Battery Saver, Data Saver, idle apps to rare and background closed in 4 steps as the battery runs low; all put back on the charger.\n- New: Night Battery Saver (`night_saver`) — Battery Saver between the hours you pick, on battery.\n- New: Heat guard extras — hold busy background apps (`heat_guard_bg`), stop app optimizing on the charger (`heat_guard_dex`), Battery Saver when hot with the screen off (`heat_guard_saver`).\n- New: Fewer alarms in Doze (`alarm_quota`), background drain monitor (`drain_monitor`), clean the not-optimized list (`dozewl_clean`), hibernate never-used apps (`app_hib`), Fast Pair off (`fastpair_off`), slower screen-off Bluetooth scans (`ble_soff`), exact alarms off in Block background apps (`bg_block_exact`).\n- New: Battery history shows hours at 40/45 °C and capacity measured from charges; Battery health adds learned capacity and state of health; drain line shows asleep %.\n- Changed: Heat guard and Cooler charging are no longer experimental.\n- Changed: GPU starts at its lowest level after idle (`gpu_idle_low`), perfmgr off, huge pages off, smaller trace buffer, MTU probing.\n- Changed: Quick presets moved under Recent activity; Max battery adds the new switches; Cool gaming retuned for games (GPU throttling off, no GPU/bus cap, bypass charging).\n- Changed: WebUI grouped by purpose with jump buttons, New tags, shorter explanations, HyperCool colour from the logo.\n- Changed: Recent activity and the bug report include the new features.\n- Fixed: \"Applies after restart\" stuck on Lower refresh rate for chosen apps.\n- No new keeper: everything runs in the existing keepers or once at boot.\n\n",
+        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.0",
         "immutable": true,
-        "name": "HyperCool v2.4.2",
+        "name": "HyperCool v2.5.0",
         "prerelease": false,
         "prop": {
           "author": "Yudharn",
@@ -9561,15 +9565,15 @@
           "id": "hypercool",
           "name": "HyperCool - Heat & Battery Fix",
           "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-          "version": "v2.4.2",
-          "versionCode": "242"
+          "version": "v2.5.0",
+          "versionCode": "250"
         },
-        "publishedAt": "2026-11-27T13:12:33Z",
-        "releaseId": 460619152,
-        "tag": "v2.4.2",
-        "tagCommit": "7cf8f78312f0f13310de2a8510d2703a82801ae6",
-        "version": "v2.4.2",
-        "versionCode": 242
+        "publishedAt": "2026-11-30T04:58:29Z",
+        "releaseId": 462933779,
+        "tag": "v2.5.0",
+        "tagCommit": "1e58080ba53c58028c00328516c4ed1eaa8643d8",
+        "version": "v2.5.0",
+        "versionCode": 250
       },
       "stars": {
         "count": 41,
