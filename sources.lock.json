@@ -1407,8 +1407,8 @@
         "versionCode": 782
       },
       "stars": {
-        "count": 443,
-        "fetchedAt": "2026-11-29T01:53:56.346Z",
+        "count": 446,
+        "fetchedAt": "2026-11-30T02:15:17.132Z",
         "fullName": "AlirezaParsi/COPG",
         "repositoryId": 950100740,
         "verified": "self"
@@ -4955,8 +4955,8 @@
         "versionCode": 14
       },
       "stars": {
-        "count": 39,
-        "fetchedAt": "2026-11-28T15:35:39.179Z",
+        "count": 40,
+        "fetchedAt": "2026-11-30T02:15:17.132Z",
         "fullName": "LimpidMo/SvcHub",
         "repositoryId": 1353509468,
         "verified": "self"
@@ -7086,8 +7086,8 @@
         "versionCode": 20261109
       },
       "stars": {
-        "count": 932,
-        "fetchedAt": "2026-11-29T01:53:56.346Z",
+        "count": 935,
+        "fetchedAt": "2026-11-30T02:15:17.132Z",
         "fullName": "Seyud/device_faker",
         "repositoryId": 1086377826,
         "requested": "Seyud/device_faker",
@@ -10515,8 +10515,8 @@
         "versionCode": 402000
       },
       "stars": {
-        "count": 643,
-        "fetchedAt": "2026-11-29T01:53:56.346Z",
+        "count": 645,
+        "fetchedAt": "2026-11-30T02:15:17.132Z",
         "fullName": "Tools-cx-app/meta-magic_mount-rs",
         "repositoryId": 1154057975,
         "requested": "Tools-cx-app/meta-magic_mount-rs",
@@ -12704,8 +12704,8 @@
         "versionCode": 785
       },
       "stars": {
-        "count": 757,
-        "fetchedAt": "2026-11-29T01:53:56.346Z",
+        "count": 769,
+        "fetchedAt": "2026-11-30T02:15:17.132Z",
         "fullName": "maxsteeel/nomount",
         "repositoryId": 1128821046,
         "verified": "self"
@@ -15604,17 +15604,47 @@
       "fullName": "XiaoTong6666/zygisk-sui",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-29T12:09:12.052Z",
-        "lastSuccessAt": "2026-11-29T12:09:12.052Z",
+        "lastAttemptAt": "2026-11-30T02:15:17.132Z",
+        "lastSuccessAt": "2026-11-30T02:15:17.132Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisk-sui",
       "installationId": 170178853,
-      "maxStableVersionCode": 596,
-      "maxVersionCode": 596,
+      "maxStableVersionCode": 597,
+      "maxVersionCode": 597,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d480a505f0a81bc11ee9c107013b94536d0d02d81e246fc5769fe04e1cdfb942",
+            "id": 810736113,
+            "name": "Sui-v13.5.4.3_597-0a9f053-release.zip",
+            "sha256": "d480a505f0a81bc11ee9c107013b94536d0d02d81e246fc5769fe04e1cdfb942",
+            "size": 1608662,
+            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v597-0a9f053/Sui-v13.5.4.3_597-0a9f053-release.zip"
+          },
+          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (597-0a9f053-release)`\n- **VersionCode:** `597`\n- **Commit:** [`0a9f053`](https://github.com/XiaoTong6666/Sui/commit/0a9f053da3c1592a52fa39ec2d0a2ae609af12bf)\n- **Build time:** `2m 54s`\n- **SHA256:** `d480a505f0a81bc11ee9c107013b94536d0d02d81e246fc5769fe04e1cdfb942`\n\n## Message\n\n```text\nbuild(deps): bump com.materialkolor:material-color-utilities-android (#159)\n\nBumps [com.materialkolor:material-color-utilities-android](https://github.com/jordond/materialkolor) from 6.0.0 to 6.1.0.\n- [Release notes](https://github.com/jordond/materialkolor/releases)\n- [Commits](https://github.com/jordond/materialkolor/compare/6.0.0...6.1.0)\n\n---\nupdated-dependencies:\n- dependency-name: com.materialkolor:material-color-utilities-android\n  dependency-version: 6.1.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
+          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v597-0a9f053",
+          "immutable": true,
+          "name": "v13.5.4.3 (597-0a9f053-release)",
+          "prerelease": false,
+          "prop": {
+            "author": "Sui Contributors",
+            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
+            "id": "zygisk-sui",
+            "name": "Zygisk - Sui",
+            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
+            "version": "v13.5.4.3 (597-0a9f053-release)",
+            "versionCode": "597"
+          },
+          "publishedAt": "2026-11-30T02:14:55Z",
+          "releaseId": 462837404,
+          "tag": "v597-0a9f053",
+          "tagCommit": "1a1e558134751cbb06c757c86c32df16c948e1e4",
+          "version": "v13.5.4.3 (597-0a9f053-release)",
+          "versionCode": 597
+        },
         {
           "asset": {
             "digest": "sha256:2afccf08c6a46afcbfc6a527d9f6b07a0ae06fe32c2436b7d15da2ace824d2fd",
@@ -15884,36 +15914,6 @@
           "tagCommit": "91ca8f13d813acf85f3007d69cb7536e45622342",
           "version": "v13.5.4.3 (578-95f3a92-release)",
           "versionCode": 578
-        },
-        {
-          "asset": {
-            "digest": "sha256:fbcc286344fdb729df42e834a7d7699356afc502e86ebdd207e83d2aca8048df",
-            "id": 721617562,
-            "name": "Sui-v13.5.4.3_577-c5cbf06-release.zip",
-            "sha256": "fbcc286344fdb729df42e834a7d7699356afc502e86ebdd207e83d2aca8048df",
-            "size": 1453631,
-            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v577-c5cbf06/Sui-v13.5.4.3_577-c5cbf06-release.zip"
-          },
-          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (577-c5cbf06-release)`\n- **VersionCode:** `577`\n- **Commit:** [`c5cbf06`](https://github.com/XiaoTong6666/Sui/commit/c5cbf06db2bacff2d6100ba7623051a91190aee5)\n- **Build time:** `2m 31s`\n- **SHA256:** `fbcc286344fdb729df42e834a7d7699356afc502e86ebdd207e83d2aca8048df`\n\n## Message\n\n```text\nfix(legacy): Harden Sui DEX directory permissions, Meow\n\n修复旧版 Android 首次启动时 /data/system/sui 权限异常导致 system_server DEX 注入失败的问题喵\n注入前校验工作目录的属主及类型，并在权限异常时自动恢复；将共享目录收紧为 0751、oat 收紧为 0700，同时清理缓存的组与其他用户权限，补充启动脚本的失败日志喵\n\n```\n",
-          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v577-c5cbf06",
-          "immutable": true,
-          "name": "v13.5.4.3 (577-c5cbf06-release)",
-          "prerelease": false,
-          "prop": {
-            "author": "Sui Contributors",
-            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
-            "id": "zygisk-sui",
-            "name": "Zygisk - Sui",
-            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-            "version": "v13.5.4.3 (577-c5cbf06-release)",
-            "versionCode": "577"
-          },
-          "publishedAt": "2026-11-07T18:53:41Z",
-          "releaseId": 437773926,
-          "tag": "v577-c5cbf06",
-          "tagCommit": "1c2c368386e6ad21d0554c81f113e7866eb46f06",
-          "version": "v13.5.4.3 (577-c5cbf06-release)",
-          "versionCode": 577
         }
       ],
       "repositoryId": 1415623276,
@@ -16037,21 +16037,25 @@
         "462321754": {
           "checkedAt": "2026-11-29T12:09:12.052Z",
           "ok": true
+        },
+        "462837404": {
+          "checkedAt": "2026-11-30T02:15:17.132Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:2afccf08c6a46afcbfc6a527d9f6b07a0ae06fe32c2436b7d15da2ace824d2fd",
-          "id": 808259008,
-          "name": "Sui-v13.5.4.3_596-dfbb97c-release.zip",
-          "sha256": "2afccf08c6a46afcbfc6a527d9f6b07a0ae06fe32c2436b7d15da2ace824d2fd",
-          "size": 1608430,
-          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v596-dfbb97c/Sui-v13.5.4.3_596-dfbb97c-release.zip"
+          "digest": "sha256:d480a505f0a81bc11ee9c107013b94536d0d02d81e246fc5769fe04e1cdfb942",
+          "id": 810736113,
+          "name": "Sui-v13.5.4.3_597-0a9f053-release.zip",
+          "sha256": "d480a505f0a81bc11ee9c107013b94536d0d02d81e246fc5769fe04e1cdfb942",
+          "size": 1608662,
+          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v597-0a9f053/Sui-v13.5.4.3_597-0a9f053-release.zip"
         },
-        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (596-dfbb97c-release)`\n- **VersionCode:** `596`\n- **Commit:** [`dfbb97c`](https://github.com/XiaoTong6666/Sui/commit/dfbb97c31edf29a63b67623f0f26aa86699fc6be)\n- **Build time:** `3m 11s`\n- **SHA256:** `2afccf08c6a46afcbfc6a527d9f6b07a0ae06fe32c2436b7d15da2ace824d2fd`\n\n## Message\n\n```text\nfix(server): back off bridge registration retries, Meow\n\n```\n",
-        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v596-dfbb97c",
+        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (597-0a9f053-release)`\n- **VersionCode:** `597`\n- **Commit:** [`0a9f053`](https://github.com/XiaoTong6666/Sui/commit/0a9f053da3c1592a52fa39ec2d0a2ae609af12bf)\n- **Build time:** `2m 54s`\n- **SHA256:** `d480a505f0a81bc11ee9c107013b94536d0d02d81e246fc5769fe04e1cdfb942`\n\n## Message\n\n```text\nbuild(deps): bump com.materialkolor:material-color-utilities-android (#159)\n\nBumps [com.materialkolor:material-color-utilities-android](https://github.com/jordond/materialkolor) from 6.0.0 to 6.1.0.\n- [Release notes](https://github.com/jordond/materialkolor/releases)\n- [Commits](https://github.com/jordond/materialkolor/compare/6.0.0...6.1.0)\n\n---\nupdated-dependencies:\n- dependency-name: com.materialkolor:material-color-utilities-android\n  dependency-version: 6.1.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
+        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v597-0a9f053",
         "immutable": true,
-        "name": "v13.5.4.3 (596-dfbb97c-release)",
+        "name": "v13.5.4.3 (597-0a9f053-release)",
         "prerelease": false,
         "prop": {
           "author": "Sui Contributors",
@@ -16059,15 +16063,15 @@
           "id": "zygisk-sui",
           "name": "Zygisk - Sui",
           "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-          "version": "v13.5.4.3 (596-dfbb97c-release)",
-          "versionCode": "596"
+          "version": "v13.5.4.3 (597-0a9f053-release)",
+          "versionCode": "597"
         },
-        "publishedAt": "2026-11-29T12:08:44Z",
-        "releaseId": 462321754,
-        "tag": "v596-dfbb97c",
-        "tagCommit": "a2c434830f7a9c260c0a8285c86b0109f85268ac",
-        "version": "v13.5.4.3 (596-dfbb97c-release)",
-        "versionCode": 596
+        "publishedAt": "2026-11-30T02:14:55Z",
+        "releaseId": 462837404,
+        "tag": "v597-0a9f053",
+        "tagCommit": "1a1e558134751cbb06c757c86c32df16c948e1e4",
+        "version": "v13.5.4.3 (597-0a9f053-release)",
+        "versionCode": 597
       },
       "stars": {
         "count": 26,
