@@ -16131,9 +16131,9 @@
       "fullName": "XiaoTong6666/zygisk_fusehide",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-30T16:41:03.445Z",
-        "lastSuccessAt": "2026-11-30T16:41:03.445Z",
-        "message": "stable-fallback: the stable release (versionCode 235) was deleted or marked as prerelease; listing the older v234-c215bff (versionCode 234) until a release with a versionCode above 235 is published.",
+        "lastAttemptAt": "2026-11-30T16:42:21.223Z",
+        "lastSuccessAt": "2026-11-30T16:42:21.223Z",
+        "message": null,
         "status": "ok"
       },
       "id": "zygisk_fusehide",
@@ -16142,6 +16142,36 @@
       "maxVersionCode": 235,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:57438518c52aad3be3d3ef972aed02b232fb6a4888207d3a28a3dd545ca0093b",
+            "id": 813532732,
+            "name": "FuseHide-1.235_235-ebdaeb1-release.zip",
+            "sha256": "57438518c52aad3be3d3ef972aed02b232fb6a4888207d3a28a3dd545ca0093b",
+            "size": 7969306,
+            "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v235-ebdaeb1/FuseHide-1.235_235-ebdaeb1-release.zip"
+          },
+          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.235`\n- **VersionCode:** `235`\n- **Commit:** [`ebdaeb1`](https://github.com/XiaoTong6666/FuseHide/commit/ebdaeb1f28edc9633f751a168c5c29272f815533)\n- **Build time:** `6m 46s`\n- **SHA256:** `57438518c52aad3be3d3ef972aed02b232fb6a4888207d3a28a3dd545ca0093b`\n\n## Message\n\n```text\nfix(zygisk): work around broken ELF TLS loaders, Meow #136\n\n某些半吊子的 Zygisk 自定义 linker 连 ARM64 TLSDESC 的基本调用约定都不遵守，寄存器乱改，模块还在运行就敢把它依赖的 TLS resolver 和运行时一并销毁。自己连 ELF TLS 都没实现明白，却要让正常使用 thread_local 的模块替这种烂摊子买单。\n\n被迫对 Zygisk 模块及其静态链接的 Dobby 启用 emulated TLS，并在链接后强制检查 PT_TLS 和相关重定位，给这些残缺的 ELF 加载器擦屁股。由 Bionic 正常加载的 libfusehide.so 保留原生 ELF TLS，没必要为了这种错误实现糟蹋正常路径。\n\n```\n",
+          "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v235-ebdaeb1",
+          "immutable": true,
+          "name": "1.235",
+          "prerelease": false,
+          "prop": {
+            "author": "XiaoTong",
+            "description": "Hide /sdcard paths per-UID in the MediaProvider FUSE daemon via Zygisk",
+            "id": "zygisk_fusehide",
+            "name": "Zygisk - FuseHide",
+            "updateJson": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/pages/fusehide_zygisk.json",
+            "version": "1.235 (235-ebdaeb1-release)",
+            "versionCode": "235"
+          },
+          "publishedAt": "2026-11-30T16:40:47Z",
+          "releaseId": 463652306,
+          "tag": "v235-ebdaeb1",
+          "tagCommit": "fae5502cef598cb2f9aaa8badadc4639542b7823",
+          "version": "1.235 (235-ebdaeb1-release)",
+          "versionCode": 235
+        },
         {
           "asset": {
             "digest": "sha256:643cd21ae470a4ca4216df302534415e995adabe23ee1cc3440786b414bcb77c",
@@ -16578,23 +16608,23 @@
           "ok": true
         },
         "463652306": {
-          "checkedAt": "2026-11-30T16:41:03.445Z",
+          "checkedAt": "2026-11-30T16:42:21.223Z",
           "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:643cd21ae470a4ca4216df302534415e995adabe23ee1cc3440786b414bcb77c",
-          "id": 812088658,
-          "name": "FuseHide-1.234_234-c215bff-release.zip",
-          "sha256": "643cd21ae470a4ca4216df302534415e995adabe23ee1cc3440786b414bcb77c",
+          "digest": "sha256:57438518c52aad3be3d3ef972aed02b232fb6a4888207d3a28a3dd545ca0093b",
+          "id": 813532732,
+          "name": "FuseHide-1.235_235-ebdaeb1-release.zip",
+          "sha256": "57438518c52aad3be3d3ef972aed02b232fb6a4888207d3a28a3dd545ca0093b",
           "size": 7969306,
-          "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v234-c215bff/FuseHide-1.234_234-c215bff-release.zip"
+          "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v235-ebdaeb1/FuseHide-1.235_235-ebdaeb1-release.zip"
         },
-        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.234`\n- **VersionCode:** `234`\n- **Commit:** [`c215bff`](https://github.com/XiaoTong6666/FuseHide/commit/c215bff74678d2ddf3161eef9c617de7e81ca8d8)\n- **Build time:** `4m 20s`\n- **SHA256:** `643cd21ae470a4ca4216df302534415e995adabe23ee1cc3440786b414bcb77c`\n\n## Message\n\n```text\nrefactor(logging): unify Java and native logcat output, Meow\n\n```\n",
-        "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v234-c215bff",
+        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.235`\n- **VersionCode:** `235`\n- **Commit:** [`ebdaeb1`](https://github.com/XiaoTong6666/FuseHide/commit/ebdaeb1f28edc9633f751a168c5c29272f815533)\n- **Build time:** `6m 46s`\n- **SHA256:** `57438518c52aad3be3d3ef972aed02b232fb6a4888207d3a28a3dd545ca0093b`\n\n## Message\n\n```text\nfix(zygisk): work around broken ELF TLS loaders, Meow #136\n\n某些半吊子的 Zygisk 自定义 linker 连 ARM64 TLSDESC 的基本调用约定都不遵守，寄存器乱改，模块还在运行就敢把它依赖的 TLS resolver 和运行时一并销毁。自己连 ELF TLS 都没实现明白，却要让正常使用 thread_local 的模块替这种烂摊子买单。\n\n被迫对 Zygisk 模块及其静态链接的 Dobby 启用 emulated TLS，并在链接后强制检查 PT_TLS 和相关重定位，给这些残缺的 ELF 加载器擦屁股。由 Bionic 正常加载的 libfusehide.so 保留原生 ELF TLS，没必要为了这种错误实现糟蹋正常路径。\n\n```\n",
+        "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v235-ebdaeb1",
         "immutable": true,
-        "name": "1.234",
+        "name": "1.235",
         "prerelease": false,
         "prop": {
           "author": "XiaoTong",
@@ -16602,15 +16632,15 @@
           "id": "zygisk_fusehide",
           "name": "Zygisk - FuseHide",
           "updateJson": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/pages/fusehide_zygisk.json",
-          "version": "1.234 (234-c215bff-release)",
-          "versionCode": "234"
+          "version": "1.235 (235-ebdaeb1-release)",
+          "versionCode": "235"
         },
-        "publishedAt": "2026-11-30T09:52:52Z",
-        "releaseId": 463171604,
-        "tag": "v234-c215bff",
-        "tagCommit": "63f1c8c01d031cbdec9204d66e058ed2c672bd2e",
-        "version": "1.234 (234-c215bff-release)",
-        "versionCode": 234
+        "publishedAt": "2026-11-30T16:40:47Z",
+        "releaseId": 463652306,
+        "tag": "v235-ebdaeb1",
+        "tagCommit": "fae5502cef598cb2f9aaa8badadc4639542b7823",
+        "version": "1.235 (235-ebdaeb1-release)",
+        "versionCode": 235
       },
       "stars": {
         "count": 39,
