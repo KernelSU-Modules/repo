@@ -3114,17 +3114,47 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-30T07:54:49.299Z",
-        "lastSuccessAt": "2026-11-30T07:54:49.299Z",
+        "lastAttemptAt": "2026-11-30T08:13:04.591Z",
+        "lastSuccessAt": "2026-11-30T08:13:04.591Z",
         "message": null,
         "status": "ok"
       },
       "id": "MagicNet",
       "installationId": 172483675,
-      "maxStableVersionCode": 10621,
-      "maxVersionCode": 10621,
+      "maxStableVersionCode": 10622,
+      "maxVersionCode": 10622,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:b5500eb36d0b8adc6d4ce1136146d54e9d82ccfd1c520b0c508cb032145cad36",
+            "id": 811754632,
+            "name": "MagicNet-full.zip",
+            "sha256": "b5500eb36d0b8adc6d4ce1136146d54e9d82ccfd1c520b0c508cb032145cad36",
+            "size": 61446052,
+            "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.4/MagicNet-full.zip"
+          },
+          "body": "# MagicNet v1.9.4\n\n订阅服务器返回 HTTP 404 或 410 时，更新在下载阶段结束并提示检查链接。之前已验证的配置和服务状态保留，避免用旧缓存重新转换和重启。临时网络错误仍可使用已验证的同源缓存。\n\n\nRecipe snapshot: 177fc9feb4738099c358deaebd5cbf60a283f2b2\nSource commit: dd003f9467659b31f72476c50c59326c1c71a79f\n\n<!-- magicnet-release run=46374140007 artifact=15357952163 snapshot=177fc9feb4738099c358deaebd5cbf60a283f2b2 -->\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.4",
+          "immutable": true,
+          "name": "MagicNet-10622-v1.9.4",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
+            "id": "MagicNet",
+            "name": "MagicNet",
+            "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
+            "version": "v1.9.4",
+            "versionCode": "10622"
+          },
+          "publishedAt": "2026-11-30T08:13:04Z",
+          "releaseId": 463072426,
+          "tag": "v1.9.4",
+          "tagCommit": "177fc9feb4738099c358deaebd5cbf60a283f2b2",
+          "version": "v1.9.4",
+          "versionCode": 10622
+        },
         {
           "asset": {
             "digest": "sha256:f09af95c31fbef55e89e269e254637bd548643bd90b8a4e1fa9062d09abd333a",
@@ -3394,36 +3424,6 @@
           "tagCommit": "9768fe6430efa56290e495964b75e9acc0e8ad17",
           "version": "v1.8.4",
           "versionCode": 10612
-        },
-        {
-          "asset": {
-            "digest": "sha256:89341e3c607d43c5b4215de4742949c69ec5dd2cd0b1f35197e785e666c7355b",
-            "id": 703731947,
-            "name": "MagicNet-full.zip",
-            "sha256": "89341e3c607d43c5b4215de4742949c69ec5dd2cd0b1f35197e785e666c7355b",
-            "size": 65459232,
-            "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.8.3/MagicNet-full.zip"
-          },
-          "body": "# MagicNet v1.8.3\n\nWebUI 对齐 Hybrid Mount 的 Miuix 分组风格：中性浅灰/炭灰背景、蓝色操作色、24px 圆角卡片、更紧凑的分组间距、大标题和分段导航。同步浅深主题与配方设计要求。\n\n保留全部页面入口、机器状态语义、键盘避让和可见焦点；没有修改网络核心或透明代理行为。\n\n本地验证：338 项 WebUI 测试、类型检查、生产构建、9 项手机/桌面导航测试通过；配方的 8 个包、56 份 Markdown 完整归档及递归提示词检查通过。未进行真机安装验收。\n\nRecipe commit: 52dd151ec9f448b6e8fee3ae612818500c8c1230\nImplementation commit: 376d00f2fe7295105db6afe2989ea7e5b7b2983f\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.8.3",
-          "immutable": true,
-          "name": "MagicNet-10611-v1.8.3",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
-            "id": "MagicNet",
-            "name": "MagicNet",
-            "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
-            "version": "v1.8.3",
-            "versionCode": "10611"
-          },
-          "publishedAt": "2026-11-03T00:48:10Z",
-          "releaseId": 432127781,
-          "tag": "v1.8.3",
-          "tagCommit": "52dd151ec9f448b6e8fee3ae612818500c8c1230",
-          "version": "v1.8.3",
-          "versionCode": 10611
         }
       ],
       "repositoryId": 998453022,
@@ -3665,21 +3665,25 @@
         "454647531": {
           "checkedAt": "2026-11-22T18:13:18.088Z",
           "ok": true
+        },
+        "463072426": {
+          "checkedAt": "2026-11-30T08:13:04.591Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:f09af95c31fbef55e89e269e254637bd548643bd90b8a4e1fa9062d09abd333a",
-          "id": 779988144,
+          "digest": "sha256:b5500eb36d0b8adc6d4ce1136146d54e9d82ccfd1c520b0c508cb032145cad36",
+          "id": 811754632,
           "name": "MagicNet-full.zip",
-          "sha256": "f09af95c31fbef55e89e269e254637bd548643bd90b8a4e1fa9062d09abd333a",
-          "size": 61447585,
-          "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.3/MagicNet-full.zip"
+          "sha256": "b5500eb36d0b8adc6d4ce1136146d54e9d82ccfd1c520b0c508cb032145cad36",
+          "size": 61446052,
+          "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.4/MagicNet-full.zip"
         },
-        "body": "# MagicNet v1.9.3\n\nSource: [a27f2889d236d2ffa36e1970a4d9f9e1a4baab1b](https://github.com/LIghtJUNction/magicnet-android/commit/a27f2889d236d2ffa36e1970a4d9f9e1a4baab1b)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 4de8ccc8d618f4501747720d384cda7bf90275da\nSource commit: a27f2889d236d2ffa36e1970a4d9f9e1a4baab1b\n\n<!-- magicnet-release run=45049601635 artifact=14766720853 snapshot=4de8ccc8d618f4501747720d384cda7bf90275da -->\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.3",
+        "body": "# MagicNet v1.9.4\n\n订阅服务器返回 HTTP 404 或 410 时，更新在下载阶段结束并提示检查链接。之前已验证的配置和服务状态保留，避免用旧缓存重新转换和重启。临时网络错误仍可使用已验证的同源缓存。\n\n\nRecipe snapshot: 177fc9feb4738099c358deaebd5cbf60a283f2b2\nSource commit: dd003f9467659b31f72476c50c59326c1c71a79f\n\n<!-- magicnet-release run=46374140007 artifact=15357952163 snapshot=177fc9feb4738099c358deaebd5cbf60a283f2b2 -->\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.4",
         "immutable": true,
-        "name": "MagicNet-10621-v1.9.3",
+        "name": "MagicNet-10622-v1.9.4",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -3687,15 +3691,15 @@
           "id": "MagicNet",
           "name": "MagicNet",
           "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
-          "version": "v1.9.3",
-          "versionCode": "10621"
+          "version": "v1.9.4",
+          "versionCode": "10622"
         },
-        "publishedAt": "2026-11-22T18:13:20Z",
-        "releaseId": 454647531,
-        "tag": "v1.9.3",
-        "tagCommit": "4de8ccc8d618f4501747720d384cda7bf90275da",
-        "version": "v1.9.3",
-        "versionCode": 10621
+        "publishedAt": "2026-11-30T08:13:04Z",
+        "releaseId": 463072426,
+        "tag": "v1.9.4",
+        "tagCommit": "177fc9feb4738099c358deaebd5cbf60a283f2b2",
+        "version": "v1.9.4",
+        "versionCode": 10622
       },
       "stars": {
         "count": 238,
