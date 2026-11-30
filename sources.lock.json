@@ -10542,17 +10542,48 @@
       "fullName": "vincentng295/Magic_V2Ray",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-29T02:56:32.266Z",
-        "lastSuccessAt": "2026-11-29T02:56:32.266Z",
+        "lastAttemptAt": "2026-11-30T13:50:23.380Z",
+        "lastSuccessAt": "2026-11-30T13:50:23.380Z",
         "message": null,
         "status": "ok"
       },
       "id": "magic_v2ray",
       "installationId": 184380681,
-      "maxStableVersionCode": 219,
-      "maxVersionCode": 219,
+      "maxStableVersionCode": 221,
+      "maxVersionCode": 221,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:6932565b061dbbb37dae1a86f3a591297cf2b3ff3c1ec9ae18c2b6f501207f8d",
+            "id": 812879797,
+            "name": "magic_v2ray-v5.2-stub.zip",
+            "sha256": "6932565b061dbbb37dae1a86f3a591297cf2b3ff3c1ec9ae18c2b6f501207f8d",
+            "size": 3447,
+            "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v5.2/magic_v2ray-v5.2-stub.zip"
+          },
+          "body": "# Magic V2Ray v5.2 Release Notes\n\n## Security\n\n- **Random loopback endpoint for non-root SOCKS5.** The SOCKS5 inbound no longer listens on a fixed, predictable address and port. Magic V2Ray now picks a random loopback address (in `127.16.0.0/12`) and port (1024-65535), saves it, and uses it every time the engine starts. Other apps on the device can no longer find the proxy by scanning well-known local ports, which closes off local port scanning as a way to detect or reach the SOCKS5 inbound.\n- The hotspot bridge and the Provider browser use the randomized endpoint automatically.\n- **New Traffic Settings controls** let you view the current endpoint or rotate it to a new random one whenever you want.\n\n## New\n\n- **Always-on VPN support.** Magic V2Ray is now registered with Android as an always-on VPN provider. When Android starts the service (for example after a reboot), it automatically starts the saved VpnService configuration.\n- Settings now show the always-on VPN status and link to Android's VPN settings. Labels are localized.\n\n## Improvements\n\n- The `hosts` configuration now accepts Xray matcher keys (`domain`, `full`, `keyword`, `geosite` and `ext`). These entries are no longer silently dropped during validation.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)\n",
+          "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v5.2",
+          "immutable": true,
+          "name": "v5.2",
+          "prerelease": false,
+          "prop": {
+            "author": "HuskyDG @vincentng295",
+            "debug": "0",
+            "description": "Installer stub: tap Action to download and install the Magic V2Ray app, which then installs the module.",
+            "id": "magic_v2ray",
+            "name": "Magic V2Ray",
+            "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
+            "version": "v5.2",
+            "versionCode": "221"
+          },
+          "publishedAt": "2026-11-30T13:50:05Z",
+          "releaseId": 463437475,
+          "tag": "v5.2",
+          "tagCommit": "4a539ba9ffad81a59409302e7fa0d8f14d271f85",
+          "version": "v5.2",
+          "versionCode": 221
+        },
         {
           "asset": {
             "digest": "sha256:ee1bad3a135968e80dceeced90946b311b1e99f50a9905b123b9f931df5935a2",
@@ -10924,21 +10955,25 @@
         "462029768": {
           "checkedAt": "2026-11-29T02:56:32.266Z",
           "ok": true
+        },
+        "463437475": {
+          "checkedAt": "2026-11-30T13:50:23.380Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:ee1bad3a135968e80dceeced90946b311b1e99f50a9905b123b9f931df5935a2",
-          "id": 806866330,
-          "name": "magic_v2ray-v5.1-stub.zip",
-          "sha256": "ee1bad3a135968e80dceeced90946b311b1e99f50a9905b123b9f931df5935a2",
+          "digest": "sha256:6932565b061dbbb37dae1a86f3a591297cf2b3ff3c1ec9ae18c2b6f501207f8d",
+          "id": 812879797,
+          "name": "magic_v2ray-v5.2-stub.zip",
+          "sha256": "6932565b061dbbb37dae1a86f3a591297cf2b3ff3c1ec9ae18c2b6f501207f8d",
           "size": 3447,
-          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v5.1/magic_v2ray-v5.1-stub.zip"
+          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v5.2/magic_v2ray-v5.2-stub.zip"
         },
-        "body": "# Magic V2Ray v5.1 Release Notes\n\n### Highlights\n\n- **Hysteria2 editor overhaul**: obfs type (salamander / gecko), packet-size window, ECH and certificate pinning are now editable, and generated configs follow Xray's `finalmask` layout.\n- **Subscription usage**: quota and expiry from the `Subscription-Userinfo` header are shown under each subscription.\n\n### Added\n\n- **Hysteria2 node editor fields**\n  - **Obfs type** selector: none, `salamander` or `gecko`. The obfs password appears only when obfs is enabled.\n  - **Min / max packet size** for `gecko` (defaults 512 / 1200).\n  - **echConfigList**, **certificate fingerprint (SHA-256)** and **Allow insecure** are available directly in the Hysteria2 editor. They used to live in the Security section, which is hidden for Hysteria2.\n  - Localized labels (English, Chinese, Traditional Chinese, Vietnamese, Russian).\n- **Subscription usage display**\n  - The HTTP bridge now returns the `Subscription-Userinfo` response header (`upload`, `download`, `total`, `expire`).\n  - Each subscription shows a usage bar (`used/total`, MB/GB/TB) and a \"Valid until\" line. The bar turns red at 90% or more used, and the expiry line turns red once expired.\n  - Without a `total`, only the used amount is shown. Reloading a subscription whose provider no longer sends the header clears the old value.\n\n### Changed\n\n- **Hysteria2 share links**\n  - `obfs=salamander|gecko`, `obfs-password`, `minPacketSize`, `maxPacketSize`, `pinSHA256` (also `pcs`), `ech`, `insecure` and `mport` are parsed and generated. Colon-separated hex fingerprints are normalized.\n  - Round-tripping a node back to a link reads obfs, brutal bandwidth and port hopping from `finalmask`, so they are no longer dropped. Legacy `hysteriaSettings` values from older saves are still honoured.\n- **Hysteria2 outbound config** now matches current Xray-core:\n  - `hysteriaSettings` carries only `auth` and `version`.\n  - Bandwidth (`down` / `up`) is written as `finalmask.quicParams` with `congestion: \"brutal\"`, `brutalDown` and `brutalUp`.\n  - Port hopping is written as a `udphop` mask in `finalmask.udp` (`mode: intervallocal,intervalremote`, string `interval`, `remotePorts`).\n  - `gecko` is written as a `salamander` mask with `packetSize: \"<min>-<max>\"`.\n  - `tlsSettings` always includes `allowInsecure` and `alpn` (`h3` by default), plus `pinnedPeerCertSha256` and `echConfigList` when set.\n  - `udpIdleTimeout` is only written when the link specifies it, instead of always forcing 60.\n\n### Notes\n\n- Subscription usage is refreshed when a subscription is reloaded in the app. Background auto-update does not read the header yet.\n- Links imported through the External API still use the previous Hysteria2 parsing path.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)\n",
-        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v5.1",
+        "body": "# Magic V2Ray v5.2 Release Notes\n\n## Security\n\n- **Random loopback endpoint for non-root SOCKS5.** The SOCKS5 inbound no longer listens on a fixed, predictable address and port. Magic V2Ray now picks a random loopback address (in `127.16.0.0/12`) and port (1024-65535), saves it, and uses it every time the engine starts. Other apps on the device can no longer find the proxy by scanning well-known local ports, which closes off local port scanning as a way to detect or reach the SOCKS5 inbound.\n- The hotspot bridge and the Provider browser use the randomized endpoint automatically.\n- **New Traffic Settings controls** let you view the current endpoint or rotate it to a new random one whenever you want.\n\n## New\n\n- **Always-on VPN support.** Magic V2Ray is now registered with Android as an always-on VPN provider. When Android starts the service (for example after a reboot), it automatically starts the saved VpnService configuration.\n- Settings now show the always-on VPN status and link to Android's VPN settings. Labels are localized.\n\n## Improvements\n\n- The `hosts` configuration now accepts Xray matcher keys (`domain`, `full`, `keyword`, `geosite` and `ext`). These entries are no longer silently dropped during validation.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)\n",
+        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v5.2",
         "immutable": true,
-        "name": "v5.1",
+        "name": "v5.2",
         "prerelease": false,
         "prop": {
           "author": "HuskyDG @vincentng295",
@@ -10947,19 +10982,19 @@
           "id": "magic_v2ray",
           "name": "Magic V2Ray",
           "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
-          "version": "v5.1",
-          "versionCode": "219"
+          "version": "v5.2",
+          "versionCode": "221"
         },
-        "publishedAt": "2026-11-29T02:56:16Z",
-        "releaseId": 462029768,
-        "tag": "v5.1",
-        "tagCommit": "0fcef8451635d55a31dff773ea1211230b93280a",
-        "version": "v5.1",
-        "versionCode": 219
+        "publishedAt": "2026-11-30T13:50:05Z",
+        "releaseId": 463437475,
+        "tag": "v5.2",
+        "tagCommit": "4a539ba9ffad81a59409302e7fa0d8f14d271f85",
+        "version": "v5.2",
+        "versionCode": 221
       },
       "stars": {
-        "count": 76,
-        "fetchedAt": "2026-11-29T16:35:50.650Z",
+        "count": 78,
+        "fetchedAt": "2026-11-30T13:50:23.380Z",
         "fullName": "vincentng295/Magic_V2Ray",
         "repositoryId": 1256102852,
         "verified": "self"
