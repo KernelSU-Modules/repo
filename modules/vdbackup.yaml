@@ -1,19 +1,23 @@
 id: vdbackup
-status: pending
-request:
+status: changes-requested
+review:
   submissionId: 2dtlxdp9sx
   kind: submit
+  submittedBy: 80125987
+  submittedAt: 2026-11-28T14:00:06.313Z
+  decision: changes-requested
+  decidedBy: 30978685
+  decidedVia: portal
+  decidedAt: 2026-12-01T13:50:24.049Z
+  reason: 'Release v1.19.1 fails sync: module.yaml expects "*-universal-lite.zip" but bin-refresh.yml only builds/uploads universal-full. Make bin-refresh.yml produce the same variant set as VD-Backup.yml (at least universal-lite), or re-release with that asset, then resubmit.'
+  telegram:
+    chatId: -1001860367685
+    messageId: 65324
   source:
     host: github
     repositoryId: 1444762742
     ownerId: 80125987
     fullName: VD171/VD-Backup
     manifestPath: module.yaml
-  submittedBy: 80125987
-  submittedByLogin: VD171
-  submittedAt: 2026-11-28T14:00:06.313Z
-  telegram:
-    chatId: -1001860367685
-    messageId: 65324
 createdAt: 2026-11-28T14:00:06.313Z
-updatedAt: 2026-11-28T14:00:06.313Z
+updatedAt: 2026-12-01T13:50:24.049Z
