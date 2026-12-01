@@ -1,20 +1,23 @@
 id: openp2p-tunnel
-status: pending
-request:
+status: changes-requested
+review:
   submissionId: mnwknef2z9
   kind: submit
+  submittedBy: 220811304
+  submittedAt: 2026-11-19T17:52:42.170Z
+  decision: changes-requested
+  decidedBy: 30978685
+  decidedVia: portal
+  decidedAt: 2026-12-01T13:49:44.958Z
+  reason: "(1) Pin the openp2p version in CI and verify its SHA256 (prefer the official openp2p-cn/openp2p GitHub release). (2) Remove `curl -k` / `--no-check-certificate` everywhere. (3) The in-module updater downloads and runs a root binary without verification: remove it, or pin version + verify checksum before executing. (4) Don't chmod 666 /dev/net/tun. (5) Default ShareBandwidth to 0 and state in README that it relays others' traffic."
+  telegram:
+    chatId: -1001860367685
+    messageId: 65277
   source:
     host: github
     repositoryId: 1464183070
     ownerId: 220811304
     fullName: AxoNex/openp2p-tunnel
     manifestPath: module.yaml
-  submittedBy: 220811304
-  submittedByLogin: AxoNex
-  submittedAt: 2026-11-19T17:52:42.170Z
-  telegram:
-    chatId: -1001860367685
-    messageId: 65277
-  note: 用于在 android 上启动系统级 openp2p 服务，并支持端口转发、组网。
 createdAt: 2026-11-19T17:52:42.170Z
-updatedAt: 2026-11-19T17:52:42.170Z
+updatedAt: 2026-12-01T13:49:44.958Z
