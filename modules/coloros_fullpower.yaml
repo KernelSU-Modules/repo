@@ -1,20 +1,23 @@
 id: coloros_fullpower
-status: pending
-request:
+status: changes-requested
+review:
   submissionId: f71n5i9g01
   kind: submit
+  submittedBy: 79390866
+  submittedAt: 2026-11-20T06:47:44.375Z
+  decision: changes-requested
+  decidedBy: 30978685
+  decidedVia: portal
+  decidedAt: 2026-12-01T13:50:06.940Z
+  reason: The bundled AntiDizzyBridge.apk (LSPosed module hooking system_server, auto-installed with `pm install -g` by default) has no matching source; its hash differs from every APK in oplus-antidizzy-module. (1) Add the exact source to this repo and build the APK in CI. (2) Make the bridge install opt-in (ENABLE_ANTIDIZZY=0). (3) Fix the README/description claim that nothing is changed by default.
+  telegram:
+    chatId: -1001860367685
+    messageId: 65279
   source:
     host: github
     repositoryId: 1465068556
     ownerId: 79390866
     fullName: MieAiiii/ColorOS_fullpower
     manifestPath: module.yaml
-  submittedBy: 79390866
-  submittedByLogin: MieAiiii
-  submittedAt: 2026-11-20T06:47:44.375Z
-  telegram:
-    chatId: -1001860367685
-    messageId: 65279
-  note: 首次提交收录。模块功能与 v6.0 相同；v6.0.1 为开启 Release immutability 后重新发布的不可变版本。
 createdAt: 2026-11-20T06:47:44.375Z
-updatedAt: 2026-11-20T06:47:44.375Z
+updatedAt: 2026-12-01T13:50:06.940Z
