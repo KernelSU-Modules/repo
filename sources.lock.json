@@ -10904,6 +10904,125 @@
         "verified": "self"
       }
     },
+    "irqbalance": {
+      "content": {
+        "blobs": {
+          "README.md": "379abb15bc9ce739d6a7e8b1ff4d13bc282cc6e7",
+          "lean.jpg": "4f584bb9e259caf4acc0dd539b74f20d46bc4acb",
+          "module.yaml": "9cef8506287fd344678c45195c8973e7d43feb87"
+        },
+        "commit": "f5ec6dc2cd8f5d44c6cd8704978b7f66c5a9f271",
+        "fetchedAt": "2026-12-01T13:48:52.320Z",
+        "files": {
+          "README.md": "63284b1eaefa453e46e2c5bf5b8a5382069b6dd799edcf0b979943ae8681c079",
+          "lean.jpg": "6478bc88764d6dbebd013494e13e037d711f8e427aeeb703674b8d5efe47bd91",
+          "module.yaml": "e6d4361dbaaa67dac40257d06420100da55b9e907e5bd11d834b8a56926de081"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "LeanxModulostk/IRQ-Balancer-Configuration",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:48:52.320Z",
+        "lastSuccessAt": "2026-12-01T13:48:52.320Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "irqbalance",
+      "installationId": 181726682,
+      "maxStableVersionCode": 5,
+      "maxVersionCode": 5,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:f271cfc8db061f5eae3f0dc753c2383022381a7c8257530ca93494440b985298",
+            "id": 770314012,
+            "name": "IRQ_Kernel_Sync_v5.zip",
+            "sha256": "f271cfc8db061f5eae3f0dc753c2383022381a7c8257530ca93494440b985298",
+            "size": 1139511,
+            "url": "https://github.com/LeanxModulostk/IRQ-Balancer-Configuration/releases/download/v5/IRQ_Kernel_Sync_v5.zip"
+          },
+          "body": "![](https://i.ibb.co/kyK9jhg/1718764307752.png)\r\n\r\nSyncs kernel IRQ IDs into msm_irqbalance.conf (necessary when changing kernel) and lets you edit from a WebUI.\r\n\r\nPreview\r\nhttps://t.me/LeanModulos/886",
+          "htmlUrl": "https://github.com/LeanxModulostk/IRQ-Balancer-Configuration/releases/tag/v5",
+          "immutable": true,
+          "name": "IRQ Kernel Sync v5",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "lean.jpg",
+            "author": "@LeanHijosdesusMadres",
+            "banner": "leanbanner.jpg",
+            "description": "Syncs kernel IRQ IDs into msm_irqbalance.conf (necessary when changing kernel) and lets you edit from a WebUI.",
+            "donate": "https://www.paypal.me/LeanHijosdesusMadres",
+            "id": "irqbalance",
+            "name": "IRQ Kernel Sync",
+            "support": "https://t.me/modulostk",
+            "version": "v5",
+            "versionCode": "5"
+          },
+          "publishedAt": "2026-11-20T03:37:57Z",
+          "releaseId": 452237285,
+          "tag": "v5",
+          "tagCommit": "1e3a7b5a406164f234619c2940cb364429023e05",
+          "version": "v5",
+          "versionCode": 5
+        }
+      ],
+      "repositoryId": 817089383,
+      "seen": {
+        "161191721": {
+          "checkedAt": "2026-12-01T13:48:52.320Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "452237285": {
+          "checkedAt": "2026-12-01T13:48:52.320Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:f271cfc8db061f5eae3f0dc753c2383022381a7c8257530ca93494440b985298",
+          "id": 770314012,
+          "name": "IRQ_Kernel_Sync_v5.zip",
+          "sha256": "f271cfc8db061f5eae3f0dc753c2383022381a7c8257530ca93494440b985298",
+          "size": 1139511,
+          "url": "https://github.com/LeanxModulostk/IRQ-Balancer-Configuration/releases/download/v5/IRQ_Kernel_Sync_v5.zip"
+        },
+        "body": "![](https://i.ibb.co/kyK9jhg/1718764307752.png)\r\n\r\nSyncs kernel IRQ IDs into msm_irqbalance.conf (necessary when changing kernel) and lets you edit from a WebUI.\r\n\r\nPreview\r\nhttps://t.me/LeanModulos/886",
+        "htmlUrl": "https://github.com/LeanxModulostk/IRQ-Balancer-Configuration/releases/tag/v5",
+        "immutable": true,
+        "name": "IRQ Kernel Sync v5",
+        "prerelease": false,
+        "prop": {
+          "actionIcon": "lean.jpg",
+          "author": "@LeanHijosdesusMadres",
+          "banner": "leanbanner.jpg",
+          "description": "Syncs kernel IRQ IDs into msm_irqbalance.conf (necessary when changing kernel) and lets you edit from a WebUI.",
+          "donate": "https://www.paypal.me/LeanHijosdesusMadres",
+          "id": "irqbalance",
+          "name": "IRQ Kernel Sync",
+          "support": "https://t.me/modulostk",
+          "version": "v5",
+          "versionCode": "5"
+        },
+        "publishedAt": "2026-11-20T03:37:57Z",
+        "releaseId": 452237285,
+        "tag": "v5",
+        "tagCommit": "1e3a7b5a406164f234619c2940cb364429023e05",
+        "version": "v5",
+        "versionCode": 5
+      },
+      "stars": {
+        "count": 17,
+        "fetchedAt": "2026-12-01T13:48:52.320Z",
+        "fullName": "LeanxModulostk/IRQ-Balancer-Configuration",
+        "repositoryId": 817089383,
+        "verified": "self"
+      }
+    },
     "k60_sms_guard": {
       "content": {
         "blobs": {
@@ -17047,6 +17166,131 @@
         "fetchedAt": "2026-11-25T22:34:23.732Z",
         "fullName": "PEMessage/tailscale-bindhosts",
         "repositoryId": 1445398567,
+        "verified": "self"
+      }
+    },
+    "unityfix": {
+      "content": {
+        "blobs": {
+          "README.md": "3b752f6c62673cc0aab4f40d9a8b340ea9a4e087",
+          "lean.jpg": "5847eb96ccef9675a739f767b162e6c3b76a31d1",
+          "module.yaml": "8becc487b8345d6b06c0035392fda1ace9c9e392"
+        },
+        "commit": "a056c574a427f247dc1690fb262f8a2f5fe929ab",
+        "fetchedAt": "2026-12-01T13:48:52.320Z",
+        "files": {
+          "README.md": "3a1ccd1373efb5c71ab53d0e7d10f4e8d5f9365b19abcb9cf3c8458ad0a4a137",
+          "lean.jpg": "534732bfdd665a9a8ccf71b76f8fdff394bcf91e78ffca8f2e887b1305881791",
+          "module.yaml": "21c3178576575c5000ece2b172f5ed1187ffeffd2ec0b7eeb491322a7e835908"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "LeanxModulostk/UnityFix",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:48:52.320Z",
+        "lastSuccessAt": "2026-12-01T13:48:52.320Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "unityfix",
+      "installationId": 181726682,
+      "maxStableVersionCode": 10,
+      "maxVersionCode": 10,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:5d7c6412b9d3b8e915961ba7bd57fe3fe3bf30a0a24cf31360fe57d40fdd5f49",
+            "id": 777554219,
+            "name": "UnityFix_v10.zip",
+            "sha256": "5d7c6412b9d3b8e915961ba7bd57fe3fe3bf30a0a24cf31360fe57d40fdd5f49",
+            "size": 856934,
+            "url": "https://github.com/LeanxModulostk/UnityFix/releases/download/v10/UnityFix_v10.zip"
+          },
+          "body": "<img width=\"830\" height=\"460\" alt=\"unityfix\" src=\"https://github.com/user-attachments/assets/862dab1f-f184-410f-b28c-b206e13438ac\" />\r\n\r\n\r\nImproves the performance of Call of Duty Mobile, Genshin Impact and other Unity engine games (You can add the library for a game or app via the web UI.)\r\n\r\n- Donations: [PayPal](https://www.paypal.me/LeanHijosdesusMadres) - [LiberaPay](https://liberapay.com/LeanHijosdesusMadres) - [Ko-fi](https://ko-fi.com/leantupapi) - [Binance](https://app.binance.com/qr/dplk7b28e9c123ff4e378b472505b0adba63) - [SociaBuzz](https://sociabuzz.com/leanhijosdesusmadres/support) - [More](https://t.me/modulemagiskChiase/4846)",
+          "htmlUrl": "https://github.com/LeanxModulostk/UnityFix/releases/tag/v10",
+          "immutable": true,
+          "name": "UnityFix v10",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "lean.jpg",
+            "author": "@LeanHijosdesusMadres",
+            "banner": "/webroot/leanbanner.jpg",
+            "description": "Improves the performance of Call of Duty Mobile, Genshin Impact and other Unity engine games (You can add the library for a game or app via the web UI.)",
+            "donate": "https://www.paypal.me/LeanHijosdesusMadres",
+            "id": "unityfix",
+            "name": "UnityFix",
+            "support": "https://t.me/modulostk",
+            "version": "10",
+            "versionCode": "10"
+          },
+          "publishedAt": "2026-11-22T02:07:31Z",
+          "releaseId": 454133171,
+          "tag": "v10",
+          "tagCommit": "fcd03b9073a1c98db13ea3b2fa9557763ef76cfe",
+          "version": "10",
+          "versionCode": 10
+        }
+      ],
+      "repositoryId": 586814977,
+      "seen": {
+        "151442118": {
+          "checkedAt": "2026-12-01T13:48:52.320Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "423732503": {
+          "checkedAt": "2026-12-01T13:48:52.320Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "454133171": {
+          "checkedAt": "2026-12-01T13:48:52.320Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:5d7c6412b9d3b8e915961ba7bd57fe3fe3bf30a0a24cf31360fe57d40fdd5f49",
+          "id": 777554219,
+          "name": "UnityFix_v10.zip",
+          "sha256": "5d7c6412b9d3b8e915961ba7bd57fe3fe3bf30a0a24cf31360fe57d40fdd5f49",
+          "size": 856934,
+          "url": "https://github.com/LeanxModulostk/UnityFix/releases/download/v10/UnityFix_v10.zip"
+        },
+        "body": "<img width=\"830\" height=\"460\" alt=\"unityfix\" src=\"https://github.com/user-attachments/assets/862dab1f-f184-410f-b28c-b206e13438ac\" />\r\n\r\n\r\nImproves the performance of Call of Duty Mobile, Genshin Impact and other Unity engine games (You can add the library for a game or app via the web UI.)\r\n\r\n- Donations: [PayPal](https://www.paypal.me/LeanHijosdesusMadres) - [LiberaPay](https://liberapay.com/LeanHijosdesusMadres) - [Ko-fi](https://ko-fi.com/leantupapi) - [Binance](https://app.binance.com/qr/dplk7b28e9c123ff4e378b472505b0adba63) - [SociaBuzz](https://sociabuzz.com/leanhijosdesusmadres/support) - [More](https://t.me/modulemagiskChiase/4846)",
+        "htmlUrl": "https://github.com/LeanxModulostk/UnityFix/releases/tag/v10",
+        "immutable": true,
+        "name": "UnityFix v10",
+        "prerelease": false,
+        "prop": {
+          "actionIcon": "lean.jpg",
+          "author": "@LeanHijosdesusMadres",
+          "banner": "/webroot/leanbanner.jpg",
+          "description": "Improves the performance of Call of Duty Mobile, Genshin Impact and other Unity engine games (You can add the library for a game or app via the web UI.)",
+          "donate": "https://www.paypal.me/LeanHijosdesusMadres",
+          "id": "unityfix",
+          "name": "UnityFix",
+          "support": "https://t.me/modulostk",
+          "version": "10",
+          "versionCode": "10"
+        },
+        "publishedAt": "2026-11-22T02:07:31Z",
+        "releaseId": 454133171,
+        "tag": "v10",
+        "tagCommit": "fcd03b9073a1c98db13ea3b2fa9557763ef76cfe",
+        "version": "10",
+        "versionCode": 10
+      },
+      "stars": {
+        "count": 44,
+        "fetchedAt": "2026-12-01T13:48:52.320Z",
+        "fullName": "LeanxModulostk/UnityFix",
+        "repositoryId": 586814977,
         "verified": "self"
       }
     },
