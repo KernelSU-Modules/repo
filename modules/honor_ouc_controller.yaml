@@ -1,19 +1,18 @@
 id: honor_ouc_controller
-status: pending
-request:
+status: rejected
+review:
   submissionId: amdgv56ae7
   kind: submit
-  source:
-    host: github
-    repositoryId: 1478218407
-    ownerId: 228145642
-    fullName: ZCLZCLZ/honor_ouc_controller
-    manifestPath: module.yaml
   submittedBy: 228145642
-  submittedByLogin: ZCLZCLZ
   submittedAt: 2026-12-01T13:18:05.356Z
+  decision: rejected
+  decidedBy: 30978685
+  decidedVia: portal
+  decidedAt: 2026-12-01T13:50:47.120Z
+  reasonCode: violation
+  reason: This module redistributes Honor's proprietary update_engine binary (files/builtin/ue_os10.bin) and binary-patches the system update_engine to bypass OTA checks, which the registry does not allow. The repository also contains no source (scripts exist only in the release zip), and it sets super/misc block devices RW on every boot by default.
   telegram:
     chatId: -1001860367685
     messageId: 65348
 createdAt: 2026-12-01T13:18:05.356Z
-updatedAt: 2026-12-01T13:18:05.356Z
+updatedAt: 2026-12-01T13:50:47.120Z
