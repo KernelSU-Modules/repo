@@ -3089,8 +3089,8 @@
         "versionCode": 62
       },
       "stars": {
-        "count": 25,
-        "fetchedAt": "2026-11-27T05:26:35.169Z",
+        "count": 26,
+        "fetchedAt": "2026-12-01T01:15:13.323Z",
         "fullName": "starlifezzz/Logd_Disabler_ColorOS16",
         "repositoryId": 1214139400,
         "verified": "self"
@@ -9052,7 +9052,7 @@
     "hypercool": {
       "content": {
         "blobs": {
-          "README.md": "2dfe2f02189610528556ca71a3e548f7891063ff",
+          "README.md": "66538d5079adbeaa3aaa42895b9568fa589fb251",
           "docs/badges/android.svg": "8d00e779e4cb8df999628edb7b6f3403eb0ca81b",
           "docs/badges/downloads.svg": "94052880ab8bc67a755034893f0eeabd06e1de80",
           "docs/badges/release.svg": "b2bd12f1770d96d48af9f14a3e862dcb4d9cdbf7",
@@ -9071,10 +9071,10 @@
           "icon.png": "ef54eccb2e57b4a3f6a4000205c2d1a2f88e9803",
           "module.yaml": "463e61ec7a937a827698f1e8ad7e0ce14475ecec"
         },
-        "commit": "7b6f7e76089a9922ae8e22fe562449571ce07fa0",
-        "fetchedAt": "2026-11-30T16:11:46.000Z",
+        "commit": "1ebf772227af7de221a134497145131e92341b86",
+        "fetchedAt": "2026-12-01T01:15:13.323Z",
         "files": {
-          "README.md": "196fd9516927e4dcb656eaf4519c4963a1f0aabdee465cad739dbba58bda50c3",
+          "README.md": "5e61b236e16b896f67c186468633ec64f9649df1537b5872f387555056a7804c",
           "docs/badges/android.svg": "62165f0be274f220066fb6cd66ce591e767341853a3158cf0074be578c5277b1",
           "docs/badges/downloads.svg": "4ac3a8d4066431c860e5581baba2c8a5f1283c1158da3cbf6b457028727e5923",
           "docs/badges/release.svg": "e548ff3f6cecc57460d8de92fc698e61f56e57307b8294f855344d1d303422ae",
@@ -9098,17 +9098,48 @@
       "fullName": "yudharn/HyperCool",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-30T16:11:46.000Z",
-        "lastSuccessAt": "2026-11-30T16:11:46.000Z",
+        "lastAttemptAt": "2026-12-01T01:15:13.323Z",
+        "lastSuccessAt": "2026-12-01T01:15:13.323Z",
         "message": null,
         "status": "ok"
       },
       "id": "hypercool",
       "installationId": 179696560,
-      "maxStableVersionCode": 250,
-      "maxVersionCode": 250,
+      "maxStableVersionCode": 252,
+      "maxVersionCode": 252,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:e0ac16c2441452794b1bb93688387ea0ee01313603c113dd1ed09b0a4f4fd182",
+            "id": 815201179,
+            "name": "HyperCool_v2.5.2.zip",
+            "sha256": "e0ac16c2441452794b1bb93688387ea0ee01313603c113dd1ed09b0a4f4fd182",
+            "size": 449477,
+            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.2/HyperCool_v2.5.2.zip"
+          },
+          "body": "\n- Fixed: Bypass Charging now uses a real bypass first, then the 0 mA current limit, and only then cuts the charger input. A switch that leaves the phone running on the battery is not taken as a bypass.\n- New: The bypass switch that passes the check is remembered and used right away at the next pause and after a reboot, without checking again; it is checked again after a kernel update, when another way is picked, or when it stops the charging (3 looks in a row).\n- New: Many more bypass nodes (Samsung, ASUS, Xiaomi, Google, LG, MediaTek, OPPO, Huawei and others), plus Xiaomi `mtbf_current` current regulation for kernels without a real bypass: the battery current is held near 0 mA while the charger powers the phone. Restore and uninstall put `mtbf_current` back to 0.\n- New: Bypass Charging has its own game list (`chg_pause_game_pkgs`); empty, it uses the Game battery mode list, or every installed game. Xiaomi night charging bypass starts from 80%.\n- Changed: Default pause temperature is 45 °C (was 40 °C); `chg_pause_how` gains `limit` (0 mA current limit only); the WebUI feature is named Bypass Charging.\n- Fixed: Cooler charging keeps the chosen current after a bypass or a replug instead of jumping above it; the battery keeper writes the level back.\n- Fixed: The health HAL is no longer moved to the background cpuset, so battery mA readings stay current in the status bar.\n\n",
+          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.2",
+          "immutable": true,
+          "name": "HyperCool v2.5.2",
+          "prerelease": false,
+          "prop": {
+            "author": "Yudharn",
+            "banner": "banner.jpg",
+            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
+            "id": "hypercool",
+            "name": "HyperCool - Heat & Battery Fix",
+            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
+            "version": "v2.5.2",
+            "versionCode": "252"
+          },
+          "publishedAt": "2026-12-01T01:14:52Z",
+          "releaseId": 464147565,
+          "tag": "v2.5.2",
+          "tagCommit": "1ebf772227af7de221a134497145131e92341b86",
+          "version": "v2.5.2",
+          "versionCode": 252
+        },
         {
           "asset": {
             "digest": "sha256:d7818984794ec37b2b6ba8c295e10f56216ded1a96b8a8dc56104c4082a660b1",
@@ -9387,37 +9418,6 @@
           "tagCommit": "bc84819a15c44e0a4435bd0e01daf74ba0c5437c",
           "version": "v2.3.4",
           "versionCode": 234
-        },
-        {
-          "asset": {
-            "digest": "sha256:0e736c3e50b8a44cd46329025c7f6183fa855e94f68efa202a847edc6470f067",
-            "id": 754512562,
-            "name": "HyperCool_v2.3.3.zip",
-            "sha256": "0e736c3e50b8a44cd46329025c7f6183fa855e94f68efa202a847edc6470f067",
-            "size": 342105,
-            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.3.3/HyperCool_v2.3.3.zip"
-          },
-          "body": "\n- Changed: battery-tuned defaults for 12 numeric inputs (cpu_cap 95 to 88, gpu_idle_timer 64 to 20, walt_hispeed_load 95 to 99, walt_up_rate 1000 to 5000, bg_uclamp 30 to 25, soff_cpu 60 to 30, soff_radio_min 15 to 5, soff_data_min 10 to 5, vm_writeback 3000 to 6000, vm_stat_interval 10 to 60, vm_dirty_bg 10 to 20, vm_dirty 30 to 40). Feature switches and levels are unchanged.\n- New: adaptive refresh rate uses the panel's highest Hz while active and lowest Hz while idle (1 Hz on LTPO), with manual overrides and a 90/30 fallback.\n- Changed: updating the module applies the new battery defaults only where the value is still the old default, so user changes are kept (cfg_ver 4).\n- Fixed: Location restore returns the saved location_mode even when Location is already on, and the Wi-Fi scan-off and Doze writes are verified by reading them back.\n- WebUI: Source code link added after Telegram, and the soff_radio and scan_off descriptions match the module.\n\n",
-          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.3.3",
-          "immutable": true,
-          "name": "HyperCool v2.3.3",
-          "prerelease": false,
-          "prop": {
-            "author": "Yudharn",
-            "banner": "banner.jpg",
-            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
-            "id": "hypercool",
-            "name": "HyperCool - Heat & Battery Fix",
-            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-            "version": "v2.3.3",
-            "versionCode": "233"
-          },
-          "publishedAt": "2026-11-16T11:01:03Z",
-          "releaseId": 446922144,
-          "tag": "v2.3.3",
-          "tagCommit": "0d20119b5738075f6265f3cbace0530da654cd53",
-          "version": "v2.3.3",
-          "versionCode": 233
         }
       ],
       "repositoryId": 1446403674,
@@ -9535,21 +9535,25 @@
         "462933779": {
           "checkedAt": "2026-11-30T04:58:48.100Z",
           "ok": true
+        },
+        "464147565": {
+          "checkedAt": "2026-12-01T01:15:13.323Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:d7818984794ec37b2b6ba8c295e10f56216ded1a96b8a8dc56104c4082a660b1",
-          "id": 811196322,
-          "name": "HyperCool_v2.5.0.zip",
-          "sha256": "d7818984794ec37b2b6ba8c295e10f56216ded1a96b8a8dc56104c4082a660b1",
-          "size": 444000,
-          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.0/HyperCool_v2.5.0.zip"
+          "digest": "sha256:e0ac16c2441452794b1bb93688387ea0ee01313603c113dd1ed09b0a4f4fd182",
+          "id": 815201179,
+          "name": "HyperCool_v2.5.2.zip",
+          "sha256": "e0ac16c2441452794b1bb93688387ea0ee01313603c113dd1ed09b0a4f4fd182",
+          "size": 449477,
+          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.2/HyperCool_v2.5.2.zip"
         },
-        "body": "\n- New: Wake lock hunter (`wl_hunt`, `wl_hunt_min`) — an app holding a wake lock too long with the screen off loses it until screen-on. Never music, navigation, calls or protected apps.\n- New: Alarm hunter (`alarm_hunt`, `alarm_hunt_rate`) — apps waking the phone too often go to the rare bucket until opened. Clock, calendar and protected apps never.\n- New: Low-battery mode (`low_bat`) — Battery Saver, Data Saver, idle apps to rare and background closed in 4 steps as the battery runs low; all put back on the charger.\n- New: Night Battery Saver (`night_saver`) — Battery Saver between the hours you pick, on battery.\n- New: Heat guard extras — hold busy background apps (`heat_guard_bg`), stop app optimizing on the charger (`heat_guard_dex`), Battery Saver when hot with the screen off (`heat_guard_saver`).\n- New: Fewer alarms in Doze (`alarm_quota`), background drain monitor (`drain_monitor`), clean the not-optimized list (`dozewl_clean`), hibernate never-used apps (`app_hib`), Fast Pair off (`fastpair_off`), slower screen-off Bluetooth scans (`ble_soff`), exact alarms off in Block background apps (`bg_block_exact`).\n- New: Battery history shows hours at 40/45 °C and capacity measured from charges; Battery health adds learned capacity and state of health; drain line shows asleep %.\n- Changed: Heat guard and Cooler charging are no longer experimental.\n- Changed: GPU starts at its lowest level after idle (`gpu_idle_low`), perfmgr off, huge pages off, smaller trace buffer, MTU probing.\n- Changed: Quick presets moved under Recent activity; Max battery adds the new switches; Cool gaming retuned for games (GPU throttling off, no GPU/bus cap, bypass charging).\n- Changed: WebUI grouped by purpose with jump buttons, New tags, shorter explanations, HyperCool colour from the logo.\n- Changed: Recent activity and the bug report include the new features.\n- Fixed: \"Applies after restart\" stuck on Lower refresh rate for chosen apps.\n- No new keeper: everything runs in the existing keepers or once at boot.\n\n",
-        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.0",
+        "body": "\n- Fixed: Bypass Charging now uses a real bypass first, then the 0 mA current limit, and only then cuts the charger input. A switch that leaves the phone running on the battery is not taken as a bypass.\n- New: The bypass switch that passes the check is remembered and used right away at the next pause and after a reboot, without checking again; it is checked again after a kernel update, when another way is picked, or when it stops the charging (3 looks in a row).\n- New: Many more bypass nodes (Samsung, ASUS, Xiaomi, Google, LG, MediaTek, OPPO, Huawei and others), plus Xiaomi `mtbf_current` current regulation for kernels without a real bypass: the battery current is held near 0 mA while the charger powers the phone. Restore and uninstall put `mtbf_current` back to 0.\n- New: Bypass Charging has its own game list (`chg_pause_game_pkgs`); empty, it uses the Game battery mode list, or every installed game. Xiaomi night charging bypass starts from 80%.\n- Changed: Default pause temperature is 45 °C (was 40 °C); `chg_pause_how` gains `limit` (0 mA current limit only); the WebUI feature is named Bypass Charging.\n- Fixed: Cooler charging keeps the chosen current after a bypass or a replug instead of jumping above it; the battery keeper writes the level back.\n- Fixed: The health HAL is no longer moved to the background cpuset, so battery mA readings stay current in the status bar.\n\n",
+        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.2",
         "immutable": true,
-        "name": "HyperCool v2.5.0",
+        "name": "HyperCool v2.5.2",
         "prerelease": false,
         "prop": {
           "author": "Yudharn",
@@ -9558,19 +9562,19 @@
           "id": "hypercool",
           "name": "HyperCool - Heat & Battery Fix",
           "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-          "version": "v2.5.0",
-          "versionCode": "250"
+          "version": "v2.5.2",
+          "versionCode": "252"
         },
-        "publishedAt": "2026-11-30T04:58:29Z",
-        "releaseId": 462933779,
-        "tag": "v2.5.0",
-        "tagCommit": "1e58080ba53c58028c00328516c4ed1eaa8643d8",
-        "version": "v2.5.0",
-        "versionCode": 250
+        "publishedAt": "2026-12-01T01:14:52Z",
+        "releaseId": 464147565,
+        "tag": "v2.5.2",
+        "tagCommit": "1ebf772227af7de221a134497145131e92341b86",
+        "version": "v2.5.2",
+        "versionCode": 252
       },
       "stars": {
-        "count": 42,
-        "fetchedAt": "2026-11-30T13:16:16.674Z",
+        "count": 44,
+        "fetchedAt": "2026-12-01T01:15:13.323Z",
         "fullName": "yudharn/HyperCool",
         "repositoryId": 1446403674,
         "verified": "self"
@@ -12089,8 +12093,8 @@
         "versionCode": 75
       },
       "stars": {
-        "count": 2,
-        "fetchedAt": "2026-11-16T18:15:00.058Z",
+        "count": 3,
+        "fetchedAt": "2026-12-01T01:15:13.323Z",
         "fullName": "MieAiiii/oplus-antidizzy-module",
         "repositoryId": 1459448539,
         "verified": "self"
@@ -13206,8 +13210,8 @@
         "versionCode": 187
       },
       "stars": {
-        "count": 7,
-        "fetchedAt": "2026-11-28T12:12:09.358Z",
+        "count": 8,
+        "fetchedAt": "2026-12-01T01:15:13.323Z",
         "fullName": "706412584/ColorOS-thermal",
         "repositoryId": 1445900163,
         "verified": "self"
