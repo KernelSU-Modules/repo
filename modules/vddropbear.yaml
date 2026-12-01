@@ -1,19 +1,23 @@
 id: vddropbear
-status: pending
-request:
+status: changes-requested
+review:
   submissionId: 5yff5izbl9
   kind: submit
+  submittedBy: 80125987
+  submittedAt: 2026-11-29T18:20:54.463Z
+  decision: changes-requested
+  decidedBy: 30978685
+  decidedVia: portal
+  decidedAt: 2026-12-01T13:50:32.773Z
+  reason: The root SSH binaries (vddropbear, sftp-server, scp, rsync) are committed prebuilt and, per PROVENANCE.json, "not CI-built". Since they provide root shell access, please build them from source in CI (scripts/build.sh + build-bundles.sh) and ship those artifacts so the binaries are verifiable.
+  telegram:
+    chatId: -1001860367685
+    messageId: 65327
   source:
     host: github
     repositoryId: 1456819764
     ownerId: 80125987
     fullName: VD171/VD-dropbear
     manifestPath: module.yaml
-  submittedBy: 80125987
-  submittedByLogin: VD171
-  submittedAt: 2026-11-29T18:20:54.463Z
-  telegram:
-    chatId: -1001860367685
-    messageId: 65327
 createdAt: 2026-11-29T18:20:54.463Z
-updatedAt: 2026-11-29T18:20:54.463Z
+updatedAt: 2026-12-01T13:50:32.773Z
