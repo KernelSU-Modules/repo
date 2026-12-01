@@ -1,19 +1,23 @@
 id: COPG-VD
-status: pending
-request:
+status: changes-requested
+review:
   submissionId: jfr1a5wzew
   kind: submit
+  submittedBy: 80125987
+  submittedAt: 2026-11-28T13:59:59.197Z
+  decision: changes-requested
+  decidedBy: 30978685
+  decidedVia: portal
+  decidedAt: 2026-12-01T13:50:14.362Z
+  reason: (1) Include the Apache-2.0 license text for the upstream COPG code (e.g. LICENSE-APACHE or in NOTICE.md), as Apache-2.0 §4(a) requires. (2) The README says the WebUI makes no network requests, but vdlu.js fetches the update feed and curl; please correct the README.
+  telegram:
+    chatId: -1001860367685
+    messageId: 65323
   source:
     host: github
     repositoryId: 1120312669
     ownerId: 80125987
     fullName: VD171/COPG-VD
     manifestPath: module.yaml
-  submittedBy: 80125987
-  submittedByLogin: VD171
-  submittedAt: 2026-11-28T13:59:59.197Z
-  telegram:
-    chatId: -1001860367685
-    messageId: 65323
 createdAt: 2026-11-28T13:59:59.197Z
-updatedAt: 2026-11-28T13:59:59.197Z
+updatedAt: 2026-12-01T13:50:14.362Z
