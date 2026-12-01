@@ -5832,6 +5832,257 @@
         "verified": "self"
       }
     },
+    "ancli": {
+      "content": {
+        "blobs": {
+          "Pad.jpg": "4bd9de306f6468a9c9cda5d8492f074b6fb7598b",
+          "Phone.jpg": "0843dbc2a60a8fdeba37bad967b50c57d1af78bd",
+          "README.md": "f13c443bc98b202a1571b85ad3e9643360a133a5",
+          "assets/ancli-logo.png": "1c781c91c344260c8b9fbdb486eaa0fc9e88a55c",
+          "module.yaml": "84f1f8cacb2e1dcccdf7c4a97ea877ab182bed13",
+          "src/module/webroot/logo.png": "1c781c91c344260c8b9fbdb486eaa0fc9e88a55c"
+        },
+        "commit": "7006ffdec6aeedbcd0e63e2a7c74a2e41950ffc6",
+        "fetchedAt": "2026-12-01T13:42:20.876Z",
+        "files": {
+          "Pad.jpg": "8b158a9a90f419db78d9ffb30863929ce456d6fbe8fc38b91aacd659a45ace90",
+          "Phone.jpg": "2166296933bad1e54f9e1a09e3a5da072788dd6cf2f1989bc4dcaaf27d4da1dd",
+          "README.md": "4d63e6a91c1e9c523594cb1dfbbee6c50fc3ebdef3f9d418525eb34fb428f707",
+          "assets/ancli-logo.png": "a8204981e4610cd4b31b04605827c9c2c1bdca771b677c14135e954a1db55b43",
+          "module.yaml": "55a083febb42b253f352d83b09dc26672a16dd0f27e2dbec1fbfc3b3c04c12d3",
+          "src/module/webroot/logo.png": "a8204981e4610cd4b31b04605827c9c2c1bdca771b677c14135e954a1db55b43"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "AHLLX/AnCLI",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:42:20.876Z",
+        "lastSuccessAt": "2026-12-01T13:42:20.876Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "ancli",
+      "installationId": 181201921,
+      "maxStableVersionCode": 82,
+      "maxVersionCode": 82,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d6458addfcdde925e8ce1194c93f76a218317c4bcd433805a65be2cfa2c4a163",
+            "id": 795838205,
+            "name": "ancli-82-v1.2.671.zip",
+            "sha256": "d6458addfcdde925e8ce1194c93f76a218317c4bcd433805a65be2cfa2c4a163",
+            "size": 1209324,
+            "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.671/ancli-82-v1.2.671.zip"
+          },
+          "body": "## v1.2.671\n\n### 修复网络代理 HTTPS 连通探测、VPN 检测与 WebUI 首启弹窗衔接\n\n- 修复 `install-network.sh` 中 `ancli_detect_vpn()` 因传递完整 `dumpsys connectivity` 文本给 `/bin/printf` 触发 `Argument list too long` 而固定返回 `ANCLI_VPN=unknown` 的问题，改为流式 `awk` 检测。\n- 将 `network-test` 的目标站（含 `google.com`、`cloudflare.com`、`baidu.com`、`qq.com`）连通探测由 ICMP `ping` 升级为经当前有效代理（或直连/VPN）的 HTTPS `curl` 探测，并调整 `container-bootstrap.sh` 先解析代理再探测站点，解决 HTTP 代理与 Fake-IP TUN 环境下 `google.com` 恒判不可达的问题。\n- 修复 WebUI 首次进入时若同时存在未配置的全局记忆状态，`closeWelcomeGuide()` 后不会接续弹出 Agent 全局记忆选择窗，以及首屏聚焦隐藏按钮的问题。\n",
+          "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.671",
+          "immutable": true,
+          "name": "v1.2.671",
+          "prerelease": false,
+          "prop": {
+            "author": "AHLLX",
+            "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
+            "id": "ancli",
+            "name": "AnCLI",
+            "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
+            "version": "v1.2.671",
+            "versionCode": "82"
+          },
+          "publishedAt": "2026-11-26T12:39:44Z",
+          "releaseId": 459396295,
+          "tag": "v1.2.671",
+          "tagCommit": "457320f6c4e9e14f3085dc065524b691852b4c7f",
+          "version": "v1.2.671",
+          "versionCode": 82
+        }
+      ],
+      "repositoryId": 1285638838,
+      "seen": {
+        "347842021": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "347950317": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "349372285": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "352993506": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "355043280": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "367187868": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "397876628": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "440251217": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "443693988": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "443851677": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "443879912": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "444066824": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "444072478": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "444087300": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "445254787": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "445948111": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "452440168": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "452653215": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "458398349": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "458464517": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "459360639": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "459396295": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "ok": true
+        },
+        "464734055": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "464819674": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:d6458addfcdde925e8ce1194c93f76a218317c4bcd433805a65be2cfa2c4a163",
+          "id": 795838205,
+          "name": "ancli-82-v1.2.671.zip",
+          "sha256": "d6458addfcdde925e8ce1194c93f76a218317c4bcd433805a65be2cfa2c4a163",
+          "size": 1209324,
+          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.671/ancli-82-v1.2.671.zip"
+        },
+        "body": "## v1.2.671\n\n### 修复网络代理 HTTPS 连通探测、VPN 检测与 WebUI 首启弹窗衔接\n\n- 修复 `install-network.sh` 中 `ancli_detect_vpn()` 因传递完整 `dumpsys connectivity` 文本给 `/bin/printf` 触发 `Argument list too long` 而固定返回 `ANCLI_VPN=unknown` 的问题，改为流式 `awk` 检测。\n- 将 `network-test` 的目标站（含 `google.com`、`cloudflare.com`、`baidu.com`、`qq.com`）连通探测由 ICMP `ping` 升级为经当前有效代理（或直连/VPN）的 HTTPS `curl` 探测，并调整 `container-bootstrap.sh` 先解析代理再探测站点，解决 HTTP 代理与 Fake-IP TUN 环境下 `google.com` 恒判不可达的问题。\n- 修复 WebUI 首次进入时若同时存在未配置的全局记忆状态，`closeWelcomeGuide()` 后不会接续弹出 Agent 全局记忆选择窗，以及首屏聚焦隐藏按钮的问题。\n",
+        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.671",
+        "immutable": true,
+        "name": "v1.2.671",
+        "prerelease": false,
+        "prop": {
+          "author": "AHLLX",
+          "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
+          "id": "ancli",
+          "name": "AnCLI",
+          "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
+          "version": "v1.2.671",
+          "versionCode": "82"
+        },
+        "publishedAt": "2026-11-26T12:39:44Z",
+        "releaseId": 459396295,
+        "tag": "v1.2.671",
+        "tagCommit": "457320f6c4e9e14f3085dc065524b691852b4c7f",
+        "version": "v1.2.671",
+        "versionCode": 82
+      },
+      "stars": {
+        "count": 4,
+        "fetchedAt": "2026-12-01T13:42:20.876Z",
+        "fullName": "AHLLX/AnCLI",
+        "repositoryId": 1285638838,
+        "verified": "self"
+      }
+    },
     "android_packages_apps_SamsungServiceMode": {
       "content": null,
       "fullName": "dasloy1996-droid/android_packages_apps_SamsungServiceMode",
@@ -6196,6 +6447,147 @@
         "fetchedAt": "2026-12-01T03:18:33.845Z",
         "fullName": "pavelc4/auriya",
         "repositoryId": 1081222414,
+        "verified": "self"
+      }
+    },
+    "autousb": {
+      "content": {
+        "blobs": {
+          "README.md": "e8068728d235f61dca4c9a822afe45baebaedd69",
+          "icon.png": "135d88203172057f15bed66bbca3b668c58b1aba",
+          "module.yaml": "9917a66e2a0571085a41f74f4b48e0b36fea345f"
+        },
+        "commit": "e72397614515a0ad015ffbd92051ecf7a53f204d",
+        "fetchedAt": "2026-12-01T13:42:20.876Z",
+        "files": {
+          "README.md": "df8d241a6e13a32f7c1fc8928935a29265e00964d7e532112d79fcd993c153f9",
+          "icon.png": "79e9414f0d5b939188aa82b6c6f8b31a29cfbe0439cec424167148d5e7d0a7d7",
+          "module.yaml": "1548c7cf078c5f77f290cf73bcde38719ecd46b9753562ffd369b7e3b58eddfa"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "Shuos118/Auto-USB",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:42:20.876Z",
+        "lastSuccessAt": "2026-12-01T13:42:20.876Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "autousb",
+      "installationId": 179488269,
+      "maxStableVersionCode": 10100,
+      "maxVersionCode": 10100,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:31ccb2afb930f864f27c167da4a7d3ba342433d4a3eed8c1c7647c2f0dd1793b",
+            "id": 796195684,
+            "name": "autousb-1.1.0.zip",
+            "sha256": "31ccb2afb930f864f27c167da4a7d3ba342433d4a3eed8c1c7647c2f0dd1793b",
+            "size": 217542,
+            "url": "https://github.com/Shuos118/Auto-USB/releases/download/1.1.0/autousb-1.1.0.zip"
+          },
+          "body": "# Auto USB v1.1.0\r\n\r\n## Changelog\r\n\r\n- Rewrote the WebUI\r\n- Fixed several logic issues in the original implementation\r\n\r\n## Features\r\n\r\n- Five modes with one-tap locking\r\n\r\n- ADB turns on when the cable is plugged in and off when it is unplugged\r\n\r\n- MIUIX-style WebUI with light/dark themes\r\n\r\n## Support\r\n\r\n| Item | Requirement |\r\n|---|---|\r\n| Manager | Magisk / KernelSU / APatch |\r\n| Android | 8.0 (API 26) and above |\r\n| Architecture | Any — pure shell + front-end |\r\n\r\n## Install\r\n\r\n1. Download from [Releases](../../releases)\r\n2. Flash it in your manager\r\n3. Reboot\r\n4. Open the WebUI and pick a mode\r\n\r\n## Command reference\r\n\r\n```sh\r\nsu -c autousbctl status\r\nsu -c autousbctl lock on ptp\r\nsu -c autousbctl lock off\r\nsu -c autousbctl log 60\r\n```\r\n\r\n\r\n-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n# Auto USB v1.1.0\r\n\r\n## 本次更新日志如下\r\n\r\n- 重写webui\r\n- 纠正原本逻辑上的一些问题\r\n\r\n## 功能\r\n\r\n- 五种模式一键锁定\r\n\r\n- 插线自动开启 adb，拔线关闭\r\n\r\n- MIUIX 风格 WebUI，支持深浅色切换\r\n\r\n## 支持\r\n\r\n| 项目 | 要求 |\r\n|---|---|\r\n| 管理器 | Magisk / KernelSU / APatch |\r\n| Android | 8.0 (API 26) 及以上 |\r\n| 架构 | 不限，纯 shell + 前端 |\r\n\r\n## 安装\r\n\r\n1. 从[Releases](../../releases)下载\r\n2. 在管理器里刷入\r\n3. 重启\r\n4. 打开 WebUI 选模式\r\n\r\n## 命令速查\r\n\r\n```sh\r\nsu -c autousbctl status\r\nsu -c autousbctl lock on ptp\r\nsu -c autousbctl lock off\r\nsu -c autousbctl log 60\r\n```",
+          "htmlUrl": "https://github.com/Shuos118/Auto-USB/releases/tag/1.1.0",
+          "immutable": true,
+          "name": "Auto USB v1.1.0",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon.png",
+            "author": "Shuoh118",
+            "description": "Plug in to automatically turn on USB Automatically turns off when unplugged",
+            "id": "autousb",
+            "name": "Auto USB",
+            "version": "1.1.0",
+            "versionCode": "10100",
+            "webui": "1",
+            "webuiIcon": "icon.png"
+          },
+          "publishedAt": "2026-11-26T14:09:32Z",
+          "releaseId": 459493476,
+          "tag": "1.1.0",
+          "tagCommit": "f5442873729d5284de8d4d10d40ae3cd0f0435a5",
+          "version": "1.1.0",
+          "versionCode": 10100
+        }
+      ],
+      "repositoryId": 1449056776,
+      "seen": {
+        "437388580": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "438033310": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "453824788": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "453846982": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "454488903": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "459493476": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:31ccb2afb930f864f27c167da4a7d3ba342433d4a3eed8c1c7647c2f0dd1793b",
+          "id": 796195684,
+          "name": "autousb-1.1.0.zip",
+          "sha256": "31ccb2afb930f864f27c167da4a7d3ba342433d4a3eed8c1c7647c2f0dd1793b",
+          "size": 217542,
+          "url": "https://github.com/Shuos118/Auto-USB/releases/download/1.1.0/autousb-1.1.0.zip"
+        },
+        "body": "# Auto USB v1.1.0\r\n\r\n## Changelog\r\n\r\n- Rewrote the WebUI\r\n- Fixed several logic issues in the original implementation\r\n\r\n## Features\r\n\r\n- Five modes with one-tap locking\r\n\r\n- ADB turns on when the cable is plugged in and off when it is unplugged\r\n\r\n- MIUIX-style WebUI with light/dark themes\r\n\r\n## Support\r\n\r\n| Item | Requirement |\r\n|---|---|\r\n| Manager | Magisk / KernelSU / APatch |\r\n| Android | 8.0 (API 26) and above |\r\n| Architecture | Any — pure shell + front-end |\r\n\r\n## Install\r\n\r\n1. Download from [Releases](../../releases)\r\n2. Flash it in your manager\r\n3. Reboot\r\n4. Open the WebUI and pick a mode\r\n\r\n## Command reference\r\n\r\n```sh\r\nsu -c autousbctl status\r\nsu -c autousbctl lock on ptp\r\nsu -c autousbctl lock off\r\nsu -c autousbctl log 60\r\n```\r\n\r\n\r\n-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n# Auto USB v1.1.0\r\n\r\n## 本次更新日志如下\r\n\r\n- 重写webui\r\n- 纠正原本逻辑上的一些问题\r\n\r\n## 功能\r\n\r\n- 五种模式一键锁定\r\n\r\n- 插线自动开启 adb，拔线关闭\r\n\r\n- MIUIX 风格 WebUI，支持深浅色切换\r\n\r\n## 支持\r\n\r\n| 项目 | 要求 |\r\n|---|---|\r\n| 管理器 | Magisk / KernelSU / APatch |\r\n| Android | 8.0 (API 26) 及以上 |\r\n| 架构 | 不限，纯 shell + 前端 |\r\n\r\n## 安装\r\n\r\n1. 从[Releases](../../releases)下载\r\n2. 在管理器里刷入\r\n3. 重启\r\n4. 打开 WebUI 选模式\r\n\r\n## 命令速查\r\n\r\n```sh\r\nsu -c autousbctl status\r\nsu -c autousbctl lock on ptp\r\nsu -c autousbctl lock off\r\nsu -c autousbctl log 60\r\n```",
+        "htmlUrl": "https://github.com/Shuos118/Auto-USB/releases/tag/1.1.0",
+        "immutable": true,
+        "name": "Auto USB v1.1.0",
+        "prerelease": false,
+        "prop": {
+          "actionIcon": "icon.png",
+          "author": "Shuoh118",
+          "description": "Plug in to automatically turn on USB Automatically turns off when unplugged",
+          "id": "autousb",
+          "name": "Auto USB",
+          "version": "1.1.0",
+          "versionCode": "10100",
+          "webui": "1",
+          "webuiIcon": "icon.png"
+        },
+        "publishedAt": "2026-11-26T14:09:32Z",
+        "releaseId": 459493476,
+        "tag": "1.1.0",
+        "tagCommit": "f5442873729d5284de8d4d10d40ae3cd0f0435a5",
+        "version": "1.1.0",
+        "versionCode": 10100
+      },
+      "stars": {
+        "count": 3,
+        "fetchedAt": "2026-12-01T13:42:20.876Z",
+        "fullName": "Shuos118/Auto-USB",
+        "repositoryId": 1449056776,
         "verified": "self"
       }
     },
@@ -14547,6 +14939,129 @@
         "fetchedAt": "2026-11-26T07:25:00.535Z",
         "fullName": "LeanxModulostk/SmallBattery",
         "repositoryId": 681883979,
+        "verified": "self"
+      }
+    },
+    "smart_bypass_charging": {
+      "content": {
+        "blobs": {
+          "README.md": "da228404e346adacae500b4b12a008089731ac24",
+          "module.yaml": "02514f8cf0b6170baf242d2b34d084adbdb1a3cb"
+        },
+        "commit": "a4c87a1aba0f7f9c52822e28bd50343bfe57f0ba",
+        "fetchedAt": "2026-12-01T13:42:20.876Z",
+        "files": {
+          "README.md": "e5f75faeb25f98b6ea39a71a539758c95be328b70137582281b4248a571a780d",
+          "module.yaml": "f12a966dd5c00a7d2840e088c0698c8aa858e2ee8d17d8431af1078d3702da7d"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "mhmithu/Smart-Bypass-Charging",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:42:20.876Z",
+        "lastSuccessAt": "2026-12-01T13:42:20.876Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "smart_bypass_charging",
+      "installationId": 179402591,
+      "maxStableVersionCode": 112,
+      "maxVersionCode": 112,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:5877cf6ad64daee3003227f6144f045b306e026d89d0700d6780e63c9ea5e524",
+            "id": 775631177,
+            "name": "Smart-Bypass-Charging-v1.1.2.zip",
+            "sha256": "5877cf6ad64daee3003227f6144f045b306e026d89d0700d6780e63c9ea5e524",
+            "size": 11109,
+            "url": "https://github.com/mhmithu/Smart-Bypass-Charging/releases/download/v1.1.2/Smart-Bypass-Charging-v1.1.2.zip"
+          },
+          "body": "# Changelog\n\n## 🛠️ Bug Fixes & Core Improvements\n- **Multi-Stage Fuel Gauge Polling:** Added a 3-step settling check (up to 6s) during initial switch detection so high-wattage fast-charging devices (Xiaomi/Qualcomm/OEM kernels) have enough time for `current_now` sensors to drop before validating bypass state.\n- **Accurate Bypass & Idle Verification:**\n  * Aligned the current threshold in `is_charging_paused()` to `< 100mA` (`100000 uA`) to accurately detect hardware idle/bypass mode.\n  * Explicitly rejected `Discharging` battery status and removed `input_suspend` nodes so forced battery discharging is never misidentified as bypass charging.\n  * Removed non-stopping `night_charging` node and prioritized `constant_charge_current` for reliable OEM compatibility.\n- **Switch Probe Failure Caching:** If no compatible charging control node is found on a device, `service.sh` now caches `NONE` in `active_switch.conf` instead of re-probing sysfs nodes every 2 seconds. (Automatically resets on a fresh reboot to support kernel updates).\n- **Standard Magisk & KernelSU Installer:** Replaced the custom `update-binary` with the official Magisk `util_functions.sh` installer (`install_module`) for 100% compatibility across Magisk, KernelSU, and APatch.\n- **Safety Documentation:** Added a detailed **Hardware & Kernel Risk Notice** in `README.md` explaining how sysfs power-supply node manipulation works.\n\n## v1.1.1\n- **Fixed (Installer):** Replaced the custom 6-line `update-binary` with the official standard Magisk `util_functions.sh` installer for full Magisk & KernelSU compatibility.\n- **Fixed (Bypass Detection):** Corrected current threshold to `50000 uA` (`50mA`), removed `input_suspend`, and explicitly rejected `Discharging` status so battery discharge is never misidentified as valid bypass/idle mode.\n- **Fixed (Switch Probing):** Cached probe failure (`NONE` in `active_switch.conf`) when no compatible kernel switch is found, preventing continuous sysfs re-probing every 2 seconds on unsupported devices.\n- **Docs:** Added a clear **Risk Notice & Disclaimer** in `README.md` regarding writing directly to kernel charging control `sysfs` nodes.\n\n## v1.1.0\n- **Fixed:** Resolved 14W (3A) fast charging ceiling cap issue on first charger plug-in.\n- **New:** Added **Charging Speed Controller** (Fast Max, Balanced 10W, and Cool Night 5W modes).\n- **New:** Added **Live Power & Health Telemetry** in WebUI (Live Wattage, Current mA, Voltage, Battery Health %, and Cycle Count).\n- **New:** Added **Smart Thermal Auto-Pause** (Automatically pauses charging at >=42°C and resumes at <=38°C).\n- **New:** Added **Auto-Bypass in Games** (Automatically activates bypass mode when a configured game is in the foreground).\n- **New:** Added **Charge to 100% Once** toggle.\n\n## v1.0.1\n- Added Universal Auto-Detection Engine for charging & bypass switches.\n- Added Material Design 3 WebUI (Auto Light/Dark theme).\n- Added Force Bypass Mode for gaming and Smart Charging Limits.\n- Added Smart Notifications (Plug/Unplug, State changes, and >=42°C Overheating warning).\n\n## v1.0.0 (Initial Release)\n- Initial stable release with Universal Auto-Detection Engine and Material 3 WebUI.\n",
+          "htmlUrl": "https://github.com/mhmithu/Smart-Bypass-Charging/releases/tag/v1.1.2",
+          "immutable": true,
+          "name": "Smart Bypass Charging v1.1.2",
+          "prerelease": false,
+          "prop": {
+            "author": "mhmithu",
+            "description": "Advanced Smart Charging, Wattage Controller & Gaming Bypass Charging with Material 3 WebUI and Auto-Detection Engine.",
+            "id": "smart_bypass_charging",
+            "name": "Smart Bypass Charging",
+            "updateJson": "https://raw.githubusercontent.com/mhmithu/Smart-Bypass-Charging/main/update.json",
+            "version": "v1.1.2",
+            "versionCode": "112"
+          },
+          "publishedAt": "2026-11-21T13:13:33Z",
+          "releaseId": 453700784,
+          "tag": "v1.1.2",
+          "tagCommit": "a4c87a1aba0f7f9c52822e28bd50343bfe57f0ba",
+          "version": "v1.1.2",
+          "versionCode": 112
+        }
+      ],
+      "repositoryId": 1448741563,
+      "seen": {
+        "437124808": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "448683519": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "453123586": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "453700784": {
+          "checkedAt": "2026-12-01T13:42:20.876Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:5877cf6ad64daee3003227f6144f045b306e026d89d0700d6780e63c9ea5e524",
+          "id": 775631177,
+          "name": "Smart-Bypass-Charging-v1.1.2.zip",
+          "sha256": "5877cf6ad64daee3003227f6144f045b306e026d89d0700d6780e63c9ea5e524",
+          "size": 11109,
+          "url": "https://github.com/mhmithu/Smart-Bypass-Charging/releases/download/v1.1.2/Smart-Bypass-Charging-v1.1.2.zip"
+        },
+        "body": "# Changelog\n\n## 🛠️ Bug Fixes & Core Improvements\n- **Multi-Stage Fuel Gauge Polling:** Added a 3-step settling check (up to 6s) during initial switch detection so high-wattage fast-charging devices (Xiaomi/Qualcomm/OEM kernels) have enough time for `current_now` sensors to drop before validating bypass state.\n- **Accurate Bypass & Idle Verification:**\n  * Aligned the current threshold in `is_charging_paused()` to `< 100mA` (`100000 uA`) to accurately detect hardware idle/bypass mode.\n  * Explicitly rejected `Discharging` battery status and removed `input_suspend` nodes so forced battery discharging is never misidentified as bypass charging.\n  * Removed non-stopping `night_charging` node and prioritized `constant_charge_current` for reliable OEM compatibility.\n- **Switch Probe Failure Caching:** If no compatible charging control node is found on a device, `service.sh` now caches `NONE` in `active_switch.conf` instead of re-probing sysfs nodes every 2 seconds. (Automatically resets on a fresh reboot to support kernel updates).\n- **Standard Magisk & KernelSU Installer:** Replaced the custom `update-binary` with the official Magisk `util_functions.sh` installer (`install_module`) for 100% compatibility across Magisk, KernelSU, and APatch.\n- **Safety Documentation:** Added a detailed **Hardware & Kernel Risk Notice** in `README.md` explaining how sysfs power-supply node manipulation works.\n\n## v1.1.1\n- **Fixed (Installer):** Replaced the custom 6-line `update-binary` with the official standard Magisk `util_functions.sh` installer for full Magisk & KernelSU compatibility.\n- **Fixed (Bypass Detection):** Corrected current threshold to `50000 uA` (`50mA`), removed `input_suspend`, and explicitly rejected `Discharging` status so battery discharge is never misidentified as valid bypass/idle mode.\n- **Fixed (Switch Probing):** Cached probe failure (`NONE` in `active_switch.conf`) when no compatible kernel switch is found, preventing continuous sysfs re-probing every 2 seconds on unsupported devices.\n- **Docs:** Added a clear **Risk Notice & Disclaimer** in `README.md` regarding writing directly to kernel charging control `sysfs` nodes.\n\n## v1.1.0\n- **Fixed:** Resolved 14W (3A) fast charging ceiling cap issue on first charger plug-in.\n- **New:** Added **Charging Speed Controller** (Fast Max, Balanced 10W, and Cool Night 5W modes).\n- **New:** Added **Live Power & Health Telemetry** in WebUI (Live Wattage, Current mA, Voltage, Battery Health %, and Cycle Count).\n- **New:** Added **Smart Thermal Auto-Pause** (Automatically pauses charging at >=42°C and resumes at <=38°C).\n- **New:** Added **Auto-Bypass in Games** (Automatically activates bypass mode when a configured game is in the foreground).\n- **New:** Added **Charge to 100% Once** toggle.\n\n## v1.0.1\n- Added Universal Auto-Detection Engine for charging & bypass switches.\n- Added Material Design 3 WebUI (Auto Light/Dark theme).\n- Added Force Bypass Mode for gaming and Smart Charging Limits.\n- Added Smart Notifications (Plug/Unplug, State changes, and >=42°C Overheating warning).\n\n## v1.0.0 (Initial Release)\n- Initial stable release with Universal Auto-Detection Engine and Material 3 WebUI.\n",
+        "htmlUrl": "https://github.com/mhmithu/Smart-Bypass-Charging/releases/tag/v1.1.2",
+        "immutable": true,
+        "name": "Smart Bypass Charging v1.1.2",
+        "prerelease": false,
+        "prop": {
+          "author": "mhmithu",
+          "description": "Advanced Smart Charging, Wattage Controller & Gaming Bypass Charging with Material 3 WebUI and Auto-Detection Engine.",
+          "id": "smart_bypass_charging",
+          "name": "Smart Bypass Charging",
+          "updateJson": "https://raw.githubusercontent.com/mhmithu/Smart-Bypass-Charging/main/update.json",
+          "version": "v1.1.2",
+          "versionCode": "112"
+        },
+        "publishedAt": "2026-11-21T13:13:33Z",
+        "releaseId": 453700784,
+        "tag": "v1.1.2",
+        "tagCommit": "a4c87a1aba0f7f9c52822e28bd50343bfe57f0ba",
+        "version": "v1.1.2",
+        "versionCode": 112
+      },
+      "stars": {
+        "count": 0,
+        "fetchedAt": "2026-12-01T13:42:20.876Z",
+        "fullName": "mhmithu/Smart-Bypass-Charging",
+        "repositoryId": 1448741563,
         "verified": "self"
       }
     },
