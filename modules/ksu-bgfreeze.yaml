@@ -1,19 +1,23 @@
 id: ksu-bgfreeze
-status: pending
-request:
+status: changes-requested
+review:
   submissionId: ss444abfla
   kind: submit
+  submittedBy: 32679742
+  submittedAt: 2026-11-27T12:21:07.734Z
+  decision: changes-requested
+  decidedBy: 30978685
+  decidedVia: portal
+  decidedAt: 2026-12-01T13:49:52.059Z
+  reason: (1) Add a LICENSE file (Cargo.toml says MIT) and a `license:` field in module.yaml. (2) Ship an empty default blacklist; it pre-adds com.tencent.android.qqdownloader, contrary to the README ("empty list = do nothing"). (3) Document risks and recovery steps in the README (panic file, disable, emergency recovery). (4) Remove committed prebuilt module/bin/bgfreeze and dist/*.zip; releases are already CI-built.
+  telegram:
+    chatId: -1001860367685
+    messageId: 65314
   source:
     host: github
     repositoryId: 1474387514
     ownerId: 32679742
     fullName: q2333gh/ksu-bgfreeze
     manifestPath: module.yaml
-  submittedBy: 32679742
-  submittedByLogin: q2333gh
-  submittedAt: 2026-11-27T12:21:07.734Z
-  telegram:
-    chatId: -1001860367685
-    messageId: 65314
 createdAt: 2026-11-27T12:21:07.734Z
-updatedAt: 2026-11-27T12:21:07.734Z
+updatedAt: 2026-12-01T13:49:52.059Z
