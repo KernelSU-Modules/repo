@@ -9098,17 +9098,48 @@
       "fullName": "yudharn/HyperCool",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-01T01:15:13.323Z",
-        "lastSuccessAt": "2026-12-01T01:15:13.323Z",
+        "lastAttemptAt": "2026-12-01T07:24:52.025Z",
+        "lastSuccessAt": "2026-12-01T07:24:52.025Z",
         "message": null,
         "status": "ok"
       },
       "id": "hypercool",
       "installationId": 179696560,
-      "maxStableVersionCode": 252,
-      "maxVersionCode": 252,
+      "maxStableVersionCode": 253,
+      "maxVersionCode": 253,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:0d20529a234c6067f953ada72745f321cc8777cd9598a622bf22f440e6832ade",
+            "id": 816265863,
+            "name": "HyperCool_v2.5.3.zip",
+            "sha256": "0d20529a234c6067f953ada72745f321cc8777cd9598a622bf22f440e6832ade",
+            "size": 789576,
+            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.3/HyperCool_v2.5.3.zip"
+          },
+          "body": "\n- New: WebUI translations — Indonesian, Simplified Chinese, Russian, French, Spanish, Polish, Turkish and Vietnamese, alongside English. Pick one in Tools, Language; Automatic follows the phone's language. A text without a translation, or whose English changed since it was translated, stays in English.\n- Changed: The WebUI is split into `webroot/css/style.css`, `webroot/js` (app, theme, translations and feature data) and `webroot/lang/*.json`; `index.html` now holds only the markup.\n- Changed: Feature data, presets and the What's New notes moved to `webroot/js/data/`. Google Sans is a woff2 in `webroot/fonts/` with its OFL there.\n\n",
+          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.3",
+          "immutable": true,
+          "name": "HyperCool v2.5.3",
+          "prerelease": false,
+          "prop": {
+            "author": "Yudharn",
+            "banner": "banner.jpg",
+            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
+            "id": "hypercool",
+            "name": "HyperCool - Heat & Battery Fix",
+            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
+            "version": "v2.5.3",
+            "versionCode": "253"
+          },
+          "publishedAt": "2026-12-01T07:24:31Z",
+          "releaseId": 464410432,
+          "tag": "v2.5.3",
+          "tagCommit": "b4a93dd52118a25f01caa8daa613aca917a4d64e",
+          "version": "v2.5.3",
+          "versionCode": 253
+        },
         {
           "asset": {
             "digest": "sha256:e0ac16c2441452794b1bb93688387ea0ee01313603c113dd1ed09b0a4f4fd182",
@@ -9387,37 +9418,6 @@
           "tagCommit": "72362775ecd0bf4bd69ed3992fd5a45bdf2e9cee",
           "version": "v2.3.5",
           "versionCode": 235
-        },
-        {
-          "asset": {
-            "digest": "sha256:befc42059dcc672d5c3ff7d66552d4ce15792678b4bfa1dd91f53dcbdc47ebc4",
-            "id": 757344857,
-            "name": "HyperCool_v2.3.4.zip",
-            "sha256": "befc42059dcc672d5c3ff7d66552d4ce15792678b4bfa1dd91f53dcbdc47ebc4",
-            "size": 352486,
-            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.3.4/HyperCool_v2.3.4.zip"
-          },
-          "body": "\n- New: Heat guard (experimental, off by default) lowers the big-core CPU cap and the refresh rate while the battery is hot, then restores both after cool-down. Applied limits are also put back when the keeper stops, on reboot, when the module is disabled, or on uninstall.\n- New: `rr_hold` (1–5 s, default 2 s) replaces the fixed 2 s idle delay of the touch refresh keeper.\n- New: Recent activity on Home lists keeper actions, including CPU cap, charge limit, cache clean, calibration, screen-off, F2FS, dex2oat, and manual cache/RAM actions. It refreshes automatically when Home opens or becomes visible again, and the manual Refresh button is gone.\n- Changed: the existing tuning lists now include scheduler RT clamp, quiet-kernel entries, RAM compaction and page-cluster, more props, an extra GMS freeze component, and four more Dropbox tags. WebUI descriptions list the new entries.\n- Changed: `joyose_off` moved to the experimental risk group.\n- Fixed: invalid battery temperatures such as `-`, `--`, and `1-2` are rejected, so a hot CPU cap is not kept when the temperature cannot be read.\n- Fixed: with Adaptive refresh rate on, the heat guard also lowers `min_refresh_rate` when it is above the heat cap and restores it after cool-down.\n- Fixed: WebUI no longer downgrades `cfg_ver` when loading or importing a config from a newer build.\n- Fixed: \"Battery hot\" is logged only when a limit was actually lowered, and the cool-down log no longer ends with an empty detail.\n- Fixed: Wi-Fi pause and failure logs use titles that match the event, and module status only reports \"heat guard running\" when the keeper is applied or partial.\n\n",
-          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.3.4",
-          "immutable": true,
-          "name": "HyperCool v2.3.4",
-          "prerelease": false,
-          "prop": {
-            "author": "Yudharn",
-            "banner": "banner.jpg",
-            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
-            "id": "hypercool",
-            "name": "HyperCool - Heat & Battery Fix",
-            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-            "version": "v2.3.4",
-            "versionCode": "234"
-          },
-          "publishedAt": "2026-11-17T02:44:48Z",
-          "releaseId": 448015591,
-          "tag": "v2.3.4",
-          "tagCommit": "bc84819a15c44e0a4435bd0e01daf74ba0c5437c",
-          "version": "v2.3.4",
-          "versionCode": 234
         }
       ],
       "repositoryId": 1446403674,
@@ -9539,21 +9539,25 @@
         "464147565": {
           "checkedAt": "2026-12-01T01:15:13.323Z",
           "ok": true
+        },
+        "464410432": {
+          "checkedAt": "2026-12-01T07:24:52.025Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:e0ac16c2441452794b1bb93688387ea0ee01313603c113dd1ed09b0a4f4fd182",
-          "id": 815201179,
-          "name": "HyperCool_v2.5.2.zip",
-          "sha256": "e0ac16c2441452794b1bb93688387ea0ee01313603c113dd1ed09b0a4f4fd182",
-          "size": 449477,
-          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.2/HyperCool_v2.5.2.zip"
+          "digest": "sha256:0d20529a234c6067f953ada72745f321cc8777cd9598a622bf22f440e6832ade",
+          "id": 816265863,
+          "name": "HyperCool_v2.5.3.zip",
+          "sha256": "0d20529a234c6067f953ada72745f321cc8777cd9598a622bf22f440e6832ade",
+          "size": 789576,
+          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.3/HyperCool_v2.5.3.zip"
         },
-        "body": "\n- Fixed: Bypass Charging now uses a real bypass first, then the 0 mA current limit, and only then cuts the charger input. A switch that leaves the phone running on the battery is not taken as a bypass.\n- New: The bypass switch that passes the check is remembered and used right away at the next pause and after a reboot, without checking again; it is checked again after a kernel update, when another way is picked, or when it stops the charging (3 looks in a row).\n- New: Many more bypass nodes (Samsung, ASUS, Xiaomi, Google, LG, MediaTek, OPPO, Huawei and others), plus Xiaomi `mtbf_current` current regulation for kernels without a real bypass: the battery current is held near 0 mA while the charger powers the phone. Restore and uninstall put `mtbf_current` back to 0.\n- New: Bypass Charging has its own game list (`chg_pause_game_pkgs`); empty, it uses the Game battery mode list, or every installed game. Xiaomi night charging bypass starts from 80%.\n- Changed: Default pause temperature is 45 °C (was 40 °C); `chg_pause_how` gains `limit` (0 mA current limit only); the WebUI feature is named Bypass Charging.\n- Fixed: Cooler charging keeps the chosen current after a bypass or a replug instead of jumping above it; the battery keeper writes the level back.\n- Fixed: The health HAL is no longer moved to the background cpuset, so battery mA readings stay current in the status bar.\n\n",
-        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.2",
+        "body": "\n- New: WebUI translations — Indonesian, Simplified Chinese, Russian, French, Spanish, Polish, Turkish and Vietnamese, alongside English. Pick one in Tools, Language; Automatic follows the phone's language. A text without a translation, or whose English changed since it was translated, stays in English.\n- Changed: The WebUI is split into `webroot/css/style.css`, `webroot/js` (app, theme, translations and feature data) and `webroot/lang/*.json`; `index.html` now holds only the markup.\n- Changed: Feature data, presets and the What's New notes moved to `webroot/js/data/`. Google Sans is a woff2 in `webroot/fonts/` with its OFL there.\n\n",
+        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.3",
         "immutable": true,
-        "name": "HyperCool v2.5.2",
+        "name": "HyperCool v2.5.3",
         "prerelease": false,
         "prop": {
           "author": "Yudharn",
@@ -9562,19 +9566,19 @@
           "id": "hypercool",
           "name": "HyperCool - Heat & Battery Fix",
           "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-          "version": "v2.5.2",
-          "versionCode": "252"
+          "version": "v2.5.3",
+          "versionCode": "253"
         },
-        "publishedAt": "2026-12-01T01:14:52Z",
-        "releaseId": 464147565,
-        "tag": "v2.5.2",
-        "tagCommit": "1ebf772227af7de221a134497145131e92341b86",
-        "version": "v2.5.2",
-        "versionCode": 252
+        "publishedAt": "2026-12-01T07:24:31Z",
+        "releaseId": 464410432,
+        "tag": "v2.5.3",
+        "tagCommit": "b4a93dd52118a25f01caa8daa613aca917a4d64e",
+        "version": "v2.5.3",
+        "versionCode": 253
       },
       "stars": {
-        "count": 44,
-        "fetchedAt": "2026-12-01T01:15:13.323Z",
+        "count": 45,
+        "fetchedAt": "2026-12-01T07:24:52.025Z",
         "fullName": "yudharn/HyperCool",
         "repositoryId": 1446403674,
         "verified": "self"
