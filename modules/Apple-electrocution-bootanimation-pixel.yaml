@@ -1,19 +1,23 @@
 id: Apple-electrocution-bootanimation-pixel
-status: pending
-request:
+status: changes-requested
+review:
   submissionId: a37vc05hud
   kind: submit
+  submittedBy: 198333738
+  submittedAt: 2026-11-28T08:06:21.701Z
+  decision: changes-requested
+  decidedBy: 30978685
+  decidedVia: portal
+  decidedAt: 2026-12-01T13:49:58.979Z
+  reason: "(1) Credit the original source/author of the animation in the README and confirm you may redistribute it; GPL-3.0 can't cover footage you didn't create, so state the asset license separately. (2) Note that Apple is a trademark of Apple Inc. and the project is not affiliated with Apple. (3) Fix customize.sh:18: `${TARGET#*/}` drops the leading slash, so /system targets land in system/system/..."
+  telegram:
+    chatId: -1001860367685
+    messageId: 65322
   source:
     host: github
     repositoryId: 1368176586
     ownerId: 198333738
     fullName: axy0n-qli/Apple-electrocution-bootanimation-pixel
     manifestPath: module.yaml
-  submittedBy: 198333738
-  submittedByLogin: axy0n-qli
-  submittedAt: 2026-11-28T08:06:21.701Z
-  telegram:
-    chatId: -1001860367685
-    messageId: 65322
 createdAt: 2026-11-28T08:06:21.701Z
-updatedAt: 2026-11-28T08:06:21.701Z
+updatedAt: 2026-12-01T13:49:58.979Z
