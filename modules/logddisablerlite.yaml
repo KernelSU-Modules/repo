@@ -1,19 +1,23 @@
 id: logddisablerlite
-status: pending
-request:
+status: changes-requested
+review:
   submissionId: d6eg1maysw
   kind: submit
+  submittedBy: 105339980
+  submittedAt: 2026-12-01T02:29:38.131Z
+  decision: changes-requested
+  decidedBy: 30978685
+  decidedVia: portal
+  decidedAt: 2026-12-01T13:49:31.497Z
+  reason: The installer writes AArch64 opcodes (MOV W0,#0; RET) into 32-bit /system/lib/liblog.so and vndk copies (customize.sh:146-158), corrupting them (Thumb symbol addresses are also odd); 32-bit processes will crash. Patch only 64-bit libs as upstream does. Add `[ "$ARCH" = arm64 ] || abort` and set module.yaml architectures to [arm64-v8a]. Also fix the README "Source Code" link.
+  telegram:
+    chatId: -1001860367685
+    messageId: 65341
   source:
     host: github
     repositoryId: 1478683896
     ownerId: 105339980
     fullName: LeanxModulostk/LogDisablerLite
     manifestPath: module.yaml
-  submittedBy: 105339980
-  submittedByLogin: LeanxModulostk
-  submittedAt: 2026-12-01T02:29:38.131Z
-  telegram:
-    chatId: -1001860367685
-    messageId: 65341
 createdAt: 2026-12-01T02:29:38.131Z
-updatedAt: 2026-12-01T02:29:38.131Z
+updatedAt: 2026-12-01T13:49:31.497Z
