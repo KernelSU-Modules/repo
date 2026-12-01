@@ -17357,6 +17357,456 @@
         "verified": "self"
       }
     },
+    "vdbackup": {
+      "content": {
+        "blobs": {
+          "README.md": "b4f0371fcb5d5271fe88aa8c80cf7bb5969218d1",
+          "docs/screenshots/en/activitylog-dark.png": "2775ae60f82a1ca1b859f248e4fec4bad7d3d4e0",
+          "docs/screenshots/en/apps-dark.png": "6fa0f673d6301615d2a7d2528930f34f0dedde68",
+          "docs/screenshots/en/destinations-dark.png": "05ca499399fdc2bcaf8069580bd757a7b3cfcbe1",
+          "docs/screenshots/en/home-dark.png": "08db8a4a6f00a447f021c01129c08707959855dc",
+          "docs/screenshots/en/schedule-dark.png": "73891fe9fcd53a80ef6d578a358b5f228247b75a",
+          "docs/screenshots/en/settings-dark.png": "a54ac5ed07fc9e07308884539761d8ee9431a5ff",
+          "module.yaml": "13ca7868b9614c5524c84a249e1a7afc9570a9bf",
+          "module/webroot/assets/logo-wordmark.png": "a93405b143f74b61c2b9977aabf041b8a094b721"
+        },
+        "commit": "5793ed689878caa1ff3e8e3ef7f185a78cf68cc6",
+        "fetchedAt": "2026-12-01T22:06:47.458Z",
+        "files": {
+          "README.md": "b7fa132d63441bdb169d680235a0ca6fe5cb74378590fbd0a37a25df5a324a05",
+          "docs/screenshots/en/activitylog-dark.png": "33ddbec69ad74582f9345c284d0ab762a9c2618a40b9de80cb28791dafb474b0",
+          "docs/screenshots/en/apps-dark.png": "fab578659c55a836d7a5d095fd61f76e72eda2a7c827b5ae7c3601c16f5a7dd1",
+          "docs/screenshots/en/destinations-dark.png": "590381a3441f93e943528d1e61f902f95f44306bda17653514e1203f722d23f8",
+          "docs/screenshots/en/home-dark.png": "13e884649510a08ae434e0c1a3eb3e73f6fdffbe1da40b4f260c4a5770272cc9",
+          "docs/screenshots/en/schedule-dark.png": "4ebc7b369c8236d5f7bfe929f4d19b725639414da0fb349928df139ea08d454a",
+          "docs/screenshots/en/settings-dark.png": "036070be54ba8d1f562e2be3227deed39bb7c59dfbb70e4745d93d9fcbd79d28",
+          "module.yaml": "af5b66a6321f9a8a13da6de0267326aaac542c1b151f85a5fc0a100530665d3f",
+          "module/webroot/assets/logo-wordmark.png": "76fb192988a24bc51a852ade1e30419622362813e35c085d83993d0dbefb4afc"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "VD171/VD-Backup",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T22:06:47.458Z",
+        "lastSuccessAt": "2026-12-01T22:06:47.458Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "vdbackup",
+      "installationId": 186637840,
+      "maxStableVersionCode": 102100,
+      "maxVersionCode": 102100,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:5ef14c7b5f1926b12fab328d78dc34e932f0f4cdb12a125daea6db25985fc65b",
+            "id": 818613779,
+            "name": "VD-Backup-v1.21-universal-lite.zip",
+            "sha256": "5ef14c7b5f1926b12fab328d78dc34e932f0f4cdb12a125daea6db25985fc65b",
+            "size": 65468631,
+            "url": "https://github.com/VD171/VD-Backup/releases/download/v1.21/VD-Backup-v1.21-universal-lite.zip"
+          },
+          "body": "Fixes:\n\n- The scheduled-job form no longer resets the Destination field to \"local\" after you save a job: the destination you picked stays selected. The job was always stored with the destination you chose, and the saved job in the list showed it; only the form's display was reverting. ([#50](https://github.com/VD171/VD-Backup/issues/50))\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.21",
+          "immutable": true,
+          "name": "VDBackup v1.21",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Full app and data backup & restore.",
+            "id": "vdbackup",
+            "name": "VDBackup",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Backup/main/module/update-universal-lite.json",
+            "version": "v1.21",
+            "versionCode": "102100"
+          },
+          "publishedAt": "2026-12-01T18:09:44Z",
+          "releaseId": 465194450,
+          "tag": "v1.21",
+          "tagCommit": "5793ed689878caa1ff3e8e3ef7f185a78cf68cc6",
+          "version": "v1.21",
+          "versionCode": 102100
+        }
+      ],
+      "repositoryId": 1444762742,
+      "seen": {
+        "434307126": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "437970047": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "439092534": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "441870560": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "442048832": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "443792309": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "446236080": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "447142490": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "448153640": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "449411645": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "449997942": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "450697213": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "450783929": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "455552975": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "457273622": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "458128939": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "458562618": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "459612235": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460723341": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "463566485": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "464893534": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "465194450": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:5ef14c7b5f1926b12fab328d78dc34e932f0f4cdb12a125daea6db25985fc65b",
+          "id": 818613779,
+          "name": "VD-Backup-v1.21-universal-lite.zip",
+          "sha256": "5ef14c7b5f1926b12fab328d78dc34e932f0f4cdb12a125daea6db25985fc65b",
+          "size": 65468631,
+          "url": "https://github.com/VD171/VD-Backup/releases/download/v1.21/VD-Backup-v1.21-universal-lite.zip"
+        },
+        "body": "Fixes:\n\n- The scheduled-job form no longer resets the Destination field to \"local\" after you save a job: the destination you picked stays selected. The job was always stored with the destination you chose, and the saved job in the list showed it; only the form's display was reverting. ([#50](https://github.com/VD171/VD-Backup/issues/50))\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.21",
+        "immutable": true,
+        "name": "VDBackup v1.21",
+        "prerelease": false,
+        "prop": {
+          "author": "VD171",
+          "description": "Full app and data backup & restore.",
+          "id": "vdbackup",
+          "name": "VDBackup",
+          "updateJson": "https://raw.githubusercontent.com/VD171/VD-Backup/main/module/update-universal-lite.json",
+          "version": "v1.21",
+          "versionCode": "102100"
+        },
+        "publishedAt": "2026-12-01T18:09:44Z",
+        "releaseId": 465194450,
+        "tag": "v1.21",
+        "tagCommit": "5793ed689878caa1ff3e8e3ef7f185a78cf68cc6",
+        "version": "v1.21",
+        "versionCode": 102100
+      },
+      "stars": {
+        "count": 106,
+        "fetchedAt": "2026-12-01T22:06:47.458Z",
+        "fullName": "VD171/VD-Backup",
+        "repositoryId": 1444762742,
+        "verified": "self"
+      }
+    },
+    "vddropbear": {
+      "content": {
+        "blobs": {
+          "README.md": "be74315c868e95e3381ddaa3029b8136ce35c383",
+          "module.yaml": "4488f47b6d0813ddb63b73543ebcd40a77aaeb6e",
+          "module/webroot/assets/logo-wordmark.svg": "a31f0cde701f60f7d06a2b2d573dd5a848e66022",
+          "screenshots/keys.png": "41679fb33e675fc785ba09e7774d1c371c6f5896",
+          "screenshots/passwords.png": "d1a0a4e64be028f6dc49e00429c797b3ab93453e",
+          "screenshots/settings.png": "ee9b8b67bc65df6ca6298a6e78a13556f362b77d",
+          "screenshots/status.png": "9d986135fa7e6bd599429be892ea01ffcc2efc77"
+        },
+        "commit": "7282dc4bf4a0ee232ee2f990fb69e5a32d8c5c15",
+        "fetchedAt": "2026-12-01T22:06:47.458Z",
+        "files": {
+          "README.md": "8f0840fa1c0dd9df8bc83de2b569ae4014df772e6f842ad50a4fe0676fff67b7",
+          "module.yaml": "82b4155f27379ca859519ccbabc12cdb1732df762fd3ef841274e2f3e2a7fe34",
+          "module/webroot/assets/logo-wordmark.svg": "ec2fd8fbce1cb81bc9f8923140679cf8cad03424b07de340da1bc6169355f1c4",
+          "screenshots/keys.png": "430512015f55ae5e9078dcbc17021d80f7163cee52d2fec206153fd514c09050",
+          "screenshots/passwords.png": "5fddc0c96487273226e715d2b65d7ee1a136ef379bb5c47e977405efd14dc085",
+          "screenshots/settings.png": "324e0d7939a66fca0587b5e1a97c1c89c6f89f5cb86d34d97d9bc73a055e6516",
+          "screenshots/status.png": "05fcc899474746943a58e7dfa2e6523a148ff6d60536c079614a0ac2c4353aef"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "VD171/VD-dropbear",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T22:06:47.458Z",
+        "lastSuccessAt": "2026-12-01T22:06:47.458Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "vddropbear",
+      "installationId": 186637840,
+      "maxStableVersionCode": 101502,
+      "maxVersionCode": 101502,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:9a55e3bedadeb57eb79b37897461fe9407b8d560f5875e0aea6e702f0fe7175c",
+            "id": 818383447,
+            "name": "VD-dropbear-v1.15.2.zip",
+            "sha256": "9a55e3bedadeb57eb79b37897461fe9407b8d560f5875e0aea6e702f0fe7175c",
+            "size": 2651901,
+            "url": "https://github.com/VD171/VD-dropbear/releases/download/v1.15.2/VD-dropbear-v1.15.2.zip"
+          },
+          "body": "Standalone, fully configurable rooted SSH server for KernelSU, APatch and Magisk, with a WebUI.\n\n> **An authenticated login defaults to a root shell.** Prefer keys over passwords, bind only to networks you trust, and keep the port off the open Internet.\n\n### Install\nFlash `VD-dropbear-v1.15.2.zip` in the KernelSU / APatch / Magisk manager (or `ksud module install` / `apd module install`), open its **WebUI** to set the port and add your keys, then reboot.\n\n### Documentation\nFull guide and reference: https://github.com/VD171/VD-dropbear/wiki\n\n### Checksums (sha256)\nThe module zip and the shipped per-ABI SSH binaries.\n\n```\n9a55e3bedadeb57eb79b37897461fe9407b8d560f5875e0aea6e702f0fe7175c  VD-dropbear-v1.15.2.zip\nd48663132f42d97d9206dd5a74bd43a9bbb97273a2d21879208681a97a969ce3  bin/arm64-v8a/dropbearkey\n8a8f505c17580b8a2f4194865e0f8f093030ac270518bdb9b9f9ee83730da571  bin/arm64-v8a/rsync\nd71dab5dec1ae0d4d65dfaf42fd9bf70b5feb6ad7eb0cd4f605d55b540d7a454  bin/arm64-v8a/scp\n430c6b66e8ed3c7d4d5d53f57c169ecc9bd9b453591c9a89f357886dee9377f1  bin/arm64-v8a/sftp-server\n9e28954d74bdba4f1a954e510268df0c59b4ba499c770d5b86e0f15dfa87a1c6  bin/arm64-v8a/vddropbear\nc8462ea665bbf7742c6f6d1209e612276bf5a72c62a0c0a9769fb3aca6d42ec0  bin/armeabi-v7a/dropbearkey\n77fdfb5b710416794829859c252dd237c117679b4f7e3d5b96eeca2ede3f520c  bin/armeabi-v7a/rsync\ne405795cc056dbc6d7639ee509ae435d0e5d090209e9ec5ea8df386512186094  bin/armeabi-v7a/scp\ncf9f6000383c540935ae758d50c0f6696787da8c1b0a94a5591b26b7608f93fa  bin/armeabi-v7a/sftp-server\nedf85e8647ee08b5cbf3d620a063eb95284ac67313dfdd00bd00a21f59eeb2b1  bin/armeabi-v7a/vddropbear\n31393e8da271321b160c4467595b1baf8f3b729239cbdbd468a79d5440b78588  bin/x86/dropbearkey\n3ac746d74b29321c19f1fd7e61001b694f8726c15f2a7b92853fd0dce5c8ca33  bin/x86/rsync\ncbc2771c770680f1b27302ef7ed44fd7aad77491ef9412c56f9e6a1479dcfaf1  bin/x86/scp\naeeca79950810831bc5d1983a50eddb7d9ce013a2db8d7e78cf9e60a32f299b7  bin/x86/sftp-server\nc60291564db5bfe2609c0d6a36faa557398628660b453a3e733000868bdd81f4  bin/x86/vddropbear\n5ec14e8119092b2901bae714562932ccc7669d6ab5a5140379e84dddc102906b  bin/x86_64/dropbearkey\ne92ae8e3eb7e46cd4756b1b864ed78106c75200396d76b03c70fb3bc70e70dd6  bin/x86_64/rsync\n32663ba06f3d111e01b30271b9112669bfa2824e524e38164c7500db32057bd2  bin/x86_64/scp\n6a6611a65a40834f97dbd1c21fba9c158316b093cc984fb7e54b4c10e44939e0  bin/x86_64/sftp-server\nb5e47d2b3a096920d35f64e29533417ec4d425720febdc9af82d0488bafaa118  bin/x86_64/vddropbear\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-dropbear/releases/tag/v1.15.2",
+          "immutable": true,
+          "name": "v1.15.2",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk. Independent of any other module. Port, binds, host keys, authorized keys, passwords, a hidden version banner and BFU/AFU start behaviour are all set from the WebUI. WARNING: logins default to a ROOT shell.",
+            "id": "vddropbear",
+            "name": "VD Dropbear",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-dropbear/main/module/update.json",
+            "version": "v1.15.2",
+            "versionCode": "101502"
+          },
+          "publishedAt": "2026-12-01T17:05:31Z",
+          "releaseId": 465103647,
+          "tag": "v1.15.2",
+          "tagCommit": "7282dc4bf4a0ee232ee2f990fb69e5a32d8c5c15",
+          "version": "v1.15.2",
+          "versionCode": 101502
+        }
+      ],
+      "repositoryId": 1456819764,
+      "seen": {
+        "444452789": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "446525603": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "446997450": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "447040625": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "447492315": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "448630791": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "448945509": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "450293052": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "453800968": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "454559843": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "457255794": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "458045584": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "459631005": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460074822": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "462517405": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "465103647": {
+          "checkedAt": "2026-12-01T22:06:47.458Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:9a55e3bedadeb57eb79b37897461fe9407b8d560f5875e0aea6e702f0fe7175c",
+          "id": 818383447,
+          "name": "VD-dropbear-v1.15.2.zip",
+          "sha256": "9a55e3bedadeb57eb79b37897461fe9407b8d560f5875e0aea6e702f0fe7175c",
+          "size": 2651901,
+          "url": "https://github.com/VD171/VD-dropbear/releases/download/v1.15.2/VD-dropbear-v1.15.2.zip"
+        },
+        "body": "Standalone, fully configurable rooted SSH server for KernelSU, APatch and Magisk, with a WebUI.\n\n> **An authenticated login defaults to a root shell.** Prefer keys over passwords, bind only to networks you trust, and keep the port off the open Internet.\n\n### Install\nFlash `VD-dropbear-v1.15.2.zip` in the KernelSU / APatch / Magisk manager (or `ksud module install` / `apd module install`), open its **WebUI** to set the port and add your keys, then reboot.\n\n### Documentation\nFull guide and reference: https://github.com/VD171/VD-dropbear/wiki\n\n### Checksums (sha256)\nThe module zip and the shipped per-ABI SSH binaries.\n\n```\n9a55e3bedadeb57eb79b37897461fe9407b8d560f5875e0aea6e702f0fe7175c  VD-dropbear-v1.15.2.zip\nd48663132f42d97d9206dd5a74bd43a9bbb97273a2d21879208681a97a969ce3  bin/arm64-v8a/dropbearkey\n8a8f505c17580b8a2f4194865e0f8f093030ac270518bdb9b9f9ee83730da571  bin/arm64-v8a/rsync\nd71dab5dec1ae0d4d65dfaf42fd9bf70b5feb6ad7eb0cd4f605d55b540d7a454  bin/arm64-v8a/scp\n430c6b66e8ed3c7d4d5d53f57c169ecc9bd9b453591c9a89f357886dee9377f1  bin/arm64-v8a/sftp-server\n9e28954d74bdba4f1a954e510268df0c59b4ba499c770d5b86e0f15dfa87a1c6  bin/arm64-v8a/vddropbear\nc8462ea665bbf7742c6f6d1209e612276bf5a72c62a0c0a9769fb3aca6d42ec0  bin/armeabi-v7a/dropbearkey\n77fdfb5b710416794829859c252dd237c117679b4f7e3d5b96eeca2ede3f520c  bin/armeabi-v7a/rsync\ne405795cc056dbc6d7639ee509ae435d0e5d090209e9ec5ea8df386512186094  bin/armeabi-v7a/scp\ncf9f6000383c540935ae758d50c0f6696787da8c1b0a94a5591b26b7608f93fa  bin/armeabi-v7a/sftp-server\nedf85e8647ee08b5cbf3d620a063eb95284ac67313dfdd00bd00a21f59eeb2b1  bin/armeabi-v7a/vddropbear\n31393e8da271321b160c4467595b1baf8f3b729239cbdbd468a79d5440b78588  bin/x86/dropbearkey\n3ac746d74b29321c19f1fd7e61001b694f8726c15f2a7b92853fd0dce5c8ca33  bin/x86/rsync\ncbc2771c770680f1b27302ef7ed44fd7aad77491ef9412c56f9e6a1479dcfaf1  bin/x86/scp\naeeca79950810831bc5d1983a50eddb7d9ce013a2db8d7e78cf9e60a32f299b7  bin/x86/sftp-server\nc60291564db5bfe2609c0d6a36faa557398628660b453a3e733000868bdd81f4  bin/x86/vddropbear\n5ec14e8119092b2901bae714562932ccc7669d6ab5a5140379e84dddc102906b  bin/x86_64/dropbearkey\ne92ae8e3eb7e46cd4756b1b864ed78106c75200396d76b03c70fb3bc70e70dd6  bin/x86_64/rsync\n32663ba06f3d111e01b30271b9112669bfa2824e524e38164c7500db32057bd2  bin/x86_64/scp\n6a6611a65a40834f97dbd1c21fba9c158316b093cc984fb7e54b4c10e44939e0  bin/x86_64/sftp-server\nb5e47d2b3a096920d35f64e29533417ec4d425720febdc9af82d0488bafaa118  bin/x86_64/vddropbear\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-dropbear/releases/tag/v1.15.2",
+        "immutable": true,
+        "name": "v1.15.2",
+        "prerelease": false,
+        "prop": {
+          "author": "VD171",
+          "description": "Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk. Independent of any other module. Port, binds, host keys, authorized keys, passwords, a hidden version banner and BFU/AFU start behaviour are all set from the WebUI. WARNING: logins default to a ROOT shell.",
+          "id": "vddropbear",
+          "name": "VD Dropbear",
+          "updateJson": "https://raw.githubusercontent.com/VD171/VD-dropbear/main/module/update.json",
+          "version": "v1.15.2",
+          "versionCode": "101502"
+        },
+        "publishedAt": "2026-12-01T17:05:31Z",
+        "releaseId": 465103647,
+        "tag": "v1.15.2",
+        "tagCommit": "7282dc4bf4a0ee232ee2f990fb69e5a32d8c5c15",
+        "version": "v1.15.2",
+        "versionCode": 101502
+      },
+      "stars": {
+        "count": 27,
+        "fetchedAt": "2026-12-01T22:06:47.458Z",
+        "fullName": "VD171/VD-dropbear",
+        "repositoryId": 1456819764,
+        "verified": "self"
+      }
+    },
     "vdgoogle": {
       "content": {
         "blobs": {
