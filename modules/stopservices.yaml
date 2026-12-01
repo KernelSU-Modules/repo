@@ -1,19 +1,23 @@
 id: stopservices
-status: pending
-request:
+status: changes-requested
+review:
   submissionId: guv6vobgu3
   kind: submit
+  submittedBy: 105339980
+  submittedAt: 2026-11-20T19:41:33.667Z
+  decision: changes-requested
+  decidedBy: 30978685
+  decidedVia: portal
+  decidedAt: 2026-12-01T13:49:23.982Z
+  reason: (1) Remove non-logging services from the default list (thermal-engine, cnss-daemon, vendor.lowi, wfd*/wifidisplay*, CastManagerService, vendor.ipacm-diag), or make them opt-in, and document in the README what each may break (thermal, Wi-Fi, location, casting, crash dumps). (2) Replace `chmod -R 777 $MODPATH` with set_perm_recursive 0 0 0755 0644.
+  telegram:
+    chatId: -1001860367685
+    messageId: 65295
   source:
     host: github
     repositoryId: 1465015219
     ownerId: 105339980
     fullName: LeanxModulostk/Stop_Service
     manifestPath: module.yaml
-  submittedBy: 105339980
-  submittedByLogin: LeanxModulostk
-  submittedAt: 2026-11-20T19:41:33.667Z
-  telegram:
-    chatId: -1001860367685
-    messageId: 65295
 createdAt: 2026-11-20T19:41:33.667Z
-updatedAt: 2026-11-20T19:41:33.667Z
+updatedAt: 2026-12-01T13:49:23.982Z
