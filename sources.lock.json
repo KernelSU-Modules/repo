@@ -14062,17 +14062,47 @@
       "fullName": "mzggr0914/sidewire",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-28T15:53:13.945Z",
-        "lastSuccessAt": "2026-11-28T15:53:13.945Z",
+        "lastAttemptAt": "2026-12-01T08:30:07.042Z",
+        "lastSuccessAt": "2026-12-01T08:30:07.042Z",
         "message": null,
         "status": "ok"
       },
       "id": "sidewire",
       "installationId": 173815563,
-      "maxStableVersionCode": 37,
-      "maxVersionCode": 37,
+      "maxStableVersionCode": 38,
+      "maxVersionCode": 38,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:84ac75e842fc09c20206d7324d16b3612d66539f3a6952864d67e0d69a947c1f",
+            "id": 816479648,
+            "name": "SideWire-KernelSU-v1.2.1-arm64.zip",
+            "sha256": "84ac75e842fc09c20206d7324d16b3612d66539f3a6952864d67e0d69a947c1f",
+            "size": 1212709,
+            "url": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.1/SideWire-KernelSU-v1.2.1-arm64.zip"
+          },
+          "body": "**Full Changelog**: https://github.com/mzggr0914/sidewire/compare/v1.2.0...v1.2.1",
+          "htmlUrl": "https://github.com/mzggr0914/sidewire/releases/tag/v1.2.1",
+          "immutable": true,
+          "name": "SideWire v1.2.1",
+          "prerelease": false,
+          "prop": {
+            "author": "SideWire contributors",
+            "description": "Secure native Android bridge with PTY, clipboard, file transfer, multi-device control, app tools, and TCP forwarding.",
+            "id": "sidewire",
+            "name": "SideWire",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/sidewire/update.json",
+            "version": "1.2.1",
+            "versionCode": "38"
+          },
+          "publishedAt": "2026-12-01T08:29:41Z",
+          "releaseId": 464471741,
+          "tag": "v1.2.1",
+          "tagCommit": "07a68705c9bb863d95f19f01109ef07b9221a998",
+          "version": "1.2.1",
+          "versionCode": 38
+        },
         {
           "asset": {
             "digest": "sha256:67f7470fea7b0307fbbf4964fc28d352688ab0d276db82cc42bec0adfb19f7ab",
@@ -14347,21 +14377,25 @@
         "461670633": {
           "checkedAt": "2026-11-28T15:53:13.945Z",
           "ok": true
+        },
+        "464471741": {
+          "checkedAt": "2026-12-01T08:30:07.042Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:67f7470fea7b0307fbbf4964fc28d352688ab0d276db82cc42bec0adfb19f7ab",
-          "id": 805107667,
-          "name": "SideWire-KernelSU-v1.2.0-arm64.zip",
-          "sha256": "67f7470fea7b0307fbbf4964fc28d352688ab0d276db82cc42bec0adfb19f7ab",
-          "size": 1212305,
-          "url": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.0/SideWire-KernelSU-v1.2.0-arm64.zip"
+          "digest": "sha256:84ac75e842fc09c20206d7324d16b3612d66539f3a6952864d67e0d69a947c1f",
+          "id": 816479648,
+          "name": "SideWire-KernelSU-v1.2.1-arm64.zip",
+          "sha256": "84ac75e842fc09c20206d7324d16b3612d66539f3a6952864d67e0d69a947c1f",
+          "size": 1212709,
+          "url": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.1/SideWire-KernelSU-v1.2.1-arm64.zip"
         },
-        "body": "## Upgrading from v1.1.0\n\nThe `clipboard push` and `clipboard pull` commands have been removed. Use `sidewire clipboard set \"text\"` to write Android clipboard text and `sidewire clipboard get` to read it on stdout. Scripts that previously synchronized the PC clipboard need to read or write the PC clipboard themselves.\n\n## What's new\n\n- Windows Terminal shows ordinary shell input and Enter immediately. Tab completion uses the device, and interactive programs and password prompts keep using the Android PTY.\n- Korean text, emoji and multiline pastes are preserved. A session-scoped CPU wake lock and short activity frames keep active wireless shells responsive.\n- File pulls handle short reads correctly. The WebUI responds more quickly when restarting the daemon, and pairing PIN generation stops if the random source fails.\n\nUpdate both the KernelSU module and desktop CLI, then restart the PC server. In the default outbound setup, keep `sidewire server` running in one terminal and run `sidewire shell` in another. On updated peers, `sidewire doctor` reports protocol `1.4` and the `interactive-shell` capability.\n\n[Full changelog](https://github.com/mzggr0914/sidewire/compare/v1.1.0...v1.2.0)",
-        "htmlUrl": "https://github.com/mzggr0914/sidewire/releases/tag/v1.2.0",
+        "body": "**Full Changelog**: https://github.com/mzggr0914/sidewire/compare/v1.2.0...v1.2.1",
+        "htmlUrl": "https://github.com/mzggr0914/sidewire/releases/tag/v1.2.1",
         "immutable": true,
-        "name": "SideWire v1.2.0",
+        "name": "SideWire v1.2.1",
         "prerelease": false,
         "prop": {
           "author": "SideWire contributors",
@@ -14369,15 +14403,15 @@
           "id": "sidewire",
           "name": "SideWire",
           "updateJson": "https://modules.kernelsu.org/api/v1/modules/sidewire/update.json",
-          "version": "1.2.0",
-          "versionCode": "37"
+          "version": "1.2.1",
+          "versionCode": "38"
         },
-        "publishedAt": "2026-11-28T15:52:56Z",
-        "releaseId": 461670633,
-        "tag": "v1.2.0",
-        "tagCommit": "6bfa647d4298a553f80d4b57b7203f8bc0858c98",
-        "version": "1.2.0",
-        "versionCode": 37
+        "publishedAt": "2026-12-01T08:29:41Z",
+        "releaseId": 464471741,
+        "tag": "v1.2.1",
+        "tagCommit": "07a68705c9bb863d95f19f01109ef07b9221a998",
+        "version": "1.2.1",
+        "versionCode": 38
       },
       "stars": {
         "count": 48,
