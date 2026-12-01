@@ -5581,6 +5581,209 @@
         "verified": "self"
       }
     },
+    "adblocker": {
+      "content": {
+        "blobs": {
+          "README.md": "345a64d4dc82374a8098d6d99a1dc5a8f50abfc4",
+          "android/feature/activity/impl/src/test/screenshots/Activity_phone.png": "2340f174b8412e2a6d773ebf76cdff3a30bde06f",
+          "android/feature/apps/impl/src/test/screenshots/AppsAll_phone.png": "b48e4689185909b63db26f56ccd488027be9097d",
+          "android/feature/filters/impl/src/test/screenshots/Filters_phone.png": "aab941dd48d18f2a555eecca2b4740493a7f6ffc",
+          "android/feature/overview/impl/src/test/screenshots/Overview_phone.png": "5fc11e683611c5391e04bb88755b50fe83146196",
+          "assets/icon.png": "b66ea9ff272d898b182acbd7622f8be8cd6270e4",
+          "module.yaml": "75afa5077eb153311eee70f7d477ea3956950f3f"
+        },
+        "commit": "7f1df97094eb8292966d119a59d56cfcc5224db6",
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "files": {
+          "README.md": "8812436f597e2cbd5dd64e7cf276839604ad4f4dba3349cf7669420795395ecd",
+          "android/feature/activity/impl/src/test/screenshots/Activity_phone.png": "edcbf752aab3415bdd524bc684f3a668f0c9c1045cbb49235e801e0f424ae3a1",
+          "android/feature/apps/impl/src/test/screenshots/AppsAll_phone.png": "6600947e470684d020024f145aef126b2eff229d4712a014ddbddc749030ee83",
+          "android/feature/filters/impl/src/test/screenshots/Filters_phone.png": "fbd904ed3d3a4f012897d67d01bc2472e515888c139fcc6aa7cc3c72e23d8e45",
+          "android/feature/overview/impl/src/test/screenshots/Overview_phone.png": "489b9a6912c8dbd2133e16812d4b50befc00dc82445f8f9023e6fb5620f5817b",
+          "assets/icon.png": "c3a4530bc036a62a63e2bef9278891769a7ca850d4af968b56d567c58e16758f",
+          "module.yaml": "c993d75f16400fcdd6a86d3dbfca830617c2fe3f1cb97aee648440d697cb0794"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "lihenggui/ADBlocker",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
+        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "adblocker",
+      "installationId": 183938023,
+      "maxStableVersionCode": 17,
+      "maxVersionCode": 17,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:3825cdfd05d6d20bce91fd50489e51cedbcfcb391437f77d16dfc837c0777d8e",
+            "id": 813426366,
+            "name": "adblocker-v0.1.16.apk.zip",
+            "sha256": "3825cdfd05d6d20bce91fd50489e51cedbcfcb391437f77d16dfc837c0777d8e",
+            "size": 22144409,
+            "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.16/adblocker-v0.1.16.apk.zip"
+          },
+          "body": "## What's Changed\n* Run initial filter list downloads in the background without blocking onboarding by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/112\n* Bump rust-toolchain from 1.100.0 to 1.100.1 by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/113\n* Bump EmbarkStudios/cargo-deny-action from 2.1.3 to 2.1.4 in the actions group across 1 directory by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/116\n* Bump hyper from 1.12.0 to 1.13.0 in /fuzz by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/114\n* Bump hyper from 1.12.0 to 1.13.0 by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/117\n* Bump anyhow from 1.0.104 to 1.0.105 by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/118\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.15...v0.1.16",
+          "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.16",
+          "immutable": true,
+          "name": "v0.1.16",
+          "prerelease": false,
+          "prop": {
+            "author": "Mercury Li",
+            "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
+            "id": "adblocker",
+            "name": "ADBlocker",
+            "version": "v0.1.16",
+            "versionCode": "17"
+          },
+          "publishedAt": "2026-11-30T16:11:25Z",
+          "releaseId": 463617634,
+          "tag": "v0.1.16",
+          "tagCommit": "7f1df97094eb8292966d119a59d56cfcc5224db6",
+          "version": "v0.1.16",
+          "versionCode": 17
+        }
+      ],
+      "repositoryId": 1468163221,
+      "seen": {
+        "455115308": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "455769112": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "455974628": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "456194405": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "456294433": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "456338565": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "456469027": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "457153434": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "457403979": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "457807499": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "458722964": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "458903663": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "461402436": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "462698736": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "462773232": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "463617634": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:3825cdfd05d6d20bce91fd50489e51cedbcfcb391437f77d16dfc837c0777d8e",
+          "id": 813426366,
+          "name": "adblocker-v0.1.16.apk.zip",
+          "sha256": "3825cdfd05d6d20bce91fd50489e51cedbcfcb391437f77d16dfc837c0777d8e",
+          "size": 22144409,
+          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.16/adblocker-v0.1.16.apk.zip"
+        },
+        "body": "## What's Changed\n* Run initial filter list downloads in the background without blocking onboarding by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/112\n* Bump rust-toolchain from 1.100.0 to 1.100.1 by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/113\n* Bump EmbarkStudios/cargo-deny-action from 2.1.3 to 2.1.4 in the actions group across 1 directory by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/116\n* Bump hyper from 1.12.0 to 1.13.0 in /fuzz by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/114\n* Bump hyper from 1.12.0 to 1.13.0 by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/117\n* Bump anyhow from 1.0.104 to 1.0.105 by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/118\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.15...v0.1.16",
+        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.16",
+        "immutable": true,
+        "name": "v0.1.16",
+        "prerelease": false,
+        "prop": {
+          "author": "Mercury Li",
+          "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
+          "id": "adblocker",
+          "name": "ADBlocker",
+          "version": "v0.1.16",
+          "versionCode": "17"
+        },
+        "publishedAt": "2026-11-30T16:11:25Z",
+        "releaseId": 463617634,
+        "tag": "v0.1.16",
+        "tagCommit": "7f1df97094eb8292966d119a59d56cfcc5224db6",
+        "version": "v0.1.16",
+        "versionCode": 17
+      },
+      "stars": {
+        "count": 14,
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "fullName": "lihenggui/ADBlocker",
+        "repositoryId": 1468163221,
+        "verified": "self"
+      }
+    },
     "aegis_firewall": {
       "content": {
         "blobs": {
@@ -6591,6 +6794,155 @@
         "verified": "self"
       }
     },
+    "big_brother": {
+      "content": {
+        "blobs": {
+          "README.md": "3649e7c11233ae651d94d1ef1995ec7b7d9ddbee",
+          "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "1378a2f23ce14feda0cadd303a9371c58253560a",
+          "fastlane/metadata/android/en-US/images/phoneScreenshots/1_overview.png": "3b59e53d3ec209eff1a24a393c18b9ba1fea7159",
+          "fastlane/metadata/android/en-US/images/phoneScreenshots/2_app_detail.png": "c3b85067088b87629b3aac297fb2a7565d0f0455",
+          "fastlane/metadata/android/en-US/images/phoneScreenshots/3_timeline.png": "6050065ca7df6857875a5136eb74a58e7b2e2b8e",
+          "fastlane/metadata/android/en-US/images/tenInchScreenshots/1_list_detail.png": "ea9673cb7b2933c9c1d3831d9d06521ea3bd667c",
+          "module.yaml": "877cf8927db7a56970e14ea52ff13eca48d3f78b"
+        },
+        "commit": "264b39a40b437c44cc53a060904b220919c97ca3",
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "files": {
+          "README.md": "741893965d648560ecc0b57a3bd845603dbc89209109f3a7f5a391d408952b1c",
+          "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "87c8594cf10ecc5745ac2991240535bdcb6d18fa7a1e4b3fe0c6d5b717ada636",
+          "fastlane/metadata/android/en-US/images/phoneScreenshots/1_overview.png": "5c31cbcbe90ae7807b60d281ca4ed4c780ae491610f66766003f2ec4416b13de",
+          "fastlane/metadata/android/en-US/images/phoneScreenshots/2_app_detail.png": "11086b21f519182f8d98a1dc1ba80fb1e0efc31931b19cef5e5c7a15f450892f",
+          "fastlane/metadata/android/en-US/images/phoneScreenshots/3_timeline.png": "c77014e316057aecde57b740a35075f98bf0e39f6b114829603d4f42468970d5",
+          "fastlane/metadata/android/en-US/images/tenInchScreenshots/1_list_detail.png": "2229e63d67ed31260dbda6773a13cf09bc2acfe25804f48940953f3a39f0ed4d",
+          "module.yaml": "bafc4d2974356b1e29be5d305d133c7d25fa53564f1fa490e71d5b6ffcfc4ee8"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "lihenggui/bigbrother",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
+        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "big_brother",
+      "installationId": 183938023,
+      "maxStableVersionCode": 14,
+      "maxVersionCode": 14,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:9471c4477d3d30c1a163e09aee6ea1dfd57043194762118fea545821d4bf6ff5",
+            "id": 814496066,
+            "name": "big_brother-v0.6.0.apk.zip",
+            "sha256": "9471c4477d3d30c1a163e09aee6ea1dfd57043194762118fea545821d4bf6ff5",
+            "size": 9851995,
+            "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.0/big_brother-v0.6.0.apk.zip"
+          },
+          "body": "## What's Changed\n* Skip permission-matrix emulators for app-only pull requests by @lihenggui in https://github.com/lihenggui/bigbrother/pull/209\n* Prepare the app for more languages by @lihenggui in https://github.com/lihenggui/bigbrother/pull/210\n* Add eleven languages by @lihenggui in https://github.com/lihenggui/bigbrother/pull/211\n* Describe the app in the store in every shipped language by @lihenggui in https://github.com/lihenggui/bigbrother/pull/212\n* Show recent access activity on Jail items by @lihenggui in https://github.com/lihenggui/bigbrother/pull/213\n* Add sandbox storage inspection, export and clear commands by @lihenggui in https://github.com/lihenggui/bigbrother/pull/214\n* Browse, export and clear apps' isolated storage by @lihenggui in https://github.com/lihenggui/bigbrother/pull/215\n* Harden isolated storage moves, retired recovery and selection motion by @lihenggui in https://github.com/lihenggui/bigbrother/pull/216\n* Allow Android 14+ selected photos while isolating storage by @lihenggui in https://github.com/lihenggui/bigbrother/pull/217\n* Add Jail default presets and highlight newly auto-isolated apps by @lihenggui in https://github.com/lihenggui/bigbrother/pull/218\n* Send full preset map to daemon and note selected photos in summary by @lihenggui in https://github.com/lihenggui/bigbrother/pull/219\n* Reorganize documentation for current recording and Jail features by @lihenggui in https://github.com/lihenggui/bigbrother/pull/222\n* Bump clap from 4.6.9 to 4.6.10 by @dependabot[bot] in https://github.com/lihenggui/bigbrother/pull/220\n* Update Gradle, Android Gradle plugin and lint by @lihenggui in https://github.com/lihenggui/bigbrother/pull/226\n* Publish both .apk and .apk.zip in releases by @lihenggui in https://github.com/lihenggui/bigbrother/pull/227\n* Release v0.6.0 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/228\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.5.0...v0.6.0",
+          "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.6.0",
+          "immutable": true,
+          "name": "v0.6.0",
+          "prerelease": false,
+          "prop": {
+            "author": "Mercury Li",
+            "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
+            "id": "big_brother",
+            "name": "Big Brother",
+            "version": "v0.6.0",
+            "versionCode": "14"
+          },
+          "publishedAt": "2026-11-30T21:20:23Z",
+          "releaseId": 463959312,
+          "tag": "v0.6.0",
+          "tagCommit": "264b39a40b437c44cc53a060904b220919c97ca3",
+          "version": "v0.6.0",
+          "versionCode": 14
+        }
+      ],
+      "repositoryId": 1459530172,
+      "seen": {
+        "448818291": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "453372821": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "454937871": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "455100348": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "455800215": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "459703465": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "463959312": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:9471c4477d3d30c1a163e09aee6ea1dfd57043194762118fea545821d4bf6ff5",
+          "id": 814496066,
+          "name": "big_brother-v0.6.0.apk.zip",
+          "sha256": "9471c4477d3d30c1a163e09aee6ea1dfd57043194762118fea545821d4bf6ff5",
+          "size": 9851995,
+          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.0/big_brother-v0.6.0.apk.zip"
+        },
+        "body": "## What's Changed\n* Skip permission-matrix emulators for app-only pull requests by @lihenggui in https://github.com/lihenggui/bigbrother/pull/209\n* Prepare the app for more languages by @lihenggui in https://github.com/lihenggui/bigbrother/pull/210\n* Add eleven languages by @lihenggui in https://github.com/lihenggui/bigbrother/pull/211\n* Describe the app in the store in every shipped language by @lihenggui in https://github.com/lihenggui/bigbrother/pull/212\n* Show recent access activity on Jail items by @lihenggui in https://github.com/lihenggui/bigbrother/pull/213\n* Add sandbox storage inspection, export and clear commands by @lihenggui in https://github.com/lihenggui/bigbrother/pull/214\n* Browse, export and clear apps' isolated storage by @lihenggui in https://github.com/lihenggui/bigbrother/pull/215\n* Harden isolated storage moves, retired recovery and selection motion by @lihenggui in https://github.com/lihenggui/bigbrother/pull/216\n* Allow Android 14+ selected photos while isolating storage by @lihenggui in https://github.com/lihenggui/bigbrother/pull/217\n* Add Jail default presets and highlight newly auto-isolated apps by @lihenggui in https://github.com/lihenggui/bigbrother/pull/218\n* Send full preset map to daemon and note selected photos in summary by @lihenggui in https://github.com/lihenggui/bigbrother/pull/219\n* Reorganize documentation for current recording and Jail features by @lihenggui in https://github.com/lihenggui/bigbrother/pull/222\n* Bump clap from 4.6.9 to 4.6.10 by @dependabot[bot] in https://github.com/lihenggui/bigbrother/pull/220\n* Update Gradle, Android Gradle plugin and lint by @lihenggui in https://github.com/lihenggui/bigbrother/pull/226\n* Publish both .apk and .apk.zip in releases by @lihenggui in https://github.com/lihenggui/bigbrother/pull/227\n* Release v0.6.0 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/228\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.5.0...v0.6.0",
+        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.6.0",
+        "immutable": true,
+        "name": "v0.6.0",
+        "prerelease": false,
+        "prop": {
+          "author": "Mercury Li",
+          "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
+          "id": "big_brother",
+          "name": "Big Brother",
+          "version": "v0.6.0",
+          "versionCode": "14"
+        },
+        "publishedAt": "2026-11-30T21:20:23Z",
+        "releaseId": 463959312,
+        "tag": "v0.6.0",
+        "tagCommit": "264b39a40b437c44cc53a060904b220919c97ca3",
+        "version": "v0.6.0",
+        "versionCode": 14
+      },
+      "stars": {
+        "count": 3,
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "fullName": "lihenggui/bigbrother",
+        "repositoryId": 1459530172,
+        "verified": "self"
+      }
+    },
     "cacerts_bind_manager": {
       "content": {
         "blobs": {
@@ -6693,6 +7045,199 @@
         "fetchedAt": "2026-11-26T16:41:59.717Z",
         "fullName": "jjh138792/System-CA-Manager",
         "repositoryId": 1441594416,
+        "verified": "self"
+      }
+    },
+    "chargebypasscap": {
+      "content": {
+        "blobs": {
+          "README.md": "efdd76042b1d49d8b749a1402a82a03abd2555bd",
+          "logo.jpg": "b1194f382a62ac955d6758ee80c933839cbfec57",
+          "module.yaml": "7f376e60543645c64727bb0a6dbc0e0141cd8cf3"
+        },
+        "commit": "9569ba05034cda746676bc92081f46716d2762a2",
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "files": {
+          "README.md": "675febbb0af427d68d42f11fd3da796300deb0d9ee49cb1e57b71a040a74e30b",
+          "logo.jpg": "ceb76a51899caca1ce12d383ed1c8e18059f58716ace3afc9b5b4beacbdddf32",
+          "module.yaml": "7d6d47f9234c74937a5e12b29ce52dc539ab553bd4f229a9571ad12a5f33275e"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "9M2PJU/ChargeBypassCap",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
+        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "chargebypasscap",
+      "installationId": 176264662,
+      "maxStableVersionCode": 19,
+      "maxVersionCode": 19,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:312703a802ab082fb40c136d3640f72778fd7c95f76aff34156228eea4db15ce",
+            "id": 708723646,
+            "name": "chargebypasscap-v1.15.zip",
+            "sha256": "312703a802ab082fb40c136d3640f72778fd7c95f76aff34156228eea4db15ce",
+            "size": 31641,
+            "url": "https://github.com/9M2PJU/ChargeBypassCap/releases/download/v1.15/chargebypasscap-v1.15.zip"
+          },
+          "body": "Docs refresh, code identical to v1.14. Bundles the current README: Support section (donation button moved out of the header), TOC covers Watchdog, universal Requirements with node self-check, no device/kernel targeting language.",
+          "htmlUrl": "https://github.com/9M2PJU/ChargeBypassCap/releases/tag/v1.15",
+          "immutable": true,
+          "name": "v1.15",
+          "prerelease": false,
+          "prop": {
+            "author": "9M2PJU",
+            "description": "[🔋 charging] 80% cap via bypass node. Open=set cap, Action=full charge.",
+            "donate": "https://buymeacoffee.com/9m2pju",
+            "id": "chargebypasscap",
+            "name": "ChargeBypassCap",
+            "support": "https://github.com/9M2PJU/ChargeBypassCap/issues",
+            "version": "v1.15",
+            "versionCode": "19"
+          },
+          "publishedAt": "2026-11-04T07:58:05Z",
+          "releaseId": 433645948,
+          "tag": "v1.15",
+          "tagCommit": "9569ba05034cda746676bc92081f46716d2762a2",
+          "version": "v1.15",
+          "versionCode": 19
+        }
+      ],
+      "repositoryId": 1437404105,
+      "seen": {
+        "426970623": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "426974426": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "426978482": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "426981193": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "426982970": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "427090327": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "427099751": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "427430295": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "428719131": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "433553180": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "433573927": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "433590766": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "433606592": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "433628870": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "433645948": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:312703a802ab082fb40c136d3640f72778fd7c95f76aff34156228eea4db15ce",
+          "id": 708723646,
+          "name": "chargebypasscap-v1.15.zip",
+          "sha256": "312703a802ab082fb40c136d3640f72778fd7c95f76aff34156228eea4db15ce",
+          "size": 31641,
+          "url": "https://github.com/9M2PJU/ChargeBypassCap/releases/download/v1.15/chargebypasscap-v1.15.zip"
+        },
+        "body": "Docs refresh, code identical to v1.14. Bundles the current README: Support section (donation button moved out of the header), TOC covers Watchdog, universal Requirements with node self-check, no device/kernel targeting language.",
+        "htmlUrl": "https://github.com/9M2PJU/ChargeBypassCap/releases/tag/v1.15",
+        "immutable": true,
+        "name": "v1.15",
+        "prerelease": false,
+        "prop": {
+          "author": "9M2PJU",
+          "description": "[🔋 charging] 80% cap via bypass node. Open=set cap, Action=full charge.",
+          "donate": "https://buymeacoffee.com/9m2pju",
+          "id": "chargebypasscap",
+          "name": "ChargeBypassCap",
+          "support": "https://github.com/9M2PJU/ChargeBypassCap/issues",
+          "version": "v1.15",
+          "versionCode": "19"
+        },
+        "publishedAt": "2026-11-04T07:58:05Z",
+        "releaseId": 433645948,
+        "tag": "v1.15",
+        "tagCommit": "9569ba05034cda746676bc92081f46716d2762a2",
+        "version": "v1.15",
+        "versionCode": 19
+      },
+      "stars": {
+        "count": 1,
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "fullName": "9M2PJU/ChargeBypassCap",
+        "repositoryId": 1437404105,
         "verified": "self"
       }
     },
@@ -6868,6 +7413,111 @@
         "fetchedAt": "2026-11-25T11:23:51.766Z",
         "fullName": "9M2PJU/ChargeBypassCap-PMI",
         "repositoryId": 1437485405,
+        "verified": "self"
+      }
+    },
+    "classic_galaxy_sounds": {
+      "content": {
+        "blobs": {
+          "README.md": "28691c1da20761884bdb01f5c0b8852ac0186c09",
+          "module.yaml": "93c48e5d04e2892a72b8344e704a7f462d50eb53"
+        },
+        "commit": "19448f9d0d50fb6799d85e6846aa15ed62f34241",
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "files": {
+          "README.md": "4a3a6c17cd600b34cf68d7c2e08a0619720a5bcf478f781ecfa1cc2956b715d4",
+          "module.yaml": "a7f8bfc9e08cd5e165336e3aae849c59ea373d5d6e6bc23119c165cb5e14feec"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "Kutjaneiro/Classic-galaxy-sounds",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
+        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "classic_galaxy_sounds",
+      "installationId": 183521708,
+      "maxStableVersionCode": 103,
+      "maxVersionCode": 103,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:e5195f5557a2e0a27d0b2ad2e4cae723427654716fbd1b8db5495618cd6ae351",
+            "id": 765810903,
+            "name": "ClassicGalaxySounds-v1.0.3-Android-root-module.zip",
+            "sha256": "e5195f5557a2e0a27d0b2ad2e4cae723427654716fbd1b8db5495618cd6ae351",
+            "size": 1976875,
+            "url": "https://github.com/Kutjaneiro/Classic-galaxy-sounds/releases/download/v1.0.3/ClassicGalaxySounds-v1.0.3-Android-root-module.zip"
+          },
+          "body": "## Which file do I need?\n\n**📱 On your Samsung phone: `ClassicGalaxySounds-…-Android-root-module.zip`**\nThis is the one most people need. It's a root module, not a sound pack:\ninstall it in Magisk, KernelSU or APatch (*Modules → Install*). Put the\nofficial firmware of the old Galaxy in your **Download** folder first; the\nmodule extracts the sounds from it. Requirements and steps:\n[README](https://github.com/Kutjaneiro/classic-galaxy-sounds#readme).\n\n> ⚠️ With temporary root, don't press *Reboot* after installing: no reboot is\n> needed, and a full reboot drops root.\n\n**💻 Optional, on a computer: `SoundExtractor-…`**\nOnly if you'd rather extract the sounds on a computer and copy them to the\nphone. Pick the one for your system: Windows, macOS (Apple Silicon or Intel)\nor Linux.\n\n\n**Full Changelog**: https://github.com/Kutjaneiro/Classic-galaxy-sounds/commits/v1.0.3",
+          "htmlUrl": "https://github.com/Kutjaneiro/Classic-galaxy-sounds/releases/tag/v1.0.3",
+          "immutable": true,
+          "name": "v1.0.3",
+          "prerelease": false,
+          "prop": {
+            "author": "Kutjaneiro",
+            "description": "Brings the original sounds of classic Galaxy phones (S3 and others) to One UI 8/9. Put the old phone's official firmware in Download and flash: the sounds are extracted on the phone. No Samsung audio is bundled.",
+            "id": "classic_galaxy_sounds",
+            "name": "Classic Galaxy Sounds",
+            "updateJson": "https://raw.githubusercontent.com/Kutjaneiro/classic-galaxy-sounds/main/update.json",
+            "version": "v1.0.3",
+            "versionCode": "103"
+          },
+          "publishedAt": "2026-11-19T01:55:58Z",
+          "releaseId": 450781698,
+          "tag": "v1.0.3",
+          "tagCommit": "19448f9d0d50fb6799d85e6846aa15ed62f34241",
+          "version": "v1.0.3",
+          "versionCode": 103
+        }
+      ],
+      "repositoryId": 1463548631,
+      "seen": {
+        "450781698": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:e5195f5557a2e0a27d0b2ad2e4cae723427654716fbd1b8db5495618cd6ae351",
+          "id": 765810903,
+          "name": "ClassicGalaxySounds-v1.0.3-Android-root-module.zip",
+          "sha256": "e5195f5557a2e0a27d0b2ad2e4cae723427654716fbd1b8db5495618cd6ae351",
+          "size": 1976875,
+          "url": "https://github.com/Kutjaneiro/Classic-galaxy-sounds/releases/download/v1.0.3/ClassicGalaxySounds-v1.0.3-Android-root-module.zip"
+        },
+        "body": "## Which file do I need?\n\n**📱 On your Samsung phone: `ClassicGalaxySounds-…-Android-root-module.zip`**\nThis is the one most people need. It's a root module, not a sound pack:\ninstall it in Magisk, KernelSU or APatch (*Modules → Install*). Put the\nofficial firmware of the old Galaxy in your **Download** folder first; the\nmodule extracts the sounds from it. Requirements and steps:\n[README](https://github.com/Kutjaneiro/classic-galaxy-sounds#readme).\n\n> ⚠️ With temporary root, don't press *Reboot* after installing: no reboot is\n> needed, and a full reboot drops root.\n\n**💻 Optional, on a computer: `SoundExtractor-…`**\nOnly if you'd rather extract the sounds on a computer and copy them to the\nphone. Pick the one for your system: Windows, macOS (Apple Silicon or Intel)\nor Linux.\n\n\n**Full Changelog**: https://github.com/Kutjaneiro/Classic-galaxy-sounds/commits/v1.0.3",
+        "htmlUrl": "https://github.com/Kutjaneiro/Classic-galaxy-sounds/releases/tag/v1.0.3",
+        "immutable": true,
+        "name": "v1.0.3",
+        "prerelease": false,
+        "prop": {
+          "author": "Kutjaneiro",
+          "description": "Brings the original sounds of classic Galaxy phones (S3 and others) to One UI 8/9. Put the old phone's official firmware in Download and flash: the sounds are extracted on the phone. No Samsung audio is bundled.",
+          "id": "classic_galaxy_sounds",
+          "name": "Classic Galaxy Sounds",
+          "updateJson": "https://raw.githubusercontent.com/Kutjaneiro/classic-galaxy-sounds/main/update.json",
+          "version": "v1.0.3",
+          "versionCode": "103"
+        },
+        "publishedAt": "2026-11-19T01:55:58Z",
+        "releaseId": 450781698,
+        "tag": "v1.0.3",
+        "tagCommit": "19448f9d0d50fb6799d85e6846aa15ed62f34241",
+        "version": "v1.0.3",
+        "versionCode": 103
+      },
+      "stars": {
+        "count": 1,
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "fullName": "Kutjaneiro/Classic-galaxy-sounds",
+        "repositoryId": 1463548631,
         "verified": "self"
       }
     },
@@ -7351,6 +8001,133 @@
         "fetchedAt": "2026-12-01T11:07:11.257Z",
         "fullName": "mazemingw/coloros-wifi-sense",
         "repositoryId": 1449425812,
+        "verified": "self"
+      }
+    },
+    "deadhand": {
+      "content": {
+        "blobs": {
+          "README.md": "321c075d62ce2d7b0154993887346eb1d3c4065b",
+          "module.yaml": "c02048f17032b495d4cfb07158640d621581bb9b"
+        },
+        "commit": "f08a8dd440d211466685f4eda024f51a0fccb52f",
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "files": {
+          "README.md": "341ac3bcee1497e5a93bbfad1e817f6b2ad143c5fcc8d8e09f1014cad521fcfc",
+          "module.yaml": "caf789f865cb3615c75387a724ce7b3d33007af5a5b8721bc9e1c494c8c439b8"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "VD171/deadhand",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
+        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "deadhand",
+      "installationId": 186637840,
+      "maxStableVersionCode": 4,
+      "maxVersionCode": 4,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:9ff8f01bb5ec43156a0858b63ac2e9aac3a7e8d2a4f63d7931d8e5d0c22cf89a",
+            "id": 802504032,
+            "name": "deadhand-v0.3.1.zip",
+            "sha256": "9ff8f01bb5ec43156a0858b63ac2e9aac3a7e8d2a4f63d7931d8e5d0c22cf89a",
+            "size": 15161,
+            "url": "https://github.com/VD171/deadhand/releases/download/v0.3.1/deadhand-v0.3.1.zip"
+          },
+          "body": "###### v0.3.1\n\n- Fleet standardization pass: 21-language READMEs with a language switcher, a\n  full top banner and a See-also section, the canonical contact banner, and the\n  full contact-chain banner on every source file.\n- Release asset renamed to `deadhand-<version>.zip`.\n- No change to the wipe logic.\n\n###### v0.3.0\n\n- **Trigger changed to a hold-combo: HOLD Volume-Down + Volume-Up together for\n  HOLD_SECONDS (default 5s).** Release either key before the time is up to\n  cancel. A sustained two-button hold is far harder to hit by accident than a\n  tap count, and the hold itself is the change-your-mind window.\n- Detection now tracks the pressed state of both keys and measures the hold with\n  a `timeout getevent` clock (no events flow during a static hold, so a plain\n  event loop cannot time it). A release event within the window cancels.\n- Config: `WINDOW_MS`/`DEBOUNCE_MS`/`ABORT_SECONDS` replaced by `HOLD_SECONDS`.\n  Existing installs keep their config; `HOLD_SECONDS` defaults to 5 if absent.\n\n###### v0.2.0\n\n- Trigger changed from Power to Volume-Down (VOL-) 4x. On Android 12+ rapid\n  Power presses are grabbed by the OS Emergency SOS feature, so Power is\n  unreliable and unsafe as a trigger. Detection reads all input nodes instead of\n  guessing one.\n\n###### v0.1.0\n\n- First release of deadhand (fork of nedorazrab0/abootloop).\n- Trigger: 4x Power presses (rapid) within a configurable window.\n- Action: crypto-shred of the FBE/metadata/keystore keys + factory reset via BCB (recovery).\n- Safety rails: ships DISARMED (ARMED=0) and in SIMULATION (DRY_RUN=1);\n  abort window; debounce; single-instance daemon.\n- Action button arms/disarms and shows state + log.\n",
+          "htmlUrl": "https://github.com/VD171/deadhand/releases/tag/v0.3.1",
+          "immutable": true,
+          "name": null,
+          "prerelease": false,
+          "prop": {
+            "author": "VD171 (fork of nedorazrab0/abootloop)",
+            "changelog": "https://raw.githubusercontent.com/VD171/deadhand/main/CHANGELOG.md",
+            "description": "[!] CATASTROPHIC AND IRREVERSIBLE. A configurable key-hold gesture wipes the device: crypto-shred of the FBE keys + factory reset. Ships DISARMED and in DRY_RUN (simulation only). Action button = arm/disarm. READ THE README FIRST.",
+            "id": "deadhand",
+            "name": "deadhand (panic wipe)",
+            "updateJson": "https://raw.githubusercontent.com/VD171/deadhand/main/update.json",
+            "version": "v0.3.1",
+            "versionCode": "4",
+            "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.1/deadhand-v0.3.1.zip"
+          },
+          "publishedAt": "2026-11-27T23:55:37Z",
+          "releaseId": 461167864,
+          "tag": "v0.3.1",
+          "tagCommit": "77448a9c844e11781a5726c33189a4154da3f446",
+          "version": "v0.3.1",
+          "versionCode": 4
+        }
+      ],
+      "repositoryId": 1331346728,
+      "seen": {
+        "368857837": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "369017194": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "369030116": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "461167864": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:9ff8f01bb5ec43156a0858b63ac2e9aac3a7e8d2a4f63d7931d8e5d0c22cf89a",
+          "id": 802504032,
+          "name": "deadhand-v0.3.1.zip",
+          "sha256": "9ff8f01bb5ec43156a0858b63ac2e9aac3a7e8d2a4f63d7931d8e5d0c22cf89a",
+          "size": 15161,
+          "url": "https://github.com/VD171/deadhand/releases/download/v0.3.1/deadhand-v0.3.1.zip"
+        },
+        "body": "###### v0.3.1\n\n- Fleet standardization pass: 21-language READMEs with a language switcher, a\n  full top banner and a See-also section, the canonical contact banner, and the\n  full contact-chain banner on every source file.\n- Release asset renamed to `deadhand-<version>.zip`.\n- No change to the wipe logic.\n\n###### v0.3.0\n\n- **Trigger changed to a hold-combo: HOLD Volume-Down + Volume-Up together for\n  HOLD_SECONDS (default 5s).** Release either key before the time is up to\n  cancel. A sustained two-button hold is far harder to hit by accident than a\n  tap count, and the hold itself is the change-your-mind window.\n- Detection now tracks the pressed state of both keys and measures the hold with\n  a `timeout getevent` clock (no events flow during a static hold, so a plain\n  event loop cannot time it). A release event within the window cancels.\n- Config: `WINDOW_MS`/`DEBOUNCE_MS`/`ABORT_SECONDS` replaced by `HOLD_SECONDS`.\n  Existing installs keep their config; `HOLD_SECONDS` defaults to 5 if absent.\n\n###### v0.2.0\n\n- Trigger changed from Power to Volume-Down (VOL-) 4x. On Android 12+ rapid\n  Power presses are grabbed by the OS Emergency SOS feature, so Power is\n  unreliable and unsafe as a trigger. Detection reads all input nodes instead of\n  guessing one.\n\n###### v0.1.0\n\n- First release of deadhand (fork of nedorazrab0/abootloop).\n- Trigger: 4x Power presses (rapid) within a configurable window.\n- Action: crypto-shred of the FBE/metadata/keystore keys + factory reset via BCB (recovery).\n- Safety rails: ships DISARMED (ARMED=0) and in SIMULATION (DRY_RUN=1);\n  abort window; debounce; single-instance daemon.\n- Action button arms/disarms and shows state + log.\n",
+        "htmlUrl": "https://github.com/VD171/deadhand/releases/tag/v0.3.1",
+        "immutable": true,
+        "name": null,
+        "prerelease": false,
+        "prop": {
+          "author": "VD171 (fork of nedorazrab0/abootloop)",
+          "changelog": "https://raw.githubusercontent.com/VD171/deadhand/main/CHANGELOG.md",
+          "description": "[!] CATASTROPHIC AND IRREVERSIBLE. A configurable key-hold gesture wipes the device: crypto-shred of the FBE keys + factory reset. Ships DISARMED and in DRY_RUN (simulation only). Action button = arm/disarm. READ THE README FIRST.",
+          "id": "deadhand",
+          "name": "deadhand (panic wipe)",
+          "updateJson": "https://raw.githubusercontent.com/VD171/deadhand/main/update.json",
+          "version": "v0.3.1",
+          "versionCode": "4",
+          "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.1/deadhand-v0.3.1.zip"
+        },
+        "publishedAt": "2026-11-27T23:55:37Z",
+        "releaseId": 461167864,
+        "tag": "v0.3.1",
+        "tagCommit": "77448a9c844e11781a5726c33189a4154da3f446",
+        "version": "v0.3.1",
+        "versionCode": 4
+      },
+      "stars": {
+        "count": 9,
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "fullName": "VD171/deadhand",
+        "repositoryId": 1331346728,
         "verified": "self"
       }
     },
@@ -9986,6 +10763,250 @@
         "verified": "self"
       }
     },
+    "hyperos-accessibility-fix": {
+      "content": {
+        "blobs": {
+          "README.md": "f7d78386dc409c1e0491efede73e494dc7a3a855",
+          "module.yaml": "f90d197ef1bc787b10e3488f6de9f4c2661a2945"
+        },
+        "commit": "9fc47bd22593eddb0ae85dd8971db3be76a3f9f7",
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "files": {
+          "README.md": "d1e9b70249d5bb09eba39a0890979c6123d7476819b03370e53c5da3d4eebac0",
+          "module.yaml": "ce61353f0a31c369240663281a7be998656f98100ffa28f5128c9eaf52dc3111"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "chkndrp/hyperos-accessibility-fix",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
+        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "hyperos-accessibility-fix",
+      "installationId": 184303424,
+      "maxStableVersionCode": 106,
+      "maxVersionCode": 106,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:6dd6d0dd02ada973ae51845cd1abbea985e531bad7baf2ff6fab64889dadfce1",
+            "id": 775226469,
+            "name": "hyperos-accessibility-fix-1.0.6.zip",
+            "sha256": "6dd6d0dd02ada973ae51845cd1abbea985e531bad7baf2ff6fab64889dadfce1",
+            "size": 23726,
+            "url": "https://github.com/chkndrp/hyperos-accessibility-fix/releases/download/1.0.6/hyperos-accessibility-fix-1.0.6.zip"
+          },
+          "body": "##  Changelog:\r\n- Moved the missing command check higher and added more commands to prevent silent errors\r\n- Minor changes to the README\r\n- Added `module.yaml` for the KernelSU development portal\r\n\r\n\r\n## Installation:\r\n* [Download the module archive here](https://github.com/chkndrp/hyperos-accessibility-fix/releases/latest/download/hyperos-accessibility-fix.zip). There is also a [mirror at SourceForge](https://sourceforge.net/projects/hyperos-accessibility-fix/)\r\n* Flash it in magisk app, or using command line\r\n\r\n## Download hint:\r\n✅ `hyperos-accessibility-fix-1.0.6.zip` ✅\r\n❌ `xx source code.zip` ❌\r\n\r\n---\r\n\r\n[![Donate](https://img.shields.io/badge/Donate-006400?logo=ko-fi&logoColor=white)](https://ko-fi.com/chkndrp) [![GitHub Releases](https://img.shields.io/github/downloads/chkndrp/hyperos-accessibility-fix/total?style=flat&logo=github&labelColor=black&color=black)](https://github.com/chkndrp/hyperos-accessibility-fix/releases) [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/hyperos-accessibility-fix?style=flat&logo=sourceforge&labelColor=black&color=black)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)\r\n\r\n",
+          "htmlUrl": "https://github.com/chkndrp/hyperos-accessibility-fix/releases/tag/1.0.6",
+          "immutable": true,
+          "name": "1.0.6",
+          "prerelease": false,
+          "prop": {
+            "author": "chkndrp",
+            "description": "Stop HyperOS from randomly disabling accessibility services | Click Action to view logs",
+            "id": "hyperos-accessibility-fix",
+            "name": "HyperOS accessibility fix",
+            "updateJson": "https://raw.githubusercontent.com/chkndrp/hyperos-accessibility-fix/main/update.json",
+            "version": "1.0.6",
+            "versionCode": "106"
+          },
+          "publishedAt": "2026-11-21T10:37:15Z",
+          "releaseId": 453614595,
+          "tag": "1.0.6",
+          "tagCommit": "f9f92a4ffaf4b0bb871bb42ca798ac359122e889",
+          "version": "1.0.6",
+          "versionCode": 106
+        }
+      ],
+      "repositoryId": 1262215473,
+      "seen": {
+        "335652354": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "338563042": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "338905970": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "340234482": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "340913746": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "356469610": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "453614595": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:6dd6d0dd02ada973ae51845cd1abbea985e531bad7baf2ff6fab64889dadfce1",
+          "id": 775226469,
+          "name": "hyperos-accessibility-fix-1.0.6.zip",
+          "sha256": "6dd6d0dd02ada973ae51845cd1abbea985e531bad7baf2ff6fab64889dadfce1",
+          "size": 23726,
+          "url": "https://github.com/chkndrp/hyperos-accessibility-fix/releases/download/1.0.6/hyperos-accessibility-fix-1.0.6.zip"
+        },
+        "body": "##  Changelog:\r\n- Moved the missing command check higher and added more commands to prevent silent errors\r\n- Minor changes to the README\r\n- Added `module.yaml` for the KernelSU development portal\r\n\r\n\r\n## Installation:\r\n* [Download the module archive here](https://github.com/chkndrp/hyperos-accessibility-fix/releases/latest/download/hyperos-accessibility-fix.zip). There is also a [mirror at SourceForge](https://sourceforge.net/projects/hyperos-accessibility-fix/)\r\n* Flash it in magisk app, or using command line\r\n\r\n## Download hint:\r\n✅ `hyperos-accessibility-fix-1.0.6.zip` ✅\r\n❌ `xx source code.zip` ❌\r\n\r\n---\r\n\r\n[![Donate](https://img.shields.io/badge/Donate-006400?logo=ko-fi&logoColor=white)](https://ko-fi.com/chkndrp) [![GitHub Releases](https://img.shields.io/github/downloads/chkndrp/hyperos-accessibility-fix/total?style=flat&logo=github&labelColor=black&color=black)](https://github.com/chkndrp/hyperos-accessibility-fix/releases) [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/hyperos-accessibility-fix?style=flat&logo=sourceforge&labelColor=black&color=black)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)\r\n\r\n",
+        "htmlUrl": "https://github.com/chkndrp/hyperos-accessibility-fix/releases/tag/1.0.6",
+        "immutable": true,
+        "name": "1.0.6",
+        "prerelease": false,
+        "prop": {
+          "author": "chkndrp",
+          "description": "Stop HyperOS from randomly disabling accessibility services | Click Action to view logs",
+          "id": "hyperos-accessibility-fix",
+          "name": "HyperOS accessibility fix",
+          "updateJson": "https://raw.githubusercontent.com/chkndrp/hyperos-accessibility-fix/main/update.json",
+          "version": "1.0.6",
+          "versionCode": "106"
+        },
+        "publishedAt": "2026-11-21T10:37:15Z",
+        "releaseId": 453614595,
+        "tag": "1.0.6",
+        "tagCommit": "f9f92a4ffaf4b0bb871bb42ca798ac359122e889",
+        "version": "1.0.6",
+        "versionCode": 106
+      },
+      "stars": {
+        "count": 23,
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "fullName": "chkndrp/hyperos-accessibility-fix",
+        "repositoryId": 1262215473,
+        "verified": "self"
+      }
+    },
+    "k60_sms_guard": {
+      "content": {
+        "blobs": {
+          "README.md": "179de5d5355e7c6d1745c2074ba9fdf46d94cbd0",
+          "module.yaml": "18d635bda70b2f15482ab9aedbbc7a543f755fa9"
+        },
+        "commit": "25f5a5543adaf9343dba38d0148a73081528e9a8",
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "files": {
+          "README.md": "350705541c4d809a33f77ab98ffbead58623022bc28c901dbab7409306bfb7d1",
+          "module.yaml": "97f7e8d48e355dc3475ff591af2ae8e6df84850bbad4435b05cb4a456d936c39"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "liyan173/K60-SMS-Guard",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
+        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "k60_sms_guard",
+      "installationId": 186010753,
+      "maxStableVersionCode": 100,
+      "maxVersionCode": 100,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:b1cbcc391b2246c661431daccf44ba56c07021ecdbfd4fbb01468a147c91aeee",
+            "id": 794408738,
+            "name": "K60-SMS-Guard-v1.0.0.zip",
+            "sha256": "b1cbcc391b2246c661431daccf44ba56c07021ecdbfd4fbb01468a147c91aeee",
+            "size": 4638,
+            "url": "https://github.com/liyan173/K60-SMS-Guard/releases/download/v1.0.0/K60-SMS-Guard-v1.0.0.zip"
+          },
+          "body": "适配 Redmi K60 Pro（22127RK46C，socrates）、Android 16 和 KernelSU。\n\n- 限制已识别的后台短信入口，从主用户移除预置的小米 SIM 卡激活服务。\n- 关闭 5G 消息及短信和彩信回落，保留默认短信应用收发权限。\n- 已验证重启后模块自动运行、旧脚本迁移和默认短信应用权限。验证过程仅查询权限和记录。\n\n请下载下方的 `K60-SMS-Guard-v1.0.0.zip`，在 KernelSU 中从本地安装并重启。\n\nSHA-256 `b1cbcc391b2246c661431daccf44ba56c07021ecdbfd4fbb01468a147c91aeee`\n\n停用或移除模块后，已由 Android 保存的权限和设置需要另行恢复。具体影响见仓库说明。\n",
+          "htmlUrl": "https://github.com/liyan173/K60-SMS-Guard/releases/tag/v1.0.0",
+          "immutable": true,
+          "name": "K60-SMS-Guard v1.0.0",
+          "prerelease": false,
+          "prop": {
+            "author": "Codex",
+            "description": "限制已识别的后台短信入口，关闭 5G 消息自动回落，保留默认短信应用的收发权限。",
+            "id": "k60_sms_guard",
+            "name": "K60 后台短信限制",
+            "version": "v1.0.0",
+            "versionCode": "100"
+          },
+          "publishedAt": "2026-11-26T05:06:39Z",
+          "releaseId": 458980835,
+          "tag": "v1.0.0",
+          "tagCommit": "25f5a5543adaf9343dba38d0148a73081528e9a8",
+          "version": "v1.0.0",
+          "versionCode": 100
+        }
+      ],
+      "repositoryId": 1472691205,
+      "seen": {
+        "458980835": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:b1cbcc391b2246c661431daccf44ba56c07021ecdbfd4fbb01468a147c91aeee",
+          "id": 794408738,
+          "name": "K60-SMS-Guard-v1.0.0.zip",
+          "sha256": "b1cbcc391b2246c661431daccf44ba56c07021ecdbfd4fbb01468a147c91aeee",
+          "size": 4638,
+          "url": "https://github.com/liyan173/K60-SMS-Guard/releases/download/v1.0.0/K60-SMS-Guard-v1.0.0.zip"
+        },
+        "body": "适配 Redmi K60 Pro（22127RK46C，socrates）、Android 16 和 KernelSU。\n\n- 限制已识别的后台短信入口，从主用户移除预置的小米 SIM 卡激活服务。\n- 关闭 5G 消息及短信和彩信回落，保留默认短信应用收发权限。\n- 已验证重启后模块自动运行、旧脚本迁移和默认短信应用权限。验证过程仅查询权限和记录。\n\n请下载下方的 `K60-SMS-Guard-v1.0.0.zip`，在 KernelSU 中从本地安装并重启。\n\nSHA-256 `b1cbcc391b2246c661431daccf44ba56c07021ecdbfd4fbb01468a147c91aeee`\n\n停用或移除模块后，已由 Android 保存的权限和设置需要另行恢复。具体影响见仓库说明。\n",
+        "htmlUrl": "https://github.com/liyan173/K60-SMS-Guard/releases/tag/v1.0.0",
+        "immutable": true,
+        "name": "K60-SMS-Guard v1.0.0",
+        "prerelease": false,
+        "prop": {
+          "author": "Codex",
+          "description": "限制已识别的后台短信入口，关闭 5G 消息自动回落，保留默认短信应用的收发权限。",
+          "id": "k60_sms_guard",
+          "name": "K60 后台短信限制",
+          "version": "v1.0.0",
+          "versionCode": "100"
+        },
+        "publishedAt": "2026-11-26T05:06:39Z",
+        "releaseId": 458980835,
+        "tag": "v1.0.0",
+        "tagCommit": "25f5a5543adaf9343dba38d0148a73081528e9a8",
+        "version": "v1.0.0",
+        "versionCode": 100
+      },
+      "stars": {
+        "count": 0,
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "fullName": "liyan173/K60-SMS-Guard",
+        "repositoryId": 1472691205,
+        "verified": "self"
+      }
+    },
     "kernelsu-tailscaled": {
       "content": {
         "blobs": {
@@ -10468,6 +11489,119 @@
         "fetchedAt": "2026-10-31T14:27:07.497Z",
         "fullName": "KOWX712/ksu-webui-demo",
         "repositoryId": 979492994,
+        "verified": "self"
+      }
+    },
+    "leanspoof": {
+      "content": {
+        "blobs": {
+          "README.md": "2eebc22f9851a2fe62499453017e824156172a11",
+          "lean.jpg": "e15b7300d45793ce162a05e32e2bfc916bad5960",
+          "module.yaml": "a6a85c31d4576a6323d2d51061c27739ec9f283b"
+        },
+        "commit": "229750d25d491a7bf63d3c15f9b38f0e77c85c6b",
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "files": {
+          "README.md": "5aed792c8d66212562a5ebed5056fd8170e172c794fe26c8a1e87ce7d323b165",
+          "lean.jpg": "89a6ed3cabb619bdbcb95c52d4edea1a37aaa425976c18ed37cf7be7fbe64be9",
+          "module.yaml": "be07b23a4561daa33e6634beeb5d90d81fef59e85272d8727d3dc1e8d4aa94f3"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "LeanxModulostk/LeanSpoof",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
+        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "leanspoof",
+      "installationId": 181726682,
+      "maxStableVersionCode": 1,
+      "maxVersionCode": 1,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:49cbd77bcc5891201e4f4e419d65a827f8b69937cbf774b853e4ee820b25ba85",
+            "id": 788097228,
+            "name": "Spoof-Root-Temporary_v1.zip",
+            "sha256": "49cbd77bcc5891201e4f4e419d65a827f8b69937cbf774b853e4ee820b25ba85",
+            "size": 80961,
+            "url": "https://github.com/LeanxModulostk/LeanSpoof/releases/download/v1/Spoof-Root-Temporary_v1.zip"
+          },
+          "body": "Unlocks the max FPS (165/144/120) for your games such as CODM, Free Fire, PUBG and more... \r\n\r\n- Game list in the WebUI.\r\n\r\n✅ Compatible with temporary root and regular root\r\n✅Tested by me on CODM and Free Fire\r\n✅ You can easily return your device to its default settings\r\n- Screenshots\r\n<img width=\"1080\" height=\"2400\" alt=\"Screenshot_2026-11-24-12-12-46-53_baaa51257c82a8b3f281ce09e6f2493f\" src=\"https://github.com/user-attachments/assets/094c7a24-1dc7-4004-8cac-d49d25027cfb\" />\r\n<img width=\"1080\" height=\"2400\" alt=\"Screenshot_2026-11-24-12-13-29-43_baaa51257c82a8b3f281ce09e6f2493f\" src=\"https://github.com/user-attachments/assets/6bc6d1b2-855b-4a12-aa9f-84e23e231690\" />\r\n<img width=\"1080\" height=\"2400\" alt=\"Screenshot_2026-11-24-12-13-37-82_baaa51257c82a8b3f281ce09e6f2493f\" src=\"https://github.com/user-attachments/assets/5e75339b-17e7-44d6-a29c-556662fe1466\" />\r\n",
+          "htmlUrl": "https://github.com/LeanxModulostk/LeanSpoof/releases/tag/v1",
+          "immutable": true,
+          "name": "Spoof Root Temporary",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "lean.jpg",
+            "author": "@LeanHijosdesusMadres",
+            "banner": "leanbanner.jpg",
+            "description": "Unlocks the max FPS (165/144/120) for your games such as CODM, Free Fire, PUBG and more... Game list in the WebUI.",
+            "donate": "https://www.paypal.me/LeanHijosdesusMadres",
+            "id": "leanspoof",
+            "name": "Spoof Root Temporary",
+            "support": "https://t.me/modulostk",
+            "version": "v1",
+            "versionCode": "1"
+          },
+          "publishedAt": "2026-11-24T17:15:14Z",
+          "releaseId": 457085615,
+          "tag": "v1",
+          "tagCommit": "229750d25d491a7bf63d3c15f9b38f0e77c85c6b",
+          "version": "v1",
+          "versionCode": 1
+        }
+      ],
+      "repositoryId": 1469726951,
+      "seen": {
+        "457085615": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:49cbd77bcc5891201e4f4e419d65a827f8b69937cbf774b853e4ee820b25ba85",
+          "id": 788097228,
+          "name": "Spoof-Root-Temporary_v1.zip",
+          "sha256": "49cbd77bcc5891201e4f4e419d65a827f8b69937cbf774b853e4ee820b25ba85",
+          "size": 80961,
+          "url": "https://github.com/LeanxModulostk/LeanSpoof/releases/download/v1/Spoof-Root-Temporary_v1.zip"
+        },
+        "body": "Unlocks the max FPS (165/144/120) for your games such as CODM, Free Fire, PUBG and more... \r\n\r\n- Game list in the WebUI.\r\n\r\n✅ Compatible with temporary root and regular root\r\n✅Tested by me on CODM and Free Fire\r\n✅ You can easily return your device to its default settings\r\n- Screenshots\r\n<img width=\"1080\" height=\"2400\" alt=\"Screenshot_2026-11-24-12-12-46-53_baaa51257c82a8b3f281ce09e6f2493f\" src=\"https://github.com/user-attachments/assets/094c7a24-1dc7-4004-8cac-d49d25027cfb\" />\r\n<img width=\"1080\" height=\"2400\" alt=\"Screenshot_2026-11-24-12-13-29-43_baaa51257c82a8b3f281ce09e6f2493f\" src=\"https://github.com/user-attachments/assets/6bc6d1b2-855b-4a12-aa9f-84e23e231690\" />\r\n<img width=\"1080\" height=\"2400\" alt=\"Screenshot_2026-11-24-12-13-37-82_baaa51257c82a8b3f281ce09e6f2493f\" src=\"https://github.com/user-attachments/assets/5e75339b-17e7-44d6-a29c-556662fe1466\" />\r\n",
+        "htmlUrl": "https://github.com/LeanxModulostk/LeanSpoof/releases/tag/v1",
+        "immutable": true,
+        "name": "Spoof Root Temporary",
+        "prerelease": false,
+        "prop": {
+          "actionIcon": "lean.jpg",
+          "author": "@LeanHijosdesusMadres",
+          "banner": "leanbanner.jpg",
+          "description": "Unlocks the max FPS (165/144/120) for your games such as CODM, Free Fire, PUBG and more... Game list in the WebUI.",
+          "donate": "https://www.paypal.me/LeanHijosdesusMadres",
+          "id": "leanspoof",
+          "name": "Spoof Root Temporary",
+          "support": "https://t.me/modulostk",
+          "version": "v1",
+          "versionCode": "1"
+        },
+        "publishedAt": "2026-11-24T17:15:14Z",
+        "releaseId": 457085615,
+        "tag": "v1",
+        "tagCommit": "229750d25d491a7bf63d3c15f9b38f0e77c85c6b",
+        "version": "v1",
+        "versionCode": 1
+      },
+      "stars": {
+        "count": 2,
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "fullName": "LeanxModulostk/LeanSpoof",
+        "repositoryId": 1469726951,
         "verified": "self"
       }
     },
@@ -13953,6 +15087,285 @@
         "verified": "self"
       }
     },
+    "rkp_mfr_auto": {
+      "content": {
+        "blobs": {
+          "README.md": "a693007087d133d29b4fb24538fbba5326f19cf8",
+          "module.yaml": "feede863ce402683a1d4c4377c1ae913d41567e2"
+        },
+        "commit": "43a494e82613d397f834c6bcf6b36af2c17ae07d",
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "files": {
+          "README.md": "b3cdd47596c18b288356a81402bad3207b5e1e1c98818663875722ae87fcc2d1",
+          "module.yaml": "47310fe6eb1e62b02d78d7bf2d4b8b5cf9d92fcffc9996569e1388545390118d"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "Najip/RKP-Mfr-Auto-Match",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
+        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "rkp_mfr_auto",
+      "installationId": 186418307,
+      "maxStableVersionCode": 1799930633,
+      "maxVersionCode": 1799930633,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:e4fb3c672c3971c404287a248e064cf29237e7234984bc622d0e7be9f4a8e915",
+            "id": 803119826,
+            "name": "rkp-mfr-auto-v0.4.0.zip",
+            "sha256": "e4fb3c672c3971c404287a248e064cf29237e7234984bc622d0e7be9f4a8e915",
+            "size": 49853,
+            "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0/rkp-mfr-auto-v0.4.0.zip"
+          },
+          "body": "### Changes\n\n- [`8ecca1e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/8ecca1e7a0f6c3183b5edf3b3cd7b443e453984f) Report issue button checked as completed\n- [`cd82487`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/cd82487f617ea24a873962e2b8d014e41f2a79fa) show real TEE module name and maintainer for variant builds\n- [`852ad8c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/852ad8cb9ff9770e91445b4f59bb2fc0962b9787) make app list scrollable inside fixed layout and add compact sort controls\n- [`912b405`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/912b405de67f30a92166093fb71f523388dad4bb) clean up hot-apply install message and clear Pixel Camera cache only when detected\n- [`dcdc3a9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/dcdc3a9e1dfae30731a8ebf849c554a5b30bb167) add force stop and cache clear button for whitelist changes and random non-RKP standby messages\n- [`54c59a7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/54c59a78ebf1ece900704762a507214e9fd80e6d) push runs as canary CI only, improve install messages and module card status emojis\n- [`bbec765`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/bbec76598e65e7ef04a86d21493e8fd9b5d0c0a4) add latest-ci and selected-ci options to promote workflow\n- [`b8fb4ff`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b8fb4ff5cce9f0752099996bcbcb50f8ebd0e9de) require debug log for report issue, smart debug reboot prompt, canary CI naming and promoter workflow\n- [`0efab49`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0efab49ab10d31af612b03523a53abddaccddac7) add pre-filled report issue button and update bug report template\n- [`ca20d92`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ca20d92ab0e344949028c4c5f0e68898e83e7fd3) upload module files directly as versioned CI artifact zip\n- [`3544a95`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/3544a9524d285ffcd71dbbc84e7fbaaadf5ee167) detect built-in FolkZygisk, NyaZygisk and YukiZygisk backends\n- [`90dbd8f`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/90dbd8fae9e09efa595a873fd62f0a37790f1862) read zygisk module name from module.prop so forks like BreZygisk show right\n- [`2897a56`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/2897a569152d4fb322a9df68f19c5ef81686fd53) Fix false-positive keystore module detection\n- [`47307e9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/47307e9d5472bb1619d024684d4a3e5d5aed72d4) Add multi-keystore support, Chinese WebUI, and reliability fixes\n- [`b389e5c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b389e5cba9b5bcdacfb1e820c6e462ab2093ac0d) add read-only conflict check for other modules touching manufacturer props\n- [`c1e0934`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c1e0934cc5ee04a26a2fc38bf2a61421c57483cb) skip hot-install when a zygisk setting gets reset, so the module card asks for reboot\n- [`80a2bf7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/80a2bf7d826f9c44cdc9432130bdab3bdc274af8) ask for reboot when an old prop toggle gets reset on update\n- [`ade4547`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ade4547bdcd98a47c618d54c2323c035df988b60) reset old prop toggles at install, add uninstall cleanup\n- [`e10fe9d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e10fe9debc48b24787c762d9fbf3aa24ec41f9a7) hide prop toggles from webui and force them off\n- [`1b509c0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/1b509c017d1970e55f1afb3f6621edf9936b7a79) pixel rom check: match more pixel based roms by their props\n\n...and 3 more commits. [See more](https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.1...v0.4.0)\n",
+          "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.0",
+          "immutable": true,
+          "name": "RKP Manufacturer Auto-Match v0.4.0",
+          "prerelease": false,
+          "prop": {
+            "author": "Najip",
+            "description": "Auto-detect RKP keybox manufacturer (map[3]) and match props at boot",
+            "id": "rkp_mfr_auto",
+            "name": "RKP Manufacturer Auto-Match",
+            "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
+            "version": "v0.4.0",
+            "versionCode": "1799930633"
+          },
+          "publishedAt": "2026-11-28T03:53:37Z",
+          "releaseId": 461282698,
+          "tag": "v0.4.0",
+          "tagCommit": "8ecca1e7a0f6c3183b5edf3b3cd7b443e453984f",
+          "version": "v0.4.0",
+          "versionCode": 1799930633
+        }
+      ],
+      "repositoryId": 1473831144,
+      "seen": {
+        "460071100": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460118163": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460165405": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460168985": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460193782": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460201768": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460203565": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460280946": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460281298": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460331254": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460331542": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460576103": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460839302": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460854047": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460855093": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460900376": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460915118": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460918759": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460921924": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460928415": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "461127740": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "461128397": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "461138445": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "461142290": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "461154727": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "461162551": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "461164142": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "461182119": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "461282698": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "ok": true
+        },
+        "461860496": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:e4fb3c672c3971c404287a248e064cf29237e7234984bc622d0e7be9f4a8e915",
+          "id": 803119826,
+          "name": "rkp-mfr-auto-v0.4.0.zip",
+          "sha256": "e4fb3c672c3971c404287a248e064cf29237e7234984bc622d0e7be9f4a8e915",
+          "size": 49853,
+          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0/rkp-mfr-auto-v0.4.0.zip"
+        },
+        "body": "### Changes\n\n- [`8ecca1e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/8ecca1e7a0f6c3183b5edf3b3cd7b443e453984f) Report issue button checked as completed\n- [`cd82487`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/cd82487f617ea24a873962e2b8d014e41f2a79fa) show real TEE module name and maintainer for variant builds\n- [`852ad8c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/852ad8cb9ff9770e91445b4f59bb2fc0962b9787) make app list scrollable inside fixed layout and add compact sort controls\n- [`912b405`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/912b405de67f30a92166093fb71f523388dad4bb) clean up hot-apply install message and clear Pixel Camera cache only when detected\n- [`dcdc3a9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/dcdc3a9e1dfae30731a8ebf849c554a5b30bb167) add force stop and cache clear button for whitelist changes and random non-RKP standby messages\n- [`54c59a7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/54c59a78ebf1ece900704762a507214e9fd80e6d) push runs as canary CI only, improve install messages and module card status emojis\n- [`bbec765`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/bbec76598e65e7ef04a86d21493e8fd9b5d0c0a4) add latest-ci and selected-ci options to promote workflow\n- [`b8fb4ff`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b8fb4ff5cce9f0752099996bcbcb50f8ebd0e9de) require debug log for report issue, smart debug reboot prompt, canary CI naming and promoter workflow\n- [`0efab49`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0efab49ab10d31af612b03523a53abddaccddac7) add pre-filled report issue button and update bug report template\n- [`ca20d92`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ca20d92ab0e344949028c4c5f0e68898e83e7fd3) upload module files directly as versioned CI artifact zip\n- [`3544a95`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/3544a9524d285ffcd71dbbc84e7fbaaadf5ee167) detect built-in FolkZygisk, NyaZygisk and YukiZygisk backends\n- [`90dbd8f`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/90dbd8fae9e09efa595a873fd62f0a37790f1862) read zygisk module name from module.prop so forks like BreZygisk show right\n- [`2897a56`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/2897a569152d4fb322a9df68f19c5ef81686fd53) Fix false-positive keystore module detection\n- [`47307e9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/47307e9d5472bb1619d024684d4a3e5d5aed72d4) Add multi-keystore support, Chinese WebUI, and reliability fixes\n- [`b389e5c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b389e5cba9b5bcdacfb1e820c6e462ab2093ac0d) add read-only conflict check for other modules touching manufacturer props\n- [`c1e0934`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c1e0934cc5ee04a26a2fc38bf2a61421c57483cb) skip hot-install when a zygisk setting gets reset, so the module card asks for reboot\n- [`80a2bf7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/80a2bf7d826f9c44cdc9432130bdab3bdc274af8) ask for reboot when an old prop toggle gets reset on update\n- [`ade4547`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ade4547bdcd98a47c618d54c2323c035df988b60) reset old prop toggles at install, add uninstall cleanup\n- [`e10fe9d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e10fe9debc48b24787c762d9fbf3aa24ec41f9a7) hide prop toggles from webui and force them off\n- [`1b509c0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/1b509c017d1970e55f1afb3f6621edf9936b7a79) pixel rom check: match more pixel based roms by their props\n\n...and 3 more commits. [See more](https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.1...v0.4.0)\n",
+        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.0",
+        "immutable": true,
+        "name": "RKP Manufacturer Auto-Match v0.4.0",
+        "prerelease": false,
+        "prop": {
+          "author": "Najip",
+          "description": "Auto-detect RKP keybox manufacturer (map[3]) and match props at boot",
+          "id": "rkp_mfr_auto",
+          "name": "RKP Manufacturer Auto-Match",
+          "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
+          "version": "v0.4.0",
+          "versionCode": "1799930633"
+        },
+        "publishedAt": "2026-11-28T03:53:37Z",
+        "releaseId": 461282698,
+        "tag": "v0.4.0",
+        "tagCommit": "8ecca1e7a0f6c3183b5edf3b3cd7b443e453984f",
+        "version": "v0.4.0",
+        "versionCode": 1799930633
+      },
+      "stars": {
+        "count": 54,
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "fullName": "Najip/RKP-Mfr-Auto-Match",
+        "repositoryId": 1473831144,
+        "verified": "self"
+      }
+    },
     "shellscaled": {
       "content": {
         "blobs": {
@@ -15065,6 +16478,213 @@
         "verified": "self"
       }
     },
+    "ssmcp": {
+      "content": {
+        "blobs": {
+          "module.yaml": "773ea22501ef99d8335a2cd4197164844969469f",
+          "packaging/magisk/README.md": "7560e69f0e83fedc05b58ad75286ff0d3fe22bc7"
+        },
+        "commit": "7609bf543aae1c58ba7e4f80c9b3fd91e70e7d9a",
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "files": {
+          "module.yaml": "1822009b94f2324bb9d91941fcaacee125a7aa3cde1f58b8e7bcfdc8c7793f49",
+          "packaging/magisk/README.md": "09a8fa05fb3381136be01d5cc6411eee5828d5865e6807073bfb5b7d219e2bbc"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "LIghtJUNction/ssmcp",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
+        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "ssmcp",
+      "installationId": 172483675,
+      "maxStableVersionCode": 1060,
+      "maxVersionCode": 1060,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:a39f2f2a271e8ae3b16635eedd4992dda761d29d586f982cd2677d47a7b3e493",
+            "id": 805554417,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "a39f2f2a271e8ae3b16635eedd4992dda761d29d586f982cd2677d47a7b3e493",
+            "size": 10099938,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.60/ssmcp-magisk-arm64.zip"
+          },
+          "body": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.60 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n\n---\n\n# 首次连接与控制者授权\n\n首次连接中继时，浏览器会用中英文引导你核对设备验证码、确认账号属于你或你明确许可的朋友，并确认该账号能控制会话、运行命令和访问会话可读的文件。首次使用时，可填一个可用的中继用户名，再登录 GitHub 完成注册。\n\n在同一台设备上连接其他控制者，需要在本机显式批准。终端会给出包含实际账号的命令。也可从 `ssmcp controllers list` 核对待批准的账号，在本机运行 `ssmcp controllers approve user@server`，或运行 `ssmcp controllers revoke user@server` 撤销批准。请把 `user@server` 换成你核对过的中继账号。\n\nWeb 工作台和 Magisk 模块的首次连接也要求分别确认账号和控制权限。Magisk 页面明确提示远程会话可使用 Android root 权限。\n\n使用 `ssmcp user@server --control-only` 可以启动一个系统 Shell，直接看 Agent 执行的命令、输出和退出状态。加上 `--daemon --name control` 可在后台运行，并用 `ssmcp sessions logs control --pretty` 查看日志。\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.10.60",
+          "immutable": true,
+          "name": "v0.10.60",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "SSMCP session console for Android",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "version": "v0.10.60",
+            "versionCode": "1060"
+          },
+          "publishedAt": "2026-11-28T18:25:41Z",
+          "releaseId": 461765975,
+          "tag": "v0.10.60",
+          "tagCommit": "266318b3cf5a4a88bb8b75f8d045cd08df3b2605",
+          "version": "v0.10.60",
+          "versionCode": 1060
+        }
+      ],
+      "repositoryId": 1459020791,
+      "seen": {
+        "446823489": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "448186872": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "451335066": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "451914506": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "452506742": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "454147144": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "454310910": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "456593176": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "456852452": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "457068028": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "457234821": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "457909925": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "457962404": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "458191319": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "458266843": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "459078362": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "459237564": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "461765975": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:a39f2f2a271e8ae3b16635eedd4992dda761d29d586f982cd2677d47a7b3e493",
+          "id": 805554417,
+          "name": "ssmcp-magisk-arm64.zip",
+          "sha256": "a39f2f2a271e8ae3b16635eedd4992dda761d29d586f982cd2677d47a7b3e493",
+          "size": 10099938,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.60/ssmcp-magisk-arm64.zip"
+        },
+        "body": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.60 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n\n---\n\n# 首次连接与控制者授权\n\n首次连接中继时，浏览器会用中英文引导你核对设备验证码、确认账号属于你或你明确许可的朋友，并确认该账号能控制会话、运行命令和访问会话可读的文件。首次使用时，可填一个可用的中继用户名，再登录 GitHub 完成注册。\n\n在同一台设备上连接其他控制者，需要在本机显式批准。终端会给出包含实际账号的命令。也可从 `ssmcp controllers list` 核对待批准的账号，在本机运行 `ssmcp controllers approve user@server`，或运行 `ssmcp controllers revoke user@server` 撤销批准。请把 `user@server` 换成你核对过的中继账号。\n\nWeb 工作台和 Magisk 模块的首次连接也要求分别确认账号和控制权限。Magisk 页面明确提示远程会话可使用 Android root 权限。\n\n使用 `ssmcp user@server --control-only` 可以启动一个系统 Shell，直接看 Agent 执行的命令、输出和退出状态。加上 `--daemon --name control` 可在后台运行，并用 `ssmcp sessions logs control --pretty` 查看日志。\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.10.60",
+        "immutable": true,
+        "name": "v0.10.60",
+        "prerelease": false,
+        "prop": {
+          "author": "LIghtJUNction",
+          "description": "SSMCP session console for Android",
+          "id": "ssmcp",
+          "metamodule": "false",
+          "name": "SSMCP",
+          "version": "v0.10.60",
+          "versionCode": "1060"
+        },
+        "publishedAt": "2026-11-28T18:25:41Z",
+        "releaseId": 461765975,
+        "tag": "v0.10.60",
+        "tagCommit": "266318b3cf5a4a88bb8b75f8d045cd08df3b2605",
+        "version": "v0.10.60",
+        "versionCode": 1060
+      },
+      "stars": {
+        "count": 6,
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "fullName": "LIghtJUNction/ssmcp",
+        "repositoryId": 1459020791,
+        "verified": "self"
+      }
+    },
     "susdock": {
       "content": {
         "blobs": {
@@ -15427,6 +17047,465 @@
         "fetchedAt": "2026-11-25T22:34:23.732Z",
         "fullName": "PEMessage/tailscale-bindhosts",
         "repositoryId": 1445398567,
+        "verified": "self"
+      }
+    },
+    "vdgoogle": {
+      "content": {
+        "blobs": {
+          "README.md": "b9cf905a2ca9f569585b5a236b8ba44f6e632195",
+          "VDGoogle/webui/webroot/icon.png": "38575203ef7405150016a10c4de231e5adea0cfb",
+          "docs/screenshots/en/about.png": "a4bca8f58c81ea2586be8e2319eb35bf5a06c903",
+          "docs/screenshots/en/attestations.png": "837d583361932bfd60adf5738b526e32f80aa406",
+          "docs/screenshots/en/droidguard.png": "b4b52bdfbffd4b3995f3336a8a989a2db76c4fe1",
+          "docs/screenshots/en/rcs.png": "93e99005893bb8ad7d09e62518120df87c0a81b3",
+          "docs/screenshots/en/wallet.png": "091178d37d4cef63fa37ef7aaaab974edd342683",
+          "images/logo-wordmark.png": "93b4938e726526692f94effe222f8c481daa9d7d",
+          "module.yaml": "d4647e8e6f938dd2afb6093fa624c6a13b4ffa39"
+        },
+        "commit": "6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9",
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "files": {
+          "README.md": "d562ffee12523a50e4cc9f639f2ed6762b6c2dbceb70c486ae59ceedf8bf4750",
+          "VDGoogle/webui/webroot/icon.png": "289c4e44347ccc104ee82ee992a2cf51351253b7eb8fa0a31a64d37ab6a952f2",
+          "docs/screenshots/en/about.png": "306810362128b7fa6f61cd632eed12a23c10659b87388de7364ce765b04915f2",
+          "docs/screenshots/en/attestations.png": "9f6953aee912c6fb1e7a26f3cffb96759af333b6eaee24c4c5a48d72a49ffcfc",
+          "docs/screenshots/en/droidguard.png": "dc57f59a0cc3228fc3d8130a39a31fa71817a85b9745200d333ab1088a1c5329",
+          "docs/screenshots/en/rcs.png": "9450057b92a49320407bba518fdc7b5bf64589032d4a4a8261b7ab8cee00da13",
+          "docs/screenshots/en/wallet.png": "f7a64af47dbb0d3436dadc4de6470f1312c787a05852fa7860767af86e713d32",
+          "images/logo-wordmark.png": "9282de0691661771536e5eabd5da9ff953d3f62b3d8d02f529ed65beb851857f",
+          "module.yaml": "c1370b8143c232c8be83312c6caf74a5b9d74d817ee488e9627cc741c085ae43"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "VD171/VD-Google",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
+        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "vdgoogle",
+      "installationId": 186637840,
+      "maxStableVersionCode": 20,
+      "maxVersionCode": 20,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:a85e5c58d8a45fe74c234a9bdee222a9dc0e5d87a3dfb1cecc85b8d47e736de7",
+            "id": 809144488,
+            "name": "VDGoogle-WebUI-v1.16.1.zip",
+            "sha256": "a85e5c58d8a45fe74c234a9bdee222a9dc0e5d87a3dfb1cecc85b8d47e736de7",
+            "size": 4812447,
+            "url": "https://github.com/VD171/VD-Google/releases/download/v1.16.1/VDGoogle-WebUI-v1.16.1.zip"
+          },
+          "body": "\n- Maintenance release: no functional changes.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.16.1",
+          "immutable": true,
+          "name": "VD Google v1.16.1",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. No internet. Open the WebUI from your root manager.",
+            "id": "vdgoogle",
+            "minMagisk": "20400",
+            "name": "VD Google",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
+            "version": "v1.16.1",
+            "versionCode": "20"
+          },
+          "publishedAt": "2026-11-29T16:59:38Z",
+          "releaseId": 462511324,
+          "tag": "v1.16.1",
+          "tagCommit": "6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9",
+          "version": "v1.16.1",
+          "versionCode": 20
+        }
+      ],
+      "repositoryId": 1404566213,
+      "seen": {
+        "403094561": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "403689798": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "412731499": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "412779695": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "414033042": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "424787674": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "430757451": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "432705262": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "434079430": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "442870749": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "448641063": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "457366448": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "462511324": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:a85e5c58d8a45fe74c234a9bdee222a9dc0e5d87a3dfb1cecc85b8d47e736de7",
+          "id": 809144488,
+          "name": "VDGoogle-WebUI-v1.16.1.zip",
+          "sha256": "a85e5c58d8a45fe74c234a9bdee222a9dc0e5d87a3dfb1cecc85b8d47e736de7",
+          "size": 4812447,
+          "url": "https://github.com/VD171/VD-Google/releases/download/v1.16.1/VDGoogle-WebUI-v1.16.1.zip"
+        },
+        "body": "\n- Maintenance release: no functional changes.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.16.1",
+        "immutable": true,
+        "name": "VD Google v1.16.1",
+        "prerelease": false,
+        "prop": {
+          "author": "VD171",
+          "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. No internet. Open the WebUI from your root manager.",
+          "id": "vdgoogle",
+          "minMagisk": "20400",
+          "name": "VD Google",
+          "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
+          "version": "v1.16.1",
+          "versionCode": "20"
+        },
+        "publishedAt": "2026-11-29T16:59:38Z",
+        "releaseId": 462511324,
+        "tag": "v1.16.1",
+        "tagCommit": "6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9",
+        "version": "v1.16.1",
+        "versionCode": 20
+      },
+      "stars": {
+        "count": 152,
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "fullName": "VD171/VD-Google",
+        "repositoryId": 1404566213,
+        "verified": "self"
+      }
+    },
+    "vdinstaller": {
+      "content": {
+        "blobs": {
+          "README.md": "1de47746de2b7f96d7b1c1c1c9fc37a69bc786fa",
+          "docs/screenshots/en/about-dark.png": "09d001ba0d1a1fdd49707253cea8e26301cea14f",
+          "docs/screenshots/en/install-dark.png": "90ca2a8e953d497ae658cabf9d1b0b11f77fdbc3",
+          "docs/screenshots/en/options-dark.png": "a0a6776ef952ff7603d48e854cbab2a157deb6da",
+          "docs/screenshots/en/updates-dark.png": "87a47f0358b67259f53a342afb793261eb708e34",
+          "module.yaml": "0b4e4ec4923fda0e2aa70c3e20f9572823905d49",
+          "module/webroot/assets/logo-wordmark.png": "40094fa85ecd924059eb489e7b7ec33cf108eb32"
+        },
+        "commit": "339f979e2977f0f5621cfeba73874b9dce8ed3fd",
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "files": {
+          "README.md": "47aaf3dd5bf729fb206ad66d8a4cd68608ee4fc8aa2a093aaf3b645d6dcc7821",
+          "docs/screenshots/en/about-dark.png": "41668fe5ac29fe20234972eaa0ae065dc1118d7b8373725bf699978cc21b2141",
+          "docs/screenshots/en/install-dark.png": "c8788f620caa7f24b3e3a4ad577b84d58a1c93cd0263c3bd208d0b9c416cad41",
+          "docs/screenshots/en/options-dark.png": "5c3e5702b4e121a73557694ceb681df7f9dcad9e8252a6c443d68c44b5c70683",
+          "docs/screenshots/en/updates-dark.png": "f1f635416fb4f3e9ac76fedf45b04f532df4b7bb24bc794b9f4e739c2a739c52",
+          "module.yaml": "a26d564f4f80e7ffd84c173753efb7a5566f1e83044f2292a3d0ff4805a592de",
+          "module/webroot/assets/logo-wordmark.png": "c1050c02f03eaf5f06b1ce4880e7819d987f0bc7d77e680e008258f2eab094db"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "VD171/VD-Installer",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
+        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "vdinstaller",
+      "installationId": 186637840,
+      "maxStableVersionCode": 100500,
+      "maxVersionCode": 100500,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:95f82b663a482d9d03615af3795254fd74133bb4bb85797b8b3dc5943f02587f",
+            "id": 816069545,
+            "name": "VD-Installer-v1.05-universal.zip",
+            "sha256": "95f82b663a482d9d03615af3795254fd74133bb4bb85797b8b3dc5943f02587f",
+            "size": 4062557,
+            "url": "https://github.com/VD171/VD-Installer/releases/download/v1.05/VD-Installer-v1.05-universal.zip"
+          },
+          "body": "**Full Changelog**: https://github.com/VD171/VD-Installer/compare/v1.04.1...v1.05\n\n📣 Join the channel for updates: @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.05",
+          "immutable": true,
+          "name": "v1.05",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
+            "id": "vdinstaller",
+            "name": "VDInstaller",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Installer/main/module/update.json",
+            "version": "v1.05",
+            "versionCode": "100500"
+          },
+          "publishedAt": "2026-12-01T06:17:33Z",
+          "releaseId": 464357976,
+          "tag": "v1.05",
+          "tagCommit": "4503c083565a96d84fa067f813b469a49ccedc4b",
+          "version": "v1.05",
+          "versionCode": 100500
+        }
+      ],
+      "repositoryId": 1465443668,
+      "seen": {
+        "453184073": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "453755774": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "457370260": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "459697674": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "462494864": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "464357976": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:95f82b663a482d9d03615af3795254fd74133bb4bb85797b8b3dc5943f02587f",
+          "id": 816069545,
+          "name": "VD-Installer-v1.05-universal.zip",
+          "sha256": "95f82b663a482d9d03615af3795254fd74133bb4bb85797b8b3dc5943f02587f",
+          "size": 4062557,
+          "url": "https://github.com/VD171/VD-Installer/releases/download/v1.05/VD-Installer-v1.05-universal.zip"
+        },
+        "body": "**Full Changelog**: https://github.com/VD171/VD-Installer/compare/v1.04.1...v1.05\n\n📣 Join the channel for updates: @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.05",
+        "immutable": true,
+        "name": "v1.05",
+        "prerelease": false,
+        "prop": {
+          "author": "VD171",
+          "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
+          "id": "vdinstaller",
+          "name": "VDInstaller",
+          "updateJson": "https://raw.githubusercontent.com/VD171/VD-Installer/main/module/update.json",
+          "version": "v1.05",
+          "versionCode": "100500"
+        },
+        "publishedAt": "2026-12-01T06:17:33Z",
+        "releaseId": 464357976,
+        "tag": "v1.05",
+        "tagCommit": "4503c083565a96d84fa067f813b469a49ccedc4b",
+        "version": "v1.05",
+        "versionCode": 100500
+      },
+      "stars": {
+        "count": 30,
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "fullName": "VD171/VD-Installer",
+        "repositoryId": 1465443668,
+        "verified": "self"
+      }
+    },
+    "vivo-xfold-frame-interpolation": {
+      "content": {
+        "blobs": {
+          "assets/icon.png": "58d6d696c78d82a6e10e69ad72c8dd60768471cf",
+          "docs/analysis/evidence/12-三档面板-关闭-提升-优化.png": "bb6f1141f0e2dcf33cc81a4dd1a630ea9ce4baa8",
+          "docs/analysis/evidence/14-webui-v16-主界面.png": "c50f1a4aaecb6d8843a408310b4677aede7b860d",
+          "docs/store/description.md": "efaf30124d5ce2fb4a7adf2e431e118303a4a046",
+          "module.yaml": "c053683852dff7b5f7bbc0e04bb71d69213185b9"
+        },
+        "commit": "24873c527f8901f5d82adabaf885d0504f0f04c8",
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "files": {
+          "assets/icon.png": "0a743ed3ed289f9f6a9f9b230f287e5b2f0e4c59b70ed84b5f13d284ec804cf6",
+          "docs/analysis/evidence/12-三档面板-关闭-提升-优化.png": "4200f0edbfccac7fdf0c26806c39604f19a90a6eb3ca55513b87a3e730ddb9d6",
+          "docs/analysis/evidence/14-webui-v16-主界面.png": "8e6db8171f038daf5b4883d5df062c5adbad5639bd6b8cc40be906eda6b13a59",
+          "docs/store/description.md": "af5a7ed38ef9b0a8d94067f1cd994041997299c39020c74c6cdc4d393c037f42",
+          "module.yaml": "6b49842422279e751f60a0a336ce0284e30d16bc95e8a1b479a59d39e8185319"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "master"
+      },
+      "fullName": "Zircon10086/vivo-xfold-frame-interpolation",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
+        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "vivo-xfold-frame-interpolation",
+      "installationId": 186094999,
+      "maxStableVersionCode": 12,
+      "maxVersionCode": 12,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:80e0f2d6ab4e0016514b5335fbc52bb6597fa80e42e94f4d99e70ee53b370562",
+            "id": 817088632,
+            "name": "vivo-xfold-frame-interpolation-12-v1.8.0.zip",
+            "sha256": "80e0f2d6ab4e0016514b5335fbc52bb6597fa80e42e94f4d99e70ee53b370562",
+            "size": 22287,
+            "url": "https://github.com/Zircon10086/vivo-xfold-frame-interpolation/releases/download/v1.8.0/vivo-xfold-frame-interpolation-12-v1.8.0.zip"
+          },
+          "body": "# 更新日志\n\n## v1.8.0\n\n- **声明文件改为按设备动态生成**：安装时读取设备自身的 `/vendor/etc/vivo_config.ini`，复制进模块目录并追加 `[vivo.hardware.game.memc]` 段；开机时 `service.sh` 再基于系统**当前** ini 现场生成（OTA 后自动跟随），不再随包附带某机型的完整配置\n- 移除包内的静态 `system/vendor/etc/vivo_config.ini`（避免把 X Fold2 的配置 magic-mount 到其它机型）\n- 机型策略放宽：其他 vivo 设备（装有游戏魔盒）可实验性安装；无 V 芯片的 X Fold 仍拒绝（硬件没有 MEMC 通路）\n- `customize.sh` 安装日志会打印生成结果；`vivo-memc.sh reapply-cap` 同样按动态方式生成\n- 测试扩到 14 项（含配置生成/去重）\n\n## v1.7.3\n\n- **修复 v1.7.2 发布包缺少 `vivo_config.ini`**：`.gitignore` 里的 `vendor/` 规则误伤了 `module/system/vendor/`，导致该文件从未入库、发布 ZIP 里没有它，安装后报「缺少 …/system/vendor/etc/vivo_config.ini」\n- `.gitignore` 的厂商产物规则改为仓库根锚定（`/vendor/` 等）\n- `vivo_config.ini` 增加模块根目录副本，`service.sh` / `vivo-memc.sh` 按「模块根 → vendor/ → system/vendor/」顺序查找，兼容 KernelSU 安装时把 `system/vendor` 重排成 `vendor/` 的行为\n- `customize.sh` 安装时检查载荷并提示\n- CI 增加 `scripts/check-payload.sh`（含 gitignore 命中检查），载荷缺失时拒绝发布\n\n## v1.7.2\n\n- 适配 KernelSU Modules 收录要求：新增 `module.yaml`、商店图标 `assets/icon.png`、商店描述 `docs/store/description.md`\n- 发布流程改用 `KernelSU-Modules/tools/actions/module-release`：发布前用官方校验器检查 ZIP，产物按 `{id}-{versionCode}-{version}.zip` 命名\n- 仓库启用 release 不可变性（immutable release），之后每个版本都以不可变 release 发布\n\n## v1.7.1\n\n- 机型检测改用官方设备型号（V 编号）优先：`V2266A` / `V2337A` / `V2545A` 允许，`V2436A` / `V2303A` / `V2229A` / `V2178A` 拒绝\n- 修正 X Fold5（V2436A）、X Fold3（V2303A）的识别\n- 模块描述精简为一句话\n\n## v1.7.0\n\n- **模块 id 改为 `vivo-xfold-frame-interpolation`**（开发期不保留旧 id；日志、备份目录、WebUI 路径同步更新）\n- 新增 `customize.sh`：安装时按机型与影像芯片检测\n  - X Fold2：通过（唯一已验证）\n  - X Fold3 Pro / X Fold6：警告后继续（带 V3 / V3+，理论支持）\n  - 无 V 芯片的 X Fold（Fold5 / Fold3 / Fold+ / Fold）：中止安装\n  - 非 X Fold 机型、未知折叠机型：中止安装\n  - 调试逃生门：`/data/local/tmp/vivo-xfold-force`\n- README / 兼容性文档补充历代 X Fold 的芯片对照表与拦截理由\n\n## v1.6.0\n\n- 开源整理：仓库结构重排（`module/`、`docs/`、`scripts/`、`legacy/`），补 README、安装/使用/原理/兼容性/FAQ 文档，协议改为 AGPL-3.0\n- 项目更名 `vivo-xfold-frame-interpolation`，明确只面向 vivo X Fold 系列，并注明仅 X Fold2 实测\n- WebUI：新增面板/对话框/卡片入场动效\n- WebUI：修复导入应用界面按返回键直接退出模块的问题（现在返回主页面）\n- WebUI：移除每张应用卡片底部的重复提示\n- 后端：导入时写齐三档所需的全部行（含 `optimize_power_v3_60_30_60`）\n\n## v1.5.0\n\n- 找到「优化功耗」第三档不显示的原因：缺少 `optimize_power_v3_60_30_60` 行\n- 面板现在同时提供 关闭 / 提升帧率(60→120) / 优化功耗(30→60)\n- 移除「自适应」档（`support_sdk=1` 时不按预期工作）\n- 移除「省电插帧」开关与「视效增强」标签\n- 界面精简为「导入应用 + 管理当前应用」\n\n## v1.4.0\n\n- 切档自动重启游戏助手\n- 修复移除后导入面板状态不刷新、应用名显示为包名\n- 导入面板默认隐藏系统应用\n- 新增「恢复游戏魔盒初始设置」\n- 档位选择改为页内分段按钮（修复原生 select 弹层错位）\n\n## v1.3.0\n\n- WebUI 改为导入式（导入任意已安装应用）\n- 进入页面自动清理未安装的预置游戏行\n- 所有写操作异步串行执行，不再阻塞界面\n- 写库不再强停游戏助手（`sqlite3 .timeout`）\n\n## v1.2.0\n\n- 首个可用的 KernelSU WebUI（状态 + 预置游戏列表 + 档位/开关）\n- 修复：模块文件 SELinux 上下文、脚本 CRLF\n\n## v1.1.0\n\n- 改为开机后 bind mount `vivo_config.ini` + 重启 HAL/zygote\n- `game_dimen` 的 `game_index` 统一改为 9，修掉「生效但 depress 被归零」\n\n## v1.0.0\n\n- 首次打通 60→120 插帧\n",
+          "htmlUrl": "https://github.com/Zircon10086/vivo-xfold-frame-interpolation/releases/tag/v1.8.0",
+          "immutable": true,
+          "name": "v1.8.0",
+          "prerelease": false,
+          "prop": {
+            "author": "ZiRCON",
+            "description": "为vivo X Fold 2解锁游戏插帧功能，不支持其他设备。X Fold 3 Pro/6可能兼容，尚未验证。",
+            "id": "vivo-xfold-frame-interpolation",
+            "name": "vivo X Fold 插帧解锁",
+            "version": "v1.8.0",
+            "versionCode": "12"
+          },
+          "publishedAt": "2026-12-01T11:18:50Z",
+          "releaseId": 464663243,
+          "tag": "v1.8.0",
+          "tagCommit": "0d0138b08240f28d2303ee100bf8e46247e527ed",
+          "version": "v1.8.0",
+          "versionCode": 12
+        }
+      ],
+      "repositoryId": 1473008677,
+      "seen": {
+        "459364997": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "464649663": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "464663243": {
+          "checkedAt": "2026-12-01T13:44:04.615Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:80e0f2d6ab4e0016514b5335fbc52bb6597fa80e42e94f4d99e70ee53b370562",
+          "id": 817088632,
+          "name": "vivo-xfold-frame-interpolation-12-v1.8.0.zip",
+          "sha256": "80e0f2d6ab4e0016514b5335fbc52bb6597fa80e42e94f4d99e70ee53b370562",
+          "size": 22287,
+          "url": "https://github.com/Zircon10086/vivo-xfold-frame-interpolation/releases/download/v1.8.0/vivo-xfold-frame-interpolation-12-v1.8.0.zip"
+        },
+        "body": "# 更新日志\n\n## v1.8.0\n\n- **声明文件改为按设备动态生成**：安装时读取设备自身的 `/vendor/etc/vivo_config.ini`，复制进模块目录并追加 `[vivo.hardware.game.memc]` 段；开机时 `service.sh` 再基于系统**当前** ini 现场生成（OTA 后自动跟随），不再随包附带某机型的完整配置\n- 移除包内的静态 `system/vendor/etc/vivo_config.ini`（避免把 X Fold2 的配置 magic-mount 到其它机型）\n- 机型策略放宽：其他 vivo 设备（装有游戏魔盒）可实验性安装；无 V 芯片的 X Fold 仍拒绝（硬件没有 MEMC 通路）\n- `customize.sh` 安装日志会打印生成结果；`vivo-memc.sh reapply-cap` 同样按动态方式生成\n- 测试扩到 14 项（含配置生成/去重）\n\n## v1.7.3\n\n- **修复 v1.7.2 发布包缺少 `vivo_config.ini`**：`.gitignore` 里的 `vendor/` 规则误伤了 `module/system/vendor/`，导致该文件从未入库、发布 ZIP 里没有它，安装后报「缺少 …/system/vendor/etc/vivo_config.ini」\n- `.gitignore` 的厂商产物规则改为仓库根锚定（`/vendor/` 等）\n- `vivo_config.ini` 增加模块根目录副本，`service.sh` / `vivo-memc.sh` 按「模块根 → vendor/ → system/vendor/」顺序查找，兼容 KernelSU 安装时把 `system/vendor` 重排成 `vendor/` 的行为\n- `customize.sh` 安装时检查载荷并提示\n- CI 增加 `scripts/check-payload.sh`（含 gitignore 命中检查），载荷缺失时拒绝发布\n\n## v1.7.2\n\n- 适配 KernelSU Modules 收录要求：新增 `module.yaml`、商店图标 `assets/icon.png`、商店描述 `docs/store/description.md`\n- 发布流程改用 `KernelSU-Modules/tools/actions/module-release`：发布前用官方校验器检查 ZIP，产物按 `{id}-{versionCode}-{version}.zip` 命名\n- 仓库启用 release 不可变性（immutable release），之后每个版本都以不可变 release 发布\n\n## v1.7.1\n\n- 机型检测改用官方设备型号（V 编号）优先：`V2266A` / `V2337A` / `V2545A` 允许，`V2436A` / `V2303A` / `V2229A` / `V2178A` 拒绝\n- 修正 X Fold5（V2436A）、X Fold3（V2303A）的识别\n- 模块描述精简为一句话\n\n## v1.7.0\n\n- **模块 id 改为 `vivo-xfold-frame-interpolation`**（开发期不保留旧 id；日志、备份目录、WebUI 路径同步更新）\n- 新增 `customize.sh`：安装时按机型与影像芯片检测\n  - X Fold2：通过（唯一已验证）\n  - X Fold3 Pro / X Fold6：警告后继续（带 V3 / V3+，理论支持）\n  - 无 V 芯片的 X Fold（Fold5 / Fold3 / Fold+ / Fold）：中止安装\n  - 非 X Fold 机型、未知折叠机型：中止安装\n  - 调试逃生门：`/data/local/tmp/vivo-xfold-force`\n- README / 兼容性文档补充历代 X Fold 的芯片对照表与拦截理由\n\n## v1.6.0\n\n- 开源整理：仓库结构重排（`module/`、`docs/`、`scripts/`、`legacy/`），补 README、安装/使用/原理/兼容性/FAQ 文档，协议改为 AGPL-3.0\n- 项目更名 `vivo-xfold-frame-interpolation`，明确只面向 vivo X Fold 系列，并注明仅 X Fold2 实测\n- WebUI：新增面板/对话框/卡片入场动效\n- WebUI：修复导入应用界面按返回键直接退出模块的问题（现在返回主页面）\n- WebUI：移除每张应用卡片底部的重复提示\n- 后端：导入时写齐三档所需的全部行（含 `optimize_power_v3_60_30_60`）\n\n## v1.5.0\n\n- 找到「优化功耗」第三档不显示的原因：缺少 `optimize_power_v3_60_30_60` 行\n- 面板现在同时提供 关闭 / 提升帧率(60→120) / 优化功耗(30→60)\n- 移除「自适应」档（`support_sdk=1` 时不按预期工作）\n- 移除「省电插帧」开关与「视效增强」标签\n- 界面精简为「导入应用 + 管理当前应用」\n\n## v1.4.0\n\n- 切档自动重启游戏助手\n- 修复移除后导入面板状态不刷新、应用名显示为包名\n- 导入面板默认隐藏系统应用\n- 新增「恢复游戏魔盒初始设置」\n- 档位选择改为页内分段按钮（修复原生 select 弹层错位）\n\n## v1.3.0\n\n- WebUI 改为导入式（导入任意已安装应用）\n- 进入页面自动清理未安装的预置游戏行\n- 所有写操作异步串行执行，不再阻塞界面\n- 写库不再强停游戏助手（`sqlite3 .timeout`）\n\n## v1.2.0\n\n- 首个可用的 KernelSU WebUI（状态 + 预置游戏列表 + 档位/开关）\n- 修复：模块文件 SELinux 上下文、脚本 CRLF\n\n## v1.1.0\n\n- 改为开机后 bind mount `vivo_config.ini` + 重启 HAL/zygote\n- `game_dimen` 的 `game_index` 统一改为 9，修掉「生效但 depress 被归零」\n\n## v1.0.0\n\n- 首次打通 60→120 插帧\n",
+        "htmlUrl": "https://github.com/Zircon10086/vivo-xfold-frame-interpolation/releases/tag/v1.8.0",
+        "immutable": true,
+        "name": "v1.8.0",
+        "prerelease": false,
+        "prop": {
+          "author": "ZiRCON",
+          "description": "为vivo X Fold 2解锁游戏插帧功能，不支持其他设备。X Fold 3 Pro/6可能兼容，尚未验证。",
+          "id": "vivo-xfold-frame-interpolation",
+          "name": "vivo X Fold 插帧解锁",
+          "version": "v1.8.0",
+          "versionCode": "12"
+        },
+        "publishedAt": "2026-12-01T11:18:50Z",
+        "releaseId": 464663243,
+        "tag": "v1.8.0",
+        "tagCommit": "0d0138b08240f28d2303ee100bf8e46247e527ed",
+        "version": "v1.8.0",
+        "versionCode": 12
+      },
+      "stars": {
+        "count": 1,
+        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "fullName": "Zircon10086/vivo-xfold-frame-interpolation",
+        "repositoryId": 1473008677,
         "verified": "self"
       }
     },
