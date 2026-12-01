@@ -9104,17 +9104,48 @@
       "fullName": "yudharn/HyperCool",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-01T07:24:52.025Z",
-        "lastSuccessAt": "2026-12-01T07:24:52.025Z",
+        "lastAttemptAt": "2026-12-01T13:38:03.589Z",
+        "lastSuccessAt": "2026-12-01T13:38:03.589Z",
         "message": null,
         "status": "ok"
       },
       "id": "hypercool",
       "installationId": 179696560,
-      "maxStableVersionCode": 253,
-      "maxVersionCode": 253,
+      "maxStableVersionCode": 254,
+      "maxVersionCode": 254,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:784b47147a95905a5cfda43f889e8347193e3c883afb5bf41037004baa6b5579",
+            "id": 817580453,
+            "name": "HyperCool_v2.5.4.zip",
+            "sha256": "784b47147a95905a5cfda43f889e8347193e3c883afb5bf41037004baa6b5579",
+            "size": 791735,
+            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.4/HyperCool_v2.5.4.zip"
+          },
+          "body": "\n- Fixed: Bypass Charging no longer picks a charging switch while the battery is hot and the ROM already keeps the charging very slow (under 300 mA). There every switch looks like it stops the charging, so a wrong one could be kept: a switch found before, also on another kernel release, is used as it is, otherwise the check waits for the next tick.\n- Fixed: In Auto, a switch remembered as an input cut by an older check (format 2) is checked once more when the ROM had already cut the current down, so a real bypass is not missed.\n- New: Xiaomi `qcom-battery/smart_chg` as a bypass switch (write-only, verified by the charge current), tried once on phones that remembered the `mtbf_current` regulation.\n- Fixed: The current unit is read with `voltage_now` when `current_now` is small, so 12 mA is not taken for 12000 mA; the pause checks and the 150 mA bypass test use the right unit.\n- Changed: Bypass results are stored in format 3; write-only switches count as applied by the charge current instead of the read-back value.\n\n",
+          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.4",
+          "immutable": true,
+          "name": "HyperCool v2.5.4",
+          "prerelease": false,
+          "prop": {
+            "author": "Yudharn",
+            "banner": "banner.jpg",
+            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
+            "id": "hypercool",
+            "name": "HyperCool - Heat & Battery Fix",
+            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
+            "version": "v2.5.4",
+            "versionCode": "254"
+          },
+          "publishedAt": "2026-12-01T13:37:42Z",
+          "releaseId": 464826559,
+          "tag": "v2.5.4",
+          "tagCommit": "03efbc94909c2510d4217fca68040110a6996c91",
+          "version": "v2.5.4",
+          "versionCode": 254
+        },
         {
           "asset": {
             "digest": "sha256:0d20529a234c6067f953ada72745f321cc8777cd9598a622bf22f440e6832ade",
@@ -9393,37 +9424,6 @@
           "tagCommit": "382d2b562ab6730af0127994123285dee7cfd6d1",
           "version": "v2.3.6",
           "versionCode": 236
-        },
-        {
-          "asset": {
-            "digest": "sha256:ba73b37e0602c48dc45785b9ef2136ae24088c9d3938f24224cc12e00faa1872",
-            "id": 757996414,
-            "name": "HyperCool_v2.3.5.zip",
-            "sha256": "ba73b37e0602c48dc45785b9ef2136ae24088c9d3938f24224cc12e00faa1872",
-            "size": 358890,
-            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.3.5/HyperCool_v2.3.5.zip"
-          },
-          "body": "\n- New: Keeper status on Home: a tap-to-open table with every background keeper, its Running / Off / Not running / Skipped / Failed state, pid, detail and last event.\n- New: Show all activity view with All, Keepers, Manual and Idle drain filters. The 3 newest events stay on Home, and high drain or failed work is coloured.\n- New: The activity log keeps the last 50 events (was 30) and now includes the boot result with the features that failed or were partial, saved setting changes, and Revert and restore actions.\n- New: Screen-off drain is recorded for each screen-off period of at least 30 minutes, and daily idle drain history comes from Android's battery stats.\n- Changed: Keepers record why they stopped; the guard records restores when the module is disabled; stop events are skipped during reboot and shutdown to keep the log clean.\n- Changed: The heat guard records a late application once, notes why it stopped, and no longer writes a cool-down line for a hot period that lowered nothing.\n\n",
-          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.3.5",
-          "immutable": true,
-          "name": "HyperCool v2.3.5",
-          "prerelease": false,
-          "prop": {
-            "author": "Yudharn",
-            "banner": "banner.jpg",
-            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
-            "id": "hypercool",
-            "name": "HyperCool - Heat & Battery Fix",
-            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-            "version": "v2.3.5",
-            "versionCode": "235"
-          },
-          "publishedAt": "2026-11-17T06:59:26Z",
-          "releaseId": 448263091,
-          "tag": "v2.3.5",
-          "tagCommit": "72362775ecd0bf4bd69ed3992fd5a45bdf2e9cee",
-          "version": "v2.3.5",
-          "versionCode": 235
         }
       ],
       "repositoryId": 1446403674,
@@ -9549,21 +9549,25 @@
         "464410432": {
           "checkedAt": "2026-12-01T07:24:52.025Z",
           "ok": true
+        },
+        "464826559": {
+          "checkedAt": "2026-12-01T13:38:03.589Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:0d20529a234c6067f953ada72745f321cc8777cd9598a622bf22f440e6832ade",
-          "id": 816265863,
-          "name": "HyperCool_v2.5.3.zip",
-          "sha256": "0d20529a234c6067f953ada72745f321cc8777cd9598a622bf22f440e6832ade",
-          "size": 789576,
-          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.3/HyperCool_v2.5.3.zip"
+          "digest": "sha256:784b47147a95905a5cfda43f889e8347193e3c883afb5bf41037004baa6b5579",
+          "id": 817580453,
+          "name": "HyperCool_v2.5.4.zip",
+          "sha256": "784b47147a95905a5cfda43f889e8347193e3c883afb5bf41037004baa6b5579",
+          "size": 791735,
+          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.4/HyperCool_v2.5.4.zip"
         },
-        "body": "\n- New: WebUI translations — Indonesian, Simplified Chinese, Russian, French, Spanish, Polish, Turkish and Vietnamese, alongside English. Pick one in Tools, Language; Automatic follows the phone's language. A text without a translation, or whose English changed since it was translated, stays in English.\n- Changed: The WebUI is split into `webroot/css/style.css`, `webroot/js` (app, theme, translations and feature data) and `webroot/lang/*.json`; `index.html` now holds only the markup.\n- Changed: Feature data, presets and the What's New notes moved to `webroot/js/data/`. Google Sans is a woff2 in `webroot/fonts/` with its OFL there.\n\n",
-        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.3",
+        "body": "\n- Fixed: Bypass Charging no longer picks a charging switch while the battery is hot and the ROM already keeps the charging very slow (under 300 mA). There every switch looks like it stops the charging, so a wrong one could be kept: a switch found before, also on another kernel release, is used as it is, otherwise the check waits for the next tick.\n- Fixed: In Auto, a switch remembered as an input cut by an older check (format 2) is checked once more when the ROM had already cut the current down, so a real bypass is not missed.\n- New: Xiaomi `qcom-battery/smart_chg` as a bypass switch (write-only, verified by the charge current), tried once on phones that remembered the `mtbf_current` regulation.\n- Fixed: The current unit is read with `voltage_now` when `current_now` is small, so 12 mA is not taken for 12000 mA; the pause checks and the 150 mA bypass test use the right unit.\n- Changed: Bypass results are stored in format 3; write-only switches count as applied by the charge current instead of the read-back value.\n\n",
+        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.4",
         "immutable": true,
-        "name": "HyperCool v2.5.3",
+        "name": "HyperCool v2.5.4",
         "prerelease": false,
         "prop": {
           "author": "Yudharn",
@@ -9572,15 +9576,15 @@
           "id": "hypercool",
           "name": "HyperCool - Heat & Battery Fix",
           "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-          "version": "v2.5.3",
-          "versionCode": "253"
+          "version": "v2.5.4",
+          "versionCode": "254"
         },
-        "publishedAt": "2026-12-01T07:24:31Z",
-        "releaseId": 464410432,
-        "tag": "v2.5.3",
-        "tagCommit": "b4a93dd52118a25f01caa8daa613aca917a4d64e",
-        "version": "v2.5.3",
-        "versionCode": 253
+        "publishedAt": "2026-12-01T13:37:42Z",
+        "releaseId": 464826559,
+        "tag": "v2.5.4",
+        "tagCommit": "03efbc94909c2510d4217fca68040110a6996c91",
+        "version": "v2.5.4",
+        "versionCode": 254
       },
       "stars": {
         "count": 45,
