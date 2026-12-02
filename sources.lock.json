@@ -17361,17 +17361,47 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
-        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "lastAttemptAt": "2026-12-02T08:35:29.896Z",
+        "lastSuccessAt": "2026-12-02T08:35:29.896Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 1060,
-      "maxVersionCode": 1060,
+      "maxStableVersionCode": 1064,
+      "maxVersionCode": 1064,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:4d651bb355f9273fc87012d47c84e787eafece826baaa4185e8530a8abee6895",
+            "id": 821347337,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "4d651bb355f9273fc87012d47c84e787eafece826baaa4185e8530a8abee6895",
+            "size": 10103002,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.64/ssmcp-magisk-arm64.zip"
+          },
+          "body": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.64 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.10.64",
+          "immutable": true,
+          "name": "v0.10.64",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "SSMCP session console for Android",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "version": "v0.10.64",
+            "versionCode": "1064"
+          },
+          "publishedAt": "2026-12-02T08:35:42Z",
+          "releaseId": 466013184,
+          "tag": "v0.10.64",
+          "tagCommit": "a46ac4ad438c0a8cbef2e4152f74a9cdf0408e2c",
+          "version": "v0.10.64",
+          "versionCode": 1064
+        },
         {
           "asset": {
             "digest": "sha256:a39f2f2a271e8ae3b16635eedd4992dda761d29d586f982cd2677d47a7b3e493",
@@ -17510,21 +17540,25 @@
         "461765975": {
           "checkedAt": "2026-12-01T13:44:04.615Z",
           "ok": true
+        },
+        "466013184": {
+          "checkedAt": "2026-12-02T08:35:29.896Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:a39f2f2a271e8ae3b16635eedd4992dda761d29d586f982cd2677d47a7b3e493",
-          "id": 805554417,
+          "digest": "sha256:4d651bb355f9273fc87012d47c84e787eafece826baaa4185e8530a8abee6895",
+          "id": 821347337,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "a39f2f2a271e8ae3b16635eedd4992dda761d29d586f982cd2677d47a7b3e493",
-          "size": 10099938,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.60/ssmcp-magisk-arm64.zip"
+          "sha256": "4d651bb355f9273fc87012d47c84e787eafece826baaa4185e8530a8abee6895",
+          "size": 10103002,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.64/ssmcp-magisk-arm64.zip"
         },
-        "body": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.60 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n\n---\n\n# 首次连接与控制者授权\n\n首次连接中继时，浏览器会用中英文引导你核对设备验证码、确认账号属于你或你明确许可的朋友，并确认该账号能控制会话、运行命令和访问会话可读的文件。首次使用时，可填一个可用的中继用户名，再登录 GitHub 完成注册。\n\n在同一台设备上连接其他控制者，需要在本机显式批准。终端会给出包含实际账号的命令。也可从 `ssmcp controllers list` 核对待批准的账号，在本机运行 `ssmcp controllers approve user@server`，或运行 `ssmcp controllers revoke user@server` 撤销批准。请把 `user@server` 换成你核对过的中继账号。\n\nWeb 工作台和 Magisk 模块的首次连接也要求分别确认账号和控制权限。Magisk 页面明确提示远程会话可使用 Android root 权限。\n\n使用 `ssmcp user@server --control-only` 可以启动一个系统 Shell，直接看 Agent 执行的命令、输出和退出状态。加上 `--daemon --name control` 可在后台运行，并用 `ssmcp sessions logs control --pretty` 查看日志。\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.10.60",
+        "body": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.64 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.10.64",
         "immutable": true,
-        "name": "v0.10.60",
+        "name": "v0.10.64",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -17532,19 +17566,19 @@
           "id": "ssmcp",
           "metamodule": "false",
           "name": "SSMCP",
-          "version": "v0.10.60",
-          "versionCode": "1060"
+          "version": "v0.10.64",
+          "versionCode": "1064"
         },
-        "publishedAt": "2026-11-28T18:25:41Z",
-        "releaseId": 461765975,
-        "tag": "v0.10.60",
-        "tagCommit": "266318b3cf5a4a88bb8b75f8d045cd08df3b2605",
-        "version": "v0.10.60",
-        "versionCode": 1060
+        "publishedAt": "2026-12-02T08:35:42Z",
+        "releaseId": 466013184,
+        "tag": "v0.10.64",
+        "tagCommit": "a46ac4ad438c0a8cbef2e4152f74a9cdf0408e2c",
+        "version": "v0.10.64",
+        "versionCode": 1064
       },
       "stars": {
-        "count": 6,
-        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "count": 7,
+        "fetchedAt": "2026-12-02T08:35:29.896Z",
         "fullName": "LIghtJUNction/ssmcp",
         "repositoryId": 1459020791,
         "verified": "self"
