@@ -20,17 +20,49 @@
       "fullName": "xiaoji0308/Steps",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-02T07:37:20.895Z",
-        "lastSuccessAt": "2026-12-02T07:37:20.895Z",
+        "lastAttemptAt": "2026-12-02T08:46:42.872Z",
+        "lastSuccessAt": "2026-12-02T08:46:42.872Z",
         "message": null,
         "status": "ok"
       },
       "id": "A-STEPS",
       "installationId": 172438629,
-      "maxStableVersionCode": 20261128,
-      "maxVersionCode": 20261128,
+      "maxStableVersionCode": 20261202,
+      "maxVersionCode": 20261202,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d01cb26d4c3b2028626ae4cc6eed125e8e0ed88f10e4ea66a5bfa51c449c42bc",
+            "id": 821384004,
+            "name": "26.1202.zip",
+            "sha256": "d01cb26d4c3b2028626ae4cc6eed125e8e0ed88f10e4ea66a5bfa51c449c42bc",
+            "size": 120811,
+            "url": "https://github.com/xiaoji0308/Steps/releases/download/1203/26.1202.zip"
+          },
+          "body": "拟步［HyperOS］\r\n\r\n26.1102\r\n\r\n新增\r\n  · 免重启热更新：KernelSU / Magisk 下刷入或更新后无需重启手机，后台自动完成新版本切换。\r\n  · 快捷方式图标：模块内置拟步 logo， 管理器创建 Action / WebUI 桌面快捷方式时自动显示图标，无需手动「选择自定义图标」。\r\n  · 重算七日步数曲线数据：长按七日步数曲线刷新按钮1秒(按边缘按字会选中)，重新获取系统与日志数据后重新计算。\r\n\r\n修复\r\n  · 开机守护不启动：修正重启后提示「守护进程未运行」的问题。\r\n  · 自检诊断复制失败：剪贴板 API 失败时自动回退到 textarea 复制。\r\n  · 守护进程退出时记录日志（pid / 退出码 / 信号），便于排查异常。\r\n\r\n优化\r\n  · 更新检测 4 条线路自动优选；连点 5 次可查看全部线路。\r\n\r\n版权所有 © 酷安浠浠浠 · 保留所有权利\r\n",
+          "htmlUrl": "https://github.com/xiaoji0308/Steps/releases/tag/1203",
+          "immutable": true,
+          "name": "拟步26.1202（此版本及以后版本无需重启设备）",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "webroot/icon.png",
+            "author": "浠浠浠",
+            "description": "拟步 · 智能步数与步数管理",
+            "id": "A-STEPS",
+            "name": "拟步[HyperOS]",
+            "updateJson": "https://raw.githubusercontent.com/xiaoji0308/Steps/main/ksu-update.json",
+            "version": "1202",
+            "versionCode": "20261202",
+            "webuiIcon": "webroot/icon.png"
+          },
+          "publishedAt": "2026-12-02T08:46:02Z",
+          "releaseId": 466024074,
+          "tag": "1203",
+          "tagCommit": "b441f195aac711831d8457ae4c209df2300f4530",
+          "version": "1202",
+          "versionCode": 20261202
+        },
         {
           "asset": {
             "digest": "sha256:5ee41eaecd92e7ae47e564a1f029f1a884695031fc57538ac5d698ef001999ac",
@@ -167,38 +199,43 @@
         "465728662": {
           "checkedAt": "2026-12-02T02:29:44.077Z",
           "ok": true
+        },
+        "466024074": {
+          "checkedAt": "2026-12-02T08:46:42.872Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:5ee41eaecd92e7ae47e564a1f029f1a884695031fc57538ac5d698ef001999ac",
-          "id": 803737283,
-          "name": "26.1128.zip",
-          "sha256": "5ee41eaecd92e7ae47e564a1f029f1a884695031fc57538ac5d698ef001999ac",
-          "size": 131682,
-          "url": "https://github.com/xiaoji0308/Steps/releases/download/1128/26.1128.zip"
+          "digest": "sha256:d01cb26d4c3b2028626ae4cc6eed125e8e0ed88f10e4ea66a5bfa51c449c42bc",
+          "id": 821384004,
+          "name": "26.1202.zip",
+          "sha256": "d01cb26d4c3b2028626ae4cc6eed125e8e0ed88f10e4ea66a5bfa51c449c42bc",
+          "size": 120811,
+          "url": "https://github.com/xiaoji0308/Steps/releases/download/1203/26.1202.zip"
         },
-        "body": "拟步［HyperOS］\r\n在小米 / 红米 / POCO（HyperOS）上，基于系统计步库模拟步数，让第三方应用读取到自然、可追溯的步数数据。\r\n总步数 = 真实步数 + 模块写入，每一条写入都记进账本，随时可查、可撤销。\r\n\r\n模块信息\r\n  名称：拟步［HyperOS］\r\n  标识：A-STEPS\r\n作者：酷安 @浠浠浠\r\n  适用：小米 / 红米 / POCO，HyperOS\r\n  环境：Magisk / KernelSU（WebUI 管理）\r\n  数据目录：/data/adb/拟步/\r\n\r\n主要功能\r\n  1. 开机服务守护，无需核心破解、无需 App 后台，低 CPU 占用；多种写入通道自动探测\r\n  2. 三种配速：手动（随机 / 固定步数）、自动、倍数跟随；活动曲线支持均匀 / 上班 / 夜跑\r\n  3. 每日目标与随机目标、达标自动停止、24 点后自动重新运行、指定星期独立计划\r\n  4. 秒级「写入间隔」与「每条间隔」、合并写入、息屏停写 / 亮屏一次性补写、低电量暂停\r\n  5. 一键增加步数、撤销补写；开始 / 停止 / 增加等危险操作均为弹窗二次确认\r\n  6. 完整账本与运行日志、查看全部、七日步数曲线、今日轨迹、距离与热量估算\r\n  7. 自检诊断、一键导出报告到 Download/拟步\r\n  8. 更新检测 4 条线路自动优选，「更新与交流」卡片直达发布页与群组\r\n\r\n界面\r\n  6 套风格自由切换：清新 / 经典 / 尺规 / 云母 / 便当格 / 新粗野，支持明暗模式；\r\n  另有「星轨」独立界面（深空轨道可视化），配置与数据完全同步。\r\n  42 项参数集中在 WebUI 配置页，保存即生效，无关设置按条件自动隐藏。\r\n\r\n安装\r\n  在 Magisk / KernelSU 中刷入，完成后重启一次；更新后建议重启，\r\n  或在「配置 → 运行控制」点「重启全部进程」以系统级方式重建后台进程。\r\n  升级保留运行日志与账本，配置需重新设置。\r\n\r\n注意\r\n  仅支持小米全系设备；请勿冻结电量与性能，保持设备时间与网络时间同步。\r\n  使用本模块造成的账号异常等后果由使用者自行承担，请勿用于商用。\r\n交流群：https://t.me/Stepsxxx\r\n  酷安：https://www.coolapk.com/u/1547334\r\n\r\n版权所有 © 酷安浠浠浠 · 保留所有权利\r\n未经授权，禁止修改、反编译、二次打包或再分发本模块。\r\n<img width=\"1080\" height=\"2400\" alt=\"1000142516\" src=\"https://github.com/user-attachments/assets/59d8b26b-9ad4-4aa7-bba2-82992d6eb33e\" />\r\n<img width=\"1080\" height=\"2400\" alt=\"1000142517\" src=\"https://github.com/user-attachments/assets/5023d3ff-eacf-478a-b164-55bc06299673\" />\r\n<img width=\"1080\" height=\"2400\" alt=\"1000142518\" src=\"https://github.com/user-attachments/assets/4f75b082-b657-4992-bafd-8501a6cdf2e6\" />\r\n",
-        "htmlUrl": "https://github.com/xiaoji0308/Steps/releases/tag/1128",
+        "body": "拟步［HyperOS］\r\n\r\n26.1102\r\n\r\n新增\r\n  · 免重启热更新：KernelSU / Magisk 下刷入或更新后无需重启手机，后台自动完成新版本切换。\r\n  · 快捷方式图标：模块内置拟步 logo， 管理器创建 Action / WebUI 桌面快捷方式时自动显示图标，无需手动「选择自定义图标」。\r\n  · 重算七日步数曲线数据：长按七日步数曲线刷新按钮1秒(按边缘按字会选中)，重新获取系统与日志数据后重新计算。\r\n\r\n修复\r\n  · 开机守护不启动：修正重启后提示「守护进程未运行」的问题。\r\n  · 自检诊断复制失败：剪贴板 API 失败时自动回退到 textarea 复制。\r\n  · 守护进程退出时记录日志（pid / 退出码 / 信号），便于排查异常。\r\n\r\n优化\r\n  · 更新检测 4 条线路自动优选；连点 5 次可查看全部线路。\r\n\r\n版权所有 © 酷安浠浠浠 · 保留所有权利\r\n",
+        "htmlUrl": "https://github.com/xiaoji0308/Steps/releases/tag/1203",
         "immutable": true,
-        "name": "拟步-26.1128",
+        "name": "拟步26.1202（此版本及以后版本无需重启设备）",
         "prerelease": false,
         "prop": {
+          "actionIcon": "webroot/icon.png",
           "author": "浠浠浠",
           "description": "拟步 · 智能步数与步数管理",
           "id": "A-STEPS",
           "name": "拟步[HyperOS]",
           "updateJson": "https://raw.githubusercontent.com/xiaoji0308/Steps/main/ksu-update.json",
-          "version": "1128",
-          "versionCode": "20261128",
-          "webuiIcon": "webroot/icon.svg"
+          "version": "1202",
+          "versionCode": "20261202",
+          "webuiIcon": "webroot/icon.png"
         },
-        "publishedAt": "2026-11-28T07:55:40Z",
-        "releaseId": 461391668,
-        "tag": "1128",
-        "tagCommit": "c498eb8fad7117b2da72cb045e7cabd9e513a3a3",
-        "version": "1128",
-        "versionCode": 20261128
+        "publishedAt": "2026-12-02T08:46:02Z",
+        "releaseId": 466024074,
+        "tag": "1203",
+        "tagCommit": "b441f195aac711831d8457ae4c209df2300f4530",
+        "version": "1202",
+        "versionCode": 20261202
       },
       "stars": {
         "count": 19,
