@@ -20,10 +20,10 @@
       "fullName": "xiaoji0308/Steps",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-02T08:48:15.318Z",
+        "lastAttemptAt": "2026-12-02T13:16:04.891Z",
         "lastSuccessAt": "2026-12-02T08:48:15.318Z",
-        "message": null,
-        "status": "ok"
+        "message": "content-invalid: module.yaml or a referenced file is invalid on branch \"main\" (manifest-path-missing)",
+        "status": "stale"
       },
       "id": "A-STEPS",
       "installationId": 172438629,
@@ -2750,8 +2750,8 @@
         "versionCode": 20260821
       },
       "stars": {
-        "count": 328,
-        "fetchedAt": "2026-12-01T11:07:11.257Z",
+        "count": 329,
+        "fetchedAt": "2026-12-02T13:16:04.891Z",
         "fullName": "Seyud/FreePPS",
         "repositoryId": 1063205512,
         "requested": "Seyud/FreePPS",
@@ -5500,14 +5500,14 @@
     "acc": {
       "content": {
         "blobs": {
-          "README.md": "11e003e2678dd7eef72baedcc95264ebf7c04683",
+          "README.md": "c2642e2a9627d4d1ce4a0302a5f3783822366ea1",
           "install/icon/webui.png": "7ccf08e2d10443ace2fc0589c408f22939b94eaa",
           "module.yaml": "217c4de4210853cb54c07fba50df2fc12bf66175"
         },
-        "commit": "eb6d2296cdc13e9e44cc19b8b19f46cb9edb6d07",
-        "fetchedAt": "2026-12-02T09:22:59.285Z",
+        "commit": "92f2f5cf5dc68b0976d4edf2a726abac15aedc3c",
+        "fetchedAt": "2026-12-02T13:16:04.891Z",
         "files": {
-          "README.md": "e06c3b9e34a8aedaafd55bf19e9098590b02ee2f81d41ae2773291af53bd5b17",
+          "README.md": "db44e62f6ba8c9c96a103ba8b3e3864a6ad7e20025ee01b9ffffdc4b586ca7bb",
           "install/icon/webui.png": "26ef13138d9c44b8b7fdcc741cc921ba51b1c2b40b8764cc609d2715933a8eea",
           "module.yaml": "e2b5b7270353dafb71358e635bcadeaf321aad421239e1f3d55ef6c9c5db1ef9"
         },
@@ -5517,8 +5517,8 @@
       "fullName": "Infiniti151/acc-with-webui",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-02T09:22:59.285Z",
-        "lastSuccessAt": "2026-12-02T09:22:59.285Z",
+        "lastAttemptAt": "2026-12-02T13:16:04.891Z",
+        "lastSuccessAt": "2026-12-02T13:16:04.891Z",
         "message": null,
         "status": "ok"
       },
@@ -10723,7 +10723,7 @@
     "hypercool": {
       "content": {
         "blobs": {
-          "README.md": "66538d5079adbeaa3aaa42895b9568fa589fb251",
+          "README.md": "f02366608a0f668ce3ca955177753ef043e4deef",
           "docs/badges/android.svg": "8d00e779e4cb8df999628edb7b6f3403eb0ca81b",
           "docs/badges/downloads.svg": "9871c6608f30905141f53bca44e280a2b0aadc33",
           "docs/badges/release.svg": "f226c4af3f1018f1ea7c4e88734e365b515e0bfd",
@@ -10742,10 +10742,10 @@
           "icon.png": "ef54eccb2e57b4a3f6a4000205c2d1a2f88e9803",
           "module.yaml": "463e61ec7a937a827698f1e8ad7e0ce14475ecec"
         },
-        "commit": "9bbb41223565e52576bc905165eeea85b1b0eacd",
-        "fetchedAt": "2026-12-01T23:49:22.277Z",
+        "commit": "6c7eaf469ac4a5c0be1ed764dbd2f2df78256d41",
+        "fetchedAt": "2026-12-02T13:16:04.891Z",
         "files": {
-          "README.md": "5e61b236e16b896f67c186468633ec64f9649df1537b5872f387555056a7804c",
+          "README.md": "29af18cdda5bf1026ed2668f49ff9fdd504f1d4f450471455ea05b265b2bb803",
           "docs/badges/android.svg": "62165f0be274f220066fb6cd66ce591e767341853a3158cf0074be578c5277b1",
           "docs/badges/downloads.svg": "90258d28ac92f617fb37f55d74ce1d613dbf7787b45026e2665622a824900016",
           "docs/badges/release.svg": "1bc908360dc713da7357f752b907f391ecf64e3fe23dc47d78fd053907b7d25a",
@@ -10769,17 +10769,48 @@
       "fullName": "yudharn/HyperCool",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-01T23:49:22.277Z",
-        "lastSuccessAt": "2026-12-01T23:49:22.277Z",
+        "lastAttemptAt": "2026-12-02T13:16:04.891Z",
+        "lastSuccessAt": "2026-12-02T13:16:04.891Z",
         "message": null,
         "status": "ok"
       },
       "id": "hypercool",
       "installationId": 179696560,
-      "maxStableVersionCode": 254,
-      "maxVersionCode": 254,
+      "maxStableVersionCode": 255,
+      "maxVersionCode": 255,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:66d5e6d470d6704fd0025f65994634533088c7a62168e13d5815dedc6658a6ea",
+            "id": 822326565,
+            "name": "HyperCool_v2.5.5.zip",
+            "sha256": "66d5e6d470d6704fd0025f65994634533088c7a62168e13d5815dedc6658a6ea",
+            "size": 843473,
+            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.5/HyperCool_v2.5.5.zip"
+          },
+          "body": "\n- Fixed: Bypass Charging on a hot battery keeps the switch it already has instead of swapping it for the charger input cut, also after a reboot. An Auto input cut is kept for that boot only; after a reboot the bypass switches are tried again.\n- Fixed: Xiaomi `smart_chg` (charging while navigating) now holds under 80% too: when the firmware drops the write-only switch and charging comes back, the normal value is written and then the paused value again.\n- Fixed: A previously measured `mtbf_current` value is checked first on a hot battery, where the ROM may hold the current under what the 600 / 1200 mA steps need.\n- Fixed: In Auto, the bypass switches get a new try every 30 minutes in the same boot instead of waiting for a reboot; the charger input cut stays the last resort.\n- Fixed: Cooler charging's level is written back as soon as a bypass ends and watched for a minute, so a thermal level the firmware drops does not leave the charge current loose.\n- Fixed: Keeper status names the switch actually in use while the charging is paused.\n- Changed: While a game from the Bypass Charging list is in front and the charger is connected, the keeper looks every few seconds (the shorter of the 20 s and 5 s steps), so the bypass starts soon after the game opens. The Cooler charging level watch uses that step too.\n- New: Recent activity notes when a charging pause ended because the charger was unplugged or went offline, with the switch that was in use.\n- Fixed: A bypass switch that makes the charger go offline for a moment and come back within 15 s is treated as a renegotiation, not an unplug. If the same switch does it twice in a boot, it is dropped and another switch is used, with a line in Recent activity.\n- Fixed: An `mtbf_current` value that ran into the limit (1 or less, 3000 or more) is not kept as the next pause's hold value.\n- Changed: While waiting for the charger to come back after a pause, the keeper checks every few seconds.\n- Fixed: Xiaomi `smart_chg` is tried before `night_charging`; a remembered `night_charging` is not used while `smart_chg` is present and has not failed twice on the phone (`night_charging` can make the charger drop off and renegotiate). After two failed checks, `night_charging` is used again.\n- New: Arabic (العربية) with a right-to-left layout; the Language list marks it New. Automatic follows the phone's language.\n- New: Extended telemetry block turns off Android's ad services (Privacy Sandbox: topics, ad measurement, on-device ad auctions and their logging) on Android 13 and newer.\n- Changed: Network standby saving also keeps Android's Wi-Fi power saving on while the screen is off (`wifi_suspend_optimizations_enabled`).\n- New: Clean junk files clears gallery thumbnail caches (`.thumbnails`), which are made again when needed.\n- Changed: Disable debug and trace props also turns off Skia tracing.\n\n",
+          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.5",
+          "immutable": true,
+          "name": "HyperCool v2.5.5",
+          "prerelease": false,
+          "prop": {
+            "author": "Yudharn",
+            "banner": "banner.jpg",
+            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
+            "id": "hypercool",
+            "name": "HyperCool - Heat & Battery Fix",
+            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
+            "version": "v2.5.5",
+            "versionCode": "255"
+          },
+          "publishedAt": "2026-12-02T13:15:37Z",
+          "releaseId": 466330934,
+          "tag": "v2.5.5",
+          "tagCommit": "6c7eaf469ac4a5c0be1ed764dbd2f2df78256d41",
+          "version": "v2.5.5",
+          "versionCode": 255
+        },
         {
           "asset": {
             "digest": "sha256:784b47147a95905a5cfda43f889e8347193e3c883afb5bf41037004baa6b5579",
@@ -11058,37 +11089,6 @@
           "tagCommit": "1bc67ef1277648f34847faa183a5b1ebe8a7a21b",
           "version": "v2.3.7",
           "versionCode": 237
-        },
-        {
-          "asset": {
-            "digest": "sha256:3511c880f82002c372461e5db2640c6759d1c01b7216f8dba1d4cfa3216d7f3f",
-            "id": 759445972,
-            "name": "HyperCool_v2.3.6.zip",
-            "sha256": "3511c880f82002c372461e5db2640c6759d1c01b7216f8dba1d4cfa3216d7f3f",
-            "size": 361956,
-            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.3.6/HyperCool_v2.3.6.zip"
-          },
-          "body": "\n- Changed: The WebUI now always uses the Mono look. The Mono theme switch is gone, and Colors changes only the accent used by switches, buttons, the active tab and icons; backgrounds and text stay black and white.\n- Changed: Each accent color now has its own dark and light palette. System (Dynamic) uses the wallpaper palette, or the preset closest to the wallpaper color, with Blue as the fallback for a grey wallpaper.\n- Changed: Existing theme settings migrate automatically. Mono on or the old Glacier color becomes Mono, a color chosen with Mono off stays as the accent, new installs follow the system dark/light setting, and installs that already used the WebUI keep the Dark default.\n- New: Tapping \"N unsaved changes\" opens a review with every changed setting and its old to new value before Save.\n- Changed: \"Saved, restart to apply\" hides after 5 seconds; tap the \"Restart to apply\" pill in the header to show the bar again.\n- New: Temperature, idle drain and battery health show a loading placeholder until their first reading arrives.\n- Changed: The \"Applies after restart\" tag now has an icon, the old risk dot is gone, and the risk line is shown in the feature details.\n- New: More feature details explain how the option works, including CPU idle states, UFS power saving, I/O accounting, Wi-Fi/Bluetooth scanning, network standby, telemetry, logging, Battery Saver trigger, refresh rate, animation scale, apply delay, boot notification, network stack tuning, cache-clean notification and background memory work.\n\n",
-          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.3.6",
-          "immutable": true,
-          "name": "HyperCool v2.3.6",
-          "prerelease": false,
-          "prop": {
-            "author": "Yudharn",
-            "banner": "banner.jpg",
-            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
-            "id": "hypercool",
-            "name": "HyperCool - Heat & Battery Fix",
-            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-            "version": "v2.3.6",
-            "versionCode": "236"
-          },
-          "publishedAt": "2026-11-17T14:48:46Z",
-          "releaseId": 448771713,
-          "tag": "v2.3.6",
-          "tagCommit": "382d2b562ab6730af0127994123285dee7cfd6d1",
-          "version": "v2.3.6",
-          "versionCode": 236
         }
       ],
       "repositoryId": 1446403674,
@@ -11218,21 +11218,25 @@
         "464826559": {
           "checkedAt": "2026-12-01T13:38:03.589Z",
           "ok": true
+        },
+        "466330934": {
+          "checkedAt": "2026-12-02T13:16:04.891Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:784b47147a95905a5cfda43f889e8347193e3c883afb5bf41037004baa6b5579",
-          "id": 817580453,
-          "name": "HyperCool_v2.5.4.zip",
-          "sha256": "784b47147a95905a5cfda43f889e8347193e3c883afb5bf41037004baa6b5579",
-          "size": 791735,
-          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.4/HyperCool_v2.5.4.zip"
+          "digest": "sha256:66d5e6d470d6704fd0025f65994634533088c7a62168e13d5815dedc6658a6ea",
+          "id": 822326565,
+          "name": "HyperCool_v2.5.5.zip",
+          "sha256": "66d5e6d470d6704fd0025f65994634533088c7a62168e13d5815dedc6658a6ea",
+          "size": 843473,
+          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.5/HyperCool_v2.5.5.zip"
         },
-        "body": "\n- Fixed: Bypass Charging no longer picks a charging switch while the battery is hot and the ROM already keeps the charging very slow (under 300 mA). There every switch looks like it stops the charging, so a wrong one could be kept: a switch found before, also on another kernel release, is used as it is, otherwise the check waits for the next tick.\n- Fixed: In Auto, a switch remembered as an input cut by an older check (format 2) is checked once more when the ROM had already cut the current down, so a real bypass is not missed.\n- New: Xiaomi `qcom-battery/smart_chg` as a bypass switch (write-only, verified by the charge current), tried once on phones that remembered the `mtbf_current` regulation.\n- Fixed: The current unit is read with `voltage_now` when `current_now` is small, so 12 mA is not taken for 12000 mA; the pause checks and the 150 mA bypass test use the right unit.\n- Changed: Bypass results are stored in format 3; write-only switches count as applied by the charge current instead of the read-back value.\n\n",
-        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.4",
+        "body": "\n- Fixed: Bypass Charging on a hot battery keeps the switch it already has instead of swapping it for the charger input cut, also after a reboot. An Auto input cut is kept for that boot only; after a reboot the bypass switches are tried again.\n- Fixed: Xiaomi `smart_chg` (charging while navigating) now holds under 80% too: when the firmware drops the write-only switch and charging comes back, the normal value is written and then the paused value again.\n- Fixed: A previously measured `mtbf_current` value is checked first on a hot battery, where the ROM may hold the current under what the 600 / 1200 mA steps need.\n- Fixed: In Auto, the bypass switches get a new try every 30 minutes in the same boot instead of waiting for a reboot; the charger input cut stays the last resort.\n- Fixed: Cooler charging's level is written back as soon as a bypass ends and watched for a minute, so a thermal level the firmware drops does not leave the charge current loose.\n- Fixed: Keeper status names the switch actually in use while the charging is paused.\n- Changed: While a game from the Bypass Charging list is in front and the charger is connected, the keeper looks every few seconds (the shorter of the 20 s and 5 s steps), so the bypass starts soon after the game opens. The Cooler charging level watch uses that step too.\n- New: Recent activity notes when a charging pause ended because the charger was unplugged or went offline, with the switch that was in use.\n- Fixed: A bypass switch that makes the charger go offline for a moment and come back within 15 s is treated as a renegotiation, not an unplug. If the same switch does it twice in a boot, it is dropped and another switch is used, with a line in Recent activity.\n- Fixed: An `mtbf_current` value that ran into the limit (1 or less, 3000 or more) is not kept as the next pause's hold value.\n- Changed: While waiting for the charger to come back after a pause, the keeper checks every few seconds.\n- Fixed: Xiaomi `smart_chg` is tried before `night_charging`; a remembered `night_charging` is not used while `smart_chg` is present and has not failed twice on the phone (`night_charging` can make the charger drop off and renegotiate). After two failed checks, `night_charging` is used again.\n- New: Arabic (العربية) with a right-to-left layout; the Language list marks it New. Automatic follows the phone's language.\n- New: Extended telemetry block turns off Android's ad services (Privacy Sandbox: topics, ad measurement, on-device ad auctions and their logging) on Android 13 and newer.\n- Changed: Network standby saving also keeps Android's Wi-Fi power saving on while the screen is off (`wifi_suspend_optimizations_enabled`).\n- New: Clean junk files clears gallery thumbnail caches (`.thumbnails`), which are made again when needed.\n- Changed: Disable debug and trace props also turns off Skia tracing.\n\n",
+        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.5",
         "immutable": true,
-        "name": "HyperCool v2.5.4",
+        "name": "HyperCool v2.5.5",
         "prerelease": false,
         "prop": {
           "author": "Yudharn",
@@ -11241,19 +11245,19 @@
           "id": "hypercool",
           "name": "HyperCool - Heat & Battery Fix",
           "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-          "version": "v2.5.4",
-          "versionCode": "254"
+          "version": "v2.5.5",
+          "versionCode": "255"
         },
-        "publishedAt": "2026-12-01T13:37:42Z",
-        "releaseId": 464826559,
-        "tag": "v2.5.4",
-        "tagCommit": "03efbc94909c2510d4217fca68040110a6996c91",
-        "version": "v2.5.4",
-        "versionCode": 254
+        "publishedAt": "2026-12-02T13:15:37Z",
+        "releaseId": 466330934,
+        "tag": "v2.5.5",
+        "tagCommit": "6c7eaf469ac4a5c0be1ed764dbd2f2df78256d41",
+        "version": "v2.5.5",
+        "versionCode": 255
       },
       "stars": {
-        "count": 46,
-        "fetchedAt": "2026-12-01T23:49:22.277Z",
+        "count": 47,
+        "fetchedAt": "2026-12-02T13:16:04.891Z",
         "fullName": "yudharn/HyperCool",
         "repositoryId": 1446403674,
         "verified": "self"
