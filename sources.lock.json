@@ -15607,28 +15607,28 @@
       "fullName": "Najip/RKP-Mfr-Auto-Match",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-02T02:29:44.077Z",
-        "lastSuccessAt": "2026-12-02T02:29:44.077Z",
+        "lastAttemptAt": "2026-12-02T02:34:43.079Z",
+        "lastSuccessAt": "2026-12-02T02:34:43.079Z",
         "message": null,
         "status": "ok"
       },
       "id": "rkp_mfr_auto",
       "installationId": 186418307,
       "maxStableVersionCode": 1799930633,
-      "maxVersionCode": 1799936304,
+      "maxVersionCode": 1799936314,
       "prerelease": {
         "asset": {
-          "digest": "sha256:a6b0039e7c5a212401a1dae645ef25813153916d9f83213e3d673f6d2ff43485",
-          "id": 820246131,
-          "name": "rkp-mfr-auto-v0.4.1-pre.2.zip",
-          "sha256": "a6b0039e7c5a212401a1dae645ef25813153916d9f83213e3d673f6d2ff43485",
-          "size": 57757,
-          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1-pre.2/rkp-mfr-auto-v0.4.1-pre.2.zip"
+          "digest": "sha256:28fcc5549952ef4fc2e7e00f89f81591d854fadaca978b5d0d02b1d865b07d56",
+          "id": 820277532,
+          "name": "rkp-mfr-auto-v0.4.1-pre.3.zip",
+          "sha256": "28fcc5549952ef4fc2e7e00f89f81591d854fadaca978b5d0d02b1d865b07d56",
+          "size": 58828,
+          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1-pre.3/rkp-mfr-auto-v0.4.1-pre.3.zip"
         },
-        "body": "### Changes\n\n- [`40d7b8e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/40d7b8e4952f06fb677d97eed3c2c380f71bbc4f) README: drop the early credit paragraph, credit stays in the Credits section\n- [`013e082`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/013e08207ad4f896ebfb24eb563055c8c6972c64) Apps: whitelist / blacklist mode toggle (default whitelist); Pixel Camera, detector apps and Google core packages hardcoded in blacklist mode\n- [`f0c2b0e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/f0c2b0ed1536f9c38ed63d7e28ec71bce135343c) Issue template: tested engines, ask for reports of engines that do not work\n- [`951f6ff`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/951f6ffabb0f15106676d056731aedd4bf5936d3) WebUI: remove Save to Download; docs: tested with OMK, the 6666 fork and TEESimulator, may support other engines, please report engines that do not work\n- [`5f2add8`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5f2add8cc4c507f2c7f973f2bd57fc1187072473) Docs: tested with Oh My Keymint and TEESimulator\n- [`f27a63f`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/f27a63f3cf567a5a41a0da423c6ce4413d1e485a) WebUI: red StrongBox notice (Home, dismissable with an 'I understand' tick; Settings, always)\n- [`e3a183c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e3a183c438f11dfe217975713f457b324f964415) Installer: informational note about the optional Oh My Keymint and OhMyKeymint-webui-addon pair; README says installing both is optional but recommended\n- [`96c9578`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/96c9578cf6a39dd86092fd8dc7ec284114fb51c3) README: prefer qwq233's Oh My Keymint, keep forks supported\n- [`b276ab9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b276ab94a37e1197b14d415b52757ae4403ba663) Add recommended-module card and README section for OhMyKeymint-webui-addon\n- [`e14fc17`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e14fc176036c2f82ad2ed06ac94883bd805ec60e) feat(webui): add read-only props health check on Home tab\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.1-pre.1...v0.4.1-pre.2\n",
-        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.1-pre.2",
+        "body": "### Changes\n\n- [`7ee0236`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/7ee023628465f7f1ec6e616addd25bd615a485db) Recommended pair: the Install button downloads the latest release and installs it (no browser)\n- [`98d80ab`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/98d80ab141ecb79b79ecaaf2c61f830abc053050) Split the README into short pages under docs (en + zh-CN); roadmap: done first, then easiest first\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.1-pre.2...v0.4.1-pre.3\n",
+        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.1-pre.3",
         "immutable": true,
-        "name": "RKP Manufacturer Auto-Match v0.4.1-pre.2",
+        "name": "RKP Manufacturer Auto-Match v0.4.1-pre.3",
         "prerelease": true,
         "prop": {
           "author": "Najip",
@@ -15636,17 +15636,47 @@
           "id": "rkp_mfr_auto",
           "name": "RKP Manufacturer Auto-Match",
           "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
-          "version": "v0.4.1-pre.2",
-          "versionCode": "1799936304"
+          "version": "v0.4.1-pre.3",
+          "versionCode": "1799936314"
         },
-        "publishedAt": "2026-12-02T02:24:08Z",
-        "releaseId": 465728692,
-        "tag": "v0.4.1-pre.2",
-        "tagCommit": "40d7b8e4952f06fb677d97eed3c2c380f71bbc4f",
-        "version": "v0.4.1-pre.2",
-        "versionCode": 1799936304
+        "publishedAt": "2026-12-02T02:34:17Z",
+        "releaseId": 465736110,
+        "tag": "v0.4.1-pre.3",
+        "tagCommit": "7ee023628465f7f1ec6e616addd25bd615a485db",
+        "version": "v0.4.1-pre.3",
+        "versionCode": 1799936314
       },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:28fcc5549952ef4fc2e7e00f89f81591d854fadaca978b5d0d02b1d865b07d56",
+            "id": 820277532,
+            "name": "rkp-mfr-auto-v0.4.1-pre.3.zip",
+            "sha256": "28fcc5549952ef4fc2e7e00f89f81591d854fadaca978b5d0d02b1d865b07d56",
+            "size": 58828,
+            "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1-pre.3/rkp-mfr-auto-v0.4.1-pre.3.zip"
+          },
+          "body": "### Changes\n\n- [`7ee0236`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/7ee023628465f7f1ec6e616addd25bd615a485db) Recommended pair: the Install button downloads the latest release and installs it (no browser)\n- [`98d80ab`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/98d80ab141ecb79b79ecaaf2c61f830abc053050) Split the README into short pages under docs (en + zh-CN); roadmap: done first, then easiest first\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.1-pre.2...v0.4.1-pre.3\n",
+          "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.1-pre.3",
+          "immutable": true,
+          "name": "RKP Manufacturer Auto-Match v0.4.1-pre.3",
+          "prerelease": true,
+          "prop": {
+            "author": "Najip",
+            "description": "Auto-detect RKP keybox manufacturer (map[3]) and match props at boot",
+            "id": "rkp_mfr_auto",
+            "name": "RKP Manufacturer Auto-Match",
+            "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
+            "version": "v0.4.1-pre.3",
+            "versionCode": "1799936314"
+          },
+          "publishedAt": "2026-12-02T02:34:17Z",
+          "releaseId": 465736110,
+          "tag": "v0.4.1-pre.3",
+          "tagCommit": "7ee023628465f7f1ec6e616addd25bd615a485db",
+          "version": "v0.4.1-pre.3",
+          "versionCode": 1799936314
+        },
         {
           "asset": {
             "digest": "sha256:a6b0039e7c5a212401a1dae645ef25813153916d9f83213e3d673f6d2ff43485",
@@ -15890,6 +15920,10 @@
         },
         "465728692": {
           "checkedAt": "2026-12-02T02:24:33.717Z",
+          "ok": true
+        },
+        "465736110": {
+          "checkedAt": "2026-12-02T02:34:43.079Z",
           "ok": true
         }
       },
