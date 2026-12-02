@@ -5896,17 +5896,46 @@
       "fullName": "lihenggui/ADBlocker",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
-        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "lastAttemptAt": "2026-12-02T07:00:56.448Z",
+        "lastSuccessAt": "2026-12-02T07:00:56.448Z",
         "message": null,
         "status": "ok"
       },
       "id": "adblocker",
       "installationId": 183938023,
-      "maxStableVersionCode": 17,
-      "maxVersionCode": 17,
+      "maxStableVersionCode": 18,
+      "maxVersionCode": 18,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:0047166ed43546223287f24eed84c37088e57eb2a40007e35e3e128155a99b35",
+            "id": 821040068,
+            "name": "adblocker-v0.1.17.apk.zip",
+            "sha256": "0047166ed43546223287f24eed84c37088e57eb2a40007e35e3e128155a99b35",
+            "size": 22147957,
+            "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.17/adblocker-v0.1.17.apk.zip"
+          },
+          "body": "**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.16...v0.1.17",
+          "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.17",
+          "immutable": true,
+          "name": "v0.1.17",
+          "prerelease": false,
+          "prop": {
+            "author": "Mercury Li",
+            "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
+            "id": "adblocker",
+            "name": "ADBlocker",
+            "version": "v0.1.17",
+            "versionCode": "18"
+          },
+          "publishedAt": "2026-12-02T07:00:17Z",
+          "releaseId": 465926586,
+          "tag": "v0.1.17",
+          "tagCommit": "edb0894dd8336510aeee8da65e3b706cacf425e1",
+          "version": "v0.1.17",
+          "versionCode": 18
+        },
         {
           "asset": {
             "digest": "sha256:3825cdfd05d6d20bce91fd50489e51cedbcfcb391437f77d16dfc837c0777d8e",
@@ -6032,36 +6061,40 @@
         "463617634": {
           "checkedAt": "2026-12-01T13:44:04.615Z",
           "ok": true
+        },
+        "465926586": {
+          "checkedAt": "2026-12-02T07:00:56.448Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:3825cdfd05d6d20bce91fd50489e51cedbcfcb391437f77d16dfc837c0777d8e",
-          "id": 813426366,
-          "name": "adblocker-v0.1.16.apk.zip",
-          "sha256": "3825cdfd05d6d20bce91fd50489e51cedbcfcb391437f77d16dfc837c0777d8e",
-          "size": 22144409,
-          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.16/adblocker-v0.1.16.apk.zip"
+          "digest": "sha256:0047166ed43546223287f24eed84c37088e57eb2a40007e35e3e128155a99b35",
+          "id": 821040068,
+          "name": "adblocker-v0.1.17.apk.zip",
+          "sha256": "0047166ed43546223287f24eed84c37088e57eb2a40007e35e3e128155a99b35",
+          "size": 22147957,
+          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.17/adblocker-v0.1.17.apk.zip"
         },
-        "body": "## What's Changed\n* Run initial filter list downloads in the background without blocking onboarding by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/112\n* Bump rust-toolchain from 1.100.0 to 1.100.1 by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/113\n* Bump EmbarkStudios/cargo-deny-action from 2.1.3 to 2.1.4 in the actions group across 1 directory by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/116\n* Bump hyper from 1.12.0 to 1.13.0 in /fuzz by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/114\n* Bump hyper from 1.12.0 to 1.13.0 by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/117\n* Bump anyhow from 1.0.104 to 1.0.105 by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/118\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.15...v0.1.16",
-        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.16",
+        "body": "**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.16...v0.1.17",
+        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.17",
         "immutable": true,
-        "name": "v0.1.16",
+        "name": "v0.1.17",
         "prerelease": false,
         "prop": {
           "author": "Mercury Li",
           "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
           "id": "adblocker",
           "name": "ADBlocker",
-          "version": "v0.1.16",
-          "versionCode": "17"
+          "version": "v0.1.17",
+          "versionCode": "18"
         },
-        "publishedAt": "2026-11-30T16:11:25Z",
-        "releaseId": 463617634,
-        "tag": "v0.1.16",
-        "tagCommit": "7f1df97094eb8292966d119a59d56cfcc5224db6",
-        "version": "v0.1.16",
-        "versionCode": 17
+        "publishedAt": "2026-12-02T07:00:17Z",
+        "releaseId": 465926586,
+        "tag": "v0.1.17",
+        "tagCommit": "edb0894dd8336510aeee8da65e3b706cacf425e1",
+        "version": "v0.1.17",
+        "versionCode": 18
       },
       "stars": {
         "count": 14,
