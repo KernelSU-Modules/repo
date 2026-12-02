@@ -1416,6 +1416,289 @@
         "verified": "self"
       }
     },
+    "COPG-VD": {
+      "content": {
+        "blobs": {
+          "README.md": "a3f89449a16aec36e4da2213df53738c046a2c40",
+          "docs/screenshots/en/device.png": "4dba4f4f0e1e9650bf430ef43b7b95bdb98b4cbb",
+          "docs/screenshots/en/spoofing.png": "ae704a96ae952c52f93c9e78430159530afab014",
+          "docs/screenshots/en/system.png": "b51806b6f208e28ad7966211b7e9d4402022ad8a",
+          "docs/screenshots/en/tools.png": "bd70116976e50791f2c0527f06554c4a06d96fa7",
+          "images/logo-wordmark.png": "a4b1637bb31125ca30427f5e4f7ef2b52b700bd3",
+          "module.yaml": "aa3f5b98552f6d4d8afa48ee076988f3914db026",
+          "module/webroot/icon.png": "49a308b480838015800e0953844c4430ef44b4e3"
+        },
+        "commit": "9dee6d77332ab7ece9341244b2c2d98d97bd96e2",
+        "fetchedAt": "2026-12-02T00:57:51.390Z",
+        "files": {
+          "README.md": "0a9066077498e003661251b8478f623689143f9cdd8486f12dc8092fb39473be",
+          "docs/screenshots/en/device.png": "716ae004ae8fff0ab98853abd0423d0f1f2e37dfa57a4106aa463c17fa5227fb",
+          "docs/screenshots/en/spoofing.png": "1d3918dca4ad59093a83df07e0306ff456c2516c0970ecf378e78637f240d05f",
+          "docs/screenshots/en/system.png": "159d6a366bc9c266b3b64933e472c3d67f16727ee251b0cb52b896fdedff79ed",
+          "docs/screenshots/en/tools.png": "30ac32ce4e2d56c01693827f674e13670a7b11e4d404e9a765e2330e55ed9ede",
+          "images/logo-wordmark.png": "efdfbe8401288641c110b558a8e4b5444897de6b887e982ee259b4e1cfe2f829",
+          "module.yaml": "c7bd43a5dbb6d8b9e202c1cfdf728203c5b4a78842ae2306beb8ab05c21b96bc",
+          "module/webroot/icon.png": "b4bb76883f8eb9e32eab1da0aa60b7616caf0b25deef748bb2a4d7bd843cec3a"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "VD171/COPG-VD",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-02T00:57:51.390Z",
+        "lastSuccessAt": "2026-12-02T00:57:51.390Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "COPG-VD",
+      "installationId": 186637840,
+      "maxStableVersionCode": 602000,
+      "maxVersionCode": 602000,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:7f5427db983aef5bbc205be9c861e1ee21b919a6e4ad5d4f5a9f72dd350453f4",
+            "id": 819749496,
+            "name": "COPG-VD-v6.20-vd.zip",
+            "sha256": "7f5427db983aef5bbc205be9c861e1ee21b919a6e4ad5d4f5a9f72dd350453f4",
+            "size": 898504,
+            "url": "https://github.com/VD171/COPG-VD/releases/download/v6.20-vd/COPG-VD-v6.20-vd.zip"
+          },
+          "body": "\n- The VDLU self-updater moves to engine v9, in step with the rest of the fleet. An update check now always returns promptly with a clear state (up to date, busy, offline, or failed) instead of ever stalling on an empty response, and a per-ABI install trims to the files that ABI needs rather than refetching the whole package.\n- Security: the bundled build-provenance metadata no longer names specific test devices; it records only the tested architecture.\n- The upstream project's Apache-2.0 license text now ships as LICENSE-APACHE. COPG-VD forks the upstream COPG under the GNU AGPL-3.0-or-later, and the bundled upstream code keeps its original Apache-2.0 license.\n- Documentation: the WebUI's network behavior is now described accurately across the README, the docs and the About tab. The module runs on your device, and only its update features reach the internet, and only when you use them. No functionality changed.\n- Housekeeping: refreshed the bundled update widget and its translations, code comments and project metadata to the shared fleet conventions.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.20-vd",
+          "immutable": true,
+          "name": "v6.20-vd",
+          "prerelease": false,
+          "prop": {
+            "author": "fork by VD171",
+            "description": "Spoof your device.",
+            "id": "COPG-VD",
+            "minMagisk": "20.4",
+            "name": "COPG-VD",
+            "support": "https://t.me/Priv8_VD",
+            "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
+            "version": "v6.20-vd",
+            "versionCode": "602000"
+          },
+          "publishedAt": "2026-12-01T23:40:20Z",
+          "releaseId": 465610978,
+          "tag": "v6.20-vd",
+          "tagCommit": "9dee6d77332ab7ece9341244b2c2d98d97bd96e2",
+          "version": "v6.20-vd",
+          "versionCode": 602000
+        }
+      ],
+      "repositoryId": 1120312669,
+      "seen": {
+        "271987593": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "272071654": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "272166588": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "272393072": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "273256377": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "273751758": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "280155679": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "286316214": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "365992969": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "366000119": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "367590813": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "392778417": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "403265203": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "406949961": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "420167000": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "430609673": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "430612192": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "435403539": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "438479652": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "441163513": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "446433361": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "448708418": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "449095634": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "449321143": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "453857395": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "457217833": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "459703430": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "465610978": {
+          "checkedAt": "2026-12-02T00:57:51.390Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:7f5427db983aef5bbc205be9c861e1ee21b919a6e4ad5d4f5a9f72dd350453f4",
+          "id": 819749496,
+          "name": "COPG-VD-v6.20-vd.zip",
+          "sha256": "7f5427db983aef5bbc205be9c861e1ee21b919a6e4ad5d4f5a9f72dd350453f4",
+          "size": 898504,
+          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.20-vd/COPG-VD-v6.20-vd.zip"
+        },
+        "body": "\n- The VDLU self-updater moves to engine v9, in step with the rest of the fleet. An update check now always returns promptly with a clear state (up to date, busy, offline, or failed) instead of ever stalling on an empty response, and a per-ABI install trims to the files that ABI needs rather than refetching the whole package.\n- Security: the bundled build-provenance metadata no longer names specific test devices; it records only the tested architecture.\n- The upstream project's Apache-2.0 license text now ships as LICENSE-APACHE. COPG-VD forks the upstream COPG under the GNU AGPL-3.0-or-later, and the bundled upstream code keeps its original Apache-2.0 license.\n- Documentation: the WebUI's network behavior is now described accurately across the README, the docs and the About tab. The module runs on your device, and only its update features reach the internet, and only when you use them. No functionality changed.\n- Housekeeping: refreshed the bundled update widget and its translations, code comments and project metadata to the shared fleet conventions.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.20-vd",
+        "immutable": true,
+        "name": "v6.20-vd",
+        "prerelease": false,
+        "prop": {
+          "author": "fork by VD171",
+          "description": "Spoof your device.",
+          "id": "COPG-VD",
+          "minMagisk": "20.4",
+          "name": "COPG-VD",
+          "support": "https://t.me/Priv8_VD",
+          "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
+          "version": "v6.20-vd",
+          "versionCode": "602000"
+        },
+        "publishedAt": "2026-12-01T23:40:20Z",
+        "releaseId": 465610978,
+        "tag": "v6.20-vd",
+        "tagCommit": "9dee6d77332ab7ece9341244b2c2d98d97bd96e2",
+        "version": "v6.20-vd",
+        "versionCode": 602000
+      },
+      "stars": {
+        "count": 181,
+        "fetchedAt": "2026-12-02T00:57:51.390Z",
+        "fullName": "VD171/COPG-VD",
+        "repositoryId": 1120312669,
+        "verified": "self"
+      }
+    },
     "CRecordEvolution": {
       "content": {
         "blobs": {
@@ -15272,13 +15555,13 @@
     "rkp_mfr_auto": {
       "content": {
         "blobs": {
-          "README.md": "d1ebf432e0d71b3bca1aac596fcef8caf056ad98",
+          "README.md": "4f942596cf6a989bda659b6af1fb92edb5bf5c3e",
           "module.yaml": "feede863ce402683a1d4c4377c1ae913d41567e2"
         },
-        "commit": "b276ab94a37e1197b14d415b52757ae4403ba663",
-        "fetchedAt": "2026-12-01T17:07:07.690Z",
+        "commit": "e3a183c438f11dfe217975713f457b324f964415",
+        "fetchedAt": "2026-12-02T00:57:51.390Z",
         "files": {
-          "README.md": "9695090f36bed42cd52ddda6ad0f67a3c17a6cff4cba997e3ef4734b15530986",
+          "README.md": "9b1313286191d966a6743dcd5ea8508381f502653d96af98cb71e5884305f6a7",
           "module.yaml": "47310fe6eb1e62b02d78d7bf2d4b8b5cf9d92fcffc9996569e1388545390118d"
         },
         "manifestPath": "module.yaml",
@@ -15287,8 +15570,8 @@
       "fullName": "Najip/RKP-Mfr-Auto-Match",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-01T17:07:07.690Z",
-        "lastSuccessAt": "2026-12-01T17:07:07.690Z",
+        "lastAttemptAt": "2026-12-02T00:57:51.390Z",
+        "lastSuccessAt": "2026-12-02T00:57:51.390Z",
         "message": null,
         "status": "ok"
       },
@@ -15541,8 +15824,8 @@
         "versionCode": 1799930633
       },
       "stars": {
-        "count": 54,
-        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "count": 56,
+        "fetchedAt": "2026-12-02T00:57:51.390Z",
         "fullName": "Najip/RKP-Mfr-Auto-Match",
         "repositoryId": 1473831144,
         "verified": "self"
