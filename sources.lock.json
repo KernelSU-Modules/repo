@@ -3448,17 +3448,47 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-02T09:21:41.031Z",
-        "lastSuccessAt": "2026-12-02T09:21:41.031Z",
+        "lastAttemptAt": "2026-12-02T10:12:04.266Z",
+        "lastSuccessAt": "2026-12-02T10:12:04.266Z",
         "message": null,
         "status": "ok"
       },
       "id": "MagicNet",
       "installationId": 172483675,
-      "maxStableVersionCode": 10622,
-      "maxVersionCode": 10622,
+      "maxStableVersionCode": 10623,
+      "maxVersionCode": 10623,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:c92d4e8430b70812f40e03a3797925eb8dedd79e8180db94196dcbf4308def9d",
+            "id": 821677805,
+            "name": "MagicNet-full.zip",
+            "sha256": "c92d4e8430b70812f40e03a3797925eb8dedd79e8180db94196dcbf4308def9d",
+            "size": 61599725,
+            "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.5/MagicNet-full.zip"
+          },
+          "body": "# MagicNet v1.9.5\n\n- 节点页只默认展开首组。点一下节点即可切换，核心确认后更新选中项。其他组、测速和诊断按需展开。\n- 订阅设置可保留单个 Clash/Mihomo 来源中的 `select` 和 `url-test` 策略组。切换设置时，已有订阅会自动刷新。无效策略组会让本次更新失败，之前的配置继续使用。\n- 概览连接状态会显示 TUN 路由告警，即使代理探测仍然成功。\n\n\nRecipe snapshot: 444bf510e165d8e5881246bfa9df87549ecc2856\nSource commit: 84e675410cbbcd8dc4dc280af506af3e419de0f0\n\n<!-- magicnet-release run=46850101546 artifact=15591393231 snapshot=444bf510e165d8e5881246bfa9df87549ecc2856 -->\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.5",
+          "immutable": true,
+          "name": "MagicNet-10623-v1.9.5",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
+            "id": "MagicNet",
+            "name": "MagicNet",
+            "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
+            "version": "v1.9.5",
+            "versionCode": "10623"
+          },
+          "publishedAt": "2026-12-02T10:12:04Z",
+          "releaseId": 466119013,
+          "tag": "v1.9.5",
+          "tagCommit": "444bf510e165d8e5881246bfa9df87549ecc2856",
+          "version": "v1.9.5",
+          "versionCode": 10623
+        },
         {
           "asset": {
             "digest": "sha256:b5500eb36d0b8adc6d4ce1136146d54e9d82ccfd1c520b0c508cb032145cad36",
@@ -3728,36 +3758,6 @@
           "tagCommit": "8e9d6cf4232bd38488e6cc012813d885dac07faf",
           "version": "v1.8.5",
           "versionCode": 10613
-        },
-        {
-          "asset": {
-            "digest": "sha256:2e1c64925bf90de27fb030eaae1807a2685ecaf27475086d9932e4557b037b68",
-            "id": 704184289,
-            "name": "MagicNet-full.zip",
-            "sha256": "2e1c64925bf90de27fb030eaae1807a2685ecaf27475086d9932e4557b037b68",
-            "size": 65461674,
-            "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.8.4/MagicNet-full.zip"
-          },
-          "body": "# MagicNet v1.8.4\n\n修复 [#434](https://github.com/LIghtJUNction/MagicNet/issues/434)：未设置订阅 User-Agent 时，curl 默认标识可能被订阅服务或 CDN 以 HTTP 403 拒绝。现在默认标识遇到 403 时，同一次更新内改用 `clash.meta` 重试一次；该值不会写入配置，也不会覆盖用户自定义的 User-Agent。仍被拒绝时，日志提示在订阅设置中选择客户端 User-Agent。\n\n订阅地址解析把 IPv4-mapped IPv6（`::ffff:a.b.c.d`）按嵌入的 IPv4 校验和钉选，避免 Rust 与 shell 双重校验不一致导致公网地址被误拒。\n\nMCP 通用 `magicnet_file_read` 不再读取路由/屏蔽域名清单、`block.conf` 和 `proxy-chain.json`；通用 `magicnet_cli` 拒绝人类 `warp`/`node`/`route`/`block` 默认清单。具名的 `magicnet_node_list`、`magicnet_node_current`、`magicnet_block_list` 仍可显式使用。删除无调用方的 `magicnet_prepare_singbox_nodes` 包装。\n\n本地验证：源码 Rust fmt/clippy/全部测试与 106 项 shell 主机回归通过（含真实 curl+HTTPS 的 403 回退用例）；配方检查与发布脚本测试通过。未进行真机安装验收；#434 的修复基于用户日志中的 HTTP 403，尚需报告者在设备上确认。\n\nRecipe commit: 9768fe6430efa56290e495964b75e9acc0e8ad17\nImplementation commit: d22086d28499ceb25c9f2b7d965e783ded6c286a\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.8.4",
-          "immutable": true,
-          "name": "MagicNet-10612-v1.8.4",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
-            "id": "MagicNet",
-            "name": "MagicNet",
-            "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
-            "version": "v1.8.4",
-            "versionCode": "10612"
-          },
-          "publishedAt": "2026-11-03T03:52:07Z",
-          "releaseId": 432258496,
-          "tag": "v1.8.4",
-          "tagCommit": "9768fe6430efa56290e495964b75e9acc0e8ad17",
-          "version": "v1.8.4",
-          "versionCode": 10612
         }
       ],
       "repositoryId": 998453022,
@@ -4003,21 +4003,25 @@
         "463072426": {
           "checkedAt": "2026-11-30T08:13:04.591Z",
           "ok": true
+        },
+        "466119013": {
+          "checkedAt": "2026-12-02T10:12:04.266Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:b5500eb36d0b8adc6d4ce1136146d54e9d82ccfd1c520b0c508cb032145cad36",
-          "id": 811754632,
+          "digest": "sha256:c92d4e8430b70812f40e03a3797925eb8dedd79e8180db94196dcbf4308def9d",
+          "id": 821677805,
           "name": "MagicNet-full.zip",
-          "sha256": "b5500eb36d0b8adc6d4ce1136146d54e9d82ccfd1c520b0c508cb032145cad36",
-          "size": 61446052,
-          "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.4/MagicNet-full.zip"
+          "sha256": "c92d4e8430b70812f40e03a3797925eb8dedd79e8180db94196dcbf4308def9d",
+          "size": 61599725,
+          "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.5/MagicNet-full.zip"
         },
-        "body": "# MagicNet v1.9.4\n\n订阅服务器返回 HTTP 404 或 410 时，更新在下载阶段结束并提示检查链接。之前已验证的配置和服务状态保留，避免用旧缓存重新转换和重启。临时网络错误仍可使用已验证的同源缓存。\n\n\nRecipe snapshot: 177fc9feb4738099c358deaebd5cbf60a283f2b2\nSource commit: dd003f9467659b31f72476c50c59326c1c71a79f\n\n<!-- magicnet-release run=46374140007 artifact=15357952163 snapshot=177fc9feb4738099c358deaebd5cbf60a283f2b2 -->\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.4",
+        "body": "# MagicNet v1.9.5\n\n- 节点页只默认展开首组。点一下节点即可切换，核心确认后更新选中项。其他组、测速和诊断按需展开。\n- 订阅设置可保留单个 Clash/Mihomo 来源中的 `select` 和 `url-test` 策略组。切换设置时，已有订阅会自动刷新。无效策略组会让本次更新失败，之前的配置继续使用。\n- 概览连接状态会显示 TUN 路由告警，即使代理探测仍然成功。\n\n\nRecipe snapshot: 444bf510e165d8e5881246bfa9df87549ecc2856\nSource commit: 84e675410cbbcd8dc4dc280af506af3e419de0f0\n\n<!-- magicnet-release run=46850101546 artifact=15591393231 snapshot=444bf510e165d8e5881246bfa9df87549ecc2856 -->\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.5",
         "immutable": true,
-        "name": "MagicNet-10622-v1.9.4",
+        "name": "MagicNet-10623-v1.9.5",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -4025,15 +4029,15 @@
           "id": "MagicNet",
           "name": "MagicNet",
           "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
-          "version": "v1.9.4",
-          "versionCode": "10622"
+          "version": "v1.9.5",
+          "versionCode": "10623"
         },
-        "publishedAt": "2026-11-30T08:13:04Z",
-        "releaseId": 463072426,
-        "tag": "v1.9.4",
-        "tagCommit": "177fc9feb4738099c358deaebd5cbf60a283f2b2",
-        "version": "v1.9.4",
-        "versionCode": 10622
+        "publishedAt": "2026-12-02T10:12:04Z",
+        "releaseId": 466119013,
+        "tag": "v1.9.5",
+        "tagCommit": "444bf510e165d8e5881246bfa9df87549ecc2856",
+        "version": "v1.9.5",
+        "versionCode": 10623
       },
       "stars": {
         "count": 238,
@@ -15367,8 +15371,8 @@
         "versionCode": 187
       },
       "stars": {
-        "count": 8,
-        "fetchedAt": "2026-12-01T01:15:13.323Z",
+        "count": 9,
+        "fetchedAt": "2026-12-02T10:12:04.266Z",
         "fullName": "706412584/ColorOS-thermal",
         "repositoryId": 1445900163,
         "verified": "self"
