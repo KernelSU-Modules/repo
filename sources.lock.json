@@ -3378,8 +3378,8 @@
         "versionCode": 62
       },
       "stars": {
-        "count": 26,
-        "fetchedAt": "2026-12-01T01:15:13.323Z",
+        "count": 27,
+        "fetchedAt": "2026-12-02T01:46:04.270Z",
         "fullName": "starlifezzz/Logd_Disabler_ColorOS16",
         "repositoryId": 1214139400,
         "verified": "self"
@@ -7168,17 +7168,46 @@
       "fullName": "lihenggui/bigbrother",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-01T13:44:04.615Z",
-        "lastSuccessAt": "2026-12-01T13:44:04.615Z",
+        "lastAttemptAt": "2026-12-02T01:46:04.270Z",
+        "lastSuccessAt": "2026-12-02T01:46:04.270Z",
         "message": null,
         "status": "ok"
       },
       "id": "big_brother",
       "installationId": 183938023,
-      "maxStableVersionCode": 14,
-      "maxVersionCode": 14,
+      "maxStableVersionCode": 15,
+      "maxVersionCode": 15,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:63c4c1accd9f917581cbd07d90be29db6a70ba62456245f709eb9c547186c26f",
+            "id": 820135090,
+            "name": "big_brother-v0.6.1.apk.zip",
+            "sha256": "63c4c1accd9f917581cbd07d90be29db6a70ba62456245f709eb9c547186c26f",
+            "size": 9933931,
+            "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.1/big_brother-v0.6.1.apk.zip"
+          },
+          "body": "## What's Changed\n* Split Jail control plane into sandbox.db and bound telemetry with FIFO eviction by @lihenggui in https://github.com/lihenggui/bigbrother/pull/229\n* Release v0.6.1 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/230\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.6.0...v0.6.1",
+          "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.6.1",
+          "immutable": true,
+          "name": "v0.6.1",
+          "prerelease": false,
+          "prop": {
+            "author": "Mercury Li",
+            "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
+            "id": "big_brother",
+            "name": "Big Brother",
+            "version": "v0.6.1",
+            "versionCode": "15"
+          },
+          "publishedAt": "2026-12-02T01:45:40Z",
+          "releaseId": 465700106,
+          "tag": "v0.6.1",
+          "tagCommit": "6c7ac2a2bf947372a64e9ae6721084a10696092f",
+          "version": "v0.6.1",
+          "versionCode": 15
+        },
         {
           "asset": {
             "digest": "sha256:9471c4477d3d30c1a163e09aee6ea1dfd57043194762118fea545821d4bf6ff5",
@@ -7250,36 +7279,40 @@
         "463959312": {
           "checkedAt": "2026-12-01T13:44:04.615Z",
           "ok": true
+        },
+        "465700106": {
+          "checkedAt": "2026-12-02T01:46:04.270Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:9471c4477d3d30c1a163e09aee6ea1dfd57043194762118fea545821d4bf6ff5",
-          "id": 814496066,
-          "name": "big_brother-v0.6.0.apk.zip",
-          "sha256": "9471c4477d3d30c1a163e09aee6ea1dfd57043194762118fea545821d4bf6ff5",
-          "size": 9851995,
-          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.0/big_brother-v0.6.0.apk.zip"
+          "digest": "sha256:63c4c1accd9f917581cbd07d90be29db6a70ba62456245f709eb9c547186c26f",
+          "id": 820135090,
+          "name": "big_brother-v0.6.1.apk.zip",
+          "sha256": "63c4c1accd9f917581cbd07d90be29db6a70ba62456245f709eb9c547186c26f",
+          "size": 9933931,
+          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.1/big_brother-v0.6.1.apk.zip"
         },
-        "body": "## What's Changed\n* Skip permission-matrix emulators for app-only pull requests by @lihenggui in https://github.com/lihenggui/bigbrother/pull/209\n* Prepare the app for more languages by @lihenggui in https://github.com/lihenggui/bigbrother/pull/210\n* Add eleven languages by @lihenggui in https://github.com/lihenggui/bigbrother/pull/211\n* Describe the app in the store in every shipped language by @lihenggui in https://github.com/lihenggui/bigbrother/pull/212\n* Show recent access activity on Jail items by @lihenggui in https://github.com/lihenggui/bigbrother/pull/213\n* Add sandbox storage inspection, export and clear commands by @lihenggui in https://github.com/lihenggui/bigbrother/pull/214\n* Browse, export and clear apps' isolated storage by @lihenggui in https://github.com/lihenggui/bigbrother/pull/215\n* Harden isolated storage moves, retired recovery and selection motion by @lihenggui in https://github.com/lihenggui/bigbrother/pull/216\n* Allow Android 14+ selected photos while isolating storage by @lihenggui in https://github.com/lihenggui/bigbrother/pull/217\n* Add Jail default presets and highlight newly auto-isolated apps by @lihenggui in https://github.com/lihenggui/bigbrother/pull/218\n* Send full preset map to daemon and note selected photos in summary by @lihenggui in https://github.com/lihenggui/bigbrother/pull/219\n* Reorganize documentation for current recording and Jail features by @lihenggui in https://github.com/lihenggui/bigbrother/pull/222\n* Bump clap from 4.6.9 to 4.6.10 by @dependabot[bot] in https://github.com/lihenggui/bigbrother/pull/220\n* Update Gradle, Android Gradle plugin and lint by @lihenggui in https://github.com/lihenggui/bigbrother/pull/226\n* Publish both .apk and .apk.zip in releases by @lihenggui in https://github.com/lihenggui/bigbrother/pull/227\n* Release v0.6.0 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/228\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.5.0...v0.6.0",
-        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.6.0",
+        "body": "## What's Changed\n* Split Jail control plane into sandbox.db and bound telemetry with FIFO eviction by @lihenggui in https://github.com/lihenggui/bigbrother/pull/229\n* Release v0.6.1 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/230\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.6.0...v0.6.1",
+        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.6.1",
         "immutable": true,
-        "name": "v0.6.0",
+        "name": "v0.6.1",
         "prerelease": false,
         "prop": {
           "author": "Mercury Li",
           "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
           "id": "big_brother",
           "name": "Big Brother",
-          "version": "v0.6.0",
-          "versionCode": "14"
+          "version": "v0.6.1",
+          "versionCode": "15"
         },
-        "publishedAt": "2026-11-30T21:20:23Z",
-        "releaseId": 463959312,
-        "tag": "v0.6.0",
-        "tagCommit": "264b39a40b437c44cc53a060904b220919c97ca3",
-        "version": "v0.6.0",
-        "versionCode": 14
+        "publishedAt": "2026-12-02T01:45:40Z",
+        "releaseId": 465700106,
+        "tag": "v0.6.1",
+        "tagCommit": "6c7ac2a2bf947372a64e9ae6721084a10696092f",
+        "version": "v0.6.1",
+        "versionCode": 15
       },
       "stars": {
         "count": 3,
@@ -15555,13 +15588,13 @@
     "rkp_mfr_auto": {
       "content": {
         "blobs": {
-          "README.md": "4f942596cf6a989bda659b6af1fb92edb5bf5c3e",
+          "README.md": "aeee8a447d69831d52198a8c3135bd3516960943",
           "module.yaml": "feede863ce402683a1d4c4377c1ae913d41567e2"
         },
-        "commit": "e3a183c438f11dfe217975713f457b324f964415",
-        "fetchedAt": "2026-12-02T00:57:51.390Z",
+        "commit": "f0c2b0ed1536f9c38ed63d7e28ec71bce135343c",
+        "fetchedAt": "2026-12-02T01:46:04.270Z",
         "files": {
-          "README.md": "9b1313286191d966a6743dcd5ea8508381f502653d96af98cb71e5884305f6a7",
+          "README.md": "79749c1630dee0625e9a2ea72ecc18be47aafc2240abb410d0b709910c7ba6b3",
           "module.yaml": "47310fe6eb1e62b02d78d7bf2d4b8b5cf9d92fcffc9996569e1388545390118d"
         },
         "manifestPath": "module.yaml",
@@ -15570,8 +15603,8 @@
       "fullName": "Najip/RKP-Mfr-Auto-Match",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-02T00:57:51.390Z",
-        "lastSuccessAt": "2026-12-02T00:57:51.390Z",
+        "lastAttemptAt": "2026-12-02T01:46:04.270Z",
+        "lastSuccessAt": "2026-12-02T01:46:04.270Z",
         "message": null,
         "status": "ok"
       },
