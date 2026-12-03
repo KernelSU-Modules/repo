@@ -2784,8 +2784,8 @@
         "versionCode": 452
       },
       "stars": {
-        "count": 21,
-        "fetchedAt": "2026-12-01T15:02:16.241Z",
+        "count": 22,
+        "fetchedAt": "2026-12-03T15:29:38.189Z",
         "fullName": "yunyu614/AutoPurge-Pro",
         "repositoryId": 1442603685,
         "verified": "self"
@@ -3572,14 +3572,14 @@
     "MagicNet": {
       "content": {
         "blobs": {
-          "README.md": "3f3779a505811a6fb683fcc88d84ec743c14f465",
+          "README.md": "e000b3b2ad0d236f4726aca2f9c3b44c5a3ffd1e",
           "icon.png": "926257fcbd9316dcfe7844695071347395680fdb",
           "module.yaml": "f465bff455fc03751f2fff8d8f00b082127c0d5d"
         },
-        "commit": "2d7488b058d2d1fca4f195778d53a4f6d086f443",
-        "fetchedAt": "2026-12-03T15:06:29.359Z",
+        "commit": "b55cf22c2778dc8dab04d380bfcea14f6f268604",
+        "fetchedAt": "2026-12-03T15:29:38.189Z",
         "files": {
-          "README.md": "ddc068c36e0ab0af6d802e6c44b6c5a48bb928fe1c0bac8851c46165d4ad0706",
+          "README.md": "a8d4442ef964a49c3a18d5d7a2179825523a3452d1aecb5376b143a9fed061b5",
           "icon.png": "3c34d4d23d484c3b39b56cec30a58911cb3cb01c090fb054883aa3b0dea6bf1e",
           "module.yaml": "5f9e544c585e35d408fc6484cbe95e0d74faaf923f1cb8cb2fa322da48177a48"
         },
@@ -3589,8 +3589,8 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-03T15:06:29.359Z",
-        "lastSuccessAt": "2026-12-03T15:06:29.359Z",
+        "lastAttemptAt": "2026-12-03T15:29:38.189Z",
+        "lastSuccessAt": "2026-12-03T15:29:38.189Z",
         "message": null,
         "status": "ok"
       },
@@ -17759,10 +17759,10 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-02T08:35:29.896Z",
+        "lastAttemptAt": "2026-12-03T15:29:38.189Z",
         "lastSuccessAt": "2026-12-02T08:35:29.896Z",
-        "message": null,
-        "status": "ok"
+        "message": "content-invalid: module.yaml or a referenced file is invalid on branch \"main\" (manifest-missing)",
+        "status": "stale"
       },
       "id": "ssmcp",
       "installationId": 172483675,
@@ -17942,6 +17942,12 @@
         "466013184": {
           "checkedAt": "2026-12-02T08:35:29.896Z",
           "ok": true
+        },
+        "467948567": {
+          "checkedAt": "2026-12-03T15:29:38.189Z",
+          "code": "asset-none",
+          "message": "Release v0.11.0 has no asset matching \"ssmcp-magisk-arm64.zip\".",
+          "ok": false
         }
       },
       "stable": {
