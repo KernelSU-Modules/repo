@@ -2592,17 +2592,46 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-03T20:04:34.706Z",
-        "lastSuccessAt": "2026-12-03T20:04:34.706Z",
+        "lastAttemptAt": "2026-12-03T20:06:02.070Z",
+        "lastSuccessAt": "2026-12-03T20:06:02.070Z",
         "message": null,
         "status": "ok"
       },
       "id": "Clear_Rubbish",
       "installationId": 179494625,
-      "maxStableVersionCode": 453,
-      "maxVersionCode": 453,
+      "maxStableVersionCode": 454,
+      "maxVersionCode": 454,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:f7c490e69dbab8937d1affd1eb56cd01338684615eaf3df2b339137240fc1d38",
+            "id": 828821893,
+            "name": "Clear_Rubbish-454-4.5.4.zip",
+            "sha256": "f7c490e69dbab8937d1affd1eb56cd01338684615eaf3df2b339137240fc1d38",
+            "size": 3798068,
+            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v4.5.4/Clear_Rubbish-454-4.5.4.zip"
+          },
+          "body": "# AutoPurge Pro v4.5.4\n\n统一版本标识。\n\n扫描引擎内部的版本字符串还停在 4.5.0，排查问题时容易误判成旧版。现在引擎、模块、界面三处版本号统一为 4.5.4，功能与 v4.5.3 完全一致。\n\n## 功能修复（继承自 v4.5.3）\n\n- 概览统计不再全零：`status` 的统计改读 `stats` 层级\n- 界面不再卡顿：去掉命令串行队列、清理后台化、搜索防抖、概览节流\n- 下次执行时间正常计算，支持每天两个时间点（`0 0` 与 `0 12` 各一条）\n\n## 安装\n\n下载 `Clear_Rubbish-454-4.5.4.zip`，在 KernelSU / APatch / Magisk 里本地安装。\n",
+          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v4.5.4",
+          "immutable": true,
+          "name": "AutoPurge Pro v4.5.4 · 版本标识统一",
+          "prerelease": false,
+          "prop": {
+            "author": "liancan",
+            "description": "Android Root cleanup, file organization and scheduled maintenance with WebUI",
+            "id": "Clear_Rubbish",
+            "name": "AutoPurge Pro",
+            "version": "v4.5.4",
+            "versionCode": "454"
+          },
+          "publishedAt": "2026-12-03T20:05:02Z",
+          "releaseId": 468281062,
+          "tag": "v4.5.4",
+          "tagCommit": "028fb483be91e639f2e1620b3f9c97fa3daaedfe",
+          "version": "v4.5.4",
+          "versionCode": 454
+        },
         {
           "asset": {
             "digest": "sha256:112c4247944126b1c0d99e9c2d3a8176ae2e6ab422dc7c05e38f9abb3bf0dc96",
@@ -2785,36 +2814,40 @@
         "468279459": {
           "checkedAt": "2026-12-03T20:04:34.706Z",
           "ok": true
+        },
+        "468281062": {
+          "checkedAt": "2026-12-03T20:06:02.070Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:112c4247944126b1c0d99e9c2d3a8176ae2e6ab422dc7c05e38f9abb3bf0dc96",
-          "id": 828817980,
-          "name": "Clear_Rubbish-453-4.5.3.zip",
-          "sha256": "112c4247944126b1c0d99e9c2d3a8176ae2e6ab422dc7c05e38f9abb3bf0dc96",
-          "size": 3798069,
-          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v4.5.3/Clear_Rubbish-453-4.5.3.zip"
+          "digest": "sha256:f7c490e69dbab8937d1affd1eb56cd01338684615eaf3df2b339137240fc1d38",
+          "id": 828821893,
+          "name": "Clear_Rubbish-454-4.5.4.zip",
+          "sha256": "f7c490e69dbab8937d1affd1eb56cd01338684615eaf3df2b339137240fc1d38",
+          "size": 3798068,
+          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v4.5.4/Clear_Rubbish-454-4.5.4.zip"
         },
-        "body": "# AutoPurge Pro v4.5.3\n\n这一版修的是「点完没反应」和「数字全是 0」。\n\n## 修正\n\n**概览统计永远是 0**\n\n`status` 的统计数字在 `stats` 对象里，前端却从顶层读 `total_files`，取到的一直是 undefined，渲染成 0。现在改成读 `stats.*`，累计文件、目录、释放空间、上次清理时间都能正常显示。\n\n**界面卡顿与卡死**\n\n三个原因叠一起：\n\n1. 所有后台命令走一条串行队列，一条慢命令会把后面的操作全部堵住\n2. 清理操作同步等待，最长要等 5 分钟\n3. 搜索框每按一个键就全量重绘列表\n\n改法：\n\n- 去掉串行队列，命令并发执行\n- 立即清理也改成后台任务，点完立刻返回，轮询结果后自动刷新\n- 搜索输入加 220ms 防抖\n- 概览刷新加 3 秒节流\n- 命令超时从 180s / 120s 收敛到 90s / 45s\n\n实测所有命令响应时间：\n\n```\nstatus            949ms\nscan apps         111ms\nscan cache        177ms\nscan system       168ms\nscan corpse       134ms\nscan storage      279ms\n```\n\n**下次执行时间永远是 0**\n\n`next_run_epoch` 只在间隔模式下计算，每天模式直接置 0，设置页一直显示「尚未计算」。设备上的 `date` 是 toybox，不支持 `-d`，改成手动求当天零点再加偏移。\n\n**第二个执行时间不生效**\n\n配置里一直有 `Set_Time2`，状态接口也返回了 `t2`，但定时脚本从没读过它，crontab 只写一条。现在支持两个时间点：\n\n```\n0 0 * * *   Main.sh\n0 12 * * *  Main.sh\n```\n\n设置页也加了「第二次」输入框，留空就是每天一次。\n\n**清理后列表刷新**\n\n原来固定等 3.5 秒就重扫，清理没跑完时会读到中间状态。现在轮询结果文件，确认后台任务结束再刷新。\n\n## 安装\n\n下载 `Clear_Rubbish-453-4.5.3.zip`，在 KernelSU / APatch / Magisk 里本地安装。\n\n升级不覆盖已有配置。\n",
-        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v4.5.3",
+        "body": "# AutoPurge Pro v4.5.4\n\n统一版本标识。\n\n扫描引擎内部的版本字符串还停在 4.5.0，排查问题时容易误判成旧版。现在引擎、模块、界面三处版本号统一为 4.5.4，功能与 v4.5.3 完全一致。\n\n## 功能修复（继承自 v4.5.3）\n\n- 概览统计不再全零：`status` 的统计改读 `stats` 层级\n- 界面不再卡顿：去掉命令串行队列、清理后台化、搜索防抖、概览节流\n- 下次执行时间正常计算，支持每天两个时间点（`0 0` 与 `0 12` 各一条）\n\n## 安装\n\n下载 `Clear_Rubbish-454-4.5.4.zip`，在 KernelSU / APatch / Magisk 里本地安装。\n",
+        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v4.5.4",
         "immutable": true,
-        "name": "AutoPurge Pro v4.5.3 · 修复全零统计与界面卡顿",
+        "name": "AutoPurge Pro v4.5.4 · 版本标识统一",
         "prerelease": false,
         "prop": {
           "author": "liancan",
           "description": "Android Root cleanup, file organization and scheduled maintenance with WebUI",
           "id": "Clear_Rubbish",
           "name": "AutoPurge Pro",
-          "version": "v4.5.3",
-          "versionCode": "453"
+          "version": "v4.5.4",
+          "versionCode": "454"
         },
-        "publishedAt": "2026-12-03T20:04:00Z",
-        "releaseId": 468279459,
-        "tag": "v4.5.3",
-        "tagCommit": "529d3ac5cbec6d674d51bdd70db75296cd0250c3",
-        "version": "v4.5.3",
-        "versionCode": 453
+        "publishedAt": "2026-12-03T20:05:02Z",
+        "releaseId": 468281062,
+        "tag": "v4.5.4",
+        "tagCommit": "028fb483be91e639f2e1620b3f9c97fa3daaedfe",
+        "version": "v4.5.4",
+        "versionCode": 454
       },
       "stars": {
         "count": 22,
