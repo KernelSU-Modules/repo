@@ -13781,8 +13781,8 @@
       "fullName": "jjh138792/MirageForge",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-02T05:08:10.026Z",
-        "lastSuccessAt": "2026-12-02T05:08:10.026Z",
+        "lastAttemptAt": "2026-12-03T12:38:33.847Z",
+        "lastSuccessAt": "2026-12-03T12:38:33.847Z",
         "message": null,
         "status": "ok"
       },
@@ -14141,6 +14141,12 @@
         },
         "465841952": {
           "checkedAt": "2026-12-02T05:08:10.026Z",
+          "code": "version-not-newer",
+          "message": "versionCode 1300 is already used by the release 1.3.0. Publish a new release with a versionCode above 1300.",
+          "ok": false
+        },
+        "467723745": {
+          "checkedAt": "2026-12-03T12:38:33.847Z",
           "code": "version-not-newer",
           "message": "versionCode 1300 is already used by the release 1.3.0. Publish a new release with a versionCode above 1300.",
           "ok": false
