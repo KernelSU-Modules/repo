@@ -2556,17 +2556,46 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-03T11:06:42.954Z",
-        "lastSuccessAt": "2026-12-03T11:06:42.954Z",
+        "lastAttemptAt": "2026-12-03T11:27:03.265Z",
+        "lastSuccessAt": "2026-12-03T11:27:03.265Z",
         "message": null,
         "status": "ok"
       },
       "id": "Clear_Rubbish",
       "installationId": 179494625,
-      "maxStableVersionCode": 451,
-      "maxVersionCode": 451,
+      "maxStableVersionCode": 452,
+      "maxVersionCode": 452,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:3abb598d9452cbd4979c2275ac00f86f0a332e851c6575224646e0c2e5e99919",
+            "id": 826881406,
+            "name": "Clear_Rubbish-452-4.5.2.zip",
+            "sha256": "3abb598d9452cbd4979c2275ac00f86f0a332e851c6575224646e0c2e5e99919",
+            "size": 3796544,
+            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v4.5.2/Clear_Rubbish-452-4.5.2.zip"
+          },
+          "body": "# AutoPurge Pro v4.5.2\n\n修复安装向导与当前功能不一致的问题。\n\n## 修正\n\n**安装向导重写**\n\n旧向导第一问还是「文件智能分类整理」——那个功能在 v4.5.0 已经整条移除了，选中它不会有任何效果，只会让人以为开启了什么。\n\n现在改成四个实际问题：\n\n```\n[1/4] 自动清理总开关    关闭后所有自动任务都不执行，手动清理不受影响\n[2/4] 定时清理          每天 00:00 自动执行一次\n[3/4] APK 安装包清理    仅清理下载目录内的安装包\n[4/4] 模块残留清理      仅清理本模块目录内的 .bak 备份\n```\n\n每一项都会真实写入配置文件。\n\n**安装横幅更新**\n\n安装时显示的版本号和更新摘要还是 v4.4.2 的，现在同步为 v4.5.2，列出这一版的实际变化。\n\n## 说明\n\n安装过程中出现的这两行不是错误：\n\n```\ncp: can't stat '/dev/tmp/system.prop': No such file or directory\ncp: can't stat '/dev/tmp/service.sh': No such file or directory\n```\n\n这是 KernelSU 安装框架在找可选文件，模块没有提供这些文件，跳过即可，不影响安装结果。\n\n## 安装\n\n下载 `Clear_Rubbish-452-4.5.2.zip`，在 KernelSU / APatch / Magisk 里本地安装。\n\n升级不覆盖已有配置。\n",
+          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v4.5.2",
+          "immutable": true,
+          "name": "AutoPurge Pro v4.5.2 · 安装向导重写",
+          "prerelease": false,
+          "prop": {
+            "author": "liancan",
+            "description": "Android Root cleanup, file organization and scheduled maintenance with WebUI",
+            "id": "Clear_Rubbish",
+            "name": "AutoPurge Pro",
+            "version": "v4.5.2",
+            "versionCode": "452"
+          },
+          "publishedAt": "2026-12-03T11:26:49Z",
+          "releaseId": 467642391,
+          "tag": "v4.5.2",
+          "tagCommit": "9ff874e3b5fd33f7796f072a808658522fcf7fbf",
+          "version": "v4.5.2",
+          "versionCode": 452
+        },
         {
           "asset": {
             "digest": "sha256:87b9e664aace9d58372e3454c3a51b96c9f60819afb708580b0424a42e6191c1",
@@ -2683,36 +2712,40 @@
         "467618739": {
           "checkedAt": "2026-12-03T11:06:42.954Z",
           "ok": true
+        },
+        "467642391": {
+          "checkedAt": "2026-12-03T11:27:03.265Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:87b9e664aace9d58372e3454c3a51b96c9f60819afb708580b0424a42e6191c1",
-          "id": 826811738,
-          "name": "Clear_Rubbish-451-4.5.1.zip",
-          "sha256": "87b9e664aace9d58372e3454c3a51b96c9f60819afb708580b0424a42e6191c1",
-          "size": 3796458,
-          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v4.5.1/Clear_Rubbish-451-4.5.1.zip"
+          "digest": "sha256:3abb598d9452cbd4979c2275ac00f86f0a332e851c6575224646e0c2e5e99919",
+          "id": 826881406,
+          "name": "Clear_Rubbish-452-4.5.2.zip",
+          "sha256": "3abb598d9452cbd4979c2275ac00f86f0a332e851c6575224646e0c2e5e99919",
+          "size": 3796544,
+          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v4.5.2/Clear_Rubbish-452-4.5.2.zip"
         },
-        "body": "# AutoPurge Pro v4.5.1\n\n**装上就能用，不用为每个应用手写清理路径。**\n\n这次是大版本重构：新增独立的扫描引擎，界面整份重写，同时把原来容易误删的地方补上了硬性拦截。\n\n## 新增\n\n**独立扫描引擎**\n\n`engine/autopurge_scan`，纯 C 编写、静态链接、698KB、零运行时依赖。本机 gcc 直接交叉编译出 Android 可执行文件，不需要 NDK。\n\n```\napps      应用清单（读系统包文件，不依赖 pm 命令）\ncache     各应用缓存占用，支持分页\nsystem    系统垃圾，按品牌规则表\ncorpse    卸载残留\nappsize   应用真实总占用（私有数据 + Android/data + obb）\nstorage   大文件排行与类型统计\nbrand     设备品牌识别\nclean     清理执行器\n```\n\n**清理执行器**\n\n扫描与删除彻底分离。执行器拿到路径后过六道检查：绝对路径、无危险字符、落在允许根目录、逐级无符号链接、不命中保护名单、目标类型正确。默认 dry-run，加 `--apply` 才删。\n\n删除目录时清空内容但保留目录本身，避免应用因缓存目录缺失而重建失败。\n\n**应用占用分析**\n\n统计私有数据、`Android/data` 与 `obb` 的真实占用。实测能直接看出哪些是游戏资源、哪些是应用数据——比如预装的游戏动辄十几个 GB 占在 `Android/data` 里，以前根本看不见。\n\n**品牌分段规则**\n\n系统垃圾规则按小米 / 华为 / OPPO / vivo / 三星分段，引擎只加载通用段和本机品牌段。加新品牌只需往表里加一段。\n\n## 变更\n\n- **WebUI 全部重写**，四入口：概览 / 清理 / 规则 / 设置\n- 清理操作改为后台任务，点完立即返回，不再卡界面\n- 自动清理总开关外置到首页，六个子任务折叠收纳\n- 应用缓存列表支持分页、搜索、全选、批量勾选\n- 底栏字号 10px → 12px，对比度提升\n- 安装后默认功能全开\n\n## 移除\n\n- **文件整理 / 归档功能整条移除**：Shell 里 9 个函数、WebUI 入口、路径配置页、归档日志分类\n- `FilePaths.conf` 精简为只剩 APK 清理需要的 `storage_root` 与 `download`\n- 微信 `MicroMsg` 下会误删聊天数据的历史黑名单规则（`magicPath` / `emoji` / `secdata`）\n\n## 安全修正\n\n**白名单此前从未生效**\n\n`TimingClear`、`MTClear` 和旧引擎都没有读取白名单，它只在界面上显示了个条数。现在改为引擎层强制：路径前缀命中或包名命中一律拒绝。\n\n**`Android/data` 只放行缓存**\n\n那里放的是应用数据、游戏资源、预下载包，删错了要重下几十 GB。执行器现在只允许 `cache` 与 `code_cache` 结尾的路径，整个目录和 `files` 一律拒绝。\n\n**卸载残留默认不勾选**\n\n超过 512MB 的目录标红并提示\"可能是游戏预下载或资源包\"。\n\n## 安装\n\n1. 下载 `Clear_Rubbish-451-4.5.1.zip`\n2. 在 KernelSU / APatch / Magisk 里本地安装\n3. 重启，或在 WebUI 点「应用并启动服务」\n\n升级不覆盖用户配置。\n\n## 环境\n\nAndroid 8.0+ / arm64-v8a / KernelSU、APatch、Magisk\n",
-        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v4.5.1",
+        "body": "# AutoPurge Pro v4.5.2\n\n修复安装向导与当前功能不一致的问题。\n\n## 修正\n\n**安装向导重写**\n\n旧向导第一问还是「文件智能分类整理」——那个功能在 v4.5.0 已经整条移除了，选中它不会有任何效果，只会让人以为开启了什么。\n\n现在改成四个实际问题：\n\n```\n[1/4] 自动清理总开关    关闭后所有自动任务都不执行，手动清理不受影响\n[2/4] 定时清理          每天 00:00 自动执行一次\n[3/4] APK 安装包清理    仅清理下载目录内的安装包\n[4/4] 模块残留清理      仅清理本模块目录内的 .bak 备份\n```\n\n每一项都会真实写入配置文件。\n\n**安装横幅更新**\n\n安装时显示的版本号和更新摘要还是 v4.4.2 的，现在同步为 v4.5.2，列出这一版的实际变化。\n\n## 说明\n\n安装过程中出现的这两行不是错误：\n\n```\ncp: can't stat '/dev/tmp/system.prop': No such file or directory\ncp: can't stat '/dev/tmp/service.sh': No such file or directory\n```\n\n这是 KernelSU 安装框架在找可选文件，模块没有提供这些文件，跳过即可，不影响安装结果。\n\n## 安装\n\n下载 `Clear_Rubbish-452-4.5.2.zip`，在 KernelSU / APatch / Magisk 里本地安装。\n\n升级不覆盖已有配置。\n",
+        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v4.5.2",
         "immutable": true,
-        "name": "AutoPurge Pro v4.5.1 · 独立扫描引擎与界面重写",
+        "name": "AutoPurge Pro v4.5.2 · 安装向导重写",
         "prerelease": false,
         "prop": {
           "author": "liancan",
           "description": "Android Root cleanup, file organization and scheduled maintenance with WebUI",
           "id": "Clear_Rubbish",
           "name": "AutoPurge Pro",
-          "version": "v4.5.1",
-          "versionCode": "451"
+          "version": "v4.5.2",
+          "versionCode": "452"
         },
-        "publishedAt": "2026-12-03T11:06:29Z",
-        "releaseId": 467618739,
-        "tag": "v4.5.1",
-        "tagCommit": "b1c7b605f662dfd0e4438f19697be1330414ef86",
-        "version": "v4.5.1",
-        "versionCode": 451
+        "publishedAt": "2026-12-03T11:26:49Z",
+        "releaseId": 467642391,
+        "tag": "v4.5.2",
+        "tagCommit": "9ff874e3b5fd33f7796f072a808658522fcf7fbf",
+        "version": "v4.5.2",
+        "versionCode": 452
       },
       "stars": {
         "count": 21,
