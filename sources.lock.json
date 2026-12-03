@@ -17744,14 +17744,14 @@
     "ssmcp": {
       "content": {
         "blobs": {
-          "module.yaml": "773ea22501ef99d8335a2cd4197164844969469f",
-          "packaging/magisk/README.md": "7560e69f0e83fedc05b58ad75286ff0d3fe22bc7"
+          "module.yaml": "47113560ae099784506b0b66efef4b97e30583be",
+          "packaging/magisk/README.md": "9383d4e73261a9b1b94b05d493a4db529daed58a"
         },
-        "commit": "7609bf543aae1c58ba7e4f80c9b3fd91e70e7d9a",
-        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "commit": "4d8e8744d51bbc72364b9f4ad6cc55c21509c79a",
+        "fetchedAt": "2026-12-03T17:13:15.484Z",
         "files": {
-          "module.yaml": "1822009b94f2324bb9d91941fcaacee125a7aa3cde1f58b8e7bcfdc8c7793f49",
-          "packaging/magisk/README.md": "09a8fa05fb3381136be01d5cc6411eee5828d5865e6807073bfb5b7d219e2bbc"
+          "module.yaml": "fb79196f53c4d1e1089724b00717c250b150cca6fb602cc7b89f93661d585e80",
+          "packaging/magisk/README.md": "b7ea0215319de4877dbf3252c603343a2392b3eedf7a9b22b59753edc1eea535"
         },
         "manifestPath": "module.yaml",
         "ref": "main"
@@ -17759,10 +17759,10 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-03T17:05:04.484Z",
-        "lastSuccessAt": "2026-12-02T08:35:29.896Z",
-        "message": "content-invalid: module.yaml or a referenced file is invalid on branch \"main\" (manifest-missing)",
-        "status": "stale"
+        "lastAttemptAt": "2026-12-03T17:13:15.484Z",
+        "lastSuccessAt": "2026-12-03T17:13:15.484Z",
+        "message": null,
+        "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
@@ -17779,7 +17779,7 @@
             "size": 1846330,
             "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.0/ssmcp-magisk-arm64.zip"
           },
-          "body": "Source commit `f52f6aec8bbe21c8ea32e15c96b7dac54e5acb6e`.\n\n## Binaries and Arch Linux\n\n- Linux x86-64 and arm64 archives contain both `ssmcp` and `ssmcpd`. The standalone executables in this release are Linux x86-64.\n- Install `ssmcp` from source or `ssmcp-bin` for official prebuilt binaries on the AUR. The AUR recipe bundle includes both `PKGBUILD` and `.SRCINFO` files.\n- The Linux x86-64 `ssmcpd` is 3.49 MiB, down from 4.56 MiB in v0.11.1.\n\n## Magisk\n\nInstall `ssmcp-magisk-arm64.zip` on an arm64 device running Android 8 or later. The module shows one text guide on first installation, then runs the configured command at boot. Edit `/data/adb/ssmcp/start.sh` and `/data/adb/ssmcp/config.toml` before rebooting. Updates preserve the configuration and `FIRST-RUN.txt`. [Magisk setup instructions](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/packaging/magisk/README.md)\n\n## Upgrade\n\nStart the publishing daemon separately with `ssmcpd publish` before connecting with `ssmcp user@server`. The receiving daemon serves the homepage and account-scoped MCP mounts through one HTTPS listener. The default client port is 443. GitHub OAuth is optional. [Server configuration and migration examples](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/README.md)\n\n## Verification\n\nThe Linux HTTPS end-to-end suite, arm64 Linux binary smoke checks, Magisk ZIP integrity and startup-script tests, and Arch package builds passed. Magisk verification covered packaging and host-side boot scripts.\n",
+          "body": "Source commit `f52f6aec8bbe21c8ea32e15c96b7dac54e5acb6e`.\n\n## Binaries and Arch Linux\n\n- Linux x86-64 and arm64 archives contain both `ssmcp` and `ssmcpd`. The standalone executables in this release are Linux x86-64.\n- Install `ssmcp` from source or `ssmcp-bin` for official prebuilt binaries on the AUR. The AUR recipe bundle includes both `PKGBUILD` and `.SRCINFO` files.\n- The Linux x86-64 `ssmcpd` is 3.49 MiB, down from 4.56 MiB in v0.11.1.\n\n## KernelSU and Magisk\n\nKernelSU users can download the module from the official catalog. [KernelSU Modules](https://modules.kernelsu.org/en/modules/ssmcp/)\n\nInstall `ssmcp-magisk-arm64.zip` on an arm64 device running Android 8 or later. The module shows one text guide on first installation, then runs the configured command at boot. Edit `/data/adb/ssmcp/start.sh` and `/data/adb/ssmcp/config.toml` before rebooting. Updates preserve the configuration and `FIRST-RUN.txt`. [Magisk setup instructions](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/packaging/magisk/README.md)\n\n## Upgrade\n\nStart the publishing daemon separately with `ssmcpd publish` before connecting with `ssmcp user@server`. The receiving daemon serves the homepage and account-scoped MCP mounts through one HTTPS listener. The default client port is 443. GitHub OAuth is optional. [Server configuration and migration examples](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/README.md)\n\n## Verification\n\nThe Linux HTTPS end-to-end suite, arm64 Linux binary smoke checks, Magisk ZIP integrity and startup-script tests, and Arch package builds passed. Magisk verification covered packaging and host-side boot scripts.\n\n",
           "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.0",
           "immutable": true,
           "name": "SSMCP v0.12.0",
@@ -17999,7 +17999,7 @@
           "size": 1846330,
           "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.0/ssmcp-magisk-arm64.zip"
         },
-        "body": "Source commit `f52f6aec8bbe21c8ea32e15c96b7dac54e5acb6e`.\n\n## Binaries and Arch Linux\n\n- Linux x86-64 and arm64 archives contain both `ssmcp` and `ssmcpd`. The standalone executables in this release are Linux x86-64.\n- Install `ssmcp` from source or `ssmcp-bin` for official prebuilt binaries on the AUR. The AUR recipe bundle includes both `PKGBUILD` and `.SRCINFO` files.\n- The Linux x86-64 `ssmcpd` is 3.49 MiB, down from 4.56 MiB in v0.11.1.\n\n## Magisk\n\nInstall `ssmcp-magisk-arm64.zip` on an arm64 device running Android 8 or later. The module shows one text guide on first installation, then runs the configured command at boot. Edit `/data/adb/ssmcp/start.sh` and `/data/adb/ssmcp/config.toml` before rebooting. Updates preserve the configuration and `FIRST-RUN.txt`. [Magisk setup instructions](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/packaging/magisk/README.md)\n\n## Upgrade\n\nStart the publishing daemon separately with `ssmcpd publish` before connecting with `ssmcp user@server`. The receiving daemon serves the homepage and account-scoped MCP mounts through one HTTPS listener. The default client port is 443. GitHub OAuth is optional. [Server configuration and migration examples](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/README.md)\n\n## Verification\n\nThe Linux HTTPS end-to-end suite, arm64 Linux binary smoke checks, Magisk ZIP integrity and startup-script tests, and Arch package builds passed. Magisk verification covered packaging and host-side boot scripts.\n",
+        "body": "Source commit `f52f6aec8bbe21c8ea32e15c96b7dac54e5acb6e`.\n\n## Binaries and Arch Linux\n\n- Linux x86-64 and arm64 archives contain both `ssmcp` and `ssmcpd`. The standalone executables in this release are Linux x86-64.\n- Install `ssmcp` from source or `ssmcp-bin` for official prebuilt binaries on the AUR. The AUR recipe bundle includes both `PKGBUILD` and `.SRCINFO` files.\n- The Linux x86-64 `ssmcpd` is 3.49 MiB, down from 4.56 MiB in v0.11.1.\n\n## KernelSU and Magisk\n\nKernelSU users can download the module from the official catalog. [KernelSU Modules](https://modules.kernelsu.org/en/modules/ssmcp/)\n\nInstall `ssmcp-magisk-arm64.zip` on an arm64 device running Android 8 or later. The module shows one text guide on first installation, then runs the configured command at boot. Edit `/data/adb/ssmcp/start.sh` and `/data/adb/ssmcp/config.toml` before rebooting. Updates preserve the configuration and `FIRST-RUN.txt`. [Magisk setup instructions](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/packaging/magisk/README.md)\n\n## Upgrade\n\nStart the publishing daemon separately with `ssmcpd publish` before connecting with `ssmcp user@server`. The receiving daemon serves the homepage and account-scoped MCP mounts through one HTTPS listener. The default client port is 443. GitHub OAuth is optional. [Server configuration and migration examples](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/README.md)\n\n## Verification\n\nThe Linux HTTPS end-to-end suite, arm64 Linux binary smoke checks, Magisk ZIP integrity and startup-script tests, and Arch package builds passed. Magisk verification covered packaging and host-side boot scripts.\n\n",
         "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.0",
         "immutable": true,
         "name": "SSMCP v0.12.0",
