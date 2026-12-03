@@ -17759,17 +17759,47 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-03T15:46:22.352Z",
+        "lastAttemptAt": "2026-12-03T17:05:04.484Z",
         "lastSuccessAt": "2026-12-02T08:35:29.896Z",
         "message": "content-invalid: module.yaml or a referenced file is invalid on branch \"main\" (manifest-missing)",
         "status": "stale"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 1064,
-      "maxVersionCode": 1064,
+      "maxStableVersionCode": 1200,
+      "maxVersionCode": 1200,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:90f9caf7daa5b251f69b57c2c8b6909cd987c126e6566d9b002445c669686ae4",
+            "id": 828156118,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "90f9caf7daa5b251f69b57c2c8b6909cd987c126e6566d9b002445c669686ae4",
+            "size": 1846330,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.0/ssmcp-magisk-arm64.zip"
+          },
+          "body": "Source commit `f52f6aec8bbe21c8ea32e15c96b7dac54e5acb6e`.\n\n## Binaries and Arch Linux\n\n- Linux x86-64 and arm64 archives contain both `ssmcp` and `ssmcpd`. The standalone executables in this release are Linux x86-64.\n- Install `ssmcp` from source or `ssmcp-bin` for official prebuilt binaries on the AUR. The AUR recipe bundle includes both `PKGBUILD` and `.SRCINFO` files.\n- The Linux x86-64 `ssmcpd` is 3.49 MiB, down from 4.56 MiB in v0.11.1.\n\n## Magisk\n\nInstall `ssmcp-magisk-arm64.zip` on an arm64 device running Android 8 or later. The module shows one text guide on first installation, then runs the configured command at boot. Edit `/data/adb/ssmcp/start.sh` and `/data/adb/ssmcp/config.toml` before rebooting. Updates preserve the configuration and `FIRST-RUN.txt`. [Magisk setup instructions](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/packaging/magisk/README.md)\n\n## Upgrade\n\nStart the publishing daemon separately with `ssmcpd publish` before connecting with `ssmcp user@server`. The receiving daemon serves the homepage and account-scoped MCP mounts through one HTTPS listener. The default client port is 443. GitHub OAuth is optional. [Server configuration and migration examples](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/README.md)\n\n## Verification\n\nThe Linux HTTPS end-to-end suite, arm64 Linux binary smoke checks, Magisk ZIP integrity and startup-script tests, and Arch package builds passed. Magisk verification covered packaging and host-side boot scripts.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.0",
+          "immutable": true,
+          "name": "SSMCP v0.12.0",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "Publish configured MCP mounts at boot. Edit /data/adb/ssmcp/start.sh.",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "version": "v0.12.0",
+            "versionCode": "1200"
+          },
+          "publishedAt": "2026-12-03T17:04:07Z",
+          "releaseId": 468069716,
+          "tag": "v0.12.0",
+          "tagCommit": "f52f6aec8bbe21c8ea32e15c96b7dac54e5acb6e",
+          "version": "v0.12.0",
+          "versionCode": 1200
+        },
         {
           "asset": {
             "digest": "sha256:4d651bb355f9273fc87012d47c84e787eafece826baaa4185e8530a8abee6895",
@@ -17954,37 +17984,41 @@
           "code": "asset-none",
           "message": "Release v0.11.1 has no asset matching \"ssmcp-magisk-arm64.zip\".",
           "ok": false
+        },
+        "468069716": {
+          "checkedAt": "2026-12-03T17:05:04.484Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:4d651bb355f9273fc87012d47c84e787eafece826baaa4185e8530a8abee6895",
-          "id": 821347337,
+          "digest": "sha256:90f9caf7daa5b251f69b57c2c8b6909cd987c126e6566d9b002445c669686ae4",
+          "id": 828156118,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "4d651bb355f9273fc87012d47c84e787eafece826baaa4185e8530a8abee6895",
-          "size": 10103002,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.64/ssmcp-magisk-arm64.zip"
+          "sha256": "90f9caf7daa5b251f69b57c2c8b6909cd987c126e6566d9b002445c669686ae4",
+          "size": 1846330,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.0/ssmcp-magisk-arm64.zip"
         },
-        "body": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.64 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.10.64",
+        "body": "Source commit `f52f6aec8bbe21c8ea32e15c96b7dac54e5acb6e`.\n\n## Binaries and Arch Linux\n\n- Linux x86-64 and arm64 archives contain both `ssmcp` and `ssmcpd`. The standalone executables in this release are Linux x86-64.\n- Install `ssmcp` from source or `ssmcp-bin` for official prebuilt binaries on the AUR. The AUR recipe bundle includes both `PKGBUILD` and `.SRCINFO` files.\n- The Linux x86-64 `ssmcpd` is 3.49 MiB, down from 4.56 MiB in v0.11.1.\n\n## Magisk\n\nInstall `ssmcp-magisk-arm64.zip` on an arm64 device running Android 8 or later. The module shows one text guide on first installation, then runs the configured command at boot. Edit `/data/adb/ssmcp/start.sh` and `/data/adb/ssmcp/config.toml` before rebooting. Updates preserve the configuration and `FIRST-RUN.txt`. [Magisk setup instructions](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/packaging/magisk/README.md)\n\n## Upgrade\n\nStart the publishing daemon separately with `ssmcpd publish` before connecting with `ssmcp user@server`. The receiving daemon serves the homepage and account-scoped MCP mounts through one HTTPS listener. The default client port is 443. GitHub OAuth is optional. [Server configuration and migration examples](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/README.md)\n\n## Verification\n\nThe Linux HTTPS end-to-end suite, arm64 Linux binary smoke checks, Magisk ZIP integrity and startup-script tests, and Arch package builds passed. Magisk verification covered packaging and host-side boot scripts.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.0",
         "immutable": true,
-        "name": "v0.10.64",
+        "name": "SSMCP v0.12.0",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
-          "description": "SSMCP session console for Android",
+          "description": "Publish configured MCP mounts at boot. Edit /data/adb/ssmcp/start.sh.",
           "id": "ssmcp",
           "metamodule": "false",
           "name": "SSMCP",
-          "version": "v0.10.64",
-          "versionCode": "1064"
+          "version": "v0.12.0",
+          "versionCode": "1200"
         },
-        "publishedAt": "2026-12-02T08:35:42Z",
-        "releaseId": 466013184,
-        "tag": "v0.10.64",
-        "tagCommit": "a46ac4ad438c0a8cbef2e4152f74a9cdf0408e2c",
-        "version": "v0.10.64",
-        "versionCode": 1064
+        "publishedAt": "2026-12-03T17:04:07Z",
+        "releaseId": 468069716,
+        "tag": "v0.12.0",
+        "tagCommit": "f52f6aec8bbe21c8ea32e15c96b7dac54e5acb6e",
+        "version": "v0.12.0",
+        "versionCode": 1200
       },
       "stars": {
         "count": 7,
