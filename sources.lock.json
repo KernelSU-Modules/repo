@@ -17759,17 +17759,47 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-03T18:26:48.721Z",
-        "lastSuccessAt": "2026-12-03T18:26:48.721Z",
+        "lastAttemptAt": "2026-12-03T18:28:09.490Z",
+        "lastSuccessAt": "2026-12-03T18:28:09.490Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 1200,
-      "maxVersionCode": 1200,
+      "maxStableVersionCode": 1201,
+      "maxVersionCode": 1201,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:0445b5df515ef4a798702cfeac810d42051d20761a29922a6f52ec57194c5548",
+            "id": 828470075,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "0445b5df515ef4a798702cfeac810d42051d20761a29922a6f52ec57194c5548",
+            "size": 1378699,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.1/ssmcp-magisk-arm64.zip"
+          },
+          "body": "SSMCP publishes configured local MCP mounts directly to the selected receiving daemon over HTTPS. Run `ssmcp user@host` or use a configured alias. The receiver has a systemd unit and serves each account's own mounts under `/mcp`. GitHub OAuth can be configured for browser sign-in.\n\n## Downloads\n\n- Linux, macOS, and Windows archives for x86-64 and arm64 include `ssmcp` and `ssmcpd`. The standalone executables are for Linux x86-64.\n- The shell and PowerShell installers verify the archive against `SHA256SUMS` and install the client.\n- Arch packages and AUR recipes are included for `ssmcp` and `ssmcp-bin`.\n- The arm64 Magisk/KernelSU module reads the startup command and settings from `/data/adb/ssmcp`. Updates preserve those files.\n\nThe existing hosted account portal at `ssmcp.lmm.best` uses its compatible hosted client. [Setup guide](https://ssmcp.lmm.best/guide/en)\n\n## Build and verification\n\nThe six native builds use commit `d3a3bec32d28116e756f4a142968bb67ceecd769`. The tagged commit adds website and package metadata with the same executable sources and dependency lock. Linux passed HTTPS forwarding tests covering account isolation, stdio, imports, and OAuth routes. The Android module passed ZIP integrity and host-side startup tests. [Native builds](https://github.com/LIghtJUNction/ssmcp/actions/runs/47172807927)\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.1",
+          "immutable": true,
+          "name": "SSMCP v0.12.1",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "Publish configured MCP mounts at boot. Edit /data/adb/ssmcp/start.sh.",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "version": "v0.12.1",
+            "versionCode": "1201"
+          },
+          "publishedAt": "2026-12-03T18:27:39Z",
+          "releaseId": 468168586,
+          "tag": "v0.12.1",
+          "tagCommit": "995a24b1e8a66d9653d461286079f3fcf523ae90",
+          "version": "v0.12.1",
+          "versionCode": 1201
+        },
         {
           "asset": {
             "digest": "sha256:90f9caf7daa5b251f69b57c2c8b6909cd987c126e6566d9b002445c669686ae4",
@@ -17988,21 +18018,25 @@
         "468069716": {
           "checkedAt": "2026-12-03T17:05:04.484Z",
           "ok": true
+        },
+        "468168586": {
+          "checkedAt": "2026-12-03T18:28:09.490Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:90f9caf7daa5b251f69b57c2c8b6909cd987c126e6566d9b002445c669686ae4",
-          "id": 828156118,
+          "digest": "sha256:0445b5df515ef4a798702cfeac810d42051d20761a29922a6f52ec57194c5548",
+          "id": 828470075,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "90f9caf7daa5b251f69b57c2c8b6909cd987c126e6566d9b002445c669686ae4",
-          "size": 1846330,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.0/ssmcp-magisk-arm64.zip"
+          "sha256": "0445b5df515ef4a798702cfeac810d42051d20761a29922a6f52ec57194c5548",
+          "size": 1378699,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.1/ssmcp-magisk-arm64.zip"
         },
-        "body": "Source commit `f52f6aec8bbe21c8ea32e15c96b7dac54e5acb6e`.\n\n## Binaries and Arch Linux\n\n- Linux x86-64 and arm64 archives contain both `ssmcp` and `ssmcpd`. The standalone executables in this release are Linux x86-64.\n- Install `ssmcp` from source or `ssmcp-bin` for official prebuilt binaries on the AUR. The AUR recipe bundle includes both `PKGBUILD` and `.SRCINFO` files.\n- The Linux x86-64 `ssmcpd` is 3.49 MiB, down from 4.56 MiB in v0.11.1.\n\n## KernelSU and Magisk\n\nKernelSU users can download the module from the official catalog. [KernelSU Modules](https://modules.kernelsu.org/en/modules/ssmcp/)\n\nInstall `ssmcp-magisk-arm64.zip` on an arm64 device running Android 8 or later. The module shows one text guide on first installation, then runs the configured command at boot. Edit `/data/adb/ssmcp/start.sh` and `/data/adb/ssmcp/config.toml` before rebooting. Updates preserve the configuration and `FIRST-RUN.txt`. [Magisk setup instructions](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/packaging/magisk/README.md)\n\n## Upgrade\n\nStart the publishing daemon separately with `ssmcpd publish` before connecting with `ssmcp user@server`. The receiving daemon serves the homepage and account-scoped MCP mounts through one HTTPS listener. The default client port is 443. GitHub OAuth is optional. [Server configuration and migration examples](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/README.md)\n\n## Verification\n\nThe Linux HTTPS end-to-end suite, arm64 Linux binary smoke checks, Magisk ZIP integrity and startup-script tests, and Arch package builds passed. Magisk verification covered packaging and host-side boot scripts.\n\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.0",
+        "body": "SSMCP publishes configured local MCP mounts directly to the selected receiving daemon over HTTPS. Run `ssmcp user@host` or use a configured alias. The receiver has a systemd unit and serves each account's own mounts under `/mcp`. GitHub OAuth can be configured for browser sign-in.\n\n## Downloads\n\n- Linux, macOS, and Windows archives for x86-64 and arm64 include `ssmcp` and `ssmcpd`. The standalone executables are for Linux x86-64.\n- The shell and PowerShell installers verify the archive against `SHA256SUMS` and install the client.\n- Arch packages and AUR recipes are included for `ssmcp` and `ssmcp-bin`.\n- The arm64 Magisk/KernelSU module reads the startup command and settings from `/data/adb/ssmcp`. Updates preserve those files.\n\nThe existing hosted account portal at `ssmcp.lmm.best` uses its compatible hosted client. [Setup guide](https://ssmcp.lmm.best/guide/en)\n\n## Build and verification\n\nThe six native builds use commit `d3a3bec32d28116e756f4a142968bb67ceecd769`. The tagged commit adds website and package metadata with the same executable sources and dependency lock. Linux passed HTTPS forwarding tests covering account isolation, stdio, imports, and OAuth routes. The Android module passed ZIP integrity and host-side startup tests. [Native builds](https://github.com/LIghtJUNction/ssmcp/actions/runs/47172807927)\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.1",
         "immutable": true,
-        "name": "SSMCP v0.12.0",
+        "name": "SSMCP v0.12.1",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -18010,15 +18044,15 @@
           "id": "ssmcp",
           "metamodule": "false",
           "name": "SSMCP",
-          "version": "v0.12.0",
-          "versionCode": "1200"
+          "version": "v0.12.1",
+          "versionCode": "1201"
         },
-        "publishedAt": "2026-12-03T17:04:07Z",
-        "releaseId": 468069716,
-        "tag": "v0.12.0",
-        "tagCommit": "f52f6aec8bbe21c8ea32e15c96b7dac54e5acb6e",
-        "version": "v0.12.0",
-        "versionCode": 1200
+        "publishedAt": "2026-12-03T18:27:39Z",
+        "releaseId": 468168586,
+        "tag": "v0.12.1",
+        "tagCommit": "995a24b1e8a66d9653d461286079f3fcf523ae90",
+        "version": "v0.12.1",
+        "versionCode": 1201
       },
       "stars": {
         "count": 7,
