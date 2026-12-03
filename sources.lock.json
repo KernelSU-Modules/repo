@@ -3470,14 +3470,14 @@
     "MagicNet": {
       "content": {
         "blobs": {
-          "README.md": "0d31caced61e3d49db6bae534d2b4a647c45223a",
+          "README.md": "18c46c603e6ef350dba5d6f01f4c77694c7216af",
           "icon.png": "926257fcbd9316dcfe7844695071347395680fdb",
           "module.yaml": "f465bff455fc03751f2fff8d8f00b082127c0d5d"
         },
-        "commit": "0043c8c9e42ebecfb655800be5d1a56bd3ac490d",
-        "fetchedAt": "2026-12-02T10:13:31.850Z",
+        "commit": "b9df02a028c3a4741523959e7f2b32c8183729d5",
+        "fetchedAt": "2026-12-03T10:01:39.223Z",
         "files": {
-          "README.md": "66e3f342fca2ed5223cb7fb0e292349df8487fa10cfa4b0c0eb8e6604ce573d0",
+          "README.md": "c870d14901b5553fcd4e7da76e62f5b03400286d85eb28583e87ebcbda706ec4",
           "icon.png": "3c34d4d23d484c3b39b56cec30a58911cb3cb01c090fb054883aa3b0dea6bf1e",
           "module.yaml": "5f9e544c585e35d408fc6484cbe95e0d74faaf923f1cb8cb2fa322da48177a48"
         },
@@ -3487,8 +3487,8 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-02T10:13:31.850Z",
-        "lastSuccessAt": "2026-12-02T10:13:31.850Z",
+        "lastAttemptAt": "2026-12-03T10:01:39.223Z",
+        "lastSuccessAt": "2026-12-03T10:01:39.223Z",
         "message": null,
         "status": "ok"
       },
@@ -15805,28 +15805,28 @@
       "fullName": "Najip/RKP-Mfr-Auto-Match",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-03T08:32:11.157Z",
-        "lastSuccessAt": "2026-12-03T08:32:11.157Z",
+        "lastAttemptAt": "2026-12-03T10:01:39.223Z",
+        "lastSuccessAt": "2026-12-03T10:01:39.223Z",
         "message": null,
         "status": "ok"
       },
       "id": "rkp_mfr_auto",
       "installationId": 186418307,
       "maxStableVersionCode": 1799936494,
-      "maxVersionCode": 1799938111,
+      "maxVersionCode": 1799938201,
       "prerelease": {
         "asset": {
-          "digest": "sha256:7ebe06ad2c7dc8d8d714579b8fd358d968272195c57f975b02bf76b198a913f5",
-          "id": 826282743,
-          "name": "rkp-mfr-auto-canary-v0.4.2-a90d4a4.zip",
-          "sha256": "7ebe06ad2c7dc8d8d714579b8fd358d968272195c57f975b02bf76b198a913f5",
-          "size": 95799,
-          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-canary-a90d4a4/rkp-mfr-auto-canary-v0.4.2-a90d4a4.zip"
+          "digest": "sha256:6591350b30e26e1e0ca9190dbfcd2ab2df8160e059862284f918b576be17328c",
+          "id": 826591011,
+          "name": "rkp-mfr-auto-v0.4.3.zip",
+          "sha256": "6591350b30e26e1e0ca9190dbfcd2ab2df8160e059862284f918b576be17328c",
+          "size": 95789,
+          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.3/rkp-mfr-auto-v0.4.3.zip"
         },
-        "body": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.2-canary-a90d4a4\nversionCode: 1799938111\ncommit: a90d4a49bcc079db92b459cfdeb43c43e7a3b915\n",
-        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.2-canary-a90d4a4",
+        "body": "### Changes\n\n- [`bd08fa7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/bd08fa7f6610bd4e4dc88f574dddfd27e1ac567d) Apps: move \"Add an app that isn't installed yet\" below the app list\n- [`c1c4cd7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c1c4cd7176c2af321b264258f84ecaf4ba6d1d47) Apps: Blacklist is the default list mode, whitelist users switched over once\n- [`95e5f3c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/95e5f3ce177e02a0e9f5259c8cd1afea9d17cd94) Apps tab: give the app list its own fixed-height scroll box\n- [`bff7ba4`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/bff7ba40f4d34b76dd35b37cb448a7cb06fe966a) Root managers always keep the real manufacturer\n- [`a7321e2`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/a7321e2981edfc013891eb4f8a283320f4222a9d) Show OMK WebUI addon as Connected when installed\n- [`c5c3fdd`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c5c3fdd15baef16c3a670a588775dfcd4df3116d) Add opt-in update check and update prompts on Home\n- [`127668e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/127668e8a3785aa176c4d74c023336309b1c5ad9) Live output: wrap whole words, not mid-word\n- [`8d0ffac`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/8d0ffac95eacd18e5e60b5d0554864a462d64137) Live output: keep following until the user scrolls\n- [`dbf6bd1`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/dbf6bd109aa134d064874c90803fe5997732daa9) Downloader: retry once when the name lookup fails\n- [`4e0d70e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/4e0d70eb48f3f1c7328ac1bbc30132be004b9567) Apps tab: the Pixel Camera the module detected stays out of the list (also from the not-installed entries and the add field)\n- [`20994c2`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/20994c2ffc14e971d3818fa7fec4dc31671e08c1) Remove the Action button health check; the WebUI stays (a hot install also removes the old action.sh)\n- [`7686177`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/76861775082ecac504f69c079955038c4d2f563e) Home: Detector pills no longer stretch (class clash with the app list's name column), detected apps get icons, Recommended status sits under its text\n- [`c053de0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c053de0dd577e45ee6597eb31f7e4c1adabe0d2c) Backups of the app list, list mode and settings (before each change, Back up now, Restore that can be undone, newest 20 kept); updater starts with an empty output\n- [`e2dd7fe`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e2dd7fefbcf9f3af5f5af44053b4f8b5b9f94b92) Apps tab: app names and icons, apps you turned on stay listed when uninstalled, add apps not installed yet; Action button health check; update note on the module card; shell tests in CI\n- [`ba1165a`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ba1165a60646067a9affc8c7154328a1c70a44ba) Error codes with help links: tap an error (or Help in the banner and update window) to open its section in docs/troubleshooting.md, or Android's RKP docs for RKP keybox notes; Troubleshooting in Settings > Links; docs-only changes no longer start a build\n- [`4ecd472`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/4ecd472ac2313f454d39cbd002da0b85ad550b26) Updater: gliding GPU-drawn bar and continuous countdown, smooth-scrolling output, 3 tries on connection trouble then a 30 s Try again, lighter on modest phones\n- [`11a232b`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/11a232bcb2d8b26d7fcc5eebc73b761cf6de1adf) Updater: progress and live output in a window on top while updating; the page stays visible behind it, faded and locked\n- [`19c3477`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/19c3477548365ec19638073772617b3e95bbaf92) Updater: smooth progress bar with percentage, live output, SHA-256 check against GitHub, reboot prompt when the Zygisk code changed, Report bug after repeated non-connection failures\n- [`1b665a6`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/1b665a683282caffc10867d786aef9af528cc8e9) Brighter outline on buttons and dropdowns in the dark and AMOLED themes\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.2-hotfix.2...v0.4.3\n",
+        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.3",
         "immutable": true,
-        "name": "RKP Manufacturer Auto-Match canary v0.4.2-canary-a90d4a4",
+        "name": "RKP Manufacturer Auto-Match v0.4.3",
         "prerelease": true,
         "prop": {
           "author": "Najip",
@@ -15834,17 +15834,47 @@
           "id": "rkp_mfr_auto",
           "name": "RKP Manufacturer Auto-Match",
           "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
-          "version": "v0.4.2-canary-a90d4a4",
-          "versionCode": "1799938111"
+          "version": "v0.4.3",
+          "versionCode": "1799938201"
         },
-        "publishedAt": "2026-12-03T08:31:36Z",
-        "releaseId": 467446902,
-        "tag": "v0.4.2-canary-a90d4a4",
+        "publishedAt": "2026-12-03T10:01:11Z",
+        "releaseId": 467545968,
+        "tag": "v0.4.3",
         "tagCommit": "a90d4a49bcc079db92b459cfdeb43c43e7a3b915",
-        "version": "v0.4.2-canary-a90d4a4",
-        "versionCode": 1799938111
+        "version": "v0.4.3",
+        "versionCode": 1799938201
       },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:6591350b30e26e1e0ca9190dbfcd2ab2df8160e059862284f918b576be17328c",
+            "id": 826591011,
+            "name": "rkp-mfr-auto-v0.4.3.zip",
+            "sha256": "6591350b30e26e1e0ca9190dbfcd2ab2df8160e059862284f918b576be17328c",
+            "size": 95789,
+            "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.3/rkp-mfr-auto-v0.4.3.zip"
+          },
+          "body": "### Changes\n\n- [`bd08fa7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/bd08fa7f6610bd4e4dc88f574dddfd27e1ac567d) Apps: move \"Add an app that isn't installed yet\" below the app list\n- [`c1c4cd7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c1c4cd7176c2af321b264258f84ecaf4ba6d1d47) Apps: Blacklist is the default list mode, whitelist users switched over once\n- [`95e5f3c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/95e5f3ce177e02a0e9f5259c8cd1afea9d17cd94) Apps tab: give the app list its own fixed-height scroll box\n- [`bff7ba4`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/bff7ba40f4d34b76dd35b37cb448a7cb06fe966a) Root managers always keep the real manufacturer\n- [`a7321e2`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/a7321e2981edfc013891eb4f8a283320f4222a9d) Show OMK WebUI addon as Connected when installed\n- [`c5c3fdd`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c5c3fdd15baef16c3a670a588775dfcd4df3116d) Add opt-in update check and update prompts on Home\n- [`127668e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/127668e8a3785aa176c4d74c023336309b1c5ad9) Live output: wrap whole words, not mid-word\n- [`8d0ffac`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/8d0ffac95eacd18e5e60b5d0554864a462d64137) Live output: keep following until the user scrolls\n- [`dbf6bd1`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/dbf6bd109aa134d064874c90803fe5997732daa9) Downloader: retry once when the name lookup fails\n- [`4e0d70e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/4e0d70eb48f3f1c7328ac1bbc30132be004b9567) Apps tab: the Pixel Camera the module detected stays out of the list (also from the not-installed entries and the add field)\n- [`20994c2`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/20994c2ffc14e971d3818fa7fec4dc31671e08c1) Remove the Action button health check; the WebUI stays (a hot install also removes the old action.sh)\n- [`7686177`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/76861775082ecac504f69c079955038c4d2f563e) Home: Detector pills no longer stretch (class clash with the app list's name column), detected apps get icons, Recommended status sits under its text\n- [`c053de0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c053de0dd577e45ee6597eb31f7e4c1adabe0d2c) Backups of the app list, list mode and settings (before each change, Back up now, Restore that can be undone, newest 20 kept); updater starts with an empty output\n- [`e2dd7fe`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e2dd7fefbcf9f3af5f5af44053b4f8b5b9f94b92) Apps tab: app names and icons, apps you turned on stay listed when uninstalled, add apps not installed yet; Action button health check; update note on the module card; shell tests in CI\n- [`ba1165a`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ba1165a60646067a9affc8c7154328a1c70a44ba) Error codes with help links: tap an error (or Help in the banner and update window) to open its section in docs/troubleshooting.md, or Android's RKP docs for RKP keybox notes; Troubleshooting in Settings > Links; docs-only changes no longer start a build\n- [`4ecd472`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/4ecd472ac2313f454d39cbd002da0b85ad550b26) Updater: gliding GPU-drawn bar and continuous countdown, smooth-scrolling output, 3 tries on connection trouble then a 30 s Try again, lighter on modest phones\n- [`11a232b`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/11a232bcb2d8b26d7fcc5eebc73b761cf6de1adf) Updater: progress and live output in a window on top while updating; the page stays visible behind it, faded and locked\n- [`19c3477`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/19c3477548365ec19638073772617b3e95bbaf92) Updater: smooth progress bar with percentage, live output, SHA-256 check against GitHub, reboot prompt when the Zygisk code changed, Report bug after repeated non-connection failures\n- [`1b665a6`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/1b665a683282caffc10867d786aef9af528cc8e9) Brighter outline on buttons and dropdowns in the dark and AMOLED themes\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.2-hotfix.2...v0.4.3\n",
+          "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.3",
+          "immutable": true,
+          "name": "RKP Manufacturer Auto-Match v0.4.3",
+          "prerelease": true,
+          "prop": {
+            "author": "Najip",
+            "description": "Auto-detect RKP keybox manufacturer (map[3]) and match props at boot",
+            "id": "rkp_mfr_auto",
+            "name": "RKP Manufacturer Auto-Match",
+            "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
+            "version": "v0.4.3",
+            "versionCode": "1799938201"
+          },
+          "publishedAt": "2026-12-03T10:01:11Z",
+          "releaseId": 467545968,
+          "tag": "v0.4.3",
+          "tagCommit": "a90d4a49bcc079db92b459cfdeb43c43e7a3b915",
+          "version": "v0.4.3",
+          "versionCode": 1799938201
+        },
         {
           "asset": {
             "digest": "sha256:7ebe06ad2c7dc8d8d714579b8fd358d968272195c57f975b02bf76b198a913f5",
@@ -16366,6 +16396,10 @@
         },
         "467446902": {
           "checkedAt": "2026-12-03T08:32:11.157Z",
+          "ok": true
+        },
+        "467545968": {
+          "checkedAt": "2026-12-03T10:01:39.223Z",
           "ok": true
         }
       },
