@@ -19025,17 +19025,47 @@
       "fullName": "VD171/VD-Installer",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-02T17:45:58.927Z",
-        "lastSuccessAt": "2026-12-02T17:45:58.927Z",
+        "lastAttemptAt": "2026-12-03T11:28:16.040Z",
+        "lastSuccessAt": "2026-12-03T11:28:16.040Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdinstaller",
       "installationId": 186637840,
-      "maxStableVersionCode": 100501,
-      "maxVersionCode": 100501,
+      "maxStableVersionCode": 100600,
+      "maxVersionCode": 100600,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:06079f4a4f16712ca3ae25d53ad7231f8639b52ed320be9c273847aa5e02e6ce",
+            "id": 826885005,
+            "name": "VD-Installer-v1.06-universal.zip",
+            "sha256": "06079f4a4f16712ca3ae25d53ad7231f8639b52ed320be9c273847aa5e02e6ce",
+            "size": 4095082,
+            "url": "https://github.com/VD171/VD-Installer/releases/download/v1.06/VD-Installer-v1.06-universal.zip"
+          },
+          "body": "**Full Changelog**: https://github.com/VD171/VD-Installer/compare/v1.05.1...v1.06\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.06",
+          "immutable": true,
+          "name": "v1.06",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
+            "id": "vdinstaller",
+            "name": "VDInstaller",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Installer/main/module/update.json",
+            "version": "v1.06",
+            "versionCode": "100600"
+          },
+          "publishedAt": "2026-12-03T11:27:50Z",
+          "releaseId": 467643613,
+          "tag": "v1.06",
+          "tagCommit": "3c5faabe1fa69ebfb6fa1cf7419a5d41b958fd0d",
+          "version": "v1.06",
+          "versionCode": 100600
+        },
         {
           "asset": {
             "digest": "sha256:4dc10d745e43980c253fd2388ed6317f3feaadcb3b154ce3c2cb4c061e5a2022",
@@ -19136,21 +19166,25 @@
         "465156991": {
           "checkedAt": "2026-12-01T17:50:27.085Z",
           "ok": true
+        },
+        "467643613": {
+          "checkedAt": "2026-12-03T11:28:16.040Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:4dc10d745e43980c253fd2388ed6317f3feaadcb3b154ce3c2cb4c061e5a2022",
-          "id": 818545204,
-          "name": "VD-Installer-v1.05.1-universal.zip",
-          "sha256": "4dc10d745e43980c253fd2388ed6317f3feaadcb3b154ce3c2cb4c061e5a2022",
-          "size": 4062645,
-          "url": "https://github.com/VD171/VD-Installer/releases/download/v1.05.1/VD-Installer-v1.05.1-universal.zip"
+          "digest": "sha256:06079f4a4f16712ca3ae25d53ad7231f8639b52ed320be9c273847aa5e02e6ce",
+          "id": 826885005,
+          "name": "VD-Installer-v1.06-universal.zip",
+          "sha256": "06079f4a4f16712ca3ae25d53ad7231f8639b52ed320be9c273847aa5e02e6ce",
+          "size": 4095082,
+          "url": "https://github.com/VD171/VD-Installer/releases/download/v1.06/VD-Installer-v1.06-universal.zip"
         },
-        "body": "**Full Changelog**: https://github.com/VD171/VD-Installer/compare/v1.05...v1.05.1\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.05.1",
+        "body": "**Full Changelog**: https://github.com/VD171/VD-Installer/compare/v1.05.1...v1.06\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.06",
         "immutable": true,
-        "name": "v1.05.1",
+        "name": "v1.06",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -19158,19 +19192,19 @@
           "id": "vdinstaller",
           "name": "VDInstaller",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Installer/main/module/update.json",
-          "version": "v1.05.1",
-          "versionCode": "100501"
+          "version": "v1.06",
+          "versionCode": "100600"
         },
-        "publishedAt": "2026-12-01T17:49:47Z",
-        "releaseId": 465156991,
-        "tag": "v1.05.1",
-        "tagCommit": "5ae6cc87cf6d83ad2dca294fceb2702438b27a44",
-        "version": "v1.05.1",
-        "versionCode": 100501
+        "publishedAt": "2026-12-03T11:27:50Z",
+        "releaseId": 467643613,
+        "tag": "v1.06",
+        "tagCommit": "3c5faabe1fa69ebfb6fa1cf7419a5d41b958fd0d",
+        "version": "v1.06",
+        "versionCode": 100600
       },
       "stars": {
-        "count": 31,
-        "fetchedAt": "2026-12-03T02:58:39.383Z",
+        "count": 32,
+        "fetchedAt": "2026-12-03T11:28:16.040Z",
         "fullName": "VD171/VD-Installer",
         "repositoryId": 1465443668,
         "verified": "self"
