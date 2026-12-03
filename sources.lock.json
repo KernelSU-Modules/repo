@@ -4838,8 +4838,8 @@
         "versionCode": 2026120201
       },
       "stars": {
-        "count": 85,
-        "fetchedAt": "2026-12-02T05:09:31.960Z",
+        "count": 84,
+        "fetchedAt": "2026-12-03T19:18:07.475Z",
         "fullName": "Eikeitsu/QSC-Battery",
         "repositoryId": 1302628725,
         "verified": "self"
@@ -10908,7 +10908,7 @@
     "hypercool": {
       "content": {
         "blobs": {
-          "README.md": "f02366608a0f668ce3ca955177753ef043e4deef",
+          "README.md": "608ceb770626b890b82192dba3f2faa733fce7a0",
           "docs/badges/android.svg": "8d00e779e4cb8df999628edb7b6f3403eb0ca81b",
           "docs/badges/downloads.svg": "1b361b4050b116ac08ca3910d80d5c76c7ca282f",
           "docs/badges/release.svg": "30df06427911bf9181123e8e42b8ff4ef92e18a7",
@@ -10927,10 +10927,10 @@
           "icon.png": "ef54eccb2e57b4a3f6a4000205c2d1a2f88e9803",
           "module.yaml": "463e61ec7a937a827698f1e8ad7e0ce14475ecec"
         },
-        "commit": "89c3ccfa745fa810fc27b3a99e703bef138fb880",
-        "fetchedAt": "2026-12-03T04:10:39.021Z",
+        "commit": "75fbdeaec2992e92800d366c29ed1b424d9ed16c",
+        "fetchedAt": "2026-12-03T19:18:07.475Z",
         "files": {
-          "README.md": "29af18cdda5bf1026ed2668f49ff9fdd504f1d4f450471455ea05b265b2bb803",
+          "README.md": "c8fc1b705f3637007d2ab1bfa92c447e7e2c07e2c480da160a98b1ffd49f8464",
           "docs/badges/android.svg": "62165f0be274f220066fb6cd66ce591e767341853a3158cf0074be578c5277b1",
           "docs/badges/downloads.svg": "9b85ef9b5dca429423da17178a0b1b3abc1dc040701a55cb428ff3772f1debc6",
           "docs/badges/release.svg": "8676d4a40fbfa99441c6438f933d812a8cfebdb02205b423b94c09f8eb26f751",
@@ -10954,17 +10954,48 @@
       "fullName": "yudharn/HyperCool",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-03T04:10:39.021Z",
-        "lastSuccessAt": "2026-12-03T04:10:39.021Z",
+        "lastAttemptAt": "2026-12-03T19:18:07.475Z",
+        "lastSuccessAt": "2026-12-03T19:18:07.475Z",
         "message": null,
         "status": "ok"
       },
       "id": "hypercool",
       "installationId": 179696560,
-      "maxStableVersionCode": 255,
-      "maxVersionCode": 255,
+      "maxStableVersionCode": 256,
+      "maxVersionCode": 256,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:7d59341150a9d98d7e809ba0c679d7333aa4e03a1159eb4d4d6938bdf9c17e4d",
+            "id": 828651413,
+            "name": "HyperCool_v2.5.6.zip",
+            "sha256": "7d59341150a9d98d7e809ba0c679d7333aa4e03a1159eb4d4d6938bdf9c17e4d",
+            "size": 861001,
+            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.6/HyperCool_v2.5.6.zip"
+          },
+          "body": "\n- Changed: Background apps on little cores and Faster network connections are off by default. Turning Background apps on little cores on now takes only the top of the little cores' speed (background apps 80%, Android's own background work 90%, as a share of the little cores' top speed), so background work still finishes quickly. Values you set yourself are kept.\n- Changed: GPU power collapse uses a 64 ms idle timer (a ROM that already uses a shorter one keeps it) and the stock start level after idle.\n- Changed: Disable debug and trace props and Extra logging props off no longer set SurfaceFlinger, composer or RenderEngine debug props. Adaptive refresh rate and Disable UI blur keep theirs.\n- New: Screen off, Sensors paused for apps — a while after the screen goes off, apps that still listen to sensors get no sensor data until the screen turns on. Skipped during a call, for apps playing audio, running a foreground service or in Protected apps.\n- New: Fewer background jobs can also let flexible jobs wait for charging and a battery that is not low on Android 14 and newer.\n- Changed: Reduce leftover kernel logging also stops kernel audit records and dnotify.\n- Changed: The config moves to `cfg_ver=5`; existing values are migrated once, and anything set by hand keeps its old meaning.\n\n",
+          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.6",
+          "immutable": true,
+          "name": "HyperCool v2.5.6",
+          "prerelease": false,
+          "prop": {
+            "author": "Yudharn",
+            "banner": "banner.jpg",
+            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
+            "id": "hypercool",
+            "name": "HyperCool - Heat & Battery Fix",
+            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
+            "version": "v2.5.6",
+            "versionCode": "256"
+          },
+          "publishedAt": "2026-12-03T19:17:40Z",
+          "releaseId": 468227266,
+          "tag": "v2.5.6",
+          "tagCommit": "75fbdeaec2992e92800d366c29ed1b424d9ed16c",
+          "version": "v2.5.6",
+          "versionCode": 256
+        },
         {
           "asset": {
             "digest": "sha256:66d5e6d470d6704fd0025f65994634533088c7a62168e13d5815dedc6658a6ea",
@@ -11243,37 +11274,6 @@
           "tagCommit": "387d89b8b05ccf3a2595e5cd5ceff168ce0140f5",
           "version": "v2.3.8",
           "versionCode": 238
-        },
-        {
-          "asset": {
-            "digest": "sha256:807a2b8acf8144b9a25045433e911265297732e4d5e4f6a745350deea8b95d1c",
-            "id": 770666486,
-            "name": "HyperCool_v2.3.7.zip",
-            "sha256": "807a2b8acf8144b9a25045433e911265297732e4d5e4f6a745350deea8b95d1c",
-            "size": 380354,
-            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.3.7/HyperCool_v2.3.7.zip"
-          },
-          "body": "\n- New: Wake sources report: kernel wakeup statistics in plain names (Mobile data, Wi-Fi, Apps and Android, Android system, Alarms and timers, Battery and charging, …), with how much of the time the phone was awake since \"Mark start\", sorting by awake time or wake-ups, and \"Apps and Android\" opening the apps that held wake locks. Read only.\n- New: CPU use now: the busiest processes over 2 seconds as a share of the whole CPU, in plain names; the measurement itself and the root manager are left out, and reading `/proc` uses shell builtins only.\n- New: Screen-off drain check (off by default): each screen-off period of 30 min or more without the charger is logged in Recent activity, with a notification when the drain is high (1 h or more, 2% or more lost, at the rate you pick) and the user app that held the most wake locks when the drain was 1%/h or more.\n- New: `drain_alert`, `drain_alert_rate`, `drain_alert_notify`, `drain_cause` and `drain_cause_min` in the WebUI, read live by the keeper. App wake-lock rows and drain lines also get a \"Block in background\" button.\n- Changed: `stats_reduce` now also turns off activity and foreground-service start logs and the disk stats logging job.\n- Changed: the app wake-lock list reads `dumpsys batterystats --charged` (text, without the battery history), counts only per-uid partial wake locks, and gets package names from `cmd package list packages -U`.\n- Changed: the screen-off drain check is off by default for new installs.\n- Fixed: a charger plugged in during a screen-off period is detected from Android's `battery_status` events (with wake-up checks as a fallback), so those periods are left out even when `drain_cause` is off.\n- Fixed: the drain check reads battery stats in the background with its own per-period mark (`wk.chk.<n>`), so a slow `dumpsys` never holds the keeper and a quick screen-off cannot clear its mark.\n- Fixed: the module description reports \"screen-off keeper running\" when `drain_alert` is the only active keeper feature, and no drain line is logged when the drain check is off.\n\n",
-          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.3.7",
-          "immutable": true,
-          "name": "HyperCool v2.3.7",
-          "prerelease": false,
-          "prop": {
-            "author": "Yudharn",
-            "banner": "banner.jpg",
-            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
-            "id": "hypercool",
-            "name": "HyperCool - Heat & Battery Fix",
-            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-            "version": "v2.3.7",
-            "versionCode": "237"
-          },
-          "publishedAt": "2026-11-20T06:00:22Z",
-          "releaseId": 452325330,
-          "tag": "v2.3.7",
-          "tagCommit": "1bc67ef1277648f34847faa183a5b1ebe8a7a21b",
-          "version": "v2.3.7",
-          "versionCode": 237
         }
       ],
       "repositoryId": 1446403674,
@@ -11407,21 +11407,25 @@
         "466330934": {
           "checkedAt": "2026-12-02T13:16:04.891Z",
           "ok": true
+        },
+        "468227266": {
+          "checkedAt": "2026-12-03T19:18:07.475Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:66d5e6d470d6704fd0025f65994634533088c7a62168e13d5815dedc6658a6ea",
-          "id": 822326565,
-          "name": "HyperCool_v2.5.5.zip",
-          "sha256": "66d5e6d470d6704fd0025f65994634533088c7a62168e13d5815dedc6658a6ea",
-          "size": 843473,
-          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.5/HyperCool_v2.5.5.zip"
+          "digest": "sha256:7d59341150a9d98d7e809ba0c679d7333aa4e03a1159eb4d4d6938bdf9c17e4d",
+          "id": 828651413,
+          "name": "HyperCool_v2.5.6.zip",
+          "sha256": "7d59341150a9d98d7e809ba0c679d7333aa4e03a1159eb4d4d6938bdf9c17e4d",
+          "size": 861001,
+          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.6/HyperCool_v2.5.6.zip"
         },
-        "body": "\n- Fixed: Bypass Charging on a hot battery keeps the switch it already has instead of swapping it for the charger input cut, also after a reboot. An Auto input cut is kept for that boot only; after a reboot the bypass switches are tried again.\n- Fixed: Xiaomi `smart_chg` (charging while navigating) now holds under 80% too: when the firmware drops the write-only switch and charging comes back, the normal value is written and then the paused value again.\n- Fixed: A previously measured `mtbf_current` value is checked first on a hot battery, where the ROM may hold the current under what the 600 / 1200 mA steps need.\n- Fixed: In Auto, the bypass switches get a new try every 30 minutes in the same boot instead of waiting for a reboot; the charger input cut stays the last resort.\n- Fixed: Cooler charging's level is written back as soon as a bypass ends and watched for a minute, so a thermal level the firmware drops does not leave the charge current loose.\n- Fixed: Keeper status names the switch actually in use while the charging is paused.\n- Changed: While a game from the Bypass Charging list is in front and the charger is connected, the keeper looks every few seconds (the shorter of the 20 s and 5 s steps), so the bypass starts soon after the game opens. The Cooler charging level watch uses that step too.\n- New: Recent activity notes when a charging pause ended because the charger was unplugged or went offline, with the switch that was in use.\n- Fixed: A bypass switch that makes the charger go offline for a moment and come back within 15 s is treated as a renegotiation, not an unplug. If the same switch does it twice in a boot, it is dropped and another switch is used, with a line in Recent activity.\n- Fixed: An `mtbf_current` value that ran into the limit (1 or less, 3000 or more) is not kept as the next pause's hold value.\n- Changed: While waiting for the charger to come back after a pause, the keeper checks every few seconds.\n- Fixed: Xiaomi `smart_chg` is tried before `night_charging`; a remembered `night_charging` is not used while `smart_chg` is present and has not failed twice on the phone (`night_charging` can make the charger drop off and renegotiate). After two failed checks, `night_charging` is used again.\n- New: Arabic (العربية) with a right-to-left layout; the Language list marks it New. Automatic follows the phone's language.\n- New: Extended telemetry block turns off Android's ad services (Privacy Sandbox: topics, ad measurement, on-device ad auctions and their logging) on Android 13 and newer.\n- Changed: Network standby saving also keeps Android's Wi-Fi power saving on while the screen is off (`wifi_suspend_optimizations_enabled`).\n- New: Clean junk files clears gallery thumbnail caches (`.thumbnails`), which are made again when needed.\n- Changed: Disable debug and trace props also turns off Skia tracing.\n\n",
-        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.5",
+        "body": "\n- Changed: Background apps on little cores and Faster network connections are off by default. Turning Background apps on little cores on now takes only the top of the little cores' speed (background apps 80%, Android's own background work 90%, as a share of the little cores' top speed), so background work still finishes quickly. Values you set yourself are kept.\n- Changed: GPU power collapse uses a 64 ms idle timer (a ROM that already uses a shorter one keeps it) and the stock start level after idle.\n- Changed: Disable debug and trace props and Extra logging props off no longer set SurfaceFlinger, composer or RenderEngine debug props. Adaptive refresh rate and Disable UI blur keep theirs.\n- New: Screen off, Sensors paused for apps — a while after the screen goes off, apps that still listen to sensors get no sensor data until the screen turns on. Skipped during a call, for apps playing audio, running a foreground service or in Protected apps.\n- New: Fewer background jobs can also let flexible jobs wait for charging and a battery that is not low on Android 14 and newer.\n- Changed: Reduce leftover kernel logging also stops kernel audit records and dnotify.\n- Changed: The config moves to `cfg_ver=5`; existing values are migrated once, and anything set by hand keeps its old meaning.\n\n",
+        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.6",
         "immutable": true,
-        "name": "HyperCool v2.5.5",
+        "name": "HyperCool v2.5.6",
         "prerelease": false,
         "prop": {
           "author": "Yudharn",
@@ -11430,19 +11434,19 @@
           "id": "hypercool",
           "name": "HyperCool - Heat & Battery Fix",
           "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-          "version": "v2.5.5",
-          "versionCode": "255"
+          "version": "v2.5.6",
+          "versionCode": "256"
         },
-        "publishedAt": "2026-12-02T13:15:37Z",
-        "releaseId": 466330934,
-        "tag": "v2.5.5",
-        "tagCommit": "6c7eaf469ac4a5c0be1ed764dbd2f2df78256d41",
-        "version": "v2.5.5",
-        "versionCode": 255
+        "publishedAt": "2026-12-03T19:17:40Z",
+        "releaseId": 468227266,
+        "tag": "v2.5.6",
+        "tagCommit": "75fbdeaec2992e92800d366c29ed1b424d9ed16c",
+        "version": "v2.5.6",
+        "versionCode": 256
       },
       "stars": {
-        "count": 51,
-        "fetchedAt": "2026-12-03T04:10:39.021Z",
+        "count": 52,
+        "fetchedAt": "2026-12-03T19:18:07.475Z",
         "fullName": "yudharn/HyperCool",
         "repositoryId": 1446403674,
         "verified": "self"
