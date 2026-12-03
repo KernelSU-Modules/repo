@@ -5641,14 +5641,14 @@
     "acc": {
       "content": {
         "blobs": {
-          "README.md": "7c9d983f8dd3c52188db4f95b8f84e4662e73d46",
+          "README.md": "4b05a3e3a2999029dbef56bf4b3575cb3357b020",
           "install/icon/webui.png": "7ccf08e2d10443ace2fc0589c408f22939b94eaa",
           "module.yaml": "217c4de4210853cb54c07fba50df2fc12bf66175"
         },
-        "commit": "f3369e4836f6b098a0392aed0c21e25788673f48",
-        "fetchedAt": "2026-12-03T11:02:00.956Z",
+        "commit": "2ed84656a7ea0c4f5fe9606d60d5ffef97298221",
+        "fetchedAt": "2026-12-03T12:23:54.530Z",
         "files": {
-          "README.md": "16a3c9fc3aa405665e966fc6675199e8f47e73a367dc444c6270aab77cefc4d4",
+          "README.md": "ef682a7edb79d4a8238a826abf73a6f6c6ab490e129d84913836b5fdc3cbc2e5",
           "install/icon/webui.png": "26ef13138d9c44b8b7fdcc741cc921ba51b1c2b40b8764cc609d2715933a8eea",
           "module.yaml": "e2b5b7270353dafb71358e635bcadeaf321aad421239e1f3d55ef6c9c5db1ef9"
         },
@@ -5658,17 +5658,51 @@
       "fullName": "Infiniti151/acc-with-webui",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-03T11:02:00.956Z",
-        "lastSuccessAt": "2026-12-03T11:02:00.956Z",
+        "lastAttemptAt": "2026-12-03T12:23:54.530Z",
+        "lastSuccessAt": "2026-12-03T12:23:54.530Z",
         "message": null,
         "status": "ok"
       },
       "id": "acc",
       "installationId": 176772704,
-      "maxStableVersionCode": 10600,
-      "maxVersionCode": 10600,
+      "maxStableVersionCode": 10700,
+      "maxVersionCode": 10700,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:cbeb9a7d2605f181ddebc8027d488da0cc465f409886ffa9a8eba7a5ba1ef019",
+            "id": 827078126,
+            "name": "acc-with-webui_v1.7.0_10700.zip",
+            "sha256": "cbeb9a7d2605f181ddebc8027d488da0cc465f409886ffa9a8eba7a5ba1ef019",
+            "size": 391550,
+            "url": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.7.0/acc-with-webui_v1.7.0_10700.zip"
+          },
+          "body": "### v1.7.0 (10700) - 2026-12-03\n`ACC: dev-2025-06-06`\n\nWebUI 🎛️ ->\n- Added `Temperature Thresholds` section to control charging as per battery temps.\n- Added `Backup & Restore` section to export and import custom configs.\n- Added indicators for 🟢 `resume_temp`, 🟡 `max_temp` (pause), and 🔴 `shutdown_temp` in module description.\n- Added a PID badge in `Daemon` to show the PID of the `accd` process.\n- Added a `Process Info Modal` that shows details of the `accd` process. It opens on clicking the PID badge.\n- Added per-section reset buttons that restore only that section's defaults.\n- Added Ukrainian translations.\n- Added French translations.\n- `Idle Apps` list now uses the new `pm` package API (`kernelsu` v3.3.0), with a fallback to the older API on root managers that don't support it yet.\n- Renamed `Charging Thresholds` to `Capacity Thresholds` to remove ambiguity.\n- Fixed the `Manual Override` description to accurately explain that manual switches are locked and when ACC falls back to automatic detection.\n- Fixed switch names in the `Working Switches` dropdown breaking mid-word.\n- Fixed `Apply Manual` staying enabled after the switch was already applied, and a switch typed with a trailing -- and no space not being locked.\n- Fixed layout issues with long translations: toolbars, selectors and toggles no longer overflow their cards, and section header icons no longer shrink when a title wraps.\n- Fixed a brief dark flash when opening the `Logs` viewer.\n- Fixed `Logs` export sometimes failing due to low `exec` timeout.\n- Fixed daemon process detection and cgroup assignment to target only the main daemon process, reducing the time required to start or restart the daemon via the Action button/WebUI.\n- Fixed delayed UI updates during daemon start/stop operations.\n- Fixed premature daemon status badge color flashing on daemon status change.\n- Fixed premature `Daemon` buttons re-enabling on daemon status change.\n- Fixed unwanted long-press highlighting of `Idle Apps Modal` items in *WebUI X: Portable (WXP)* while preserving selected item styling.\n- Reduced module zip size by 31% through the exclusion of unused README files.\n- Updated npm dependencies.\n\n",
+          "htmlUrl": "https://github.com/Infiniti151/acc-with-webui/releases/tag/v1.7.0",
+          "immutable": true,
+          "name": "Release v1.7.0 (10700)",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon/action.png",
+            "author": "VR25, Infiniti151",
+            "banner": "banner.webp",
+            "description": "Extend your battery's service life by controlling charging current, temperature, and voltage.",
+            "domain": "vr25",
+            "id": "acc",
+            "name": "Advanced Charging Controller (ACC) with WebUI",
+            "updateJson": "https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/module.json",
+            "version": "v1.7.0 (ACC: dev-2025-06-06)",
+            "versionCode": "10700",
+            "webuiIcon": "icon/webui.png"
+          },
+          "publishedAt": "2026-12-03T12:23:21Z",
+          "releaseId": 467706036,
+          "tag": "v1.7.0",
+          "tagCommit": "d98df5d33358b1dd957d4a473cd9f495e4ae17cf",
+          "version": "v1.7.0 (ACC: dev-2025-06-06)",
+          "versionCode": 10700
+        },
         {
           "asset": {
             "digest": "sha256:3fbcb98833690df1486a270ae28e8a2d83b88dd45ed81373790c8ebb8e607622",
@@ -5763,41 +5797,45 @@
         "435462328": {
           "checkedAt": "2026-11-06T05:18:06.651Z",
           "ok": true
+        },
+        "467706036": {
+          "checkedAt": "2026-12-03T12:23:54.530Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:3fbcb98833690df1486a270ae28e8a2d83b88dd45ed81373790c8ebb8e607622",
-          "id": 714086365,
-          "name": "acc-with-webui_v1.6.0_10600.zip",
-          "sha256": "3fbcb98833690df1486a270ae28e8a2d83b88dd45ed81373790c8ebb8e607622",
-          "size": 548317,
-          "url": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.6.0/acc-with-webui_v1.6.0_10600.zip"
+          "digest": "sha256:cbeb9a7d2605f181ddebc8027d488da0cc465f409886ffa9a8eba7a5ba1ef019",
+          "id": 827078126,
+          "name": "acc-with-webui_v1.7.0_10700.zip",
+          "sha256": "cbeb9a7d2605f181ddebc8027d488da0cc465f409886ffa9a8eba7a5ba1ef019",
+          "size": 391550,
+          "url": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.7.0/acc-with-webui_v1.7.0_10700.zip"
         },
-        "body": "### v1.6.0 (10600) - 2026-11-05\n`ACC: dev-2025-06-06`\n\nWebUI 🎛️ ->\n- Added language switcher to the WebUI banner.\n- Added animated gradient glow to the WebUI banner border to indicate active charging.\n- Added system information line to the WebUI banner displaying the root solution, Android version, and kernel version.\n- Added automatic daemon restart on configuration reset.\n- Added dynamic `accd` description system with real-time status and charging thresholds (@LegacyFreeman).\n- Added multi-language localization support (de-DE, fr-FR, pt-PT, ru-RU, tr-TR, zh-CN, zh-TW) (@LegacyFreeman). *Only Russian currently has a complete WebUI translation; the other languages currently include shell translations only. WebUI translations can be contributed through [Crowdin](https://crowdin.com/project/acc-with-webui).*\n- Centralized WebUI and Shell (action button, module description, and installation) translations in Crowdin as the single source of truth.\n- Added documentation language switcher and corrected header layout in `README.md` (@LegacyFreeman).\n- Fixed `module.prop` initialization and prevented infinite loops during background state updates (@LegacyFreeman).\n- Fixed WebUI components (`App.svelte`, `Toast.svelte`, `DropdownModal.svelte`, `banner.svelte.js`) and build workflow integration (@LegacyFreeman).\n- Fixed unwanted long-press highlighting of dropdown items in *WebUI X: Portable (WXP)* while preserving selected item styling.\n- Fixed unwanted text selection on the WebUI banner title and subtitle.\n- Fixed `Test All` card not autoscrolling correctly upon opening.\n- Fixed visual synchronization for `Charging Thresholds`, `Idle Mode`, and `Reset Battery Stats` so they update instantly on configuration reset.\n- Updated npm dependencies.\n\n",
-        "htmlUrl": "https://github.com/Infiniti151/acc-with-webui/releases/tag/v1.6.0",
+        "body": "### v1.7.0 (10700) - 2026-12-03\n`ACC: dev-2025-06-06`\n\nWebUI 🎛️ ->\n- Added `Temperature Thresholds` section to control charging as per battery temps.\n- Added `Backup & Restore` section to export and import custom configs.\n- Added indicators for 🟢 `resume_temp`, 🟡 `max_temp` (pause), and 🔴 `shutdown_temp` in module description.\n- Added a PID badge in `Daemon` to show the PID of the `accd` process.\n- Added a `Process Info Modal` that shows details of the `accd` process. It opens on clicking the PID badge.\n- Added per-section reset buttons that restore only that section's defaults.\n- Added Ukrainian translations.\n- Added French translations.\n- `Idle Apps` list now uses the new `pm` package API (`kernelsu` v3.3.0), with a fallback to the older API on root managers that don't support it yet.\n- Renamed `Charging Thresholds` to `Capacity Thresholds` to remove ambiguity.\n- Fixed the `Manual Override` description to accurately explain that manual switches are locked and when ACC falls back to automatic detection.\n- Fixed switch names in the `Working Switches` dropdown breaking mid-word.\n- Fixed `Apply Manual` staying enabled after the switch was already applied, and a switch typed with a trailing -- and no space not being locked.\n- Fixed layout issues with long translations: toolbars, selectors and toggles no longer overflow their cards, and section header icons no longer shrink when a title wraps.\n- Fixed a brief dark flash when opening the `Logs` viewer.\n- Fixed `Logs` export sometimes failing due to low `exec` timeout.\n- Fixed daemon process detection and cgroup assignment to target only the main daemon process, reducing the time required to start or restart the daemon via the Action button/WebUI.\n- Fixed delayed UI updates during daemon start/stop operations.\n- Fixed premature daemon status badge color flashing on daemon status change.\n- Fixed premature `Daemon` buttons re-enabling on daemon status change.\n- Fixed unwanted long-press highlighting of `Idle Apps Modal` items in *WebUI X: Portable (WXP)* while preserving selected item styling.\n- Reduced module zip size by 31% through the exclusion of unused README files.\n- Updated npm dependencies.\n\n",
+        "htmlUrl": "https://github.com/Infiniti151/acc-with-webui/releases/tag/v1.7.0",
         "immutable": true,
-        "name": "Release v1.6.0 (10600)",
+        "name": "Release v1.7.0 (10700)",
         "prerelease": false,
         "prop": {
           "actionIcon": "icon/action.png",
           "author": "VR25, Infiniti151",
-          "banner": "banner.jpg",
+          "banner": "banner.webp",
           "description": "Extend your battery's service life by controlling charging current, temperature, and voltage.",
           "domain": "vr25",
           "id": "acc",
           "name": "Advanced Charging Controller (ACC) with WebUI",
           "updateJson": "https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/module.json",
-          "version": "v1.6.0 (ACC: dev-2025-06-06)",
-          "versionCode": "10600",
+          "version": "v1.7.0 (ACC: dev-2025-06-06)",
+          "versionCode": "10700",
           "webuiIcon": "icon/webui.png"
         },
-        "publishedAt": "2026-11-05T16:45:02Z",
-        "releaseId": 435462328,
-        "tag": "v1.6.0",
-        "tagCommit": "fbb1223a30d5b2447266b37b9448abf2d94993aa",
-        "version": "v1.6.0 (ACC: dev-2025-06-06)",
-        "versionCode": 10600
+        "publishedAt": "2026-12-03T12:23:21Z",
+        "releaseId": 467706036,
+        "tag": "v1.7.0",
+        "tagCommit": "d98df5d33358b1dd957d4a473cd9f495e4ae17cf",
+        "version": "v1.7.0 (ACC: dev-2025-06-06)",
+        "versionCode": 10700
       },
       "stars": {
         "count": 16,
