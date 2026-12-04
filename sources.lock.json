@@ -21810,17 +21810,47 @@
       "fullName": "VeryBaaad/ZNNext",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-04T14:13:59.693Z",
-        "lastSuccessAt": "2026-12-04T14:13:59.693Z",
+        "lastAttemptAt": "2026-12-04T17:33:51.113Z",
+        "lastSuccessAt": "2026-12-04T17:33:51.113Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisknextsu",
       "installationId": 170184418,
-      "maxStableVersionCode": 511,
-      "maxVersionCode": 511,
+      "maxStableVersionCode": 513,
+      "maxVersionCode": 513,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:9d643bba1278e393733bf1ba45f0fc598d1322903c679f4fb1802171eff65446",
+            "id": 833228789,
+            "name": "ZNNext-v2.22.4-513-f426ade-release.zip",
+            "sha256": "9d643bba1278e393733bf1ba45f0fc598d1322903c679f4fb1802171eff65446",
+            "size": 13296599,
+            "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.4/ZNNext-v2.22.4-513-f426ade-release.zip"
+          },
+          "body": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.22.3.33...v2.22.4\n",
+          "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v2.22.4",
+          "immutable": true,
+          "name": "v2.22.4",
+          "prerelease": false,
+          "prop": {
+            "author": "VeryBaaad",
+            "description": "Standalone Zygisk Next module loader.",
+            "id": "zygisknextsu",
+            "name": "ZNNext",
+            "updateJson": "https://raw.githubusercontent.com/VeryBaaad/ZNNext/refs/heads/update/update.json",
+            "version": "v2.22.4 (513-f426ade-release)",
+            "versionCode": "513"
+          },
+          "publishedAt": "2026-12-04T17:33:21Z",
+          "releaseId": 469495795,
+          "tag": "v2.22.4",
+          "tagCommit": "f426aded840302cff022144a5e605e68f8b2bc8a",
+          "version": "v2.22.4 (513-f426ade-release)",
+          "versionCode": 513
+        },
         {
           "asset": {
             "digest": "sha256:29b502f27cae537a2e75698931bbb5f816be7119cd85208c714e5f09c454fc1f",
@@ -22090,36 +22120,6 @@
           "tagCommit": "3d5c8e9499fb185931605d7eb6c20fb308852dfd",
           "version": "v2.19.0 (440-3d5c8e9-release)",
           "versionCode": 440
-        },
-        {
-          "asset": {
-            "digest": "sha256:c7bfa2fb357f9425d8f6a720ad481935e5bfd5e8a4fc1d66cb525dc01991a5cf",
-            "id": 778759588,
-            "name": "ZNNext-v2.18.0.3-432-ffcf6b8-release.zip",
-            "sha256": "c7bfa2fb357f9425d8f6a720ad481935e5bfd5e8a4fc1d66cb525dc01991a5cf",
-            "size": 6144330,
-            "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.18.0.3/ZNNext-v2.18.0.3-432-ffcf6b8-release.zip"
-          },
-          "body": "## What's Changed\n* chore(deps): bump loader/src/external/libarchive from `2d39738` to `b143381` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/205\n* chore(deps): bump nix from 0.31.3 to 0.32.0 in /daemon in the crates group by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/206\n* chore(deps): bump @m3e/web from 2.12.1 to 2.13.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/213\n* chore(deps): bump loader/src/external/frida-gum/src from `79d5c73` to `9d5505c` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/210\n* chore(deps): bump clap from 4.6.7 to 4.6.8 in /daemon in the crates group by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/211\n* chore(deps): bump @m3e/icons from 1.0.23 to 1.0.24 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/212\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.18.0.2...v2.18.0.3\n",
-          "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v2.18.0.3",
-          "immutable": true,
-          "name": "v2.18.0.3",
-          "prerelease": false,
-          "prop": {
-            "author": "VeryBaaad",
-            "description": "Standalone Zygisk Next module loader.",
-            "id": "zygisknextsu",
-            "name": "ZNNext",
-            "updateJson": "https://raw.githubusercontent.com/VeryBaaad/ZNNext/refs/heads/update/update.json",
-            "version": "v2.18.0.3 (432-ffcf6b8-release)",
-            "versionCode": "432"
-          },
-          "publishedAt": "2026-11-22T10:58:20Z",
-          "releaseId": 454382154,
-          "tag": "v2.18.0.3",
-          "tagCommit": "ffcf6b8395719c11c2d816a46ea0ae4f00a9cfcf",
-          "version": "v2.18.0.3 (432-ffcf6b8-release)",
-          "versionCode": 432
         }
       ],
       "repositoryId": 1348255159,
@@ -22437,21 +22437,25 @@
         "469252726": {
           "checkedAt": "2026-12-04T14:13:59.693Z",
           "ok": true
+        },
+        "469495795": {
+          "checkedAt": "2026-12-04T17:33:51.113Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:29b502f27cae537a2e75698931bbb5f816be7119cd85208c714e5f09c454fc1f",
-          "id": 832460137,
-          "name": "ZNNext-v2.22.3.33-511-d386f5e-release.zip",
-          "sha256": "29b502f27cae537a2e75698931bbb5f816be7119cd85208c714e5f09c454fc1f",
-          "size": 13232138,
-          "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.3.33/ZNNext-v2.22.3.33-511-d386f5e-release.zip"
+          "digest": "sha256:9d643bba1278e393733bf1ba45f0fc598d1322903c679f4fb1802171eff65446",
+          "id": 833228789,
+          "name": "ZNNext-v2.22.4-513-f426ade-release.zip",
+          "sha256": "9d643bba1278e393733bf1ba45f0fc598d1322903c679f4fb1802171eff65446",
+          "size": 13296599,
+          "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.4/ZNNext-v2.22.4-513-f426ade-release.zip"
         },
-        "body": "## What's Changed\n* refactor: isolate hook backends into standalone plugins and harden runtime by @Anatdx in https://github.com/VeryBaaad/ZNNext/pull/249\n* chore(deps): bump loader/src/external/frida-gum/src from `45e176d` to `ae59e46` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/255\n* chore(deps): bump loader/src/external/libarchive from `dd64c2f` to `0e45d68` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/253\n* chore(deps): bump loader/src/external/yukiplt/src from `a811e6c` to `192e931` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/252\n* chore(deps): bump @m3e/web from 2.13.7 to 2.13.8 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/251\n* chore(deps): bump clap from 4.6.9 to 4.6.10 in /daemon in the crates group by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/242\n* chore(deps): bump konsta from 5.5.0 to 5.6.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/246\n* chore(deps-dev): bump vite from 8.3.8 to 8.4.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/241\n* chore(deps): bump loader/src/external/xz-embedded/src from `33fde91` to `52f2742` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/221\n* chore(deps-dev): bump @types/node from 26.6.6 to 26.6.11 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/240\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.22.2.2...v2.22.3.33\n",
-        "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v2.22.3.33",
+        "body": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.22.3.33...v2.22.4\n",
+        "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v2.22.4",
         "immutable": true,
-        "name": "v2.22.3.33",
+        "name": "v2.22.4",
         "prerelease": false,
         "prop": {
           "author": "VeryBaaad",
@@ -22459,15 +22463,15 @@
           "id": "zygisknextsu",
           "name": "ZNNext",
           "updateJson": "https://raw.githubusercontent.com/VeryBaaad/ZNNext/refs/heads/update/update.json",
-          "version": "v2.22.3.33 (511-d386f5e-release)",
-          "versionCode": "511"
+          "version": "v2.22.4 (513-f426ade-release)",
+          "versionCode": "513"
         },
-        "publishedAt": "2026-12-04T14:13:33Z",
-        "releaseId": 469252726,
-        "tag": "v2.22.3.33",
-        "tagCommit": "d386f5ea78cb9a512a5b9a07dee88854f80360f8",
-        "version": "v2.22.3.33 (511-d386f5e-release)",
-        "versionCode": 511
+        "publishedAt": "2026-12-04T17:33:21Z",
+        "releaseId": 469495795,
+        "tag": "v2.22.4",
+        "tagCommit": "f426aded840302cff022144a5e605e68f8b2bc8a",
+        "version": "v2.22.4 (513-f426ade-release)",
+        "versionCode": 513
       },
       "stars": {
         "count": 128,
