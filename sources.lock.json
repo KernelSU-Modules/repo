@@ -17833,17 +17833,47 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-04T02:26:25.373Z",
-        "lastSuccessAt": "2026-12-04T02:26:25.373Z",
+        "lastAttemptAt": "2026-12-04T02:29:30.267Z",
+        "lastSuccessAt": "2026-12-04T02:29:30.267Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 1207,
-      "maxVersionCode": 1207,
+      "maxStableVersionCode": 1208,
+      "maxVersionCode": 1208,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:7950fcfb835468741c0429f3427f7c6476070abc1abbc2b3fc9e72c754b46384",
+            "id": 830089131,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "7950fcfb835468741c0429f3427f7c6476070abc1abbc2b3fc9e72c754b46384",
+            "size": 1851097,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.8/ssmcp-magisk-arm64.zip"
+          },
+          "body": "## Android module\n\n- Added **重新初始化** (Reinitialize) to the browser Action menu and the interactive terminal menu. The action asks for confirmation before changing the device state.\n- Reinitializing stops the publisher and clears saved configuration, OAuth sign-in, and logs under `/data/adb/ssmcp`. It restores `config.toml`, `start.sh`, `ssmcp.env`, and `FIRST-RUN.txt` from the installed module.\n- The service stays stopped after reset. Configure the connection and sign in again before starting it.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.8",
+          "immutable": true,
+          "name": "SSMCP v0.12.8",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ 已停止",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "version": "v0.12.8",
+            "versionCode": "1208"
+          },
+          "publishedAt": "2026-12-04T02:29:19Z",
+          "releaseId": 468604899,
+          "tag": "v0.12.8",
+          "tagCommit": "7d73cb25218aca076c1bb4045e832b99fb74cdce",
+          "version": "v0.12.8",
+          "versionCode": 1208
+        },
         {
           "asset": {
             "digest": "sha256:3f471dc27a5154b4d0f097e1b5b7884b90500ae33ba95419d827accf86ed1272",
@@ -18238,21 +18268,25 @@
         "468586784": {
           "checkedAt": "2026-12-04T02:03:47.895Z",
           "ok": true
+        },
+        "468604899": {
+          "checkedAt": "2026-12-04T02:29:30.267Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:3f471dc27a5154b4d0f097e1b5b7884b90500ae33ba95419d827accf86ed1272",
-          "id": 830009942,
+          "digest": "sha256:7950fcfb835468741c0429f3427f7c6476070abc1abbc2b3fc9e72c754b46384",
+          "id": 830089131,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "3f471dc27a5154b4d0f097e1b5b7884b90500ae33ba95419d827accf86ed1272",
-          "size": 1849390,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.7/ssmcp-magisk-arm64.zip"
+          "sha256": "7950fcfb835468741c0429f3427f7c6476070abc1abbc2b3fc9e72c754b46384",
+          "size": 1851097,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.8/ssmcp-magisk-arm64.zip"
         },
-        "body": "- Meta shell `edit` now changes one exact text fragment using `old_text` and `new_text`. Missing and repeated matches leave the file unchanged. Use `write` to replace an entire file.\n- Publisher and MCP sign-in now use OAuth. Publishers sign in with `ssmcp login <user@host>`.\n- Administrators and accounts with paid transfer can connect multiple named publishers. Set `publisher` in the host profile and browse them under `/mcp/_hosts`. Duplicate names and ordinary-account connection limits have distinct errors.\n- The Android module refreshes stock configuration on upgrade, preserves custom mounts, and enables `/bin/!sh` in the stock config. Its action menu shows live status and recent rotating logs for startup, connection failures, retries, and shutdown.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.7",
+        "body": "## Android module\n\n- Added **重新初始化** (Reinitialize) to the browser Action menu and the interactive terminal menu. The action asks for confirmation before changing the device state.\n- Reinitializing stops the publisher and clears saved configuration, OAuth sign-in, and logs under `/data/adb/ssmcp`. It restores `config.toml`, `start.sh`, `ssmcp.env`, and `FIRST-RUN.txt` from the installed module.\n- The service stays stopped after reset. Configure the connection and sign in again before starting it.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.8",
         "immutable": true,
-        "name": "SSMCP v0.12.7",
+        "name": "SSMCP v0.12.8",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -18260,15 +18294,15 @@
           "id": "ssmcp",
           "metamodule": "false",
           "name": "SSMCP",
-          "version": "v0.12.7",
-          "versionCode": "1207"
+          "version": "v0.12.8",
+          "versionCode": "1208"
         },
-        "publishedAt": "2026-12-04T02:02:52Z",
-        "releaseId": 468586784,
-        "tag": "v0.12.7",
-        "tagCommit": "25c34c2f5bdd8c52389d923f4b5cea5f436d7a36",
-        "version": "v0.12.7",
-        "versionCode": 1207
+        "publishedAt": "2026-12-04T02:29:19Z",
+        "releaseId": 468604899,
+        "tag": "v0.12.8",
+        "tagCommit": "7d73cb25218aca076c1bb4045e832b99fb74cdce",
+        "version": "v0.12.8",
+        "versionCode": 1208
       },
       "stars": {
         "count": 7,
