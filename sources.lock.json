@@ -16025,28 +16025,28 @@
       "fullName": "Najip/RKP-Mfr-Auto-Match",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-03T14:09:48.100Z",
-        "lastSuccessAt": "2026-12-03T14:09:48.100Z",
+        "lastAttemptAt": "2026-12-04T01:28:37.450Z",
+        "lastSuccessAt": "2026-12-04T01:28:37.450Z",
         "message": null,
         "status": "ok"
       },
       "id": "rkp_mfr_auto",
       "installationId": 186418307,
       "maxStableVersionCode": 1799936494,
-      "maxVersionCode": 1799938449,
+      "maxVersionCode": 1799939127,
       "prerelease": {
         "asset": {
-          "digest": "sha256:f73b4e955786c05ddba8f236e90906009ac530b8852b79528afa8dd92b88c65d",
-          "id": 827475347,
-          "name": "rkp-mfr-auto-v0.4.3-rc1.zip",
-          "sha256": "f73b4e955786c05ddba8f236e90906009ac530b8852b79528afa8dd92b88c65d",
-          "size": 95865,
-          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.3-rc1/rkp-mfr-auto-v0.4.3-rc1.zip"
+          "digest": "sha256:71517d96adfb888528c298bbd88afb466a626ac7b9dd75083c6d6f4b79f4a42e",
+          "id": 829901057,
+          "name": "rkp-mfr-auto-canary-v0.4.2-e50d32f.zip",
+          "sha256": "71517d96adfb888528c298bbd88afb466a626ac7b9dd75083c6d6f4b79f4a42e",
+          "size": 95896,
+          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-canary-e50d32f/rkp-mfr-auto-canary-v0.4.2-e50d32f.zip"
         },
-        "body": "### Changes\n\n- [`0e386c6`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0e386c6d28b38322aa58ba51b67c5a0b2e33a958) fix(omk): check StrongBox keybox, CRLF config, and whitelist detector guard\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.2-canary-a90d4a4...v0.4.3-rc1\n",
-        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.3-rc1",
+        "body": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.2-canary-e50d32f\nversionCode: 1799939127\ncommit: e50d32fd500e6f3cfbc1ae6106ce8ad68a9c1d3a\n",
+        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.2-canary-e50d32f",
         "immutable": true,
-        "name": "RKP Manufacturer Auto-Match v0.4.3-rc1",
+        "name": "RKP Manufacturer Auto-Match canary v0.4.2-canary-e50d32f",
         "prerelease": true,
         "prop": {
           "author": "Najip",
@@ -16054,17 +16054,47 @@
           "id": "rkp_mfr_auto",
           "name": "RKP Manufacturer Auto-Match",
           "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
-          "version": "v0.4.3-rc1",
-          "versionCode": "1799938449"
+          "version": "v0.4.2-canary-e50d32f",
+          "versionCode": "1799939127"
         },
-        "publishedAt": "2026-12-03T14:09:12Z",
-        "releaseId": 467838533,
-        "tag": "v0.4.3-rc1",
-        "tagCommit": "0e386c6d28b38322aa58ba51b67c5a0b2e33a958",
-        "version": "v0.4.3-rc1",
-        "versionCode": 1799938449
+        "publishedAt": "2026-12-04T01:27:54Z",
+        "releaseId": 468564070,
+        "tag": "v0.4.2-canary-e50d32f",
+        "tagCommit": "e50d32fd500e6f3cfbc1ae6106ce8ad68a9c1d3a",
+        "version": "v0.4.2-canary-e50d32f",
+        "versionCode": 1799939127
       },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:71517d96adfb888528c298bbd88afb466a626ac7b9dd75083c6d6f4b79f4a42e",
+            "id": 829901057,
+            "name": "rkp-mfr-auto-canary-v0.4.2-e50d32f.zip",
+            "sha256": "71517d96adfb888528c298bbd88afb466a626ac7b9dd75083c6d6f4b79f4a42e",
+            "size": 95896,
+            "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-canary-e50d32f/rkp-mfr-auto-canary-v0.4.2-e50d32f.zip"
+          },
+          "body": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.2-canary-e50d32f\nversionCode: 1799939127\ncommit: e50d32fd500e6f3cfbc1ae6106ce8ad68a9c1d3a\n",
+          "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.2-canary-e50d32f",
+          "immutable": true,
+          "name": "RKP Manufacturer Auto-Match canary v0.4.2-canary-e50d32f",
+          "prerelease": true,
+          "prop": {
+            "author": "Najip",
+            "description": "Auto-detect RKP keybox manufacturer (map[3]) and match props at boot",
+            "id": "rkp_mfr_auto",
+            "name": "RKP Manufacturer Auto-Match",
+            "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
+            "version": "v0.4.2-canary-e50d32f",
+            "versionCode": "1799939127"
+          },
+          "publishedAt": "2026-12-04T01:27:54Z",
+          "releaseId": 468564070,
+          "tag": "v0.4.2-canary-e50d32f",
+          "tagCommit": "e50d32fd500e6f3cfbc1ae6106ce8ad68a9c1d3a",
+          "version": "v0.4.2-canary-e50d32f",
+          "versionCode": 1799939127
+        },
         {
           "asset": {
             "digest": "sha256:f73b4e955786c05ddba8f236e90906009ac530b8852b79528afa8dd92b88c65d",
@@ -16124,36 +16154,6 @@
           "tagCommit": "a90d4a49bcc079db92b459cfdeb43c43e7a3b915",
           "version": "v0.4.3",
           "versionCode": 1799938201
-        },
-        {
-          "asset": {
-            "digest": "sha256:7ebe06ad2c7dc8d8d714579b8fd358d968272195c57f975b02bf76b198a913f5",
-            "id": 826282743,
-            "name": "rkp-mfr-auto-canary-v0.4.2-a90d4a4.zip",
-            "sha256": "7ebe06ad2c7dc8d8d714579b8fd358d968272195c57f975b02bf76b198a913f5",
-            "size": 95799,
-            "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-canary-a90d4a4/rkp-mfr-auto-canary-v0.4.2-a90d4a4.zip"
-          },
-          "body": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.2-canary-a90d4a4\nversionCode: 1799938111\ncommit: a90d4a49bcc079db92b459cfdeb43c43e7a3b915\n",
-          "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.2-canary-a90d4a4",
-          "immutable": true,
-          "name": "RKP Manufacturer Auto-Match canary v0.4.2-canary-a90d4a4",
-          "prerelease": true,
-          "prop": {
-            "author": "Najip",
-            "description": "Auto-detect RKP keybox manufacturer (map[3]) and match props at boot",
-            "id": "rkp_mfr_auto",
-            "name": "RKP Manufacturer Auto-Match",
-            "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
-            "version": "v0.4.2-canary-a90d4a4",
-            "versionCode": "1799938111"
-          },
-          "publishedAt": "2026-12-03T08:31:36Z",
-          "releaseId": 467446902,
-          "tag": "v0.4.2-canary-a90d4a4",
-          "tagCommit": "a90d4a49bcc079db92b459cfdeb43c43e7a3b915",
-          "version": "v0.4.2-canary-a90d4a4",
-          "versionCode": 1799938111
         },
         {
           "asset": {
@@ -16658,6 +16658,10 @@
         },
         "467838533": {
           "checkedAt": "2026-12-03T14:09:48.100Z",
+          "ok": true
+        },
+        "468564070": {
+          "checkedAt": "2026-12-04T01:28:37.450Z",
           "ok": true
         }
       },
@@ -18426,8 +18430,8 @@
         "versionCode": 400
       },
       "stars": {
-        "count": 9,
-        "fetchedAt": "2026-11-28T15:35:39.179Z",
+        "count": 10,
+        "fetchedAt": "2026-12-04T01:28:37.450Z",
         "fullName": "Nixie24/susdock",
         "repositoryId": 1436993054,
         "verified": "self"
@@ -19942,17 +19946,48 @@
       "fullName": "Rouyashiki/YukiZygisk",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-03T16:03:39.552Z",
-        "lastSuccessAt": "2026-12-03T16:03:39.552Z",
+        "lastAttemptAt": "2026-12-04T01:28:37.450Z",
+        "lastSuccessAt": "2026-12-04T01:28:37.450Z",
         "message": null,
         "status": "ok"
       },
       "id": "yukizygisk",
       "installationId": 170233846,
-      "maxStableVersionCode": 10170,
-      "maxVersionCode": 10170,
+      "maxStableVersionCode": 10171,
+      "maxVersionCode": 10171,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:35013a84e581480e6b3836b2d8818814e9da07003a89e2a5461e6c55c80c70f7",
+            "id": 829905592,
+            "name": "YukiZygisk-v0.5.0-10171-all-kmi-arm64-v8a.zip",
+            "sha256": "35013a84e581480e6b3836b2d8818814e9da07003a89e2a5461e6c55c80c70f7",
+            "size": 3763767,
+            "url": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47242059708/YukiZygisk-v0.5.0-10171-all-kmi-arm64-v8a.zip"
+          },
+          "body": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10171`\n- Version code: `10171`\n- Ref: `main`\n- Commit: `8e192f952eca1f5ba8150bdc492f1a1e1e155433`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/47242059708\n",
+          "htmlUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-47242059708",
+          "immutable": true,
+          "name": "YukiZygisk v0.5.0-10171 (CI 86)",
+          "prerelease": false,
+          "prop": {
+            "author": "Rouyashiki Developers",
+            "description": "Standalone kernel-level Zygisk",
+            "id": "yukizygisk",
+            "name": "YukiZygisk",
+            "updateJson": "https://yukizygiskupdates.rouyashiki.org/update.json",
+            "version": "v0.5.0-10171",
+            "versionCode": "10171",
+            "webuiIcon": "icon.png"
+          },
+          "publishedAt": "2026-12-04T01:28:57Z",
+          "releaseId": 468564928,
+          "tag": "ci-47242059708",
+          "tagCommit": "8e192f952eca1f5ba8150bdc492f1a1e1e155433",
+          "version": "v0.5.0-10171",
+          "versionCode": 10171
+        },
         {
           "asset": {
             "digest": "sha256:cc889d4b76acdcf21b289d62c4e223e0e177195a8f6064bfa0491e7db932fe08",
@@ -20231,37 +20266,6 @@
           "tagCommit": "f37e530f0a02cf8b9d785f20daf21d734f05687f",
           "version": "v0.5.0-10159",
           "versionCode": 10159
-        },
-        {
-          "asset": {
-            "digest": "sha256:a48c7e1513608e71694ad83d85e9853f1b4133543af17f2bb0f6e3f516bc45c0",
-            "id": 782472288,
-            "name": "YukiZygisk-v0.5.0-10158-all-kmi-arm64-v8a.zip",
-            "sha256": "a48c7e1513608e71694ad83d85e9853f1b4133543af17f2bb0f6e3f516bc45c0",
-            "size": 3576001,
-            "url": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-45154188178/YukiZygisk-v0.5.0-10158-all-kmi-arm64-v8a.zip"
-          },
-          "body": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10158`\n- Version code: `10158`\n- Ref: `main`\n- Commit: `2768aad493d8dd2628b66101aa17e54e6e45cac2`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/45154188178\n",
-          "htmlUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-45154188178",
-          "immutable": true,
-          "name": "YukiZygisk v0.5.0-10158 (CI 76)",
-          "prerelease": false,
-          "prop": {
-            "author": "Rouyashiki Developers",
-            "description": "Standalone kernel-level Zygisk",
-            "id": "yukizygisk",
-            "name": "YukiZygisk",
-            "updateJson": "https://yukizygiskupdates.rouyashiki.org/update.json",
-            "version": "v0.5.0-10158",
-            "versionCode": "10158",
-            "webuiIcon": "icon.png"
-          },
-          "publishedAt": "2026-11-23T10:18:30Z",
-          "releaseId": 455259410,
-          "tag": "ci-45154188178",
-          "tagCommit": "2768aad493d8dd2628b66101aa17e54e6e45cac2",
-          "version": "v0.5.0-10158",
-          "versionCode": 10158
         }
       ],
       "repositoryId": 1297024368,
@@ -20481,21 +20485,25 @@
         "467994513": {
           "checkedAt": "2026-12-03T16:03:39.552Z",
           "ok": true
+        },
+        "468564928": {
+          "checkedAt": "2026-12-04T01:28:37.450Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:cc889d4b76acdcf21b289d62c4e223e0e177195a8f6064bfa0491e7db932fe08",
-          "id": 827917263,
-          "name": "YukiZygisk-v0.5.0-10170-all-kmi-arm64-v8a.zip",
-          "sha256": "cc889d4b76acdcf21b289d62c4e223e0e177195a8f6064bfa0491e7db932fe08",
-          "size": 3704878,
-          "url": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47144940867/YukiZygisk-v0.5.0-10170-all-kmi-arm64-v8a.zip"
+          "digest": "sha256:35013a84e581480e6b3836b2d8818814e9da07003a89e2a5461e6c55c80c70f7",
+          "id": 829905592,
+          "name": "YukiZygisk-v0.5.0-10171-all-kmi-arm64-v8a.zip",
+          "sha256": "35013a84e581480e6b3836b2d8818814e9da07003a89e2a5461e6c55c80c70f7",
+          "size": 3763767,
+          "url": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47242059708/YukiZygisk-v0.5.0-10171-all-kmi-arm64-v8a.zip"
         },
-        "body": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10170`\n- Version code: `10170`\n- Ref: `main`\n- Commit: `59283826d9fd19f630c0e463f0c78798d4f8ad8c`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/47144940867\n",
-        "htmlUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-47144940867",
+        "body": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10171`\n- Version code: `10171`\n- Ref: `main`\n- Commit: `8e192f952eca1f5ba8150bdc492f1a1e1e155433`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/47242059708\n",
+        "htmlUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-47242059708",
         "immutable": true,
-        "name": "YukiZygisk v0.5.0-10170 (CI 85)",
+        "name": "YukiZygisk v0.5.0-10171 (CI 86)",
         "prerelease": false,
         "prop": {
           "author": "Rouyashiki Developers",
@@ -20503,20 +20511,20 @@
           "id": "yukizygisk",
           "name": "YukiZygisk",
           "updateJson": "https://yukizygiskupdates.rouyashiki.org/update.json",
-          "version": "v0.5.0-10170",
-          "versionCode": "10170",
+          "version": "v0.5.0-10171",
+          "versionCode": "10171",
           "webuiIcon": "icon.png"
         },
-        "publishedAt": "2026-12-03T16:03:12Z",
-        "releaseId": 467994513,
-        "tag": "ci-47144940867",
-        "tagCommit": "59283826d9fd19f630c0e463f0c78798d4f8ad8c",
-        "version": "v0.5.0-10170",
-        "versionCode": 10170
+        "publishedAt": "2026-12-04T01:28:57Z",
+        "releaseId": 468564928,
+        "tag": "ci-47242059708",
+        "tagCommit": "8e192f952eca1f5ba8150bdc492f1a1e1e155433",
+        "version": "v0.5.0-10171",
+        "versionCode": 10171
       },
       "stars": {
-        "count": 179,
-        "fetchedAt": "2026-12-03T16:03:39.552Z",
+        "count": 180,
+        "fetchedAt": "2026-12-04T01:28:37.450Z",
         "fullName": "Rouyashiki/YukiZygisk",
         "repositoryId": 1297024368,
         "verified": "self"
