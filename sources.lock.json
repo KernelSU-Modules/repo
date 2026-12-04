@@ -3451,8 +3451,8 @@
         "versionCode": 30060
       },
       "stars": {
-        "count": 29,
-        "fetchedAt": "2026-11-28T07:50:31.207Z",
+        "count": 30,
+        "fetchedAt": "2026-12-04T19:02:30.813Z",
         "fullName": "ylh440104/KernelSU-Tuner",
         "repositoryId": 1414095668,
         "verified": "self"
@@ -9684,8 +9684,8 @@
         "versionCode": 155
       },
       "stars": {
-        "count": 519,
-        "fetchedAt": "2026-12-03T18:26:48.721Z",
+        "count": 520,
+        "fetchedAt": "2026-12-04T19:02:30.813Z",
         "fullName": "eltavine/Duck-ToolBox",
         "repositoryId": 1196357682,
         "verified": "self"
@@ -11034,8 +11034,8 @@
         "versionCode": 602006999
       },
       "stars": {
-        "count": 1908,
-        "fetchedAt": "2026-12-03T18:26:48.721Z",
+        "count": 1915,
+        "fetchedAt": "2026-12-04T19:02:30.813Z",
         "fullName": "Hybrid-Mount/meta-hybrid_mount",
         "repositoryId": 1103029590,
         "verified": "self"
@@ -15479,8 +15479,8 @@
         "versionCode": 182
       },
       "stars": {
-        "count": 811,
-        "fetchedAt": "2026-12-03T18:26:48.721Z",
+        "count": 816,
+        "fetchedAt": "2026-12-04T19:02:30.813Z",
         "fullName": "qwq233/OhMyKeymint",
         "repositoryId": 1068442938,
         "verified": "self"
@@ -15953,8 +15953,8 @@
         "versionCode": 490
       },
       "stars": {
-        "count": 4279,
-        "fetchedAt": "2026-12-03T18:26:48.721Z",
+        "count": 4285,
+        "fetchedAt": "2026-12-04T19:02:30.813Z",
         "fullName": "KOWX712/PlayIntegrityFix",
         "repositoryId": 908441330,
         "verified": "self"
@@ -16095,46 +16095,77 @@
       "fullName": "Najip/RKP-Mfr-Auto-Match",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-04T05:26:00.232Z",
-        "lastSuccessAt": "2026-12-04T05:26:00.232Z",
+        "lastAttemptAt": "2026-12-04T19:02:30.813Z",
+        "lastSuccessAt": "2026-12-04T19:02:30.813Z",
         "message": null,
         "status": "ok"
       },
       "id": "rkp_mfr_auto",
       "installationId": 186418307,
-      "maxStableVersionCode": 1799936494,
-      "maxVersionCode": 1799939363,
-      "prerelease": {
-        "asset": {
-          "digest": "sha256:1daf1355637628c081425ef323eb843701a11488260a214aec3dd1a575673294",
-          "id": 830619672,
-          "name": "rkp-mfr-auto-canary-v0.4.2-1427412.zip",
-          "sha256": "1daf1355637628c081425ef323eb843701a11488260a214aec3dd1a575673294",
-          "size": 95902,
-          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-canary-1427412-b119/rkp-mfr-auto-canary-v0.4.2-1427412.zip"
-        },
-        "body": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.2-canary-1427412\nversionCode: 1799939363\ncommit: 142741211ac1cdc325f8e478e60c62f316fbe331\n",
-        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.2-canary-1427412-b119",
-        "immutable": true,
-        "name": "RKP Manufacturer Auto-Match canary v0.4.2-canary-1427412 (build 119)",
-        "prerelease": true,
-        "prop": {
-          "author": "Najip",
-          "description": "Auto-detect RKP keybox manufacturer (map[3]) and match props at boot",
-          "id": "rkp_mfr_auto",
-          "name": "RKP Manufacturer Auto-Match",
-          "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
-          "version": "v0.4.2-canary-1427412",
-          "versionCode": "1799939363"
-        },
-        "publishedAt": "2026-12-04T05:24:18Z",
-        "releaseId": 468728269,
-        "tag": "v0.4.2-canary-1427412-b119",
-        "tagCommit": "142741211ac1cdc325f8e478e60c62f316fbe331",
-        "version": "v0.4.2-canary-1427412",
-        "versionCode": 1799939363
-      },
+      "maxStableVersionCode": 1799940181,
+      "maxVersionCode": 1799940181,
+      "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:0d2420b81651beb0c06e884751b6c7fd4d02a31b76329aacba64524106e2fce3",
+            "id": 833545023,
+            "name": "rkp-mfr-auto-v0.4.4.zip",
+            "sha256": "0d2420b81651beb0c06e884751b6c7fd4d02a31b76329aacba64524106e2fce3",
+            "size": 95892,
+            "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.4/rkp-mfr-auto-v0.4.4.zip"
+          },
+          "body": "### Changes\n\n- [`5e47935`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5e47935aaa10fce40117e9f9e93a82dd7f73669e) Check StrongBox keybox, CRLF config, detector guard\n- [`09ad09d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/09ad09d31fc91ea2a4fc7e1f73da9f2f0e539962) Keep Play Integrity on the keybox manufacturer\n- [`c9bcc8b`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c9bcc8b44df6fe1a125ccf91a84870ff205e6adf) CI: unique canary release tag per build\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.3...v0.4.4\n",
+          "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.4",
+          "immutable": true,
+          "name": "RKP Manufacturer Auto-Match v0.4.4",
+          "prerelease": false,
+          "prop": {
+            "author": "Najip",
+            "description": "Auto-detect RKP keybox manufacturer (map[3]) and match props at boot",
+            "id": "rkp_mfr_auto",
+            "name": "RKP Manufacturer Auto-Match",
+            "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
+            "version": "v0.4.4",
+            "versionCode": "1799940181"
+          },
+          "publishedAt": "2026-12-04T19:01:51Z",
+          "releaseId": 469590520,
+          "tag": "v0.4.4",
+          "tagCommit": "142741211ac1cdc325f8e478e60c62f316fbe331",
+          "version": "v0.4.4",
+          "versionCode": 1799940181
+        },
+        {
+          "asset": {
+            "digest": "sha256:e72668c926cb3bec1f970fd03b472966112a479ed1ed4437d1541d93a18f81c4",
+            "id": 830619710,
+            "name": "rkp-mfr-auto-v0.4.4-pre.1.zip",
+            "sha256": "e72668c926cb3bec1f970fd03b472966112a479ed1ed4437d1541d93a18f81c4",
+            "size": 95895,
+            "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.4-pre.1/rkp-mfr-auto-v0.4.4-pre.1.zip"
+          },
+          "body": "### Changes\n\n- No new code changes.\n",
+          "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.4-pre.1",
+          "immutable": true,
+          "name": "RKP Manufacturer Auto-Match v0.4.4-pre.1",
+          "prerelease": true,
+          "prop": {
+            "author": "Najip",
+            "description": "Auto-detect RKP keybox manufacturer (map[3]) and match props at boot",
+            "id": "rkp_mfr_auto",
+            "name": "RKP Manufacturer Auto-Match",
+            "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
+            "version": "v0.4.4-pre.1",
+            "versionCode": "1799939363"
+          },
+          "publishedAt": "2026-12-04T05:24:19Z",
+          "releaseId": 468728277,
+          "tag": "v0.4.4-pre.1",
+          "tagCommit": "142741211ac1cdc325f8e478e60c62f316fbe331",
+          "version": "v0.4.4-pre.1",
+          "versionCode": 1799939363
+        },
         {
           "asset": {
             "digest": "sha256:1daf1355637628c081425ef323eb843701a11488260a214aec3dd1a575673294",
@@ -16374,36 +16405,6 @@
           "tagCommit": "40d7b8e4952f06fb677d97eed3c2c380f71bbc4f",
           "version": "v0.4.1-pre.2",
           "versionCode": 1799936304
-        },
-        {
-          "asset": {
-            "digest": "sha256:e4fb3c672c3971c404287a248e064cf29237e7234984bc622d0e7be9f4a8e915",
-            "id": 803119826,
-            "name": "rkp-mfr-auto-v0.4.0.zip",
-            "sha256": "e4fb3c672c3971c404287a248e064cf29237e7234984bc622d0e7be9f4a8e915",
-            "size": 49853,
-            "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0/rkp-mfr-auto-v0.4.0.zip"
-          },
-          "body": "### Changes\n\n- [`8ecca1e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/8ecca1e7a0f6c3183b5edf3b3cd7b443e453984f) Report issue button checked as completed\n- [`cd82487`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/cd82487f617ea24a873962e2b8d014e41f2a79fa) show real TEE module name and maintainer for variant builds\n- [`852ad8c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/852ad8cb9ff9770e91445b4f59bb2fc0962b9787) make app list scrollable inside fixed layout and add compact sort controls\n- [`912b405`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/912b405de67f30a92166093fb71f523388dad4bb) clean up hot-apply install message and clear Pixel Camera cache only when detected\n- [`dcdc3a9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/dcdc3a9e1dfae30731a8ebf849c554a5b30bb167) add force stop and cache clear button for whitelist changes and random non-RKP standby messages\n- [`54c59a7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/54c59a78ebf1ece900704762a507214e9fd80e6d) push runs as canary CI only, improve install messages and module card status emojis\n- [`bbec765`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/bbec76598e65e7ef04a86d21493e8fd9b5d0c0a4) add latest-ci and selected-ci options to promote workflow\n- [`b8fb4ff`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b8fb4ff5cce9f0752099996bcbcb50f8ebd0e9de) require debug log for report issue, smart debug reboot prompt, canary CI naming and promoter workflow\n- [`0efab49`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0efab49ab10d31af612b03523a53abddaccddac7) add pre-filled report issue button and update bug report template\n- [`ca20d92`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ca20d92ab0e344949028c4c5f0e68898e83e7fd3) upload module files directly as versioned CI artifact zip\n- [`3544a95`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/3544a9524d285ffcd71dbbc84e7fbaaadf5ee167) detect built-in FolkZygisk, NyaZygisk and YukiZygisk backends\n- [`90dbd8f`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/90dbd8fae9e09efa595a873fd62f0a37790f1862) read zygisk module name from module.prop so forks like BreZygisk show right\n- [`2897a56`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/2897a569152d4fb322a9df68f19c5ef81686fd53) Fix false-positive keystore module detection\n- [`47307e9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/47307e9d5472bb1619d024684d4a3e5d5aed72d4) Add multi-keystore support, Chinese WebUI, and reliability fixes\n- [`b389e5c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b389e5cba9b5bcdacfb1e820c6e462ab2093ac0d) add read-only conflict check for other modules touching manufacturer props\n- [`c1e0934`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c1e0934cc5ee04a26a2fc38bf2a61421c57483cb) skip hot-install when a zygisk setting gets reset, so the module card asks for reboot\n- [`80a2bf7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/80a2bf7d826f9c44cdc9432130bdab3bdc274af8) ask for reboot when an old prop toggle gets reset on update\n- [`ade4547`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ade4547bdcd98a47c618d54c2323c035df988b60) reset old prop toggles at install, add uninstall cleanup\n- [`e10fe9d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e10fe9debc48b24787c762d9fbf3aa24ec41f9a7) hide prop toggles from webui and force them off\n- [`1b509c0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/1b509c017d1970e55f1afb3f6621edf9936b7a79) pixel rom check: match more pixel based roms by their props\n\n...and 3 more commits. [See more](https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.1...v0.4.0)\n",
-          "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.0",
-          "immutable": true,
-          "name": "RKP Manufacturer Auto-Match v0.4.0",
-          "prerelease": false,
-          "prop": {
-            "author": "Najip",
-            "description": "Auto-detect RKP keybox manufacturer (map[3]) and match props at boot",
-            "id": "rkp_mfr_auto",
-            "name": "RKP Manufacturer Auto-Match",
-            "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
-            "version": "v0.4.0",
-            "versionCode": "1799930633"
-          },
-          "publishedAt": "2026-11-28T03:53:37Z",
-          "releaseId": 461282698,
-          "tag": "v0.4.0",
-          "tagCommit": "8ecca1e7a0f6c3183b5edf3b3cd7b443e453984f",
-          "version": "v0.4.0",
-          "versionCode": 1799930633
         }
       ],
       "repositoryId": 1473831144,
@@ -16755,23 +16756,27 @@
           "ok": true
         },
         "468728277": {
-          "checkedAt": "2026-12-04T05:26:00.232Z",
+          "checkedAt": "2026-12-04T19:02:30.813Z",
+          "ok": true
+        },
+        "469590520": {
+          "checkedAt": "2026-12-04T19:02:30.813Z",
           "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:f46ae393fb7301979db14eeb386a637633ea57f0661476c5d08fef342cc5f196",
-          "id": 820782856,
-          "name": "rkp-mfr-auto-v0.4.2-hotfix.2.zip",
-          "sha256": "f46ae393fb7301979db14eeb386a637633ea57f0661476c5d08fef342cc5f196",
-          "size": 71875,
-          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-hotfix.2/rkp-mfr-auto-v0.4.2-hotfix.2.zip"
+          "digest": "sha256:0d2420b81651beb0c06e884751b6c7fd4d02a31b76329aacba64524106e2fce3",
+          "id": 833545023,
+          "name": "rkp-mfr-auto-v0.4.4.zip",
+          "sha256": "0d2420b81651beb0c06e884751b6c7fd4d02a31b76329aacba64524106e2fce3",
+          "size": 95892,
+          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.4/rkp-mfr-auto-v0.4.4.zip"
         },
-        "body": "### Changes\n\n- [`c7efea3`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c7efea390646ea21bb7e6b496648fb0857f07419) Hot install also copies bin/dl.jar into the live module (it was left out, so downloads fell back to curl/wget)\n- [`b686fc4`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b686fc4ecd2b7b9b5de13f883d9b25a41249768c) Fix the Home status banner going back to \"Checking keybox...\": re-applying translations no longer overwrites text the page filled in\n- [`0e99051`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0e99051b10862636bfcd5239958b3acdffdfc9b5) Log tools for developers only: everyone gets Capture Snapshot and Report Issue (pre-filled GitHub issue); viewer, copy, export and save need the hidden option, which no longer turns on with the debug log\n- [`5b9b0d1`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5b9b0d1750e2f8a95a362b463bc1a22e0406a17b) Hidden developer option like bindhosts (tap the status banner 5 times): Save log to Download, greyed out until the debug log is on, no reboot needed\n- [`65d672e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/65d672edafe15461ed0930618a88ba16dc984279) Own tiny HTTPS downloader (bin/dl.jar, run with app_process, uses Android's HTTPS stack); failed downloads say why\n- [`8533910`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/85339109da5b2094e647e085f5cb804470a6f6ef) Downloads work without curl: fall back to the root manager's busybox wget; updater waits for the installer's cleanup before the manager is closed\n- [`f08448d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/f08448dcfad78f2610ccbb53bbfab09910ef0a91) Updater closes the manager after a hot update (countdown, cancel)\n- [`094f55c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/094f55c032a5db7f07cc61e0a52207bb95ca7b1a) Canary: one release per build tagged vX.Y.Z-canary-<commit>, older ones deleted (works with immutable releases)\n- [`650c1e2`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/650c1e243e6d95d80a5b5604ea5b5df7be53a019) Canary publish: keep going when the canary tag is protected, still recreate the release\n- [`2d4bfb0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/2d4bfb07d833726d0ce8f894dba12d15ccd81134) WebUI updater reports how the install ended: hot (reload, reopen the manager if needed) or reboot needed\n- [`aa92215`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/aa92215d06b4c6a8d75b860a237bed7a39b1beae) Updater with Release / Pre-release / Canary channels (WebUI Settings > Updates), rolling canary release from CI\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.1...v0.4.2-hotfix.2\n",
-        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.2-hotfix.2",
+        "body": "### Changes\n\n- [`5e47935`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5e47935aaa10fce40117e9f9e93a82dd7f73669e) Check StrongBox keybox, CRLF config, detector guard\n- [`09ad09d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/09ad09d31fc91ea2a4fc7e1f73da9f2f0e539962) Keep Play Integrity on the keybox manufacturer\n- [`c9bcc8b`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c9bcc8b44df6fe1a125ccf91a84870ff205e6adf) CI: unique canary release tag per build\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.3...v0.4.4\n",
+        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.4",
         "immutable": true,
-        "name": "RKP Manufacturer Auto-Match v0.4.2-hotfix.2",
+        "name": "RKP Manufacturer Auto-Match v0.4.4",
         "prerelease": false,
         "prop": {
           "author": "Najip",
@@ -16779,19 +16784,19 @@
           "id": "rkp_mfr_auto",
           "name": "RKP Manufacturer Auto-Match",
           "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
-          "version": "v0.4.2-hotfix.2",
-          "versionCode": "1799936494"
+          "version": "v0.4.4",
+          "versionCode": "1799940181"
         },
-        "publishedAt": "2026-12-02T05:34:09Z",
-        "releaseId": 465860669,
-        "tag": "v0.4.2-hotfix.2",
-        "tagCommit": "c7efea390646ea21bb7e6b496648fb0857f07419",
-        "version": "v0.4.2-hotfix.2",
-        "versionCode": 1799936494
+        "publishedAt": "2026-12-04T19:01:51Z",
+        "releaseId": 469590520,
+        "tag": "v0.4.4",
+        "tagCommit": "142741211ac1cdc325f8e478e60c62f316fbe331",
+        "version": "v0.4.4",
+        "versionCode": 1799940181
       },
       "stars": {
-        "count": 65,
-        "fetchedAt": "2026-12-04T04:27:01.608Z",
+        "count": 69,
+        "fetchedAt": "2026-12-04T19:02:30.813Z",
         "fullName": "Najip/RKP-Mfr-Auto-Match",
         "repositoryId": 1473831144,
         "verified": "self"
@@ -22695,8 +22700,8 @@
       },
       "stable": null,
       "stars": {
-        "count": 11281,
-        "fetchedAt": "2026-12-03T18:26:48.721Z",
+        "count": 11304,
+        "fetchedAt": "2026-12-04T19:02:30.813Z",
         "fullName": "Dr-TSNG/ZygiskNext",
         "repositoryId": 594330628,
         "verified": "self"
