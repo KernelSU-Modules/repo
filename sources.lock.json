@@ -17927,17 +17927,47 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-04T11:03:22.443Z",
-        "lastSuccessAt": "2026-12-04T11:03:22.443Z",
+        "lastAttemptAt": "2026-12-04T12:14:01.341Z",
+        "lastSuccessAt": "2026-12-04T12:14:01.341Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 1213,
-      "maxVersionCode": 1213,
+      "maxStableVersionCode": 1214,
+      "maxVersionCode": 1214,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:5f1788ef797ba6182e2a29e03b1a757637e75892b84851971933757f9e40ea18",
+            "id": 832018879,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "5f1788ef797ba6182e2a29e03b1a757637e75892b84851971933757f9e40ea18",
+            "size": 1910435,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.14/ssmcp-magisk-arm64.zip"
+          },
+          "body": "- Publishers keep authorization on the host they enter. A configured frontend can reuse an existing OpenID Connect account system.\n- Reports invalid or unregistered connection names before browser authorization.\n- Includes the Magisk / KernelSU arm64 module.\n\n- 发布授权保留在输入的主机上，可接入现有的账号系统。\n- 连接名无效或未登记时会给出提示。\n- 包含 Magisk / KernelSU arm64 模块。\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.14",
+          "immutable": true,
+          "name": "SSMCP v0.12.14",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "version": "v0.12.14",
+            "versionCode": "1214"
+          },
+          "publishedAt": "2026-12-04T12:13:37Z",
+          "releaseId": 469110772,
+          "tag": "v0.12.14",
+          "tagCommit": "b77d925e1874809d73ab113900b30eb5833d75a1",
+          "version": "v0.12.14",
+          "versionCode": 1214
+        },
         {
           "asset": {
             "digest": "sha256:82840fba7fa26e591a0bdeebe1f36f1e4dc85b901443fd9b4730d5f9d38c2cec",
@@ -18207,36 +18237,6 @@
           "tagCommit": "24bb466b9bf410f13337cf62eaec498c67ca092d",
           "version": "v0.12.1",
           "versionCode": 1201
-        },
-        {
-          "asset": {
-            "digest": "sha256:0445b5df515ef4a798702cfeac810d42051d20761a29922a6f52ec57194c5548",
-            "id": 828470075,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "0445b5df515ef4a798702cfeac810d42051d20761a29922a6f52ec57194c5548",
-            "size": 1378699,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.1/ssmcp-magisk-arm64.zip"
-          },
-          "body": "SSMCP publishes configured local MCP mounts directly to the selected receiving daemon over HTTPS. Run `ssmcp user@host` or use a configured alias. The receiver has a systemd unit and serves each account's own mounts under `/mcp`. GitHub OAuth can be configured for browser sign-in.\n\n## Downloads\n\n- Linux, macOS, and Windows archives for x86-64 and arm64 include `ssmcp` and `ssmcpd`. The standalone executables are for Linux x86-64.\n- The shell and PowerShell installers verify the archive against `SHA256SUMS` and install the client.\n- Arch packages and AUR recipes are included for `ssmcp` and `ssmcp-bin`.\n- The arm64 Magisk/KernelSU module reads the startup command and settings from `/data/adb/ssmcp`. Updates preserve those files.\n\nThe existing hosted account portal at `ssmcp.lmm.best` uses its compatible hosted client. [Setup guide](https://ssmcp.lmm.best/guide/en)\n\n## Build and verification\n\nThe six native builds use commit `d3a3bec32d28116e756f4a142968bb67ceecd769`. The tagged commit adds website and package metadata with the same executable sources and dependency lock. Linux passed HTTPS forwarding tests covering account isolation, stdio, imports, and OAuth routes. The Android module passed ZIP integrity and host-side startup tests. [Native builds](https://github.com/LIghtJUNction/ssmcp/actions/runs/47172807927)\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.1",
-          "immutable": true,
-          "name": "SSMCP v0.12.1",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "Publish configured MCP mounts at boot. Edit /data/adb/ssmcp/start.sh.",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "version": "v0.12.1",
-            "versionCode": "1201"
-          },
-          "publishedAt": "2026-12-03T18:27:39Z",
-          "releaseId": 468168586,
-          "tag": "v0.12.1",
-          "tagCommit": "995a24b1e8a66d9653d461286079f3fcf523ae90",
-          "version": "v0.12.1",
-          "versionCode": 1201
         }
       ],
       "repositoryId": 1459020791,
@@ -18418,21 +18418,25 @@
         "469036896": {
           "checkedAt": "2026-12-04T11:03:22.443Z",
           "ok": true
+        },
+        "469110772": {
+          "checkedAt": "2026-12-04T12:14:01.341Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:82840fba7fa26e591a0bdeebe1f36f1e4dc85b901443fd9b4730d5f9d38c2cec",
-          "id": 831746561,
+          "digest": "sha256:5f1788ef797ba6182e2a29e03b1a757637e75892b84851971933757f9e40ea18",
+          "id": 832018879,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "82840fba7fa26e591a0bdeebe1f36f1e4dc85b901443fd9b4730d5f9d38c2cec",
-          "size": 1905599,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.13/ssmcp-magisk-arm64.zip"
+          "sha256": "5f1788ef797ba6182e2a29e03b1a757637e75892b84851971933757f9e40ea18",
+          "size": 1910435,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.14/ssmcp-magisk-arm64.zip"
         },
-        "body": "## Changes\n\n- Every account can publish multiple connections at the same time. Additional publishers receive separate paths under `/mcp/_hosts`.\n- Connection-name ownership, OAuth and Meter traffic quotas continue to apply.\n- Upgrade the receiving `ssmcpd` to enable concurrent publishing. The Android arm64 module is included as `ssmcp-magisk-arm64.zip`.\n\n## 中文\n\n- 所有账号均可同时发布多个连接。新增连接会自动分配 `/mcp/_hosts` 下的独立路径。\n- 连接名归属、OAuth 授权和 Meter 流量配额继续生效。\n- 更新接收端 `ssmcpd` 后即可并发发布。本次同时提供 Android arm64 的 Magisk / KernelSU 模块。\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.13",
+        "body": "- Publishers keep authorization on the host they enter. A configured frontend can reuse an existing OpenID Connect account system.\n- Reports invalid or unregistered connection names before browser authorization.\n- Includes the Magisk / KernelSU arm64 module.\n\n- 发布授权保留在输入的主机上，可接入现有的账号系统。\n- 连接名无效或未登记时会给出提示。\n- 包含 Magisk / KernelSU arm64 模块。\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.14",
         "immutable": true,
-        "name": "SSMCP v0.12.13",
+        "name": "SSMCP v0.12.14",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -18440,15 +18444,15 @@
           "id": "ssmcp",
           "metamodule": "false",
           "name": "SSMCP",
-          "version": "v0.12.13",
-          "versionCode": "1213"
+          "version": "v0.12.14",
+          "versionCode": "1214"
         },
-        "publishedAt": "2026-12-04T11:03:13Z",
-        "releaseId": 469036896,
-        "tag": "v0.12.13",
-        "tagCommit": "4949618897d2b93693b2ea34e60667a3825e8527",
-        "version": "v0.12.13",
-        "versionCode": 1213
+        "publishedAt": "2026-12-04T12:13:37Z",
+        "releaseId": 469110772,
+        "tag": "v0.12.14",
+        "tagCommit": "b77d925e1874809d73ab113900b30eb5833d75a1",
+        "version": "v0.12.14",
+        "versionCode": 1214
       },
       "stars": {
         "count": 7,
