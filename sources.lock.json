@@ -4514,7 +4514,7 @@
     "QSC_Battery": {
       "content": {
         "blobs": {
-          "README.md": "dde79cafc56294fa216f97f261337d8576d4fd38",
+          "README.md": "6c7b85956aa240a3c83b66211d3e58e2b358a937",
           "docs/public/screenshots/webui-config.png": "ac1e7a925a022253604a389c9b93886ccdb8e7e5",
           "docs/public/screenshots/webui-log.png": "68ac03da74bbad0f76a172e72e63d34afbcdf0b9",
           "docs/public/screenshots/webui-more.png": "e53f0bc60883b04d02d1d624679d695b2dc94b7f",
@@ -4522,10 +4522,10 @@
           "module.yaml": "9ccd1e17007d6f35fef08d4c529189e98875dc8e",
           "module/icon.png": "4be08ff11dff3a0cf150c2b0ff5879e4baddfc5c"
         },
-        "commit": "e64a54c9693aad6350f0d56301c881cbc59f12fc",
-        "fetchedAt": "2026-12-02T05:09:31.960Z",
+        "commit": "ccd6fc8cb48be8c1cc0c521d5d7431fff203b547",
+        "fetchedAt": "2026-12-04T08:34:55.542Z",
         "files": {
-          "README.md": "483c3e4c3055720d9381e257ecab9dcdde804ab90894c22745a96b98207c1b2e",
+          "README.md": "d4bdd1832868f12b39692fc09768322a39fc422f94c9a91d573806c5960af582",
           "docs/public/screenshots/webui-config.png": "ba01d1c8d4cd5c19f5e73b477c9c26da901bf0e2bdf4d7abf2d5cd910f7dfb39",
           "docs/public/screenshots/webui-log.png": "e708ff14eddd1e019d4105c24346474ffe4186ddeec9e18b45ffcf95e67f3cf7",
           "docs/public/screenshots/webui-more.png": "8ab4ef031b11cfad07b510448230044c15c1aa87ac5eb87e5cb10347aafcec8a",
@@ -4539,8 +4539,8 @@
       "fullName": "Eikeitsu/QSC-Battery",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-02T07:34:56.306Z",
-        "lastSuccessAt": "2026-12-02T07:34:56.306Z",
+        "lastAttemptAt": "2026-12-04T08:34:55.542Z",
+        "lastSuccessAt": "2026-12-04T08:34:55.542Z",
         "message": null,
         "status": "ok"
       },
@@ -5133,8 +5133,8 @@
         "versionCode": 22
       },
       "stars": {
-        "count": 186,
-        "fetchedAt": "2026-12-03T07:58:25.534Z",
+        "count": 189,
+        "fetchedAt": "2026-12-04T08:34:55.542Z",
         "fullName": "ahmed-alnassif/ReSuSFS",
         "repositoryId": 1352101411,
         "verified": "self"
@@ -6710,28 +6710,28 @@
       "fullName": "AHLLX/AnCLI",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-01T13:58:26.035Z",
-        "lastSuccessAt": "2026-12-01T13:58:26.035Z",
+        "lastAttemptAt": "2026-12-04T08:34:55.542Z",
+        "lastSuccessAt": "2026-12-04T08:34:55.542Z",
         "message": null,
         "status": "ok"
       },
       "id": "ancli",
       "installationId": 181201921,
       "maxStableVersionCode": 82,
-      "maxVersionCode": 86,
+      "maxVersionCode": 87,
       "prerelease": {
         "asset": {
-          "digest": "sha256:2f26db3b61b5ce8538c4badd6ada23957841b27531ef02c36e4ffa38ea584533",
-          "id": 817657137,
-          "name": "ancli-86-v1.2.675-beta.zip",
-          "sha256": "2f26db3b61b5ce8538c4badd6ada23957841b27531ef02c36e4ffa38ea584533",
-          "size": 1211243,
-          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.675-beta/ancli-86-v1.2.675-beta.zip"
+          "digest": "sha256:23af06f8acb422ba783523b6ad500ff92a1b105c339df51e511f6d2b093d16f5",
+          "id": 831231201,
+          "name": "ancli-87-v1.2.676-beta.zip",
+          "sha256": "23af06f8acb422ba783523b6ad500ff92a1b105c339df51e511f6d2b093d16f5",
+          "size": 1215742,
+          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.676-beta/ancli-87-v1.2.676-beta.zip"
         },
-        "body": "## v1.2.675-beta\n\n### 修复 ARM64 PRoot 静态二进制 PT_TLS 对齐不足问题\n\n- 修复 CI 使用 Android NDK r27 静态链接 `proot` 时 `.tdata` 仅按 8 字节对齐，导致在 Android ARM64 Bionic 上启动即报错 `executable's TLS segment is underaligned: alignment is 8 (skew 0), needs to be at least 64 for ARM64 Bionic` 并以 `134 (Aborted)` 退出的严重问题：在 `scripts/build_proot_ci.sh` 中以 `-fno-emulated-tls -ftls-model=local-exec` 注入 64 字节对齐的真实 ELF TLS 段守卫，并在编译后对 `arm64` 与 `x86_64` `proot` 二进制自动校验 `PT_TLS` `p_align >= 64` 与 `skew == 0`。\n",
-        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.675-beta",
+        "body": "## v1.2.676-beta\n\n### 升级 PRoot 至 v5.5.0 修复 glibc 2.39 多线程堆损坏\n\n- 将 `scripts/build_proot_ci.sh` 构建的上游 PRoot 由 `v5.4.0` 升级至 `v5.5.0`（保留 ARM64/ARM `[ 439 ] = PR_faccessat2` 补丁及 `tls_align.c` 64 字节 `PT_TLS` 对齐守卫），补齐 `PR_clone3`（syscall 435）支持：解决 Ubuntu 24.04（`glibc 2.39`）在 Linux 5.15+ 内核下通过 `clone3()` 创建线程时，PRoot 未能识别 `CLONE_VM`/`CLONE_THREAD` 导致子线程复制过期 `Heap` 结构、跨线程 `brk()`/`mremap()` 状态分裂并触发 Node.js / `npm install -g @openai/codex` 崩溃（`malloc(): invalid size (unsorted)` / `double free or corruption (out)` / `SIGSEGV`）的问题。\n",
+        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.676-beta",
         "immutable": true,
-        "name": "v1.2.675-beta",
+        "name": "v1.2.676-beta",
         "prerelease": true,
         "prop": {
           "author": "AHLLX",
@@ -6739,17 +6739,47 @@
           "id": "ancli",
           "name": "AnCLI",
           "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
-          "version": "v1.2.675-beta",
-          "versionCode": "86"
+          "version": "v1.2.676-beta",
+          "versionCode": "87"
         },
-        "publishedAt": "2026-12-01T13:58:01Z",
-        "releaseId": 464857246,
-        "tag": "v1.2.675-beta",
-        "tagCommit": "4f3b6bb156bfcbf9b192f1b3a8bd6f26e348fd30",
-        "version": "v1.2.675-beta",
-        "versionCode": 86
+        "publishedAt": "2026-12-04T08:34:37Z",
+        "releaseId": 468879853,
+        "tag": "v1.2.676-beta",
+        "tagCommit": "f5d9e81cdeb7dcb76a73b0e5c8096ae0fe3ad0a5",
+        "version": "v1.2.676-beta",
+        "versionCode": 87
       },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:23af06f8acb422ba783523b6ad500ff92a1b105c339df51e511f6d2b093d16f5",
+            "id": 831231201,
+            "name": "ancli-87-v1.2.676-beta.zip",
+            "sha256": "23af06f8acb422ba783523b6ad500ff92a1b105c339df51e511f6d2b093d16f5",
+            "size": 1215742,
+            "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.676-beta/ancli-87-v1.2.676-beta.zip"
+          },
+          "body": "## v1.2.676-beta\n\n### 升级 PRoot 至 v5.5.0 修复 glibc 2.39 多线程堆损坏\n\n- 将 `scripts/build_proot_ci.sh` 构建的上游 PRoot 由 `v5.4.0` 升级至 `v5.5.0`（保留 ARM64/ARM `[ 439 ] = PR_faccessat2` 补丁及 `tls_align.c` 64 字节 `PT_TLS` 对齐守卫），补齐 `PR_clone3`（syscall 435）支持：解决 Ubuntu 24.04（`glibc 2.39`）在 Linux 5.15+ 内核下通过 `clone3()` 创建线程时，PRoot 未能识别 `CLONE_VM`/`CLONE_THREAD` 导致子线程复制过期 `Heap` 结构、跨线程 `brk()`/`mremap()` 状态分裂并触发 Node.js / `npm install -g @openai/codex` 崩溃（`malloc(): invalid size (unsorted)` / `double free or corruption (out)` / `SIGSEGV`）的问题。\n",
+          "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.676-beta",
+          "immutable": true,
+          "name": "v1.2.676-beta",
+          "prerelease": true,
+          "prop": {
+            "author": "AHLLX",
+            "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
+            "id": "ancli",
+            "name": "AnCLI",
+            "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
+            "version": "v1.2.676-beta",
+            "versionCode": "87"
+          },
+          "publishedAt": "2026-12-04T08:34:37Z",
+          "releaseId": 468879853,
+          "tag": "v1.2.676-beta",
+          "tagCommit": "f5d9e81cdeb7dcb76a73b0e5c8096ae0fe3ad0a5",
+          "version": "v1.2.676-beta",
+          "versionCode": 87
+        },
         {
           "asset": {
             "digest": "sha256:2f26db3b61b5ce8538c4badd6ada23957841b27531ef02c36e4ffa38ea584533",
@@ -6957,6 +6987,10 @@
         },
         "464857246": {
           "checkedAt": "2026-12-01T13:58:26.035Z",
+          "ok": true
+        },
+        "468879853": {
+          "checkedAt": "2026-12-04T08:34:55.542Z",
           "ok": true
         }
       },
