@@ -17927,17 +17927,47 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-04T10:44:05.461Z",
-        "lastSuccessAt": "2026-12-04T10:44:05.461Z",
+        "lastAttemptAt": "2026-12-04T11:03:22.443Z",
+        "lastSuccessAt": "2026-12-04T11:03:22.443Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 1212,
-      "maxVersionCode": 1212,
+      "maxStableVersionCode": 1213,
+      "maxVersionCode": 1213,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:82840fba7fa26e591a0bdeebe1f36f1e4dc85b901443fd9b4730d5f9d38c2cec",
+            "id": 831746561,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "82840fba7fa26e591a0bdeebe1f36f1e4dc85b901443fd9b4730d5f9d38c2cec",
+            "size": 1905599,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.13/ssmcp-magisk-arm64.zip"
+          },
+          "body": "## Changes\n\n- Every account can publish multiple connections at the same time. Additional publishers receive separate paths under `/mcp/_hosts`.\n- Connection-name ownership, OAuth and Meter traffic quotas continue to apply.\n- Upgrade the receiving `ssmcpd` to enable concurrent publishing. The Android arm64 module is included as `ssmcp-magisk-arm64.zip`.\n\n## 中文\n\n- 所有账号均可同时发布多个连接。新增连接会自动分配 `/mcp/_hosts` 下的独立路径。\n- 连接名归属、OAuth 授权和 Meter 流量配额继续生效。\n- 更新接收端 `ssmcpd` 后即可并发发布。本次同时提供 Android arm64 的 Magisk / KernelSU 模块。\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.13",
+          "immutable": true,
+          "name": "SSMCP v0.12.13",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "version": "v0.12.13",
+            "versionCode": "1213"
+          },
+          "publishedAt": "2026-12-04T11:03:13Z",
+          "releaseId": 469036896,
+          "tag": "v0.12.13",
+          "tagCommit": "4949618897d2b93693b2ea34e60667a3825e8527",
+          "version": "v0.12.13",
+          "versionCode": 1213
+        },
         {
           "asset": {
             "digest": "sha256:f5f71d3ea9fab8ebbcbedbc8693bb7ebe5428f229063b8c7c5eb9663b469c493",
@@ -18207,36 +18237,6 @@
           "tagCommit": "995a24b1e8a66d9653d461286079f3fcf523ae90",
           "version": "v0.12.1",
           "versionCode": 1201
-        },
-        {
-          "asset": {
-            "digest": "sha256:90f9caf7daa5b251f69b57c2c8b6909cd987c126e6566d9b002445c669686ae4",
-            "id": 828156118,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "90f9caf7daa5b251f69b57c2c8b6909cd987c126e6566d9b002445c669686ae4",
-            "size": 1846330,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.0/ssmcp-magisk-arm64.zip"
-          },
-          "body": "Source commit `f52f6aec8bbe21c8ea32e15c96b7dac54e5acb6e`.\n\n## Binaries and Arch Linux\n\n- Linux x86-64 and arm64 archives contain both `ssmcp` and `ssmcpd`. The standalone executables in this release are Linux x86-64.\n- Install `ssmcp` from source or `ssmcp-bin` for official prebuilt binaries on the AUR. The AUR recipe bundle includes both `PKGBUILD` and `.SRCINFO` files.\n- The Linux x86-64 `ssmcpd` is 3.49 MiB, down from 4.56 MiB in v0.11.1.\n\n## KernelSU and Magisk\n\nKernelSU users can download the module from the official catalog. [KernelSU Modules](https://modules.kernelsu.org/en/modules/ssmcp/)\n\nInstall `ssmcp-magisk-arm64.zip` on an arm64 device running Android 8 or later. The module shows one text guide on first installation, then runs the configured command at boot. Edit `/data/adb/ssmcp/start.sh` and `/data/adb/ssmcp/config.toml` before rebooting. Updates preserve the configuration and `FIRST-RUN.txt`. [Magisk setup instructions](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/packaging/magisk/README.md)\n\n## Upgrade\n\nStart the publishing daemon separately with `ssmcpd publish` before connecting with `ssmcp user@server`. The receiving daemon serves the homepage and account-scoped MCP mounts through one HTTPS listener. The default client port is 443. GitHub OAuth is optional. [Server configuration and migration examples](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/README.md)\n\n## Verification\n\nThe Linux HTTPS end-to-end suite, arm64 Linux binary smoke checks, Magisk ZIP integrity and startup-script tests, and Arch package builds passed. Magisk verification covered packaging and host-side boot scripts.\n\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.0",
-          "immutable": true,
-          "name": "SSMCP v0.12.0",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "Publish configured MCP mounts at boot. Edit /data/adb/ssmcp/start.sh.",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "version": "v0.12.0",
-            "versionCode": "1200"
-          },
-          "publishedAt": "2026-12-03T17:04:07Z",
-          "releaseId": 468069716,
-          "tag": "v0.12.0",
-          "tagCommit": "f52f6aec8bbe21c8ea32e15c96b7dac54e5acb6e",
-          "version": "v0.12.0",
-          "versionCode": 1200
         }
       ],
       "repositoryId": 1459020791,
@@ -18414,21 +18414,25 @@
         "469020308": {
           "checkedAt": "2026-12-04T10:44:05.461Z",
           "ok": true
+        },
+        "469036896": {
+          "checkedAt": "2026-12-04T11:03:22.443Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:f5f71d3ea9fab8ebbcbedbc8693bb7ebe5428f229063b8c7c5eb9663b469c493",
-          "id": 831691131,
+          "digest": "sha256:82840fba7fa26e591a0bdeebe1f36f1e4dc85b901443fd9b4730d5f9d38c2cec",
+          "id": 831746561,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "f5f71d3ea9fab8ebbcbedbc8693bb7ebe5428f229063b8c7c5eb9663b469c493",
-          "size": 1905508,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.12/ssmcp-magisk-arm64.zip"
+          "sha256": "82840fba7fa26e591a0bdeebe1f36f1e4dc85b901443fd9b4730d5f9d38c2cec",
+          "size": 1905599,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.13/ssmcp-magisk-arm64.zip"
         },
-        "body": "## Changes\n\n- Run `ssmcp user@api.lmm.best` or connect directly to your SSMCP relay. First use opens browser authorization and continues publishing after you approve. Later connections reuse or refresh saved credentials.\n- Android arm64 now authorizes and starts from the same **Start service** action. Download `ssmcp-magisk-arm64.zip` for Magisk or KernelSU.\n- Background publishers reuse the authorization saved by the foreground connection.\n\n## 中文\n\n- 直接运行 `ssmcp 用户名@api.lmm.best`。首次连接时在浏览器授权，随后自动发布；之后复用或刷新凭据。\n- Android arm64 模块在「启动服务」时按需打开授权页。Magisk 或 KernelSU 使用 `ssmcp-magisk-arm64.zip`。\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.12",
+        "body": "## Changes\n\n- Every account can publish multiple connections at the same time. Additional publishers receive separate paths under `/mcp/_hosts`.\n- Connection-name ownership, OAuth and Meter traffic quotas continue to apply.\n- Upgrade the receiving `ssmcpd` to enable concurrent publishing. The Android arm64 module is included as `ssmcp-magisk-arm64.zip`.\n\n## 中文\n\n- 所有账号均可同时发布多个连接。新增连接会自动分配 `/mcp/_hosts` 下的独立路径。\n- 连接名归属、OAuth 授权和 Meter 流量配额继续生效。\n- 更新接收端 `ssmcpd` 后即可并发发布。本次同时提供 Android arm64 的 Magisk / KernelSU 模块。\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.13",
         "immutable": true,
-        "name": "SSMCP v0.12.12",
+        "name": "SSMCP v0.12.13",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -18436,15 +18440,15 @@
           "id": "ssmcp",
           "metamodule": "false",
           "name": "SSMCP",
-          "version": "v0.12.12",
-          "versionCode": "1212"
+          "version": "v0.12.13",
+          "versionCode": "1213"
         },
-        "publishedAt": "2026-12-04T10:43:56Z",
-        "releaseId": 469020308,
-        "tag": "v0.12.12",
-        "tagCommit": "dead01d7d6e27d5fd5dec088343bbd74cd7beff6",
-        "version": "v0.12.12",
-        "versionCode": 1212
+        "publishedAt": "2026-12-04T11:03:13Z",
+        "releaseId": 469036896,
+        "tag": "v0.12.13",
+        "tagCommit": "4949618897d2b93693b2ea34e60667a3825e8527",
+        "version": "v0.12.13",
+        "versionCode": 1213
       },
       "stars": {
         "count": 7,
