@@ -17827,13 +17827,13 @@
       "content": {
         "blobs": {
           "module.yaml": "47113560ae099784506b0b66efef4b97e30583be",
-          "packaging/magisk/README.md": "64c1436f205a8d7d60962044e117c1b21ed621d3"
+          "packaging/magisk/README.md": "df00571433ace30ca4e22970ad2e096e68058d67"
         },
-        "commit": "f186441ef0d0389e6282f18c806e99ed1014c972",
-        "fetchedAt": "2026-12-04T02:35:24.393Z",
+        "commit": "6cc6248943c4b7978c0651d62d75fe94710f9c86",
+        "fetchedAt": "2026-12-04T03:42:49.590Z",
         "files": {
           "module.yaml": "fb79196f53c4d1e1089724b00717c250b150cca6fb602cc7b89f93661d585e80",
-          "packaging/magisk/README.md": "5c4a44d2cdcef01a19befa676d1f1680a587f6d2dcd5a3367e64f8db6c9d51fa"
+          "packaging/magisk/README.md": "260fc05f41f0f258c609fbd273d60564b0e2c51d5628294c44d3000317faa5e3"
         },
         "manifestPath": "module.yaml",
         "ref": "main"
@@ -17841,8 +17841,8 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-04T02:38:42.481Z",
-        "lastSuccessAt": "2026-12-04T02:38:42.481Z",
+        "lastAttemptAt": "2026-12-04T03:42:49.590Z",
+        "lastSuccessAt": "2026-12-04T03:42:49.590Z",
         "message": null,
         "status": "ok"
       },
@@ -18314,6 +18314,12 @@
         "468613242": {
           "checkedAt": "2026-12-04T02:38:42.481Z",
           "ok": true
+        },
+        "468660107": {
+          "checkedAt": "2026-12-04T03:42:49.590Z",
+          "code": "asset-none",
+          "message": "Release v0.12.10 has no asset matching \"ssmcp-magisk-arm64.zip\".",
+          "ok": false
         }
       },
       "stable": {
