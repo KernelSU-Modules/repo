@@ -17829,17 +17829,47 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-04T00:57:40.314Z",
-        "lastSuccessAt": "2026-12-04T00:57:40.314Z",
+        "lastAttemptAt": "2026-12-04T01:16:14.230Z",
+        "lastSuccessAt": "2026-12-04T01:16:14.230Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 1204,
-      "maxVersionCode": 1204,
+      "maxStableVersionCode": 1206,
+      "maxVersionCode": 1206,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:3d840b21abe52ff4ccdef613105aa213985934cef3b60e13bafce1630dbad8de",
+            "id": 829857671,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "3d840b21abe52ff4ccdef613105aa213985934cef3b60e13bafce1630dbad8de",
+            "size": 1782721,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.6/ssmcp-magisk-arm64.zip"
+          },
+          "body": "## Native file and directory mounts\n\n- Publish a file with `\"/notes.txt\" = \"file:~/Documents/notes.txt\"` or a directory with `\"/project\" = \"dir:~/Documents/project\"`.\n- The Meta `shell` lists resource types, modification times, and permissions. Use `read`, `edit`, and `create` for UTF-8 or Base64 content. Native mounts can be configured read-only.\n- Meter can browse the mounted directory tree and preview text files after sign-in.\n\n## Linux and Omarchy\n\n- Arch packages include system and user systemd units, templates for connection aliases, and the Omarchy mount manager with live logs.\n- The configuration examples cover lazy harness imports, per-resource environment variables, CLI tools, skills, and native files.\n\n## Android\n\n- The arm64 Magisk module includes a service action menu, live connection status, and automatic log rotation. Fresh installs publish `/bin/!sh` by default.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.6",
+          "immutable": true,
+          "name": "SSMCP v0.12.6",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ 已停止",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "version": "v0.12.6",
+            "versionCode": "1206"
+          },
+          "publishedAt": "2026-12-04T01:15:13Z",
+          "releaseId": 468554653,
+          "tag": "v0.12.6",
+          "tagCommit": "90ad42d9651793c7b226271eb2f7b99dc53fa35a",
+          "version": "v0.12.6",
+          "versionCode": 1206
+        },
         {
           "asset": {
             "digest": "sha256:a985cfba22f950b3281e265ebefc2534df9f2ce2f0c5c716f92f77d7c50deace",
@@ -18166,37 +18196,41 @@
           "code": "asset-none",
           "message": "Release v0.12.5 has no asset matching \"ssmcp-magisk-arm64.zip\".",
           "ok": false
+        },
+        "468554653": {
+          "checkedAt": "2026-12-04T01:16:14.230Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:a985cfba22f950b3281e265ebefc2534df9f2ce2f0c5c716f92f77d7c50deace",
-          "id": 829193681,
+          "digest": "sha256:3d840b21abe52ff4ccdef613105aa213985934cef3b60e13bafce1630dbad8de",
+          "id": 829857671,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "a985cfba22f950b3281e265ebefc2534df9f2ce2f0c5c716f92f77d7c50deace",
-          "size": 1660023,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.4/ssmcp-magisk-arm64.zip"
+          "sha256": "3d840b21abe52ff4ccdef613105aa213985934cef3b60e13bafce1630dbad8de",
+          "size": 1782721,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.6/ssmcp-magisk-arm64.zip"
         },
-        "body": "- Authorize the publisher with `ssmcp login <alias-or-user@host>`. Codex and other OAuth-capable MCP clients can sign in from the mount URL. Both flows require an updated Meter deployment.\n- Browse and invoke authorized mounts from the Meta MCP root at `/mcp`.\n- Mount local HTTP services such as SSHarness with `bearer_token_file` to read a private credential file.\n- Includes Linux, macOS and Windows binaries, Arch packages and recipes, and the arm64 Android module.\n\nThe desktop builds and source archive use commit `18c360673ac30c46f498a3e5b168bd0f341579b3`. The release tag adds the final Arch recipe checksums. [Native builds](https://github.com/LIghtJUNction/ssmcp/actions/runs/47209118884)\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.4",
+        "body": "## Native file and directory mounts\n\n- Publish a file with `\"/notes.txt\" = \"file:~/Documents/notes.txt\"` or a directory with `\"/project\" = \"dir:~/Documents/project\"`.\n- The Meta `shell` lists resource types, modification times, and permissions. Use `read`, `edit`, and `create` for UTF-8 or Base64 content. Native mounts can be configured read-only.\n- Meter can browse the mounted directory tree and preview text files after sign-in.\n\n## Linux and Omarchy\n\n- Arch packages include system and user systemd units, templates for connection aliases, and the Omarchy mount manager with live logs.\n- The configuration examples cover lazy harness imports, per-resource environment variables, CLI tools, skills, and native files.\n\n## Android\n\n- The arm64 Magisk module includes a service action menu, live connection status, and automatic log rotation. Fresh installs publish `/bin/!sh` by default.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.6",
         "immutable": true,
-        "name": "SSMCP v0.12.4",
+        "name": "SSMCP v0.12.6",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
-          "description": "Publish configured MCP mounts at boot. Edit /data/adb/ssmcp/start.sh.",
+          "description": "❌ 已停止",
           "id": "ssmcp",
           "metamodule": "false",
           "name": "SSMCP",
-          "version": "v0.12.4",
-          "versionCode": "1204"
+          "version": "v0.12.6",
+          "versionCode": "1206"
         },
-        "publishedAt": "2026-12-03T21:46:30Z",
-        "releaseId": 468394114,
-        "tag": "v0.12.4",
-        "tagCommit": "ff5f85027f7c4c3dd661d1838583040a87196b04",
-        "version": "v0.12.4",
-        "versionCode": 1204
+        "publishedAt": "2026-12-04T01:15:13Z",
+        "releaseId": 468554653,
+        "tag": "v0.12.6",
+        "tagCommit": "90ad42d9651793c7b226271eb2f7b99dc53fa35a",
+        "version": "v0.12.6",
+        "versionCode": 1206
       },
       "stars": {
         "count": 7,
