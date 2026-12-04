@@ -20,17 +20,49 @@
       "fullName": "xiaoji0308/Steps",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-02T14:18:17.552Z",
-        "lastSuccessAt": "2026-12-02T14:18:17.552Z",
+        "lastAttemptAt": "2026-12-04T10:05:37.766Z",
+        "lastSuccessAt": "2026-12-04T10:05:37.766Z",
         "message": null,
         "status": "ok"
       },
       "id": "A-STEPS",
       "installationId": 172438629,
-      "maxStableVersionCode": 20261202,
-      "maxVersionCode": 20261202,
+      "maxStableVersionCode": 20261204,
+      "maxVersionCode": 20261204,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:8d732096d14ca7b6347221d9c18b9bf56cee87556d275fcdc6f4f5a22b1035f4",
+            "id": 831553324,
+            "name": "26.1204.zip",
+            "sha256": "8d732096d14ca7b6347221d9c18b9bf56cee87556d275fcdc6f4f5a22b1035f4",
+            "size": 121650,
+            "url": "https://github.com/xiaoji0308/Steps/releases/download/1204/26.1204.zip"
+          },
+          "body": "拟步［HyperOS］ \r\n\r\n26.1204\r\n 新增\r\n · 七日步数点击圆点后查看详情数据添加重算全部数据\r\n\r\n优化\r\n · 去除两种异常写入方式，只保留几种正常写入方式\r\n · 午休暂停重构\r\n\r\n版权所有 © 酷安浠浠浠 · 保留所有权利",
+          "htmlUrl": "https://github.com/xiaoji0308/Steps/releases/tag/1204",
+          "immutable": true,
+          "name": "拟步26.1204",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "webroot/icon.png",
+            "author": "浠浠浠",
+            "description": "拟步 · 智能步数与步数管理",
+            "id": "A-STEPS",
+            "name": "拟步[HyperOS]",
+            "updateJson": "https://raw.githubusercontent.com/xiaoji0308/Steps/main/ksu-update.json",
+            "version": "1204",
+            "versionCode": "20261204",
+            "webuiIcon": "webroot/icon.png"
+          },
+          "publishedAt": "2026-12-04T10:05:17Z",
+          "releaseId": 468975236,
+          "tag": "1204",
+          "tagCommit": "ec351b064953154e800d057d27eded102c3a9870",
+          "version": "1204",
+          "versionCode": 20261204
+        },
         {
           "asset": {
             "digest": "sha256:d01cb26d4c3b2028626ae4cc6eed125e8e0ed88f10e4ea66a5bfa51c449c42bc",
@@ -203,21 +235,25 @@
         "466024074": {
           "checkedAt": "2026-12-02T08:46:42.872Z",
           "ok": true
+        },
+        "468975236": {
+          "checkedAt": "2026-12-04T10:05:37.766Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:d01cb26d4c3b2028626ae4cc6eed125e8e0ed88f10e4ea66a5bfa51c449c42bc",
-          "id": 821384004,
-          "name": "26.1202.zip",
-          "sha256": "d01cb26d4c3b2028626ae4cc6eed125e8e0ed88f10e4ea66a5bfa51c449c42bc",
-          "size": 120811,
-          "url": "https://github.com/xiaoji0308/Steps/releases/download/1203/26.1202.zip"
+          "digest": "sha256:8d732096d14ca7b6347221d9c18b9bf56cee87556d275fcdc6f4f5a22b1035f4",
+          "id": 831553324,
+          "name": "26.1204.zip",
+          "sha256": "8d732096d14ca7b6347221d9c18b9bf56cee87556d275fcdc6f4f5a22b1035f4",
+          "size": 121650,
+          "url": "https://github.com/xiaoji0308/Steps/releases/download/1204/26.1204.zip"
         },
-        "body": "拟步［HyperOS］\r\n\r\n26.1202\r\n\r\n新增\r\n  · 免重启热更新：KernelSU / Magisk 下刷入或更新后无需重启手机，后台自动完成新版本切换。\r\n  · 快捷方式图标：模块内置拟步 logo， 管理器创建 Action / WebUI 桌面快捷方式时自动显示图标，无需手动「选择自定义图标」。\r\n  · 重算七日步数曲线数据：长按七日步数曲线刷新按钮1秒(按边缘按字会选中)，重新获取系统与日志数据后重新计算。\r\n\r\n修复\r\n  · 开机守护不启动：修正重启后提示「守护进程未运行」的问题。\r\n  · 自检诊断复制失败：剪贴板 API 失败时自动回退到 textarea 复制。\r\n  · 守护进程退出时记录日志（pid / 退出码 / 信号），便于排查异常。\r\n\r\n优化\r\n  · 更新检测 4 条线路自动优选；连点 5 次可查看全部线路。\r\n\r\n版权所有 © 酷安浠浠浠 · 保留所有权利\r\n<img width=\"1071\" height=\"405\" alt=\"IMG_20261202_215540\" src=\"https://github.com/user-attachments/assets/f68e23f1-62f9-4701-b897-019708f8f1f7\" />\r\n<img width=\"1080\" height=\"2400\" alt=\"Screenshot_2026-12-02-21-54-47-437_me weishu kernelsu\" src=\"https://github.com/user-attachments/assets/ffb066f7-b401-4fe6-a1b7-330f0762d2a7\" />\r\n",
-        "htmlUrl": "https://github.com/xiaoji0308/Steps/releases/tag/1203",
+        "body": "拟步［HyperOS］ \r\n\r\n26.1204\r\n 新增\r\n · 七日步数点击圆点后查看详情数据添加重算全部数据\r\n\r\n优化\r\n · 去除两种异常写入方式，只保留几种正常写入方式\r\n · 午休暂停重构\r\n\r\n版权所有 © 酷安浠浠浠 · 保留所有权利",
+        "htmlUrl": "https://github.com/xiaoji0308/Steps/releases/tag/1204",
         "immutable": true,
-        "name": "拟步26.1202（此版本及以后版本无需重启设备）",
+        "name": "拟步26.1204",
         "prerelease": false,
         "prop": {
           "actionIcon": "webroot/icon.png",
@@ -226,16 +262,16 @@
           "id": "A-STEPS",
           "name": "拟步[HyperOS]",
           "updateJson": "https://raw.githubusercontent.com/xiaoji0308/Steps/main/ksu-update.json",
-          "version": "1202",
-          "versionCode": "20261202",
+          "version": "1204",
+          "versionCode": "20261204",
           "webuiIcon": "webroot/icon.png"
         },
-        "publishedAt": "2026-12-02T08:46:02Z",
-        "releaseId": 466024074,
-        "tag": "1203",
-        "tagCommit": "b441f195aac711831d8457ae4c209df2300f4530",
-        "version": "1202",
-        "versionCode": 20261202
+        "publishedAt": "2026-12-04T10:05:17Z",
+        "releaseId": 468975236,
+        "tag": "1204",
+        "tagCommit": "ec351b064953154e800d057d27eded102c3a9870",
+        "version": "1204",
+        "versionCode": 20261204
       },
       "stars": {
         "count": 19,
