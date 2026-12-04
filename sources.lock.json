@@ -16025,8 +16025,8 @@
       "fullName": "Najip/RKP-Mfr-Auto-Match",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-04T02:38:42.481Z",
-        "lastSuccessAt": "2026-12-04T02:38:42.481Z",
+        "lastAttemptAt": "2026-12-04T02:53:07.169Z",
+        "lastSuccessAt": "2026-12-04T02:53:07.169Z",
         "message": null,
         "status": "ok"
       },
@@ -16036,17 +16036,17 @@
       "maxVersionCode": 1799939197,
       "prerelease": {
         "asset": {
-          "digest": "sha256:15cd3c69761dfdce4761868e7a2e16520a5feaa5f9da9838bcfff28f4f5bcf97",
-          "id": 830125228,
-          "name": "rkp-mfr-auto-canary-v0.4.2-6fd9092.zip",
-          "sha256": "15cd3c69761dfdce4761868e7a2e16520a5feaa5f9da9838bcfff28f4f5bcf97",
-          "size": 98209,
-          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-canary-6fd9092/rkp-mfr-auto-canary-v0.4.2-6fd9092.zip"
+          "digest": "sha256:f73b4e955786c05ddba8f236e90906009ac530b8852b79528afa8dd92b88c65d",
+          "id": 827475347,
+          "name": "rkp-mfr-auto-v0.4.3-rc1.zip",
+          "sha256": "f73b4e955786c05ddba8f236e90906009ac530b8852b79528afa8dd92b88c65d",
+          "size": 95865,
+          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.3-rc1/rkp-mfr-auto-v0.4.3-rc1.zip"
         },
-        "body": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.2-canary-6fd9092\nversionCode: 1799939197\ncommit: 6fd9092df19333dc08dda4d40246e7fd44c4ca72\n",
-        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.2-canary-6fd9092",
+        "body": "### Changes\n\n- [`0e386c6`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0e386c6d28b38322aa58ba51b67c5a0b2e33a958) fix(omk): check StrongBox keybox, CRLF config, and whitelist detector guard\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.2-canary-a90d4a4...v0.4.3-rc1\n",
+        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.3-rc1",
         "immutable": true,
-        "name": "RKP Manufacturer Auto-Match canary v0.4.2-canary-6fd9092",
+        "name": "RKP Manufacturer Auto-Match v0.4.3-rc1",
         "prerelease": true,
         "prop": {
           "author": "Najip",
@@ -16054,47 +16054,17 @@
           "id": "rkp_mfr_auto",
           "name": "RKP Manufacturer Auto-Match",
           "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
-          "version": "v0.4.2-canary-6fd9092",
-          "versionCode": "1799939197"
+          "version": "v0.4.3-rc1",
+          "versionCode": "1799938449"
         },
-        "publishedAt": "2026-12-04T02:38:17Z",
-        "releaseId": 468616436,
-        "tag": "v0.4.2-canary-6fd9092",
-        "tagCommit": "6fd9092df19333dc08dda4d40246e7fd44c4ca72",
-        "version": "v0.4.2-canary-6fd9092",
-        "versionCode": 1799939197
+        "publishedAt": "2026-12-03T14:09:12Z",
+        "releaseId": 467838533,
+        "tag": "v0.4.3-rc1",
+        "tagCommit": "0e386c6d28b38322aa58ba51b67c5a0b2e33a958",
+        "version": "v0.4.3-rc1",
+        "versionCode": 1799938449
       },
       "releases": [
-        {
-          "asset": {
-            "digest": "sha256:15cd3c69761dfdce4761868e7a2e16520a5feaa5f9da9838bcfff28f4f5bcf97",
-            "id": 830125228,
-            "name": "rkp-mfr-auto-canary-v0.4.2-6fd9092.zip",
-            "sha256": "15cd3c69761dfdce4761868e7a2e16520a5feaa5f9da9838bcfff28f4f5bcf97",
-            "size": 98209,
-            "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-canary-6fd9092/rkp-mfr-auto-canary-v0.4.2-6fd9092.zip"
-          },
-          "body": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.2-canary-6fd9092\nversionCode: 1799939197\ncommit: 6fd9092df19333dc08dda4d40246e7fd44c4ca72\n",
-          "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.2-canary-6fd9092",
-          "immutable": true,
-          "name": "RKP Manufacturer Auto-Match canary v0.4.2-canary-6fd9092",
-          "prerelease": true,
-          "prop": {
-            "author": "Najip",
-            "description": "Auto-detect RKP keybox manufacturer (map[3]) and match props at boot",
-            "id": "rkp_mfr_auto",
-            "name": "RKP Manufacturer Auto-Match",
-            "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
-            "version": "v0.4.2-canary-6fd9092",
-            "versionCode": "1799939197"
-          },
-          "publishedAt": "2026-12-04T02:38:17Z",
-          "releaseId": 468616436,
-          "tag": "v0.4.2-canary-6fd9092",
-          "tagCommit": "6fd9092df19333dc08dda4d40246e7fd44c4ca72",
-          "version": "v0.4.2-canary-6fd9092",
-          "versionCode": 1799939197
-        },
         {
           "asset": {
             "digest": "sha256:f73b4e955786c05ddba8f236e90906009ac530b8852b79528afa8dd92b88c65d",
