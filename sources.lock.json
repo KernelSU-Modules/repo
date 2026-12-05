@@ -11280,17 +11280,48 @@
       "fullName": "yudharn/HyperCool",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-05T08:28:19.557Z",
-        "lastSuccessAt": "2026-12-05T08:28:19.557Z",
+        "lastAttemptAt": "2026-12-05T09:16:50.371Z",
+        "lastSuccessAt": "2026-12-05T09:16:50.371Z",
         "message": null,
         "status": "ok"
       },
       "id": "hypercool",
       "installationId": 179696560,
-      "maxStableVersionCode": 256,
-      "maxVersionCode": 256,
+      "maxStableVersionCode": 257,
+      "maxVersionCode": 257,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:4ea8bd454448624be1f4107f7ed2410a87a51d297bd9d935a6c97c3980debd2a",
+            "id": 836032357,
+            "name": "HyperCool_v2.5.7.zip",
+            "sha256": "4ea8bd454448624be1f4107f7ed2410a87a51d297bd9d935a6c97c3980debd2a",
+            "size": 873841,
+            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.7/HyperCool_v2.5.7.zip"
+          },
+          "body": "\n- Fixed: Bypass Charging now drops a charging switch only when the charger goes offline twice within 10 minutes, not after slips spread over days.\n- New: Bypass Charging also tries more Xiaomi, Oplus and MediaTek charging switches; a switch is kept only after the check shows that it works.\n- Fixed: Xiaomi navigation mode (`smart_chg`) is released in two steps (2, then 0 after 3 s), so charging comes back after a pause, a Revert or an uninstall.\n- Changed: Bypass Charging resumes 2 °C below the pause temperature (it was 3 °C).\n- Fixed: Revert, turning the module off and uninstalling also reset the JobScheduler flex policy (`x_job_limit` / `x_job_flex`).\n- Changed: Disable kernel touch boost is now Lighter kernel touch boost. By default it keeps the boost but cuts it to 40 ms and drops the big-core push; Off is still available for the old behaviour.\n- Changed: Adaptive refresh rate goes back to the idle rate 1 s after the last touch by default.\n- Changed: Background apps on little cores and Scheduler and governor tuning are on by default, and Recommended includes them; an update turns them on if they still held the old default.\n- Changed: The config moves to `cfg_ver=6`; existing values are migrated once. A config with the old Disable kernel touch boost on moves to Light (recommended).\n\n",
+          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.7",
+          "immutable": true,
+          "name": "HyperCool v2.5.7",
+          "prerelease": false,
+          "prop": {
+            "author": "Yudharn",
+            "banner": "banner.jpg",
+            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
+            "id": "hypercool",
+            "name": "HyperCool - Heat & Battery Fix",
+            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
+            "version": "v2.5.7",
+            "versionCode": "257"
+          },
+          "publishedAt": "2026-12-05T09:16:28Z",
+          "releaseId": 470180439,
+          "tag": "v2.5.7",
+          "tagCommit": "382d4ee3ef3f00487ef2a56e659da1d3dc53b5ad",
+          "version": "v2.5.7",
+          "versionCode": 257
+        },
         {
           "asset": {
             "digest": "sha256:7d59341150a9d98d7e809ba0c679d7333aa4e03a1159eb4d4d6938bdf9c17e4d",
@@ -11569,37 +11600,6 @@
           "tagCommit": "22a127d0e90f7089e0654e3aee754808f327b93a",
           "version": "v2.4.0",
           "versionCode": 240
-        },
-        {
-          "asset": {
-            "digest": "sha256:9b9d7fe53b6b071ea0e17cb0077f23ed9a188a90ad52ff598c527c5ef3c7c310",
-            "id": 775728761,
-            "name": "HyperCool_v2.3.8.zip",
-            "sha256": "9b9d7fe53b6b071ea0e17cb0077f23ed9a188a90ad52ff598c527c5ef3c7c310",
-            "size": 390304,
-            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.3.8/HyperCool_v2.3.8.zip"
-          },
-          "body": "\n- New: Background app hibernation (off by default). User apps and preinstalled apps with launcher icons can be stopped a few minutes after the screen turns off, or closed manually from Home. Stop mode keeps apps asleep until opened; Close background processes only is the gentler option. Charging, protected, in-use, alarm-clock, default, and system-critical apps are skipped.\n- New: `hibernate`, `hibernate_min`, and `hibernate_mode` settings in the WebUI, with hibernation results and skipped-app counts in Recent activity.\n- New: System-background CPU tuning through `bg_sys_uclamp` and `bg_sys_latency`, reducing unnecessary scheduling work while allowing Android background tasks to share awake cores.\n- New: TCP tuning through `x_net_tcp`, selecting the best available congestion control and configuring SACK, ECN, low latency, and timestamps. This option is now part of Faster network connections.\n- Changed: HyperCool (Glacier) is available again as the original accent preset.\n- Changed: Recent activity displays package labels and hibernation keeper status.\n- Changed: The Home screen shows the last measured screen-off drain alongside the current estimate.\n- Changed: The WebUI includes a What's New dialog for the current build.\n- Changed: Routine screen-on keeper entries are no longer written to Recent activity.\n- Fixed: Camera resolver packages such as `com.android.camera2` are excluded from hibernation to avoid stopping the camera on ROMs where the camera uses a resolver package.\n\n",
-          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.3.8",
-          "immutable": true,
-          "name": "HyperCool v2.3.8",
-          "prerelease": false,
-          "prop": {
-            "author": "Yudharn",
-            "banner": "banner.jpg",
-            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
-            "id": "hypercool",
-            "name": "HyperCool - Heat & Battery Fix",
-            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-            "version": "v2.3.8",
-            "versionCode": "238"
-          },
-          "publishedAt": "2026-11-21T13:48:41Z",
-          "releaseId": 453724398,
-          "tag": "v2.3.8",
-          "tagCommit": "387d89b8b05ccf3a2595e5cd5ceff168ce0140f5",
-          "version": "v2.3.8",
-          "versionCode": 238
         }
       ],
       "repositoryId": 1446403674,
@@ -11737,21 +11737,25 @@
         "468227266": {
           "checkedAt": "2026-12-03T19:18:07.475Z",
           "ok": true
+        },
+        "470180439": {
+          "checkedAt": "2026-12-05T09:16:50.371Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:7d59341150a9d98d7e809ba0c679d7333aa4e03a1159eb4d4d6938bdf9c17e4d",
-          "id": 828651413,
-          "name": "HyperCool_v2.5.6.zip",
-          "sha256": "7d59341150a9d98d7e809ba0c679d7333aa4e03a1159eb4d4d6938bdf9c17e4d",
-          "size": 861001,
-          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.6/HyperCool_v2.5.6.zip"
+          "digest": "sha256:4ea8bd454448624be1f4107f7ed2410a87a51d297bd9d935a6c97c3980debd2a",
+          "id": 836032357,
+          "name": "HyperCool_v2.5.7.zip",
+          "sha256": "4ea8bd454448624be1f4107f7ed2410a87a51d297bd9d935a6c97c3980debd2a",
+          "size": 873841,
+          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.7/HyperCool_v2.5.7.zip"
         },
-        "body": "\n- Changed: Background apps on little cores and Faster network connections are off by default. Turning Background apps on little cores on now takes only the top of the little cores' speed (background apps 80%, Android's own background work 90%, as a share of the little cores' top speed), so background work still finishes quickly. Values you set yourself are kept.\n- Changed: GPU power collapse uses a 64 ms idle timer (a ROM that already uses a shorter one keeps it) and the stock start level after idle.\n- Changed: Disable debug and trace props and Extra logging props off no longer set SurfaceFlinger, composer or RenderEngine debug props. Adaptive refresh rate and Disable UI blur keep theirs.\n- New: Screen off, Sensors paused for apps — a while after the screen goes off, apps that still listen to sensors get no sensor data until the screen turns on. Skipped during a call, for apps playing audio, running a foreground service or in Protected apps.\n- New: Fewer background jobs can also let flexible jobs wait for charging and a battery that is not low on Android 14 and newer.\n- Changed: Reduce leftover kernel logging also stops kernel audit records and dnotify.\n- Changed: The config moves to `cfg_ver=5`; existing values are migrated once, and anything set by hand keeps its old meaning.\n\n",
-        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.6",
+        "body": "\n- Fixed: Bypass Charging now drops a charging switch only when the charger goes offline twice within 10 minutes, not after slips spread over days.\n- New: Bypass Charging also tries more Xiaomi, Oplus and MediaTek charging switches; a switch is kept only after the check shows that it works.\n- Fixed: Xiaomi navigation mode (`smart_chg`) is released in two steps (2, then 0 after 3 s), so charging comes back after a pause, a Revert or an uninstall.\n- Changed: Bypass Charging resumes 2 °C below the pause temperature (it was 3 °C).\n- Fixed: Revert, turning the module off and uninstalling also reset the JobScheduler flex policy (`x_job_limit` / `x_job_flex`).\n- Changed: Disable kernel touch boost is now Lighter kernel touch boost. By default it keeps the boost but cuts it to 40 ms and drops the big-core push; Off is still available for the old behaviour.\n- Changed: Adaptive refresh rate goes back to the idle rate 1 s after the last touch by default.\n- Changed: Background apps on little cores and Scheduler and governor tuning are on by default, and Recommended includes them; an update turns them on if they still held the old default.\n- Changed: The config moves to `cfg_ver=6`; existing values are migrated once. A config with the old Disable kernel touch boost on moves to Light (recommended).\n\n",
+        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.7",
         "immutable": true,
-        "name": "HyperCool v2.5.6",
+        "name": "HyperCool v2.5.7",
         "prerelease": false,
         "prop": {
           "author": "Yudharn",
@@ -11760,15 +11764,15 @@
           "id": "hypercool",
           "name": "HyperCool - Heat & Battery Fix",
           "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-          "version": "v2.5.6",
-          "versionCode": "256"
+          "version": "v2.5.7",
+          "versionCode": "257"
         },
-        "publishedAt": "2026-12-03T19:17:40Z",
-        "releaseId": 468227266,
-        "tag": "v2.5.6",
-        "tagCommit": "75fbdeaec2992e92800d366c29ed1b424d9ed16c",
-        "version": "v2.5.6",
-        "versionCode": 256
+        "publishedAt": "2026-12-05T09:16:28Z",
+        "releaseId": 470180439,
+        "tag": "v2.5.7",
+        "tagCommit": "382d4ee3ef3f00487ef2a56e659da1d3dc53b5ad",
+        "version": "v2.5.7",
+        "versionCode": 257
       },
       "stars": {
         "count": 54,
