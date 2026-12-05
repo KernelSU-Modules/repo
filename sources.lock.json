@@ -4581,17 +4581,50 @@
       "fullName": "Eikeitsu/QSC-Battery",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-04T08:34:55.542Z",
-        "lastSuccessAt": "2026-12-04T08:34:55.542Z",
+        "lastAttemptAt": "2026-12-05T06:59:02.157Z",
+        "lastSuccessAt": "2026-12-05T06:59:02.157Z",
         "message": null,
         "status": "ok"
       },
       "id": "QSC_Battery",
       "installationId": 170267359,
-      "maxStableVersionCode": 2026120201,
-      "maxVersionCode": 2026120201,
+      "maxStableVersionCode": 2026120501,
+      "maxVersionCode": 2026120501,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:ef004699ffbd79c81d2ef260765da227545e16a2d3d4bff08882e86b0af028f8",
+            "id": 835628955,
+            "name": "QSC-Battery_v2026.12.05-full.zip",
+            "sha256": "ef004699ffbd79c81d2ef260765da227545e16a2d3d4bff08882e86b0af028f8",
+            "size": 4749953,
+            "url": "https://github.com/Eikeitsu/QSC-Battery/releases/download/v2026.12.05/QSC-Battery_v2026.12.05-full.zip"
+          },
+          "body": "## 下载哪个？\n\n- **多数人**：`QSC-Battery_v*-full.zip`（双守护 + WebUI，可内嵌伴侣 APP；在线更新也指向它）\n- **只要脚本、包要小**：`…-lite.zip`（无 WebUI / 无内嵌 APK / 无守护）\n- **其它模块包**：`-rust` / `-c` 只带对应守护；`-sh` 有 WebUI、守护可后装\n- **`QSC-Battery_v*.apk`**：伴侣 APP；非 lite 模块刷入时也可选装，不必单独下\n- **`qscd-rust-*` / `qscd-c-*`**：事件守护单文件；一般由 full 自带或 WebUI 下载，**不要当模块刷**\n\n完整说明：[安装与升级](https://eikeitsu.github.io/QSC-Battery/guide/install.html)\n\n## 更新说明\n\n- **禁止 USB/低速充电**：新增「禁止 USB/低速充电」（电量门槛默认 10%，只限 SDP 输入，不关 `usb/online`）；适用场景手机连接电脑传文件时不触发充电\n- **新机型适配（[#19](https://github.com/Eikeitsu/QSC-Battery/issues/19)）**：华硕 **ROG Phone 7（AI2205）**；内置候选补上 `asuslib/bypass_stop_charging`、`smartchg_stop_charging`\n- **修复智能插座通断电（[#11](https://github.com/Eikeitsu/QSC-Battery/issues/11)）**：停充后插座夜间断电、早间通电时，有的机型会一直当成「还插着」。现按适配器通断边沿识别断电/恢复（停充态结合 VBUS/MCA，不单信 online/UCSI）；通电后重新评估是否该充\n- **省电重构**：**深度驻停与亮屏解耦**，进档仍可参考息屏/夜间；退档与叫醒改为跟插拔、管理器进出，不再跟亮屏。SleepPlan 单点输出；DeferProbe / ExitConfirm 收拢原多层 sticky；文案「息屏深睡/息屏加强」→「深度驻停」；未插电下的 `deep_full_gap` / `FULL_MAX_GAP` 标明为兼容占位\n- **停充维持更稳、日志更好读**：假停充标记仅在恢复充电**成功**后清除；**线还插着、只是模块把充电停掉**时，不再误记成「已拔线」。维持巡检更省、同轮少重复探测；稳态间隔拉长少打扰；`maintain_stable` 不再误标 `wait_failed`；debug 下运行日志保留更久，方便对照一整晚通断\n- **修复插电反应过慢**：修复因省电深睡导致的模块日志延迟\n- **热更新体验**：必须重启的版本走完整更新且**保留配置**（与清空重装分开）。结束后简介不再卡「需重启」，关总开关也能显示「已关闭」；修好接管失败、服务起不来、空 pid / `verify_fail` 等误报\n- **请求适配更靠谱**：提交前先跑本机诊断再上传（诊断超时与网络超时分开）；有测开关结果会一并带上，避免空 Issue。测开关仍建议、不强求；禁止只交开关列表充数\n- **机型资料库与反馈**：远程预设查询（schema + Worker `GET /v1/preset` + WebUI）；上报 schema 对齐可选诊断字段；隐私仍默认同意、可关。APP / WebUI「机型资料库」可一键打开 GitHub 缺陷模板，并提示可先导出日志\n- **模块优化与工程整理**：清理死代码、假旋钮与极老 heartbeat 兼容；心跳写盘节流；守护文档推荐 Rust；大文件按域拆分（模块 shell / ChargeHero / XP / Worker）；文档写清 `bin/lib` 聚合入口与打包非递归收录规则\n- **充电调速补充**：旁路增加一加/OPPO 系统模式（`bypass_mode=oplus` → `settings` `bypass_charge_state`/`pass_through`，失败回落模拟）；仅一加原生支持旁路供电的手机可用，实现原理是使用adb指令打开旁路供电\n- **UI 文案**：WebUI/APP 对齐「充电保护 / 充电调速 / 旁路供电 / 禁 USB」\n\n<!-- qsc:versionCode=2026120501 -->\nversionCode=2026120501\n\n\n**Full Changelog**: https://github.com/Eikeitsu/QSC-Battery/compare/v2026.12.02...v2026.12.05",
+          "htmlUrl": "https://github.com/Eikeitsu/QSC-Battery/releases/tag/v2026.12.05",
+          "immutable": true,
+          "name": "ROG",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon.png",
+            "author": "top大佬, 许小墨",
+            "banner": "banner.png",
+            "description": "[🔎启动中 | 等待开机就绪] 电量/温度停充；电流控制为安装时可选。配置：config/config.conf，日志：data/log.log。",
+            "id": "QSC_Battery",
+            "name": "充电控制",
+            "updateJson": "https://eikeitsu.github.io/QSC-Battery/update.json",
+            "version": "2026.12.05",
+            "versionCode": "2026120501",
+            "webuiIcon": "icon.png"
+          },
+          "publishedAt": "2026-12-05T06:58:40Z",
+          "releaseId": 470101148,
+          "tag": "v2026.12.05",
+          "tagCommit": "6a073cae7a1fb5e06faee34d1cab4583e8355d81",
+          "version": "2026.12.05",
+          "versionCode": 2026120501
+        },
         {
           "asset": {
             "digest": "sha256:9c92e91868354574498f1efef02f2b8eb96ebbd924afeb87d27af02454febe24",
@@ -4910,21 +4943,25 @@
         "465956040": {
           "checkedAt": "2026-12-02T07:34:56.306Z",
           "ok": true
+        },
+        "470101148": {
+          "checkedAt": "2026-12-05T06:59:02.157Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:9c92e91868354574498f1efef02f2b8eb96ebbd924afeb87d27af02454febe24",
-          "id": 821146181,
-          "name": "QSC-Battery_v2026.12.02-full.zip",
-          "sha256": "9c92e91868354574498f1efef02f2b8eb96ebbd924afeb87d27af02454febe24",
-          "size": 4723257,
-          "url": "https://github.com/Eikeitsu/QSC-Battery/releases/download/v2026.12.02/QSC-Battery_v2026.12.02-full.zip"
+          "digest": "sha256:ef004699ffbd79c81d2ef260765da227545e16a2d3d4bff08882e86b0af028f8",
+          "id": 835628955,
+          "name": "QSC-Battery_v2026.12.05-full.zip",
+          "sha256": "ef004699ffbd79c81d2ef260765da227545e16a2d3d4bff08882e86b0af028f8",
+          "size": 4749953,
+          "url": "https://github.com/Eikeitsu/QSC-Battery/releases/download/v2026.12.05/QSC-Battery_v2026.12.05-full.zip"
         },
-        "body": "## 下载哪个？\n\n- **多数人**：`QSC-Battery_v*-full.zip`（双守护 + WebUI，可内嵌伴侣 APP；在线更新也指向它）\n- **只要脚本、包要小**：`…-lite.zip`（无 WebUI / 无内嵌 APK / 无守护）\n- **其它模块包**：`-rust` / `-c` 只带对应守护；`-sh` 有 WebUI、守护可后装\n- **`QSC-Battery_v*.apk`**：伴侣 APP；非 lite 模块刷入时也可选装，不必单独下\n- **`qscd-rust-*` / `qscd-c-*`**：事件守护单文件；一般由 full 自带或 WebUI 下载，**不要当模块刷**\n\n完整说明：[安装与升级](https://eikeitsu.github.io/QSC-Battery/guide/install.html)\n\n## 更新说明\n\n- **新机型适配**：适配 **Pixel 7a** ，以及适配其它更多谷歌手机\n- **请求适配**：增加请求适配与上报机型信息功能，用的白嫖域名，如果请求失败请自行打开魔法\n- **机型资料库**：安装模块会上报一次机型资料，用来帮助开发者适配新机型以及修复bug，为后续构建远程机型资料库做准备，模块开源不涉及隐私相关信息可自行分析，如果介意可在APP或webui关闭上报。\n- **Issue 模板**：补齐 GitHub Issue 模板\n- **小米红米新机型停充优化**：停充改 xm_power 优先、handle_state 兜底，主路径成功则不自动停充持锁、维持间隔按非 handle 拉长；仅落到 `handle_state` 时才 auto 持锁。仍保留投票重申，过夜若回充可强制 `stop_hold_wakelock=1`\n- **修复拔线事件漏记**：`UNPLUG` 不再要求已停充；插电→未插电边沿即记；lean 跳过 `qsc_switch` 时由管家补记。K90U 拔线确认认 MCA/UCSI；`unplug_restore` 开且有停充标记时禁止 lean，避免节点卡死\n- **修复深睡未清除停充标记残留**：修复深睡跳过清除孤儿停充标记残留，导致无法充电\n- **WebUI**：WebUI 增加日志导出功能\n- **LSPosed 事实总线**：注入后始终写插拔/亮灭屏/Doze（`qsc_xp_plug|screen|doze`）；`plug` 参与 Magisk 插电旁证（否决粘 present）；Doze idle 拉长未插电睡眠、active 立刻 `conf_reload` 复评；广播边沿仍默认关。qscd 可多 `--wake-file`。无 XP / alive 过期完整回退 dumpsys\n- **XP 健康与面板**：alive 心跳 + `v=`；APP「总线快照」；Magisk 包名清单为权威；有 XP 时 dumpsys 更稀。现场自检：`bin/xp_bus_check.sh`\n\n<!-- qsc:versionCode=2026120201 -->\nversionCode=2026120201\n\n\n**Full Changelog**: https://github.com/Eikeitsu/QSC-Battery/compare/v2026.11.26...v2026.12.02",
-        "htmlUrl": "https://github.com/Eikeitsu/QSC-Battery/releases/tag/v2026.12.02",
+        "body": "## 下载哪个？\n\n- **多数人**：`QSC-Battery_v*-full.zip`（双守护 + WebUI，可内嵌伴侣 APP；在线更新也指向它）\n- **只要脚本、包要小**：`…-lite.zip`（无 WebUI / 无内嵌 APK / 无守护）\n- **其它模块包**：`-rust` / `-c` 只带对应守护；`-sh` 有 WebUI、守护可后装\n- **`QSC-Battery_v*.apk`**：伴侣 APP；非 lite 模块刷入时也可选装，不必单独下\n- **`qscd-rust-*` / `qscd-c-*`**：事件守护单文件；一般由 full 自带或 WebUI 下载，**不要当模块刷**\n\n完整说明：[安装与升级](https://eikeitsu.github.io/QSC-Battery/guide/install.html)\n\n## 更新说明\n\n- **禁止 USB/低速充电**：新增「禁止 USB/低速充电」（电量门槛默认 10%，只限 SDP 输入，不关 `usb/online`）；适用场景手机连接电脑传文件时不触发充电\n- **新机型适配（[#19](https://github.com/Eikeitsu/QSC-Battery/issues/19)）**：华硕 **ROG Phone 7（AI2205）**；内置候选补上 `asuslib/bypass_stop_charging`、`smartchg_stop_charging`\n- **修复智能插座通断电（[#11](https://github.com/Eikeitsu/QSC-Battery/issues/11)）**：停充后插座夜间断电、早间通电时，有的机型会一直当成「还插着」。现按适配器通断边沿识别断电/恢复（停充态结合 VBUS/MCA，不单信 online/UCSI）；通电后重新评估是否该充\n- **省电重构**：**深度驻停与亮屏解耦**，进档仍可参考息屏/夜间；退档与叫醒改为跟插拔、管理器进出，不再跟亮屏。SleepPlan 单点输出；DeferProbe / ExitConfirm 收拢原多层 sticky；文案「息屏深睡/息屏加强」→「深度驻停」；未插电下的 `deep_full_gap` / `FULL_MAX_GAP` 标明为兼容占位\n- **停充维持更稳、日志更好读**：假停充标记仅在恢复充电**成功**后清除；**线还插着、只是模块把充电停掉**时，不再误记成「已拔线」。维持巡检更省、同轮少重复探测；稳态间隔拉长少打扰；`maintain_stable` 不再误标 `wait_failed`；debug 下运行日志保留更久，方便对照一整晚通断\n- **修复插电反应过慢**：修复因省电深睡导致的模块日志延迟\n- **热更新体验**：必须重启的版本走完整更新且**保留配置**（与清空重装分开）。结束后简介不再卡「需重启」，关总开关也能显示「已关闭」；修好接管失败、服务起不来、空 pid / `verify_fail` 等误报\n- **请求适配更靠谱**：提交前先跑本机诊断再上传（诊断超时与网络超时分开）；有测开关结果会一并带上，避免空 Issue。测开关仍建议、不强求；禁止只交开关列表充数\n- **机型资料库与反馈**：远程预设查询（schema + Worker `GET /v1/preset` + WebUI）；上报 schema 对齐可选诊断字段；隐私仍默认同意、可关。APP / WebUI「机型资料库」可一键打开 GitHub 缺陷模板，并提示可先导出日志\n- **模块优化与工程整理**：清理死代码、假旋钮与极老 heartbeat 兼容；心跳写盘节流；守护文档推荐 Rust；大文件按域拆分（模块 shell / ChargeHero / XP / Worker）；文档写清 `bin/lib` 聚合入口与打包非递归收录规则\n- **充电调速补充**：旁路增加一加/OPPO 系统模式（`bypass_mode=oplus` → `settings` `bypass_charge_state`/`pass_through`，失败回落模拟）；仅一加原生支持旁路供电的手机可用，实现原理是使用adb指令打开旁路供电\n- **UI 文案**：WebUI/APP 对齐「充电保护 / 充电调速 / 旁路供电 / 禁 USB」\n\n<!-- qsc:versionCode=2026120501 -->\nversionCode=2026120501\n\n\n**Full Changelog**: https://github.com/Eikeitsu/QSC-Battery/compare/v2026.12.02...v2026.12.05",
+        "htmlUrl": "https://github.com/Eikeitsu/QSC-Battery/releases/tag/v2026.12.05",
         "immutable": true,
-        "name": "Pixel 7a",
+        "name": "ROG",
         "prerelease": false,
         "prop": {
           "actionIcon": "icon.png",
@@ -4934,16 +4971,16 @@
           "id": "QSC_Battery",
           "name": "充电控制",
           "updateJson": "https://eikeitsu.github.io/QSC-Battery/update.json",
-          "version": "2026.12.02",
-          "versionCode": "2026120201",
+          "version": "2026.12.05",
+          "versionCode": "2026120501",
           "webuiIcon": "icon.png"
         },
-        "publishedAt": "2026-12-02T07:34:24Z",
-        "releaseId": 465956040,
-        "tag": "v2026.12.02",
-        "tagCommit": "1afa262a0f37d2e9256734570995d5aec2538738",
-        "version": "2026.12.02",
-        "versionCode": 2026120201
+        "publishedAt": "2026-12-05T06:58:40Z",
+        "releaseId": 470101148,
+        "tag": "v2026.12.05",
+        "tagCommit": "6a073cae7a1fb5e06faee34d1cab4583e8355d81",
+        "version": "2026.12.05",
+        "versionCode": 2026120501
       },
       "stars": {
         "count": 84,
