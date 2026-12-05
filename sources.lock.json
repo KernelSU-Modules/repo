@@ -18264,17 +18264,47 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-05T13:34:04.081Z",
-        "lastSuccessAt": "2026-12-05T13:34:04.081Z",
+        "lastAttemptAt": "2026-12-05T16:21:28.457Z",
+        "lastSuccessAt": "2026-12-05T16:21:28.457Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 1215,
-      "maxVersionCode": 1215,
+      "maxStableVersionCode": 1216,
+      "maxVersionCode": 1216,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:b888a4784348a132776535e5edd036723eed7502c4e6a5da1a80c61d4c695a6a",
+            "id": 837354674,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "b888a4784348a132776535e5edd036723eed7502c4e6a5da1a80c61d4c695a6a",
+            "size": 1910897,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.16/ssmcp-magisk-arm64.zip"
+          },
+          "body": "## SSMCP 0.12.16\n\n- Keep each root MCP session on the publisher that initialized it. Wait for that publisher to reconnect before returning a connection error.\n- Use example receiver addresses throughout setup guides, including Android first-run configuration.\n- Verify the Android supervisor's current configuration and startup behavior.\n\nVerified OAuth, mount discovery, session resumption, and Bash execution through ChatGPT against the independently deployed SSMCP and LMM API endpoints.\n\nIncludes Linux, macOS, Windows, Arch Linux, and Android arm64 packages. Verify downloads with `SHA256SUMS`.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.16",
+          "immutable": true,
+          "name": "SSMCP v0.12.16",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "version": "v0.12.16",
+            "versionCode": "1216"
+          },
+          "publishedAt": "2026-12-05T16:21:23Z",
+          "releaseId": 470467824,
+          "tag": "v0.12.16",
+          "tagCommit": "630fbe926341285d5e7181a1d441f4d3fd482832",
+          "version": "v0.12.16",
+          "versionCode": 1216
+        },
         {
           "asset": {
             "digest": "sha256:7e8e15405ba14f212770e5762ffcd8afc1b8fc18c3adb5f7f8dcf49583dc09cc",
@@ -18544,36 +18574,6 @@
           "tagCommit": "90ad42d9651793c7b226271eb2f7b99dc53fa35a",
           "version": "v0.12.6",
           "versionCode": 1206
-        },
-        {
-          "asset": {
-            "digest": "sha256:a985cfba22f950b3281e265ebefc2534df9f2ce2f0c5c716f92f77d7c50deace",
-            "id": 829193681,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "a985cfba22f950b3281e265ebefc2534df9f2ce2f0c5c716f92f77d7c50deace",
-            "size": 1660023,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.4/ssmcp-magisk-arm64.zip"
-          },
-          "body": "- Authorize the publisher with `ssmcp login <alias-or-user@host>`. Codex and other OAuth-capable MCP clients can sign in from the mount URL. Both flows require an updated Meter deployment.\n- Browse and invoke authorized mounts from the Meta MCP root at `/mcp`.\n- Mount local HTTP services such as SSHarness with `bearer_token_file` to read a private credential file.\n- Includes Linux, macOS and Windows binaries, Arch packages and recipes, and the arm64 Android module.\n\nThe desktop builds and source archive use commit `18c360673ac30c46f498a3e5b168bd0f341579b3`. The release tag adds the final Arch recipe checksums. [Native builds](https://github.com/LIghtJUNction/ssmcp/actions/runs/47209118884)\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.4",
-          "immutable": true,
-          "name": "SSMCP v0.12.4",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "Publish configured MCP mounts at boot. Edit /data/adb/ssmcp/start.sh.",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "version": "v0.12.4",
-            "versionCode": "1204"
-          },
-          "publishedAt": "2026-12-03T21:46:30Z",
-          "releaseId": 468394114,
-          "tag": "v0.12.4",
-          "tagCommit": "ff5f85027f7c4c3dd661d1838583040a87196b04",
-          "version": "v0.12.4",
-          "versionCode": 1204
         }
       ],
       "repositoryId": 1459020791,
@@ -18763,21 +18763,25 @@
         "469187882": {
           "checkedAt": "2026-12-04T13:40:53.935Z",
           "ok": true
+        },
+        "470467824": {
+          "checkedAt": "2026-12-05T16:21:28.457Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:7e8e15405ba14f212770e5762ffcd8afc1b8fc18c3adb5f7f8dcf49583dc09cc",
-          "id": 832247272,
+          "digest": "sha256:b888a4784348a132776535e5edd036723eed7502c4e6a5da1a80c61d4c695a6a",
+          "id": 837354674,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "7e8e15405ba14f212770e5762ffcd8afc1b8fc18c3adb5f7f8dcf49583dc09cc",
-          "size": 1911045,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.15/ssmcp-magisk-arm64.zip"
+          "sha256": "b888a4784348a132776535e5edd036723eed7502c4e6a5da1a80c61d4c695a6a",
+          "size": 1910897,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.16/ssmcp-magisk-arm64.zip"
         },
-        "body": "SSMCP reports when the publisher host requires the handle from its account system. If you use LMM, connect with the handle shown in your LMM profile.\n\nThis release includes the Linux, macOS and Windows binaries, the Arch Linux package, and the arm64 Magisk module. Verify downloaded files with SHA256SUMS.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.15",
+        "body": "## SSMCP 0.12.16\n\n- Keep each root MCP session on the publisher that initialized it. Wait for that publisher to reconnect before returning a connection error.\n- Use example receiver addresses throughout setup guides, including Android first-run configuration.\n- Verify the Android supervisor's current configuration and startup behavior.\n\nVerified OAuth, mount discovery, session resumption, and Bash execution through ChatGPT against the independently deployed SSMCP and LMM API endpoints.\n\nIncludes Linux, macOS, Windows, Arch Linux, and Android arm64 packages. Verify downloads with `SHA256SUMS`.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.16",
         "immutable": true,
-        "name": "SSMCP v0.12.15",
+        "name": "SSMCP v0.12.16",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -18785,15 +18789,15 @@
           "id": "ssmcp",
           "metamodule": "false",
           "name": "SSMCP",
-          "version": "v0.12.15",
-          "versionCode": "1215"
+          "version": "v0.12.16",
+          "versionCode": "1216"
         },
-        "publishedAt": "2026-12-04T13:40:27Z",
-        "releaseId": 469187882,
-        "tag": "v0.12.15",
-        "tagCommit": "1fb88d17b7e27793e124c5e1b9803b6c2f8b735c",
-        "version": "v0.12.15",
-        "versionCode": 1215
+        "publishedAt": "2026-12-05T16:21:23Z",
+        "releaseId": 470467824,
+        "tag": "v0.12.16",
+        "tagCommit": "630fbe926341285d5e7181a1d441f4d3fd482832",
+        "version": "v0.12.16",
+        "versionCode": 1216
       },
       "stars": {
         "count": 8,
