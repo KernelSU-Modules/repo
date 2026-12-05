@@ -6236,7 +6236,7 @@
     "adblocker": {
       "content": {
         "blobs": {
-          "README.md": "345a64d4dc82374a8098d6d99a1dc5a8f50abfc4",
+          "README.md": "2d4ac7546ae1a430f38ad1995489d49dd4c24e71",
           "android/feature/activity/impl/src/test/screenshots/Activity_phone.png": "2340f174b8412e2a6d773ebf76cdff3a30bde06f",
           "android/feature/apps/impl/src/test/screenshots/AppsAll_phone.png": "b48e4689185909b63db26f56ccd488027be9097d",
           "android/feature/filters/impl/src/test/screenshots/Filters_phone.png": "aab941dd48d18f2a555eecca2b4740493a7f6ffc",
@@ -6244,10 +6244,10 @@
           "assets/icon.png": "b66ea9ff272d898b182acbd7622f8be8cd6270e4",
           "module.yaml": "75afa5077eb153311eee70f7d477ea3956950f3f"
         },
-        "commit": "7f1df97094eb8292966d119a59d56cfcc5224db6",
-        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "commit": "fbe20bad3ba9e90d7336463ce8121c17aba5aab5",
+        "fetchedAt": "2026-12-05T00:15:59.636Z",
         "files": {
-          "README.md": "8812436f597e2cbd5dd64e7cf276839604ad4f4dba3349cf7669420795395ecd",
+          "README.md": "dc13f20845217230eb21da87155d6309b2113158efb28a2c260fe196d7fe156e",
           "android/feature/activity/impl/src/test/screenshots/Activity_phone.png": "edcbf752aab3415bdd524bc684f3a668f0c9c1045cbb49235e801e0f424ae3a1",
           "android/feature/apps/impl/src/test/screenshots/AppsAll_phone.png": "6600947e470684d020024f145aef126b2eff229d4712a014ddbddc749030ee83",
           "android/feature/filters/impl/src/test/screenshots/Filters_phone.png": "fbd904ed3d3a4f012897d67d01bc2472e515888c139fcc6aa7cc3c72e23d8e45",
@@ -6261,17 +6261,46 @@
       "fullName": "lihenggui/ADBlocker",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-02T07:00:56.448Z",
-        "lastSuccessAt": "2026-12-02T07:00:56.448Z",
+        "lastAttemptAt": "2026-12-05T00:15:59.636Z",
+        "lastSuccessAt": "2026-12-05T00:15:59.636Z",
         "message": null,
         "status": "ok"
       },
       "id": "adblocker",
       "installationId": 183938023,
-      "maxStableVersionCode": 18,
-      "maxVersionCode": 18,
+      "maxStableVersionCode": 19,
+      "maxVersionCode": 19,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:f27ccd8234a4d241dcb9f24b1883b0e66b4b1b4f8a2c1915a4f9deafaa29f145",
+            "id": 834548278,
+            "name": "adblocker-v0.1.18.apk.zip",
+            "sha256": "f27ccd8234a4d241dcb9f24b1883b0e66b4b1b4f8a2c1915a4f9deafaa29f145",
+            "size": 22276521,
+            "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.18/adblocker-v0.1.18.apk.zip"
+          },
+          "body": "## What's Changed\n* Move DNS, stealth, and userscript settings into dedicated sub-screens by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/121\n* Add User apps scope, smooth scope switching, and CI screenshot workflow by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/122\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.17...v0.1.18",
+          "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.18",
+          "immutable": true,
+          "name": "v0.1.18",
+          "prerelease": false,
+          "prop": {
+            "author": "Mercury Li",
+            "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
+            "id": "adblocker",
+            "name": "ADBlocker",
+            "version": "v0.1.18",
+            "versionCode": "19"
+          },
+          "publishedAt": "2026-12-05T00:15:40Z",
+          "releaseId": 469874799,
+          "tag": "v0.1.18",
+          "tagCommit": "fbe20bad3ba9e90d7336463ce8121c17aba5aab5",
+          "version": "v0.1.18",
+          "versionCode": 19
+        },
         {
           "asset": {
             "digest": "sha256:0047166ed43546223287f24eed84c37088e57eb2a40007e35e3e128155a99b35",
@@ -6430,36 +6459,40 @@
         "465926586": {
           "checkedAt": "2026-12-02T07:00:56.448Z",
           "ok": true
+        },
+        "469874799": {
+          "checkedAt": "2026-12-05T00:15:59.636Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:0047166ed43546223287f24eed84c37088e57eb2a40007e35e3e128155a99b35",
-          "id": 821040068,
-          "name": "adblocker-v0.1.17.apk.zip",
-          "sha256": "0047166ed43546223287f24eed84c37088e57eb2a40007e35e3e128155a99b35",
-          "size": 22147957,
-          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.17/adblocker-v0.1.17.apk.zip"
+          "digest": "sha256:f27ccd8234a4d241dcb9f24b1883b0e66b4b1b4f8a2c1915a4f9deafaa29f145",
+          "id": 834548278,
+          "name": "adblocker-v0.1.18.apk.zip",
+          "sha256": "f27ccd8234a4d241dcb9f24b1883b0e66b4b1b4f8a2c1915a4f9deafaa29f145",
+          "size": 22276521,
+          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.18/adblocker-v0.1.18.apk.zip"
         },
-        "body": "**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.16...v0.1.17",
-        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.17",
+        "body": "## What's Changed\n* Move DNS, stealth, and userscript settings into dedicated sub-screens by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/121\n* Add User apps scope, smooth scope switching, and CI screenshot workflow by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/122\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.17...v0.1.18",
+        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.18",
         "immutable": true,
-        "name": "v0.1.17",
+        "name": "v0.1.18",
         "prerelease": false,
         "prop": {
           "author": "Mercury Li",
           "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
           "id": "adblocker",
           "name": "ADBlocker",
-          "version": "v0.1.17",
-          "versionCode": "18"
+          "version": "v0.1.18",
+          "versionCode": "19"
         },
-        "publishedAt": "2026-12-02T07:00:17Z",
-        "releaseId": 465926586,
-        "tag": "v0.1.17",
-        "tagCommit": "edb0894dd8336510aeee8da65e3b706cacf425e1",
-        "version": "v0.1.17",
-        "versionCode": 18
+        "publishedAt": "2026-12-05T00:15:40Z",
+        "releaseId": 469874799,
+        "tag": "v0.1.18",
+        "tagCommit": "fbe20bad3ba9e90d7336463ce8121c17aba5aab5",
+        "version": "v0.1.18",
+        "versionCode": 19
       },
       "stars": {
         "count": 23,
@@ -12671,8 +12704,8 @@
         "versionCode": 40005
       },
       "stars": {
-        "count": 50,
-        "fetchedAt": "2026-12-03T21:44:43.510Z",
+        "count": 49,
+        "fetchedAt": "2026-12-05T00:15:59.636Z",
         "fullName": "cyanmint/lkm4ctr",
         "repositoryId": 1313308146,
         "verified": "self"
