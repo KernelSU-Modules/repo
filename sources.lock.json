@@ -5971,17 +5971,49 @@
       "fullName": "Shuos118/ADB-Disabler",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-05T04:19:58.156Z",
-        "lastSuccessAt": "2026-12-05T04:19:58.156Z",
+        "lastAttemptAt": "2026-12-05T04:25:36.512Z",
+        "lastSuccessAt": "2026-12-05T04:25:36.512Z",
         "message": null,
         "status": "ok"
       },
       "id": "adbdisabler",
       "installationId": 179488269,
-      "maxStableVersionCode": 10100,
-      "maxVersionCode": 10100,
+      "maxStableVersionCode": 10101,
+      "maxVersionCode": 10101,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d4aca3003cace243e0bc6cb21d2c1e2967871b4e211715e11642ab22a0b0b94a",
+            "id": 835225799,
+            "name": "ADB-Disabler-1.1.1.zip",
+            "sha256": "d4aca3003cace243e0bc6cb21d2c1e2967871b4e211715e11642ab22a0b0b94a",
+            "size": 187300,
+            "url": "https://github.com/Shuos118/ADB-Disabler/releases/download/v1.1.1/ADB-Disabler-1.1.1.zip"
+          },
+          "body": "### ADB Disabler\n## 本次更新日志\n\n- 新增 WebUI 多语言面板，支持 10 种语言，默认跟随系统\n  （简体中文 / 繁體中文 / English / 日本語 / 한국어 / Русский / Español / Deutsch / Français / Português）\n- 顶栏语言按钮与刷新按钮位置互换\n- 语言面板采用紧凑弹层样式，滚动到底部时渐隐遮罩自动消失\n- 修复语言弹层被下方卡片遮挡的问题\n\n开机后关闭 adb 开发者选项和 OEM 解锁\n\n## 安装\n\n下载 `ADB-Disabler-1.1.1.zip`，在管理器里刷入，重启。\n\n- Magisk 20.4+\n- KernelSU 0.9.0+\n- APatch 10.7+\n\n## 关闭项\n\n| 项目 | 时机 |\n|---|---|\n| adb 开关 | 开机完成后 |\n| adbd 进程 | 开机完成后 |\n| 开发者选项 | 开机完成后 |\n| ro.debuggable | post-fs-data |\n| ro.adb.secure | post-fs-data |\n| OEM 解锁 | post-fs-data |\n| USB 组合 | post-fs-data |\n",
+          "htmlUrl": "https://github.com/Shuos118/ADB-Disabler/releases/tag/v1.1.1",
+          "immutable": true,
+          "name": "ADB Disabler v1.1.1",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon.png",
+            "author": "Shuoh118",
+            "description": "Blocks adb,dev options,OEM unlock at boot",
+            "id": "adbdisabler",
+            "name": "ADB Disabler",
+            "version": "1.1.1",
+            "versionCode": "10101",
+            "webui": "1",
+            "webuiIcon": "icon.png"
+          },
+          "publishedAt": "2026-12-05T04:25:19Z",
+          "releaseId": 470014753,
+          "tag": "v1.1.1",
+          "tagCommit": "1de8af03faa7478e8dbf4b244ed2fa911321efcb",
+          "version": "1.1.1",
+          "versionCode": 10101
+        },
         {
           "asset": {
             "digest": "sha256:af553760ceb12aa5e16c19d77131ef82ee1eac73195e514f6e6c57a8e11effab",
@@ -6197,21 +6229,25 @@
           "code": "asset-none",
           "message": "Release 1.1.1 has no asset with a .zip extension.",
           "ok": false
+        },
+        "470014753": {
+          "checkedAt": "2026-12-05T04:25:36.512Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:af553760ceb12aa5e16c19d77131ef82ee1eac73195e514f6e6c57a8e11effab",
-          "id": 796272359,
-          "name": "ADB-Disabler-1.1.0.zip",
-          "sha256": "af553760ceb12aa5e16c19d77131ef82ee1eac73195e514f6e6c57a8e11effab",
-          "size": 171514,
-          "url": "https://github.com/Shuoh118/ADB-Disabler/releases/download/1.1.0/ADB-Disabler-1.1.0.zip"
+          "digest": "sha256:d4aca3003cace243e0bc6cb21d2c1e2967871b4e211715e11642ab22a0b0b94a",
+          "id": 835225799,
+          "name": "ADB-Disabler-1.1.1.zip",
+          "sha256": "d4aca3003cace243e0bc6cb21d2c1e2967871b4e211715e11642ab22a0b0b94a",
+          "size": 187300,
+          "url": "https://github.com/Shuos118/ADB-Disabler/releases/download/v1.1.1/ADB-Disabler-1.1.1.zip"
         },
-        "body": "### ADB Disabler\r\n## 本次更新日志\r\n\r\n- 新增webui及开关功能\r\n\r\n开机后关闭 adb 开发者选项和 OEM 解锁\r\n\r\n## 安装\r\n\r\n下载 `ADB-Disabler-1.1.0.zip`，在管理器里刷入，重启。\r\n\r\n- Magisk 20.4+\r\n- KernelSU 0.9.0+\r\n- APatch 10.7+\r\n\r\n## 关闭项\r\n\r\n| 项目 | 时机 |\r\n|---|---|\r\n| adb 开关 | 开机完成后 |\r\n| adbd 进程 | 开机完成后 |\r\n| 开发者选项 | 开机完成后 |\r\n| ro.debuggable | post-fs-data |\r\n| ro.adb.secure | post-fs-data |\r\n| OEM 解锁 | post-fs-data |\r\n| USB 组合 | post-fs-data |\r\n",
-        "htmlUrl": "https://github.com/Shuoh118/ADB-Disabler/releases/tag/1.1.0",
+        "body": "### ADB Disabler\n## 本次更新日志\n\n- 新增 WebUI 多语言面板，支持 10 种语言，默认跟随系统\n  （简体中文 / 繁體中文 / English / 日本語 / 한국어 / Русский / Español / Deutsch / Français / Português）\n- 顶栏语言按钮与刷新按钮位置互换\n- 语言面板采用紧凑弹层样式，滚动到底部时渐隐遮罩自动消失\n- 修复语言弹层被下方卡片遮挡的问题\n\n开机后关闭 adb 开发者选项和 OEM 解锁\n\n## 安装\n\n下载 `ADB-Disabler-1.1.1.zip`，在管理器里刷入，重启。\n\n- Magisk 20.4+\n- KernelSU 0.9.0+\n- APatch 10.7+\n\n## 关闭项\n\n| 项目 | 时机 |\n|---|---|\n| adb 开关 | 开机完成后 |\n| adbd 进程 | 开机完成后 |\n| 开发者选项 | 开机完成后 |\n| ro.debuggable | post-fs-data |\n| ro.adb.secure | post-fs-data |\n| OEM 解锁 | post-fs-data |\n| USB 组合 | post-fs-data |\n",
+        "htmlUrl": "https://github.com/Shuos118/ADB-Disabler/releases/tag/v1.1.1",
         "immutable": true,
-        "name": "ADB Disabler v1.1.0",
+        "name": "ADB Disabler v1.1.1",
         "prerelease": false,
         "prop": {
           "actionIcon": "icon.png",
@@ -6219,17 +6255,17 @@
           "description": "Blocks adb,dev options,OEM unlock at boot",
           "id": "adbdisabler",
           "name": "ADB Disabler",
-          "version": "1.1.0",
-          "versionCode": "10100",
+          "version": "1.1.1",
+          "versionCode": "10101",
           "webui": "1",
           "webuiIcon": "icon.png"
         },
-        "publishedAt": "2026-11-26T14:28:02Z",
-        "releaseId": 459520241,
-        "tag": "1.1.0",
-        "tagCommit": "d0381ca234b3b018f10ad57f9839faaa4b99c3c9",
-        "version": "1.1.0",
-        "versionCode": 10100
+        "publishedAt": "2026-12-05T04:25:19Z",
+        "releaseId": 470014753,
+        "tag": "v1.1.1",
+        "tagCommit": "1de8af03faa7478e8dbf4b244ed2fa911321efcb",
+        "version": "1.1.1",
+        "versionCode": 10101
       },
       "stars": {
         "count": 3,
