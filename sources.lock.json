@@ -16348,28 +16348,28 @@
       "fullName": "Najip/RKP-Mfr-Auto-Match",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-05T09:18:05.181Z",
-        "lastSuccessAt": "2026-12-05T09:18:05.181Z",
+        "lastAttemptAt": "2026-12-05T09:36:48.253Z",
+        "lastSuccessAt": "2026-12-05T09:36:48.253Z",
         "message": null,
         "status": "ok"
       },
       "id": "rkp_mfr_auto",
       "installationId": 186418307,
       "maxStableVersionCode": 1799940181,
-      "maxVersionCode": 1799941037,
+      "maxVersionCode": 1799941056,
       "prerelease": {
         "asset": {
-          "digest": "sha256:c6071ef563cb21b5515fd84c61a300ad701a2f21b03dc94437a1b5b27e7044d0",
-          "id": 836037018,
-          "name": "rkp-mfr-auto-canary-v0.4.5-5375218.zip",
-          "sha256": "c6071ef563cb21b5515fd84c61a300ad701a2f21b03dc94437a1b5b27e7044d0",
-          "size": 96838,
-          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.5-canary-5375218-b124/rkp-mfr-auto-canary-v0.4.5-5375218.zip"
+          "digest": "sha256:e0e22cbef47332cada995c53555ea56bfdc0e6a86b8e0a7659eb8817eb712173",
+          "id": 836088615,
+          "name": "rkp-mfr-auto-v0.4.5-pre.1.zip",
+          "sha256": "e0e22cbef47332cada995c53555ea56bfdc0e6a86b8e0a7659eb8817eb712173",
+          "size": 96831,
+          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.5-pre.1/rkp-mfr-auto-v0.4.5-pre.1.zip"
         },
-        "body": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.5-canary-5375218\nversionCode: 1799941037\ncommit: 5375218aa0a2b5c0386085fb8cf5a74db0baaa9e\n",
-        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.5-canary-5375218-b124",
+        "body": "### Changes\n\n- [`5375218`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5375218aa0a2b5c0386085fb8cf5a74db0baaa9e) Use only the system toast when the manager has one\n- [`0f1f0e5`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0f1f0e54917a7205b42bf0bdabd8e7c1e6f7c025) Performance work (2)\n- [`764be48`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/764be48561ed5dde53c3e2c556345a79b55abc9d) Performance work\n- [`ac473fa`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ac473fa679c0558a8aa394f7d9694ceafb227993) CI: version follows the latest release\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.4...v0.4.5-pre.1\n",
+        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.5-pre.1",
         "immutable": true,
-        "name": "RKP Manufacturer Auto-Match canary v0.4.5-canary-5375218 (build 124)",
+        "name": "RKP Manufacturer Auto-Match v0.4.5-pre.1",
         "prerelease": true,
         "prop": {
           "author": "Najip",
@@ -16377,17 +16377,47 @@
           "id": "rkp_mfr_auto",
           "name": "RKP Manufacturer Auto-Match",
           "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
-          "version": "v0.4.5-canary-5375218",
-          "versionCode": "1799941037"
+          "version": "v0.4.5-pre.1",
+          "versionCode": "1799941056"
         },
-        "publishedAt": "2026-12-05T09:18:08Z",
-        "releaseId": 470181367,
-        "tag": "v0.4.5-canary-5375218-b124",
+        "publishedAt": "2026-12-05T09:36:30Z",
+        "releaseId": 470191895,
+        "tag": "v0.4.5-pre.1",
         "tagCommit": "5375218aa0a2b5c0386085fb8cf5a74db0baaa9e",
-        "version": "v0.4.5-canary-5375218",
-        "versionCode": 1799941037
+        "version": "v0.4.5-pre.1",
+        "versionCode": 1799941056
       },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:e0e22cbef47332cada995c53555ea56bfdc0e6a86b8e0a7659eb8817eb712173",
+            "id": 836088615,
+            "name": "rkp-mfr-auto-v0.4.5-pre.1.zip",
+            "sha256": "e0e22cbef47332cada995c53555ea56bfdc0e6a86b8e0a7659eb8817eb712173",
+            "size": 96831,
+            "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.5-pre.1/rkp-mfr-auto-v0.4.5-pre.1.zip"
+          },
+          "body": "### Changes\n\n- [`5375218`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5375218aa0a2b5c0386085fb8cf5a74db0baaa9e) Use only the system toast when the manager has one\n- [`0f1f0e5`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0f1f0e54917a7205b42bf0bdabd8e7c1e6f7c025) Performance work (2)\n- [`764be48`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/764be48561ed5dde53c3e2c556345a79b55abc9d) Performance work\n- [`ac473fa`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ac473fa679c0558a8aa394f7d9694ceafb227993) CI: version follows the latest release\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.4...v0.4.5-pre.1\n",
+          "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.5-pre.1",
+          "immutable": true,
+          "name": "RKP Manufacturer Auto-Match v0.4.5-pre.1",
+          "prerelease": true,
+          "prop": {
+            "author": "Najip",
+            "description": "Auto-detect RKP keybox manufacturer (map[3]) and match props at boot",
+            "id": "rkp_mfr_auto",
+            "name": "RKP Manufacturer Auto-Match",
+            "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
+            "version": "v0.4.5-pre.1",
+            "versionCode": "1799941056"
+          },
+          "publishedAt": "2026-12-05T09:36:30Z",
+          "releaseId": 470191895,
+          "tag": "v0.4.5-pre.1",
+          "tagCommit": "5375218aa0a2b5c0386085fb8cf5a74db0baaa9e",
+          "version": "v0.4.5-pre.1",
+          "versionCode": 1799941056
+        },
         {
           "asset": {
             "digest": "sha256:c6071ef563cb21b5515fd84c61a300ad701a2f21b03dc94437a1b5b27e7044d0",
@@ -16657,36 +16687,6 @@
           "tagCommit": "7ee023628465f7f1ec6e616addd25bd615a485db",
           "version": "v0.4.1-pre.3",
           "versionCode": 1799936314
-        },
-        {
-          "asset": {
-            "digest": "sha256:a6b0039e7c5a212401a1dae645ef25813153916d9f83213e3d673f6d2ff43485",
-            "id": 820246131,
-            "name": "rkp-mfr-auto-v0.4.1-pre.2.zip",
-            "sha256": "a6b0039e7c5a212401a1dae645ef25813153916d9f83213e3d673f6d2ff43485",
-            "size": 57757,
-            "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1-pre.2/rkp-mfr-auto-v0.4.1-pre.2.zip"
-          },
-          "body": "### Changes\n\n- [`40d7b8e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/40d7b8e4952f06fb677d97eed3c2c380f71bbc4f) README: drop the early credit paragraph, credit stays in the Credits section\n- [`013e082`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/013e08207ad4f896ebfb24eb563055c8c6972c64) Apps: whitelist / blacklist mode toggle (default whitelist); Pixel Camera, detector apps and Google core packages hardcoded in blacklist mode\n- [`f0c2b0e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/f0c2b0ed1536f9c38ed63d7e28ec71bce135343c) Issue template: tested engines, ask for reports of engines that do not work\n- [`951f6ff`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/951f6ffabb0f15106676d056731aedd4bf5936d3) WebUI: remove Save to Download; docs: tested with OMK, the 6666 fork and TEESimulator, may support other engines, please report engines that do not work\n- [`5f2add8`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5f2add8cc4c507f2c7f973f2bd57fc1187072473) Docs: tested with Oh My Keymint and TEESimulator\n- [`f27a63f`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/f27a63f3cf567a5a41a0da423c6ce4413d1e485a) WebUI: red StrongBox notice (Home, dismissable with an 'I understand' tick; Settings, always)\n- [`e3a183c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e3a183c438f11dfe217975713f457b324f964415) Installer: informational note about the optional Oh My Keymint and OhMyKeymint-webui-addon pair; README says installing both is optional but recommended\n- [`96c9578`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/96c9578cf6a39dd86092fd8dc7ec284114fb51c3) README: prefer qwq233's Oh My Keymint, keep forks supported\n- [`b276ab9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b276ab94a37e1197b14d415b52757ae4403ba663) Add recommended-module card and README section for OhMyKeymint-webui-addon\n- [`e14fc17`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e14fc176036c2f82ad2ed06ac94883bd805ec60e) feat(webui): add read-only props health check on Home tab\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.1-pre.1...v0.4.1-pre.2\n",
-          "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.1-pre.2",
-          "immutable": true,
-          "name": "RKP Manufacturer Auto-Match v0.4.1-pre.2",
-          "prerelease": true,
-          "prop": {
-            "author": "Najip",
-            "description": "Auto-detect RKP keybox manufacturer (map[3]) and match props at boot",
-            "id": "rkp_mfr_auto",
-            "name": "RKP Manufacturer Auto-Match",
-            "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
-            "version": "v0.4.1-pre.2",
-            "versionCode": "1799936304"
-          },
-          "publishedAt": "2026-12-02T02:24:08Z",
-          "releaseId": 465728692,
-          "tag": "v0.4.1-pre.2",
-          "tagCommit": "40d7b8e4952f06fb677d97eed3c2c380f71bbc4f",
-          "version": "v0.4.1-pre.2",
-          "versionCode": 1799936304
         }
       ],
       "repositoryId": 1473831144,
@@ -17055,6 +17055,10 @@
         },
         "470181367": {
           "checkedAt": "2026-12-05T09:18:05.181Z",
+          "ok": true
+        },
+        "470191895": {
+          "checkedAt": "2026-12-05T09:36:48.253Z",
           "ok": true
         }
       },
@@ -22109,20 +22113,85 @@
       "fullName": "Anatdx/ZNNext",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-05T08:58:22.456Z",
-        "lastSuccessAt": "2026-12-05T08:58:22.456Z",
-        "message": "stable-unavailable: the stable release (versionCode 513) was deleted or marked as prerelease and no older release is left; the module is hidden until a release with a versionCode above 513 is published.",
+        "lastAttemptAt": "2026-12-05T09:36:48.253Z",
+        "lastSuccessAt": "2026-12-05T09:36:48.253Z",
+        "message": null,
         "status": "ok"
       },
       "id": "zygisknextsu",
       "installationId": 189297601,
-      "maxStableVersionCode": 513,
-      "maxVersionCode": 513,
+      "maxStableVersionCode": 517,
+      "maxVersionCode": 517,
       "prerelease": null,
-      "releases": [],
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:306cef79901ebc7181e71e1eca5084f93e41a9c242e0aa3b13fd3ed3ed8542f6",
+            "id": 836089768,
+            "name": "ZNNext-v2.22.4.1-517-a9d0650-release.zip",
+            "sha256": "306cef79901ebc7181e71e1eca5084f93e41a9c242e0aa3b13fd3ed3ed8542f6",
+            "size": 13302902,
+            "url": "https://github.com/Anatdx/ZNNext/releases/download/v2.22.4.1/ZNNext-v2.22.4.1-517-a9d0650-release.zip"
+          },
+          "body": "## What's Changed\r\n* refactor: remove the KernelPatch exec observation module by @Anatdx in https://github.com/Rouyashiki/ZNNext/pull/256\r\n\r\n\r\n**Full Changelog**: https://github.com/Rouyashiki/ZNNext/compare/v2.22.4...v2.22.4.1\r\n",
+          "htmlUrl": "https://github.com/Anatdx/ZNNext/releases/tag/v2.22.4.1",
+          "immutable": true,
+          "name": "v2.22.4.1",
+          "prerelease": false,
+          "prop": {
+            "author": "Rouyashiki Developers",
+            "description": "Standalone Zygisk Next module loader.",
+            "id": "zygisknextsu",
+            "name": "ZNNext",
+            "updateJson": "https://raw.githubusercontent.com/Rouyashiki/ZNNext/refs/heads/update/update.json",
+            "version": "v2.22.4.1 (517-a9d0650-release)",
+            "versionCode": "517"
+          },
+          "publishedAt": "2026-12-05T09:37:10Z",
+          "releaseId": 470192133,
+          "tag": "v2.22.4.1",
+          "tagCommit": "de0405d5af35ca3849a684540625f402f433c5f0",
+          "version": "v2.22.4.1 (517-a9d0650-release)",
+          "versionCode": 517
+        }
+      ],
       "repositoryId": 1484481162,
-      "seen": {},
-      "stable": null,
+      "seen": {
+        "470192133": {
+          "checkedAt": "2026-12-05T09:36:48.253Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:306cef79901ebc7181e71e1eca5084f93e41a9c242e0aa3b13fd3ed3ed8542f6",
+          "id": 836089768,
+          "name": "ZNNext-v2.22.4.1-517-a9d0650-release.zip",
+          "sha256": "306cef79901ebc7181e71e1eca5084f93e41a9c242e0aa3b13fd3ed3ed8542f6",
+          "size": 13302902,
+          "url": "https://github.com/Anatdx/ZNNext/releases/download/v2.22.4.1/ZNNext-v2.22.4.1-517-a9d0650-release.zip"
+        },
+        "body": "## What's Changed\r\n* refactor: remove the KernelPatch exec observation module by @Anatdx in https://github.com/Rouyashiki/ZNNext/pull/256\r\n\r\n\r\n**Full Changelog**: https://github.com/Rouyashiki/ZNNext/compare/v2.22.4...v2.22.4.1\r\n",
+        "htmlUrl": "https://github.com/Anatdx/ZNNext/releases/tag/v2.22.4.1",
+        "immutable": true,
+        "name": "v2.22.4.1",
+        "prerelease": false,
+        "prop": {
+          "author": "Rouyashiki Developers",
+          "description": "Standalone Zygisk Next module loader.",
+          "id": "zygisknextsu",
+          "name": "ZNNext",
+          "updateJson": "https://raw.githubusercontent.com/Rouyashiki/ZNNext/refs/heads/update/update.json",
+          "version": "v2.22.4.1 (517-a9d0650-release)",
+          "versionCode": "517"
+        },
+        "publishedAt": "2026-12-05T09:37:10Z",
+        "releaseId": 470192133,
+        "tag": "v2.22.4.1",
+        "tagCommit": "de0405d5af35ca3849a684540625f402f433c5f0",
+        "version": "v2.22.4.1 (517-a9d0650-release)",
+        "versionCode": 517
+      },
       "stars": {
         "count": 0,
         "fetchedAt": "2026-12-05T08:58:22.456Z",
