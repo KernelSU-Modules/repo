@@ -2609,8 +2609,8 @@
         "versionCode": 50210
       },
       "stars": {
-        "count": 76,
-        "fetchedAt": "2026-11-29T01:53:56.346Z",
+        "count": 77,
+        "fetchedAt": "2026-12-05T19:07:20.227Z",
         "fullName": "Eikeitsu/CertBridge",
         "repositoryId": 1306329220,
         "verified": "self"
@@ -3457,8 +3457,8 @@
         "versionCode": 30060
       },
       "stars": {
-        "count": 30,
-        "fetchedAt": "2026-12-04T19:02:30.813Z",
+        "count": 31,
+        "fetchedAt": "2026-12-05T19:07:20.227Z",
         "fullName": "ylh440104/KernelSU-Tuner",
         "repositoryId": 1414095668,
         "verified": "self"
@@ -9874,8 +9874,8 @@
         "versionCode": 155
       },
       "stars": {
-        "count": 520,
-        "fetchedAt": "2026-12-04T19:02:30.813Z",
+        "count": 527,
+        "fetchedAt": "2026-12-05T19:07:20.227Z",
         "fullName": "eltavine/Duck-ToolBox",
         "repositoryId": 1196357682,
         "verified": "self"
@@ -11224,8 +11224,8 @@
         "versionCode": 602006999
       },
       "stars": {
-        "count": 1915,
-        "fetchedAt": "2026-12-04T19:02:30.813Z",
+        "count": 1918,
+        "fetchedAt": "2026-12-05T19:07:20.227Z",
         "fullName": "Hybrid-Mount/meta-hybrid_mount",
         "repositoryId": 1103029590,
         "verified": "self"
@@ -15750,8 +15750,8 @@
         "versionCode": 182
       },
       "stars": {
-        "count": 816,
-        "fetchedAt": "2026-12-04T19:02:30.813Z",
+        "count": 821,
+        "fetchedAt": "2026-12-05T19:07:20.227Z",
         "fullName": "qwq233/OhMyKeymint",
         "repositoryId": 1068442938,
         "verified": "self"
@@ -16224,8 +16224,8 @@
         "versionCode": 490
       },
       "stars": {
-        "count": 4285,
-        "fetchedAt": "2026-12-04T19:02:30.813Z",
+        "count": 4287,
+        "fetchedAt": "2026-12-05T19:07:20.227Z",
         "fullName": "KOWX712/PlayIntegrityFix",
         "repositoryId": 908441330,
         "verified": "self"
@@ -17620,8 +17620,8 @@
         "versionCode": 110400701
       },
       "stars": {
-        "count": 48,
-        "fetchedAt": "2026-12-04T17:30:43.243Z",
+        "count": 50,
+        "fetchedAt": "2026-12-05T19:07:20.227Z",
         "fullName": "KyuubiRan/Shellscaled",
         "repositoryId": 1435874117,
         "verified": "self"
@@ -18264,17 +18264,47 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-05T16:45:09.726Z",
-        "lastSuccessAt": "2026-12-05T16:45:09.726Z",
+        "lastAttemptAt": "2026-12-05T19:07:20.227Z",
+        "lastSuccessAt": "2026-12-05T19:07:20.227Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 1216,
-      "maxVersionCode": 1216,
+      "maxStableVersionCode": 1217,
+      "maxVersionCode": 1217,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:e2c95f70f3fee8100f027bb9a33c989f97fa06aaebad1d7cd59e15b02eff8392",
+            "id": 837879171,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "e2c95f70f3fee8100f027bb9a33c989f97fa06aaebad1d7cd59e15b02eff8392",
+            "size": 1920364,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.17/ssmcp-magisk-arm64.zip"
+          },
+          "body": "## SSMCP 0.12.17\n\n- Reload publisher mounts automatically after saving `config.toml` in foreground, user-service, and Android deployments.\n- Keep the relay connection open and let in-flight requests finish. A rejected configuration keeps the previous mounts active. Existing Meta MCP and stdio clients may need to initialize again after a successful reload.\n- Restart to change the publisher destination, port, or CA, or to refresh systemd credentials for the system service.\n\nVerified TOML replacement and invalid-edit recovery end to end over HTTPS, including an SSE response that finished after its mount was removed. Includes Linux, macOS, Windows, Arch Linux, and Android arm64 packages. Verify downloads with `SHA256SUMS`.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.17",
+          "immutable": true,
+          "name": "SSMCP v0.12.17",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "version": "v0.12.17",
+            "versionCode": "1217"
+          },
+          "publishedAt": "2026-12-05T19:06:50Z",
+          "releaseId": 470585192,
+          "tag": "v0.12.17",
+          "tagCommit": "bc90f27c8e7163b36d341842c4b7bb1d1e4b290d",
+          "version": "v0.12.17",
+          "versionCode": 1217
+        },
         {
           "asset": {
             "digest": "sha256:b888a4784348a132776535e5edd036723eed7502c4e6a5da1a80c61d4c695a6a",
@@ -18544,36 +18574,6 @@
           "tagCommit": "25c34c2f5bdd8c52389d923f4b5cea5f436d7a36",
           "version": "v0.12.7",
           "versionCode": 1207
-        },
-        {
-          "asset": {
-            "digest": "sha256:3d840b21abe52ff4ccdef613105aa213985934cef3b60e13bafce1630dbad8de",
-            "id": 829857671,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "3d840b21abe52ff4ccdef613105aa213985934cef3b60e13bafce1630dbad8de",
-            "size": 1782721,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.6/ssmcp-magisk-arm64.zip"
-          },
-          "body": "## Native file and directory mounts\n\n- Publish a file with `\"/notes.txt\" = \"file:~/Documents/notes.txt\"` or a directory with `\"/project\" = \"dir:~/Documents/project\"`.\n- The Meta `shell` lists resource types, modification times, and permissions. Use `read`, `edit`, and `create` for UTF-8 or Base64 content. Native mounts can be configured read-only.\n- Meter can browse the mounted directory tree and preview text files after sign-in.\n\n## Linux and Omarchy\n\n- Arch packages include system and user systemd units, templates for connection aliases, and the Omarchy mount manager with live logs.\n- The configuration examples cover lazy harness imports, per-resource environment variables, CLI tools, skills, and native files.\n\n## Android\n\n- The arm64 Magisk module includes a service action menu, live connection status, and automatic log rotation. Fresh installs publish `/bin/!sh` by default.\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.6",
-          "immutable": true,
-          "name": "SSMCP v0.12.6",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ 已停止",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "version": "v0.12.6",
-            "versionCode": "1206"
-          },
-          "publishedAt": "2026-12-04T01:15:13Z",
-          "releaseId": 468554653,
-          "tag": "v0.12.6",
-          "tagCommit": "90ad42d9651793c7b226271eb2f7b99dc53fa35a",
-          "version": "v0.12.6",
-          "versionCode": 1206
         }
       ],
       "repositoryId": 1459020791,
@@ -18767,21 +18767,25 @@
         "470467824": {
           "checkedAt": "2026-12-05T16:21:28.457Z",
           "ok": true
+        },
+        "470585192": {
+          "checkedAt": "2026-12-05T19:07:20.227Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:b888a4784348a132776535e5edd036723eed7502c4e6a5da1a80c61d4c695a6a",
-          "id": 837354674,
+          "digest": "sha256:e2c95f70f3fee8100f027bb9a33c989f97fa06aaebad1d7cd59e15b02eff8392",
+          "id": 837879171,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "b888a4784348a132776535e5edd036723eed7502c4e6a5da1a80c61d4c695a6a",
-          "size": 1910897,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.16/ssmcp-magisk-arm64.zip"
+          "sha256": "e2c95f70f3fee8100f027bb9a33c989f97fa06aaebad1d7cd59e15b02eff8392",
+          "size": 1920364,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.17/ssmcp-magisk-arm64.zip"
         },
-        "body": "## SSMCP 0.12.16\n\n- Keep each root MCP session on the publisher that initialized it. Wait for that publisher to reconnect before returning a connection error.\n- Use example receiver addresses throughout setup guides, including Android first-run configuration.\n- Verify the Android supervisor's current configuration and startup behavior.\n\nVerified OAuth, mount discovery, session resumption, and Bash execution through ChatGPT against the independently deployed SSMCP and LMM API endpoints.\n\nIncludes Linux, macOS, Windows, Arch Linux, and Android arm64 packages. Verify downloads with `SHA256SUMS`.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.16",
+        "body": "## SSMCP 0.12.17\n\n- Reload publisher mounts automatically after saving `config.toml` in foreground, user-service, and Android deployments.\n- Keep the relay connection open and let in-flight requests finish. A rejected configuration keeps the previous mounts active. Existing Meta MCP and stdio clients may need to initialize again after a successful reload.\n- Restart to change the publisher destination, port, or CA, or to refresh systemd credentials for the system service.\n\nVerified TOML replacement and invalid-edit recovery end to end over HTTPS, including an SSE response that finished after its mount was removed. Includes Linux, macOS, Windows, Arch Linux, and Android arm64 packages. Verify downloads with `SHA256SUMS`.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.17",
         "immutable": true,
-        "name": "SSMCP v0.12.16",
+        "name": "SSMCP v0.12.17",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -18789,15 +18793,15 @@
           "id": "ssmcp",
           "metamodule": "false",
           "name": "SSMCP",
-          "version": "v0.12.16",
-          "versionCode": "1216"
+          "version": "v0.12.17",
+          "versionCode": "1217"
         },
-        "publishedAt": "2026-12-05T16:21:23Z",
-        "releaseId": 470467824,
-        "tag": "v0.12.16",
-        "tagCommit": "630fbe926341285d5e7181a1d441f4d3fd482832",
-        "version": "v0.12.16",
-        "versionCode": 1216
+        "publishedAt": "2026-12-05T19:06:50Z",
+        "releaseId": 470585192,
+        "tag": "v0.12.17",
+        "tagCommit": "bc90f27c8e7163b36d341842c4b7bb1d1e4b290d",
+        "version": "v0.12.17",
+        "versionCode": 1217
       },
       "stars": {
         "count": 8,
@@ -22626,8 +22630,8 @@
       },
       "stable": null,
       "stars": {
-        "count": 11304,
-        "fetchedAt": "2026-12-04T19:02:30.813Z",
+        "count": 11318,
+        "fetchedAt": "2026-12-05T19:07:20.227Z",
         "fullName": "Dr-TSNG/ZygiskNext",
         "repositoryId": 594330628,
         "verified": "self"
