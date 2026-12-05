@@ -22076,8 +22076,8 @@
           "README.md": "d74af9ca0423352d7589ad00363373dfbe16df79",
           "module.yaml": "c92efdc799248b610f3978e44ea09106194b1a6a"
         },
-        "commit": "de0405d5af35ca3849a684540625f402f433c5f0",
-        "fetchedAt": "2026-12-05T08:58:22.456Z",
+        "commit": "aee2166ea165f8243ddf54048028baee688f9f1c",
+        "fetchedAt": "2026-12-05T10:08:20.781Z",
         "files": {
           "README.md": "43019bdc203669fba4165c2717f1a9573b0e99359f5eaff3c21112920547b356",
           "module.yaml": "e8057113ce5a728dd2343b9d32fa5abc7a2133232403e228a9d1b786f61a84c2"
@@ -22085,33 +22085,33 @@
         "manifestPath": "module.yaml",
         "ref": "master"
       },
-      "fullName": "Anatdx/ZNNext",
+      "fullName": "Rouyashiki/ZNNext",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-05T09:36:48.253Z",
-        "lastSuccessAt": "2026-12-05T09:36:48.253Z",
+        "lastAttemptAt": "2026-12-05T10:08:20.781Z",
+        "lastSuccessAt": "2026-12-05T10:08:20.781Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisknextsu",
-      "installationId": 189297601,
-      "maxStableVersionCode": 517,
-      "maxVersionCode": 517,
+      "installationId": 170233846,
+      "maxStableVersionCode": 519,
+      "maxVersionCode": 519,
       "prerelease": null,
       "releases": [
         {
           "asset": {
-            "digest": "sha256:306cef79901ebc7181e71e1eca5084f93e41a9c242e0aa3b13fd3ed3ed8542f6",
-            "id": 836089768,
-            "name": "ZNNext-v2.22.4.1-517-a9d0650-release.zip",
-            "sha256": "306cef79901ebc7181e71e1eca5084f93e41a9c242e0aa3b13fd3ed3ed8542f6",
-            "size": 13302902,
-            "url": "https://github.com/Anatdx/ZNNext/releases/download/v2.22.4.1/ZNNext-v2.22.4.1-517-a9d0650-release.zip"
+            "digest": "sha256:3fbabe764591d9a91822c2bef2dd9c7a913f476e51697d35388c386d288f409b",
+            "id": 836145478,
+            "name": "ZNNext-v2.23.0-519-aee2166-release.zip",
+            "sha256": "3fbabe764591d9a91822c2bef2dd9c7a913f476e51697d35388c386d288f409b",
+            "size": 13393684,
+            "url": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.23.0/ZNNext-v2.23.0-519-aee2166-release.zip"
           },
-          "body": "## What's Changed\r\n* refactor: remove the KernelPatch exec observation module by @Anatdx in https://github.com/Rouyashiki/ZNNext/pull/256\r\n\r\n\r\n**Full Changelog**: https://github.com/Rouyashiki/ZNNext/compare/v2.22.4...v2.22.4.1\r\n",
-          "htmlUrl": "https://github.com/Anatdx/ZNNext/releases/tag/v2.22.4.1",
+          "body": "**Full Changelog**: https://github.com/Rouyashiki/ZNNext/compare/v2.22.4.1...v2.23.0\n",
+          "htmlUrl": "https://github.com/Rouyashiki/ZNNext/releases/tag/v2.23.0",
           "immutable": true,
-          "name": "v2.22.4.1",
+          "name": "v2.23.0",
           "prerelease": false,
           "prop": {
             "author": "Rouyashiki Developers",
@@ -22119,37 +22119,211 @@
             "id": "zygisknextsu",
             "name": "ZNNext",
             "updateJson": "https://raw.githubusercontent.com/Rouyashiki/ZNNext/refs/heads/update/update.json",
-            "version": "v2.22.4.1 (517-a9d0650-release)",
-            "versionCode": "517"
+            "version": "v2.23.0 (519-aee2166-release)",
+            "versionCode": "519"
           },
-          "publishedAt": "2026-12-05T09:37:10Z",
-          "releaseId": 470192133,
-          "tag": "v2.22.4.1",
-          "tagCommit": "de0405d5af35ca3849a684540625f402f433c5f0",
-          "version": "v2.22.4.1 (517-a9d0650-release)",
-          "versionCode": 517
+          "publishedAt": "2026-12-05T09:57:25Z",
+          "releaseId": 470205135,
+          "tag": "v2.23.0",
+          "tagCommit": "aee2166ea165f8243ddf54048028baee688f9f1c",
+          "version": "v2.23.0 (519-aee2166-release)",
+          "versionCode": 519
         }
       ],
-      "repositoryId": 1484481162,
+      "repositoryId": 1348255159,
       "seen": {
-        "470192133": {
-          "checkedAt": "2026-12-05T09:36:48.253Z",
+        "429785635": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "429801732": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "430060903": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "430305471": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "430346863": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "436756250": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "437377532": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "437442843": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "437592421": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "437692307": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "437709122": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "438125342": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "445457632": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "445847384": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "445976571": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "446063343": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "448885442": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "454382154": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "456715405": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "456780203": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "458013948": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "458121609": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "458228686": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "459672974": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460711900": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "461579707": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "469252726": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "469495795": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "470190849": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "470205135": {
+          "checkedAt": "2026-12-05T10:08:20.781Z",
           "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:306cef79901ebc7181e71e1eca5084f93e41a9c242e0aa3b13fd3ed3ed8542f6",
-          "id": 836089768,
-          "name": "ZNNext-v2.22.4.1-517-a9d0650-release.zip",
-          "sha256": "306cef79901ebc7181e71e1eca5084f93e41a9c242e0aa3b13fd3ed3ed8542f6",
-          "size": 13302902,
-          "url": "https://github.com/Anatdx/ZNNext/releases/download/v2.22.4.1/ZNNext-v2.22.4.1-517-a9d0650-release.zip"
+          "digest": "sha256:3fbabe764591d9a91822c2bef2dd9c7a913f476e51697d35388c386d288f409b",
+          "id": 836145478,
+          "name": "ZNNext-v2.23.0-519-aee2166-release.zip",
+          "sha256": "3fbabe764591d9a91822c2bef2dd9c7a913f476e51697d35388c386d288f409b",
+          "size": 13393684,
+          "url": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.23.0/ZNNext-v2.23.0-519-aee2166-release.zip"
         },
-        "body": "## What's Changed\r\n* refactor: remove the KernelPatch exec observation module by @Anatdx in https://github.com/Rouyashiki/ZNNext/pull/256\r\n\r\n\r\n**Full Changelog**: https://github.com/Rouyashiki/ZNNext/compare/v2.22.4...v2.22.4.1\r\n",
-        "htmlUrl": "https://github.com/Anatdx/ZNNext/releases/tag/v2.22.4.1",
+        "body": "**Full Changelog**: https://github.com/Rouyashiki/ZNNext/compare/v2.22.4.1...v2.23.0\n",
+        "htmlUrl": "https://github.com/Rouyashiki/ZNNext/releases/tag/v2.23.0",
         "immutable": true,
-        "name": "v2.22.4.1",
+        "name": "v2.23.0",
         "prerelease": false,
         "prop": {
           "author": "Rouyashiki Developers",
@@ -22157,21 +22331,21 @@
           "id": "zygisknextsu",
           "name": "ZNNext",
           "updateJson": "https://raw.githubusercontent.com/Rouyashiki/ZNNext/refs/heads/update/update.json",
-          "version": "v2.22.4.1 (517-a9d0650-release)",
-          "versionCode": "517"
+          "version": "v2.23.0 (519-aee2166-release)",
+          "versionCode": "519"
         },
-        "publishedAt": "2026-12-05T09:37:10Z",
-        "releaseId": 470192133,
-        "tag": "v2.22.4.1",
-        "tagCommit": "de0405d5af35ca3849a684540625f402f433c5f0",
-        "version": "v2.22.4.1 (517-a9d0650-release)",
-        "versionCode": 517
+        "publishedAt": "2026-12-05T09:57:25Z",
+        "releaseId": 470205135,
+        "tag": "v2.23.0",
+        "tagCommit": "aee2166ea165f8243ddf54048028baee688f9f1c",
+        "version": "v2.23.0 (519-aee2166-release)",
+        "versionCode": 519
       },
       "stars": {
-        "count": 0,
-        "fetchedAt": "2026-12-05T08:58:22.456Z",
-        "fullName": "Anatdx/ZNNext",
-        "repositoryId": 1484481162,
+        "count": 128,
+        "fetchedAt": "2026-12-05T10:08:20.781Z",
+        "fullName": "Rouyashiki/ZNNext",
+        "repositoryId": 1348255159,
         "verified": "self"
       }
     },
