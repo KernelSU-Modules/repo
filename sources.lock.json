@@ -18363,17 +18363,47 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-06T16:06:38.907Z",
-        "lastSuccessAt": "2026-12-06T16:06:38.907Z",
+        "lastAttemptAt": "2026-12-06T16:12:47.488Z",
+        "lastSuccessAt": "2026-12-06T16:12:47.488Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 1218,
-      "maxVersionCode": 1218,
+      "maxStableVersionCode": 1219,
+      "maxVersionCode": 1219,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:8effbfc2aba784231d5d85a480bbc2c43be5333c193306d6fcfa1fc9b9b367f5",
+            "id": 841592760,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "8effbfc2aba784231d5d85a480bbc2c43be5333c193306d6fcfa1fc9b9b367f5",
+            "size": 1964614,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.19/ssmcp-magisk-arm64.zip"
+          },
+          "body": "- 局域网可自建 SSMCP 中继，使用 `ssmcp username@hostname.local` 连接。管理员可以在接收端创建、列出和撤销本地账号，发布端使用本地令牌和受信任的证书，无需 OAuth。\n- 客户端会在发送凭据前验证 TLS 并确认服务端身份。Android Magisk 的操作菜单也支持确认服务端信任。\n- 可直接调用挂载的工具，无需维持 shell 会话。CLI 的配置输入和诊断输出遵循 Unix 流约定。\n\n[局域网部署指南](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.19/README.zh-CN.md#局域网部署)\n\n- Run a private LAN relay and connect with `ssmcp username@hostname.local`. Create, list, and revoke local accounts on the receiver. Publishers use local tokens and trusted certificates without OAuth.\n- Verify and approve TLS server identities before sending credentials, including from the Android Magisk Action menu.\n- Call mounted tools without keeping a shell session open. CLI configuration input and diagnostics follow Unix stream conventions.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.19",
+          "immutable": true,
+          "name": "SSMCP v0.12.19",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "version": "v0.12.19",
+            "versionCode": "1219"
+          },
+          "publishedAt": "2026-12-06T16:12:31Z",
+          "releaseId": 471328396,
+          "tag": "v0.12.19",
+          "tagCommit": "995145c733e82c538ee03d224b3de9af02c9324b",
+          "version": "v0.12.19",
+          "versionCode": 1219
+        },
         {
           "asset": {
             "digest": "sha256:3359f8fb48febd37db8bbfc7aa1cd7994727385e51ce2c26c35d1dadd3b9f582",
@@ -18643,36 +18673,6 @@
           "tagCommit": "f186441ef0d0389e6282f18c806e99ed1014c972",
           "version": "v0.12.9",
           "versionCode": 1209
-        },
-        {
-          "asset": {
-            "digest": "sha256:7950fcfb835468741c0429f3427f7c6476070abc1abbc2b3fc9e72c754b46384",
-            "id": 830089131,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "7950fcfb835468741c0429f3427f7c6476070abc1abbc2b3fc9e72c754b46384",
-            "size": 1851097,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.8/ssmcp-magisk-arm64.zip"
-          },
-          "body": "## Android module\n\n- Added **重新初始化** (Reinitialize) to the browser Action menu and the interactive terminal menu. The action asks for confirmation before changing the device state.\n- Reinitializing stops the publisher and clears saved configuration, OAuth sign-in, and logs under `/data/adb/ssmcp`. It restores `config.toml`, `start.sh`, `ssmcp.env`, and `FIRST-RUN.txt` from the installed module.\n- The service stays stopped after reset. Configure the connection and sign in again before starting it.\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.8",
-          "immutable": true,
-          "name": "SSMCP v0.12.8",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ 已停止",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "version": "v0.12.8",
-            "versionCode": "1208"
-          },
-          "publishedAt": "2026-12-04T02:29:19Z",
-          "releaseId": 468604899,
-          "tag": "v0.12.8",
-          "tagCommit": "7d73cb25218aca076c1bb4045e832b99fb74cdce",
-          "version": "v0.12.8",
-          "versionCode": 1208
         }
       ],
       "repositoryId": 1459020791,
@@ -18874,21 +18874,25 @@
         "471173229": {
           "checkedAt": "2026-12-06T12:36:38.660Z",
           "ok": true
+        },
+        "471328396": {
+          "checkedAt": "2026-12-06T16:12:47.488Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:3359f8fb48febd37db8bbfc7aa1cd7994727385e51ce2c26c35d1dadd3b9f582",
-          "id": 840870800,
+          "digest": "sha256:8effbfc2aba784231d5d85a480bbc2c43be5333c193306d6fcfa1fc9b9b367f5",
+          "id": 841592760,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "3359f8fb48febd37db8bbfc7aa1cd7994727385e51ce2c26c35d1dadd3b9f582",
-          "size": 1933512,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.18/ssmcp-magisk-arm64.zip"
+          "sha256": "8effbfc2aba784231d5d85a480bbc2c43be5333c193306d6fcfa1fc9b9b367f5",
+          "size": 1964614,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.19/ssmcp-magisk-arm64.zip"
         },
-        "body": "- The Standalone root shell can discover connected devices with `ls /_hosts`, open their mounts, and resume tool calls across connector sessions.\n- Publishers can use a stable `publisher_name` to keep their device paths across restarts.\n- Free and paid accounts can publish multiple devices under a shared account traffic quota. The metered regression opens ten simultaneous devices on one free account and checks that excess traffic is denied.\n\n同一个 Standalone 连接现在可以发现并调用多台设备上的挂载。设备可配置固定发布名。免费账号与付费账号都支持多设备，流量按账号累计。\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.18",
+        "body": "- 局域网可自建 SSMCP 中继，使用 `ssmcp username@hostname.local` 连接。管理员可以在接收端创建、列出和撤销本地账号，发布端使用本地令牌和受信任的证书，无需 OAuth。\n- 客户端会在发送凭据前验证 TLS 并确认服务端身份。Android Magisk 的操作菜单也支持确认服务端信任。\n- 可直接调用挂载的工具，无需维持 shell 会话。CLI 的配置输入和诊断输出遵循 Unix 流约定。\n\n[局域网部署指南](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.19/README.zh-CN.md#局域网部署)\n\n- Run a private LAN relay and connect with `ssmcp username@hostname.local`. Create, list, and revoke local accounts on the receiver. Publishers use local tokens and trusted certificates without OAuth.\n- Verify and approve TLS server identities before sending credentials, including from the Android Magisk Action menu.\n- Call mounted tools without keeping a shell session open. CLI configuration input and diagnostics follow Unix stream conventions.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.19",
         "immutable": true,
-        "name": "SSMCP v0.12.18",
+        "name": "SSMCP v0.12.19",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -18896,15 +18900,15 @@
           "id": "ssmcp",
           "metamodule": "false",
           "name": "SSMCP",
-          "version": "v0.12.18",
-          "versionCode": "1218"
+          "version": "v0.12.19",
+          "versionCode": "1219"
         },
-        "publishedAt": "2026-12-06T12:36:17Z",
-        "releaseId": 471173229,
-        "tag": "v0.12.18",
-        "tagCommit": "741684fd3c8a87dbe4ad18f7cc5b97ef57a0c442",
-        "version": "v0.12.18",
-        "versionCode": 1218
+        "publishedAt": "2026-12-06T16:12:31Z",
+        "releaseId": 471328396,
+        "tag": "v0.12.19",
+        "tagCommit": "995145c733e82c538ee03d224b3de9af02c9324b",
+        "version": "v0.12.19",
+        "versionCode": 1219
       },
       "stars": {
         "count": 9,
