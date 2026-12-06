@@ -6744,17 +6744,46 @@
       "fullName": "Dr-TSNG/altdb",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-06T04:32:18.824Z",
-        "lastSuccessAt": "2026-12-06T04:32:18.824Z",
+        "lastAttemptAt": "2026-12-06T04:35:01.554Z",
+        "lastSuccessAt": "2026-12-06T04:35:01.554Z",
         "message": null,
         "status": "ok"
       },
       "id": "altdb",
       "installationId": 171730441,
-      "maxStableVersionCode": 28,
-      "maxVersionCode": 28,
+      "maxStableVersionCode": 35,
+      "maxVersionCode": 35,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:c79c54505c48a63e5d470ae6c679f2a29cbbe6efce79533deef016ce9c4d8070",
+            "id": 839483445,
+            "name": "altdb-v0.4.0-arm64.zip",
+            "sha256": "c79c54505c48a63e5d470ae6c679f2a29cbbe6efce79533deef016ce9c4d8070",
+            "size": 1465923,
+            "url": "https://github.com/Dr-TSNG/altdb/releases/download/0.4.0/altdb-v0.4.0-arm64.zip"
+          },
+          "body": "- **vsock backend**: Added `vsock` transport mode alongside TCP for virtual machines. Connects from the VM host on port `5555` without pairing or network dependency, and starts earlier during boot (`post-fs-data`).\r\n- **Network interface binding (#6)**: Added interface checkboxes in the WebUI to bind specific IPv4 interfaces (including Ethernet, VPN, and cellular), defaulting to automatic Wi-Fi matching. mDNS now runs on LAN interfaces only and skips interfaces where multicast fails.\r\n- **Private PTY**: Added an optional **Private PTY** toggle (off by default) to isolate new terminal sessions in a separate `devpts` instance.\r\n- **WebUI redesign**: Polished layout, controls, language switcher, and copy in English and Simplified Chinese.\r\n",
+          "htmlUrl": "https://github.com/Dr-TSNG/altdb/releases/tag/0.4.0",
+          "immutable": true,
+          "name": "0.4.0",
+          "prerelease": false,
+          "prop": {
+            "author": "Nullptr",
+            "description": "Alternative adb server over TCP or guest-to-host vsock",
+            "id": "altdb",
+            "name": "altdb",
+            "version": "v0.4.0",
+            "versionCode": "35"
+          },
+          "publishedAt": "2026-12-06T04:34:43Z",
+          "releaseId": 470899322,
+          "tag": "0.4.0",
+          "tagCommit": "c0f861c5b41b220653eb920417ddb37dae65251e",
+          "version": "v0.4.0",
+          "versionCode": 35
+        },
         {
           "asset": {
             "digest": "sha256:ac5ac304a2587423532869535ad083fd0fb4841d353c96d1102d4d29c755fd54",
@@ -6835,36 +6864,40 @@
         "416260918": {
           "checkedAt": "2026-10-18T05:46:54.288Z",
           "ok": true
+        },
+        "470899322": {
+          "checkedAt": "2026-12-06T04:35:01.554Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:ac5ac304a2587423532869535ad083fd0fb4841d353c96d1102d4d29c755fd54",
-          "id": 652607844,
-          "name": "altdb-v0.3.0-arm64.zip",
-          "sha256": "ac5ac304a2587423532869535ad083fd0fb4841d353c96d1102d4d29c755fd54",
-          "size": 1407652,
-          "url": "https://github.com/Dr-TSNG/altdb/releases/download/0.3.0/altdb-v0.3.0-arm64.zip"
+          "digest": "sha256:c79c54505c48a63e5d470ae6c679f2a29cbbe6efce79533deef016ce9c4d8070",
+          "id": 839483445,
+          "name": "altdb-v0.4.0-arm64.zip",
+          "sha256": "c79c54505c48a63e5d470ae6c679f2a29cbbe6efce79533deef016ce9c4d8070",
+          "size": 1465923,
+          "url": "https://github.com/Dr-TSNG/altdb/releases/download/0.4.0/altdb-v0.4.0-arm64.zip"
         },
-        "body": "- Added an mDNS toggle, enabled by default\r\n- Added a module Action button to toggle altdb\r\n- Added KernelSU hot install support, allowing installation and updates without rebooting\r\n- Fixed service startup after hot installation\r\n- Fixed stale connection counts after network loss or abnormal disconnections\r\n\r\nHot updates disconnect active sessions while preserving settings and pairing records. Older KernelSU versions still require a reboot as prompted",
-        "htmlUrl": "https://github.com/Dr-TSNG/altdb/releases/tag/0.3.0",
+        "body": "- **vsock backend**: Added `vsock` transport mode alongside TCP for virtual machines. Connects from the VM host on port `5555` without pairing or network dependency, and starts earlier during boot (`post-fs-data`).\r\n- **Network interface binding (#6)**: Added interface checkboxes in the WebUI to bind specific IPv4 interfaces (including Ethernet, VPN, and cellular), defaulting to automatic Wi-Fi matching. mDNS now runs on LAN interfaces only and skips interfaces where multicast fails.\r\n- **Private PTY**: Added an optional **Private PTY** toggle (off by default) to isolate new terminal sessions in a separate `devpts` instance.\r\n- **WebUI redesign**: Polished layout, controls, language switcher, and copy in English and Simplified Chinese.\r\n",
+        "htmlUrl": "https://github.com/Dr-TSNG/altdb/releases/tag/0.4.0",
         "immutable": true,
-        "name": "0.3.0",
+        "name": "0.4.0",
         "prerelease": false,
         "prop": {
           "author": "Nullptr",
-          "description": "Alternative adb server over local network",
+          "description": "Alternative adb server over TCP or guest-to-host vsock",
           "id": "altdb",
           "name": "altdb",
-          "version": "v0.3.0",
-          "versionCode": "28"
+          "version": "v0.4.0",
+          "versionCode": "35"
         },
-        "publishedAt": "2026-10-18T05:46:22Z",
-        "releaseId": 416260918,
-        "tag": "0.3.0",
-        "tagCommit": "21bd64aa746746b8e697f0cbfb752391c478c71f",
-        "version": "v0.3.0",
-        "versionCode": 28
+        "publishedAt": "2026-12-06T04:34:43Z",
+        "releaseId": 470899322,
+        "tag": "0.4.0",
+        "tagCommit": "c0f861c5b41b220653eb920417ddb37dae65251e",
+        "version": "v0.4.0",
+        "versionCode": 35
       },
       "stars": {
         "count": 114,
