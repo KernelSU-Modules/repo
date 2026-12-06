@@ -18338,8 +18338,8 @@
         "versionCode": 112
       },
       "stars": {
-        "count": 2,
-        "fetchedAt": "2026-12-05T12:18:14.242Z",
+        "count": 3,
+        "fetchedAt": "2026-12-06T12:36:38.660Z",
         "fullName": "mhmithu/Smart-Bypass-Charging",
         "repositoryId": 1448741563,
         "verified": "self"
@@ -18363,17 +18363,47 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-05T19:07:20.227Z",
-        "lastSuccessAt": "2026-12-05T19:07:20.227Z",
+        "lastAttemptAt": "2026-12-06T12:36:38.660Z",
+        "lastSuccessAt": "2026-12-06T12:36:38.660Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 1217,
-      "maxVersionCode": 1217,
+      "maxStableVersionCode": 1218,
+      "maxVersionCode": 1218,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:3359f8fb48febd37db8bbfc7aa1cd7994727385e51ce2c26c35d1dadd3b9f582",
+            "id": 840870800,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "3359f8fb48febd37db8bbfc7aa1cd7994727385e51ce2c26c35d1dadd3b9f582",
+            "size": 1933512,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.18/ssmcp-magisk-arm64.zip"
+          },
+          "body": "- The Standalone root shell can discover connected devices with `ls /_hosts`, open their mounts, and resume tool calls across connector sessions.\n- Publishers can use a stable `publisher_name` to keep their device paths across restarts.\n- Free and paid accounts can publish multiple devices under a shared account traffic quota. The metered regression opens ten simultaneous devices on one free account and checks that excess traffic is denied.\n\n同一个 Standalone 连接现在可以发现并调用多台设备上的挂载。设备可配置固定发布名。免费账号与付费账号都支持多设备，流量按账号累计。\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.18",
+          "immutable": true,
+          "name": "SSMCP v0.12.18",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "version": "v0.12.18",
+            "versionCode": "1218"
+          },
+          "publishedAt": "2026-12-06T12:36:17Z",
+          "releaseId": 471173229,
+          "tag": "v0.12.18",
+          "tagCommit": "741684fd3c8a87dbe4ad18f7cc5b97ef57a0c442",
+          "version": "v0.12.18",
+          "versionCode": 1218
+        },
         {
           "asset": {
             "digest": "sha256:e2c95f70f3fee8100f027bb9a33c989f97fa06aaebad1d7cd59e15b02eff8392",
@@ -18643,36 +18673,6 @@
           "tagCommit": "7d73cb25218aca076c1bb4045e832b99fb74cdce",
           "version": "v0.12.8",
           "versionCode": 1208
-        },
-        {
-          "asset": {
-            "digest": "sha256:3f471dc27a5154b4d0f097e1b5b7884b90500ae33ba95419d827accf86ed1272",
-            "id": 830009942,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "3f471dc27a5154b4d0f097e1b5b7884b90500ae33ba95419d827accf86ed1272",
-            "size": 1849390,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.7/ssmcp-magisk-arm64.zip"
-          },
-          "body": "- Meta shell `edit` now changes one exact text fragment using `old_text` and `new_text`. Missing and repeated matches leave the file unchanged. Use `write` to replace an entire file.\n- Publisher and MCP sign-in now use OAuth. Publishers sign in with `ssmcp login <user@host>`.\n- Administrators and accounts with paid transfer can connect multiple named publishers. Set `publisher` in the host profile and browse them under `/mcp/_hosts`. Duplicate names and ordinary-account connection limits have distinct errors.\n- The Android module refreshes stock configuration on upgrade, preserves custom mounts, and enables `/bin/!sh` in the stock config. Its action menu shows live status and recent rotating logs for startup, connection failures, retries, and shutdown.\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.7",
-          "immutable": true,
-          "name": "SSMCP v0.12.7",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ 已停止",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "version": "v0.12.7",
-            "versionCode": "1207"
-          },
-          "publishedAt": "2026-12-04T02:02:52Z",
-          "releaseId": 468586784,
-          "tag": "v0.12.7",
-          "tagCommit": "25c34c2f5bdd8c52389d923f4b5cea5f436d7a36",
-          "version": "v0.12.7",
-          "versionCode": 1207
         }
       ],
       "repositoryId": 1459020791,
@@ -18870,21 +18870,25 @@
         "470585192": {
           "checkedAt": "2026-12-05T19:07:20.227Z",
           "ok": true
+        },
+        "471173229": {
+          "checkedAt": "2026-12-06T12:36:38.660Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:e2c95f70f3fee8100f027bb9a33c989f97fa06aaebad1d7cd59e15b02eff8392",
-          "id": 837879171,
+          "digest": "sha256:3359f8fb48febd37db8bbfc7aa1cd7994727385e51ce2c26c35d1dadd3b9f582",
+          "id": 840870800,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "e2c95f70f3fee8100f027bb9a33c989f97fa06aaebad1d7cd59e15b02eff8392",
-          "size": 1920364,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.17/ssmcp-magisk-arm64.zip"
+          "sha256": "3359f8fb48febd37db8bbfc7aa1cd7994727385e51ce2c26c35d1dadd3b9f582",
+          "size": 1933512,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.18/ssmcp-magisk-arm64.zip"
         },
-        "body": "## SSMCP 0.12.17\n\n- Reload publisher mounts automatically after saving `config.toml` in foreground, user-service, and Android deployments.\n- Keep the relay connection open and let in-flight requests finish. A rejected configuration keeps the previous mounts active. Existing Meta MCP and stdio clients may need to initialize again after a successful reload.\n- Restart to change the publisher destination, port, or CA, or to refresh systemd credentials for the system service.\n\nVerified TOML replacement and invalid-edit recovery end to end over HTTPS, including an SSE response that finished after its mount was removed. Includes Linux, macOS, Windows, Arch Linux, and Android arm64 packages. Verify downloads with `SHA256SUMS`.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.17",
+        "body": "- The Standalone root shell can discover connected devices with `ls /_hosts`, open their mounts, and resume tool calls across connector sessions.\n- Publishers can use a stable `publisher_name` to keep their device paths across restarts.\n- Free and paid accounts can publish multiple devices under a shared account traffic quota. The metered regression opens ten simultaneous devices on one free account and checks that excess traffic is denied.\n\n同一个 Standalone 连接现在可以发现并调用多台设备上的挂载。设备可配置固定发布名。免费账号与付费账号都支持多设备，流量按账号累计。\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.18",
         "immutable": true,
-        "name": "SSMCP v0.12.17",
+        "name": "SSMCP v0.12.18",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -18892,15 +18896,15 @@
           "id": "ssmcp",
           "metamodule": "false",
           "name": "SSMCP",
-          "version": "v0.12.17",
-          "versionCode": "1217"
+          "version": "v0.12.18",
+          "versionCode": "1218"
         },
-        "publishedAt": "2026-12-05T19:06:50Z",
-        "releaseId": 470585192,
-        "tag": "v0.12.17",
-        "tagCommit": "bc90f27c8e7163b36d341842c4b7bb1d1e4b290d",
-        "version": "v0.12.17",
-        "versionCode": 1217
+        "publishedAt": "2026-12-06T12:36:17Z",
+        "releaseId": 471173229,
+        "tag": "v0.12.18",
+        "tagCommit": "741684fd3c8a87dbe4ad18f7cc5b97ef57a0c442",
+        "version": "v0.12.18",
+        "versionCode": 1218
       },
       "stars": {
         "count": 8,
