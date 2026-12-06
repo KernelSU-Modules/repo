@@ -1771,8 +1771,8 @@
         "versionCode": 602000
       },
       "stars": {
-        "count": 186,
-        "fetchedAt": "2026-12-04T03:00:21.144Z",
+        "count": 187,
+        "fetchedAt": "2026-12-06T02:30:01.451Z",
         "fullName": "VD171/COPG-VD",
         "repositoryId": 1120312669,
         "verified": "self"
@@ -13224,17 +13224,48 @@
       "fullName": "vincentng295/Magic_V2Ray",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-05T08:28:19.557Z",
-        "lastSuccessAt": "2026-12-05T08:28:19.557Z",
+        "lastAttemptAt": "2026-12-06T02:30:01.451Z",
+        "lastSuccessAt": "2026-12-06T02:30:01.451Z",
         "message": null,
         "status": "ok"
       },
       "id": "magic_v2ray",
       "installationId": 184380681,
-      "maxStableVersionCode": 223,
-      "maxVersionCode": 223,
+      "maxStableVersionCode": 225,
+      "maxVersionCode": 225,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d2616549bb39dfb8f1e378666144d848ccc24a718b6f52c7f36eb377df08fe82",
+            "id": 839156190,
+            "name": "magic_v2ray-v6.0.1-stub.zip",
+            "sha256": "d2616549bb39dfb8f1e378666144d848ccc24a718b6f52c7f36eb377df08fe82",
+            "size": 3453,
+            "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v6.0.1/magic_v2ray-v6.0.1-stub.zip"
+          },
+          "body": "# Magic V2Ray v6.0.1 Release Notes\n\nHot fixes for Infinite Xray restart loop on network changes in root mode: Exclude changing address lifetime timers and deprecated status from network fingerprints to prevent spurious refreshes.\n\n# Magic V2Ray v6.0 Release Notes\n\n## Security\n\n- **Xray binary verification.** The SHA-256 of each architecture's `xray` binary is now embedded in the helper. The service, `openxtun` and `vpnrun` refuse to start a binary that does not match, and the APK contents are verified at build time. A tampered or replaced core now fails closed instead of running.\n\n## New\n\n- **Per-user app exclusions.** The Exclude apps tab now finds apps in every Android user: work profiles, Samsung Secure Folder, Xiaomi / Redmi Dual apps and other cloned users. Each app instance is its own row (for example `com.termux` and `com.termux - Island (10)`), so you can search, filter and exclude it independently of its copies. A filter bar lets you show the owner or a single user. Exclusion rules are applied and monitored per instance, each with its own UID, and follow installs and removals as they happen.\n- **Per-user process routing rules.** The `process` field of a routing rule accepts `package@user` (for example `com.termux@10`), and the process picker lists each app instance by Android user. An instance resolves to its own UID (`user × 100000 + appId`). UIDs of clone-only apps found by the exclusion picker are remembered for later.\n- **Configurable DNS for outbound domains.** A new DNS setting controls how the domain of an outbound server (a node, a chain hop) is resolved, defaulting to the device's local resolver. It is used when generating configs and for system-DNS lookups, and the DNS modal is translated. The upstream queries are routed directly, by inbound tag, so they never loop through the tunnel.\n- **Automatic DNS refresh on network change.** Pinned DNS and gateway addresses are re-resolved when connectivity changes, in both root and VPN modes. They are also refreshed before Xray starts (boot, tile and control-app starts). Existing pins are kept when no system resolver is available.\n- **Xray restarts after network handovers**, for example Wi-Fi to mobile data, even when the DNS pins and addresses did not change. Periodic signature checks catch changes that were missed.\n- **External API level 4.**\n  - **Custom outbounds.** `overrides.routing.outbounds` lets an external session define its own outbounds (node URIs, `freedom://localhost` or a `chain://` of nodes) for its routing rules. They live in their own namespace, are never saved and disappear when the session ends. Server addresses and credentials stay out of the session log, and the confirmation dialog repeats the plaintext warning for each one.\n  - **DNS override.** `overrides.traffic.dnsOutboundDomain` sets the DNS servers for outbound domains for the session only.\n  - `getInfo` advertises the new `custom_outbounds` and `dns_outbound_domain` features.\n\n## Improvements\n\n- **Compatible with netd.** The proxy now uses a dedicated mark bit with masked updates and rules, so the mark bits Android's netd already sets are left intact.\n- The default DNS-over-HTTPS endpoints use Cloudflare and Google hostnames instead of IP-based URLs, and both are included in the default outbound DNS domain setting.\n- `dnsParallelQuery` is now disabled by default.\n- DNS refresh and Xray restart events (network change, config refresh, standby, restart, failures) are written to the app log, so they can be followed from the Log tab.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)\n",
+          "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v6.0.1",
+          "immutable": true,
+          "name": "v6.0.1",
+          "prerelease": false,
+          "prop": {
+            "author": "HuskyDG @vincentng295",
+            "debug": "0",
+            "description": "Installer stub: tap Action to download and install the Magic V2Ray app, which then installs the module.",
+            "id": "magic_v2ray",
+            "name": "Magic V2Ray",
+            "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
+            "version": "v6.0.1",
+            "versionCode": "225"
+          },
+          "publishedAt": "2026-12-06T02:29:37Z",
+          "releaseId": 470836892,
+          "tag": "v6.0.1",
+          "tagCommit": "756be7ce22dd0124bbb642636c1b2a644e8a1624",
+          "version": "v6.0.1",
+          "versionCode": 225
+        },
         {
           "asset": {
             "digest": "sha256:979d5271e4db716bf09c5f51b477ac6d26312308574b74db9b0f07c8447bfb09",
@@ -13676,21 +13707,25 @@
         "470152173": {
           "checkedAt": "2026-12-05T08:28:19.557Z",
           "ok": true
+        },
+        "470836892": {
+          "checkedAt": "2026-12-06T02:30:01.451Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:979d5271e4db716bf09c5f51b477ac6d26312308574b74db9b0f07c8447bfb09",
-          "id": 835889455,
-          "name": "magic_v2ray-v6.0-stub.zip",
-          "sha256": "979d5271e4db716bf09c5f51b477ac6d26312308574b74db9b0f07c8447bfb09",
-          "size": 3448,
-          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v6.0/magic_v2ray-v6.0-stub.zip"
+          "digest": "sha256:d2616549bb39dfb8f1e378666144d848ccc24a718b6f52c7f36eb377df08fe82",
+          "id": 839156190,
+          "name": "magic_v2ray-v6.0.1-stub.zip",
+          "sha256": "d2616549bb39dfb8f1e378666144d848ccc24a718b6f52c7f36eb377df08fe82",
+          "size": 3453,
+          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v6.0.1/magic_v2ray-v6.0.1-stub.zip"
         },
-        "body": "# Magic V2Ray v6.0 Release Notes\n\n## Security\n\n- **Xray binary verification.** The SHA-256 of each architecture's `xray` binary is now embedded in the helper. The service, `openxtun` and `vpnrun` refuse to start a binary that does not match, and the APK contents are verified at build time. A tampered or replaced core now fails closed instead of running.\n\n## New\n\n- **Per-user app exclusions.** The Exclude apps tab now finds apps in every Android user: work profiles, Samsung Secure Folder, Xiaomi / Redmi Dual apps and other cloned users. Each app instance is its own row (for example `com.termux` and `com.termux - Island (10)`), so you can search, filter and exclude it independently of its copies. A filter bar lets you show the owner or a single user. Exclusion rules are applied and monitored per instance, each with its own UID, and follow installs and removals as they happen.\n- **Per-user process routing rules.** The `process` field of a routing rule accepts `package@user` (for example `com.termux@10`), and the process picker lists each app instance by Android user. An instance resolves to its own UID (`user × 100000 + appId`). UIDs of clone-only apps found by the exclusion picker are remembered for later.\n- **Configurable DNS for outbound domains.** A new DNS setting controls how the domain of an outbound server (a node, a chain hop) is resolved, defaulting to the device's local resolver. It is used when generating configs and for system-DNS lookups, and the DNS modal is translated. The upstream queries are routed directly, by inbound tag, so they never loop through the tunnel.\n- **Automatic DNS refresh on network change.** Pinned DNS and gateway addresses are re-resolved when connectivity changes, in both root and VPN modes. They are also refreshed before Xray starts (boot, tile and control-app starts). Existing pins are kept when no system resolver is available.\n- **Xray restarts after network handovers**, for example Wi-Fi to mobile data, even when the DNS pins and addresses did not change. Periodic signature checks catch changes that were missed.\n- **External API level 4.**\n  - **Custom outbounds.** `overrides.routing.outbounds` lets an external session define its own outbounds (node URIs, `freedom://localhost` or a `chain://` of nodes) for its routing rules. They live in their own namespace, are never saved and disappear when the session ends. Server addresses and credentials stay out of the session log, and the confirmation dialog repeats the plaintext warning for each one.\n  - **DNS override.** `overrides.traffic.dnsOutboundDomain` sets the DNS servers for outbound domains for the session only.\n  - `getInfo` advertises the new `custom_outbounds` and `dns_outbound_domain` features.\n\n## Improvements\n\n- **Compatible with netd.** The proxy now uses a dedicated mark bit with masked updates and rules, so the mark bits Android's netd already sets are left intact.\n- The default DNS-over-HTTPS endpoints use Cloudflare and Google hostnames instead of IP-based URLs, and both are included in the default outbound DNS domain setting.\n- `dnsParallelQuery` is now disabled by default.\n- DNS refresh and Xray restart events (network change, config refresh, standby, restart, failures) are written to the app log, so they can be followed from the Log tab.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)\n",
-        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v6.0",
+        "body": "# Magic V2Ray v6.0.1 Release Notes\n\nHot fixes for Infinite Xray restart loop on network changes in root mode: Exclude changing address lifetime timers and deprecated status from network fingerprints to prevent spurious refreshes.\n\n# Magic V2Ray v6.0 Release Notes\n\n## Security\n\n- **Xray binary verification.** The SHA-256 of each architecture's `xray` binary is now embedded in the helper. The service, `openxtun` and `vpnrun` refuse to start a binary that does not match, and the APK contents are verified at build time. A tampered or replaced core now fails closed instead of running.\n\n## New\n\n- **Per-user app exclusions.** The Exclude apps tab now finds apps in every Android user: work profiles, Samsung Secure Folder, Xiaomi / Redmi Dual apps and other cloned users. Each app instance is its own row (for example `com.termux` and `com.termux - Island (10)`), so you can search, filter and exclude it independently of its copies. A filter bar lets you show the owner or a single user. Exclusion rules are applied and monitored per instance, each with its own UID, and follow installs and removals as they happen.\n- **Per-user process routing rules.** The `process` field of a routing rule accepts `package@user` (for example `com.termux@10`), and the process picker lists each app instance by Android user. An instance resolves to its own UID (`user × 100000 + appId`). UIDs of clone-only apps found by the exclusion picker are remembered for later.\n- **Configurable DNS for outbound domains.** A new DNS setting controls how the domain of an outbound server (a node, a chain hop) is resolved, defaulting to the device's local resolver. It is used when generating configs and for system-DNS lookups, and the DNS modal is translated. The upstream queries are routed directly, by inbound tag, so they never loop through the tunnel.\n- **Automatic DNS refresh on network change.** Pinned DNS and gateway addresses are re-resolved when connectivity changes, in both root and VPN modes. They are also refreshed before Xray starts (boot, tile and control-app starts). Existing pins are kept when no system resolver is available.\n- **Xray restarts after network handovers**, for example Wi-Fi to mobile data, even when the DNS pins and addresses did not change. Periodic signature checks catch changes that were missed.\n- **External API level 4.**\n  - **Custom outbounds.** `overrides.routing.outbounds` lets an external session define its own outbounds (node URIs, `freedom://localhost` or a `chain://` of nodes) for its routing rules. They live in their own namespace, are never saved and disappear when the session ends. Server addresses and credentials stay out of the session log, and the confirmation dialog repeats the plaintext warning for each one.\n  - **DNS override.** `overrides.traffic.dnsOutboundDomain` sets the DNS servers for outbound domains for the session only.\n  - `getInfo` advertises the new `custom_outbounds` and `dns_outbound_domain` features.\n\n## Improvements\n\n- **Compatible with netd.** The proxy now uses a dedicated mark bit with masked updates and rules, so the mark bits Android's netd already sets are left intact.\n- The default DNS-over-HTTPS endpoints use Cloudflare and Google hostnames instead of IP-based URLs, and both are included in the default outbound DNS domain setting.\n- `dnsParallelQuery` is now disabled by default.\n- DNS refresh and Xray restart events (network change, config refresh, standby, restart, failures) are written to the app log, so they can be followed from the Log tab.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)\n",
+        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v6.0.1",
         "immutable": true,
-        "name": "v6.0",
+        "name": "v6.0.1",
         "prerelease": false,
         "prop": {
           "author": "HuskyDG @vincentng295",
@@ -13699,19 +13734,19 @@
           "id": "magic_v2ray",
           "name": "Magic V2Ray",
           "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
-          "version": "v6.0",
-          "versionCode": "223"
+          "version": "v6.0.1",
+          "versionCode": "225"
         },
-        "publishedAt": "2026-12-05T08:28:32Z",
-        "releaseId": 470152173,
-        "tag": "v6.0",
-        "tagCommit": "4ef8f3ce5b455b65ef35f8a4364086fbd4a70f8b",
-        "version": "v6.0",
-        "versionCode": 223
+        "publishedAt": "2026-12-06T02:29:37Z",
+        "releaseId": 470836892,
+        "tag": "v6.0.1",
+        "tagCommit": "756be7ce22dd0124bbb642636c1b2a644e8a1624",
+        "version": "v6.0.1",
+        "versionCode": 225
       },
       "stars": {
-        "count": 82,
-        "fetchedAt": "2026-12-05T08:56:09.626Z",
+        "count": 81,
+        "fetchedAt": "2026-12-06T02:30:01.451Z",
         "fullName": "vincentng295/Magic_V2Ray",
         "repositoryId": 1256102852,
         "verified": "self"
