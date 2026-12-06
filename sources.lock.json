@@ -14140,15 +14140,15 @@
       "content": {
         "blobs": {
           ".github/logo.png": "69a5399b0353886699c2ac24136ccc024acb891d",
-          "README.md": "b01092fc6d590cc686b4f2c050733d549e4d08f0",
+          "README.md": "31bf751ad789c85679450580a90b8299dde84715",
           "module.yaml": "e8aa44dd3b8f0584742886f4abcb776e765fc6bc",
           "webui/public/mirageforge-logo.svg": "0a4386b301c4ff1c5050db5911a0b5b4f82459e5"
         },
-        "commit": "a3d932878374d758f1959837435ddd0c38841ed3",
-        "fetchedAt": "2026-11-28T12:12:09.358Z",
+        "commit": "cf1d683fb7920bc62481ddccc1ece7c51fd94d44",
+        "fetchedAt": "2026-12-06T02:39:07.862Z",
         "files": {
           ".github/logo.png": "bf87da9eba197fa767a10921920d77d783fb3dc6f1b46513975f5ea6defa1f2d",
-          "README.md": "28e28b63f51f1649d525bec2e037a58580d24a1388d6d3fe72f2476b61da105a",
+          "README.md": "9c8f94002b66c034f09d70e25558d830007a670d7eb0440be1bbde145d874df4",
           "module.yaml": "e84f417a435685063136750153b739ff81119024da473a63b074a8bcc7701c7f",
           "webui/public/mirageforge-logo.svg": "9fe580c17fdffb567bb6233c5c3efe53a25505884d8be962f98416f576d3ba52"
         },
@@ -14158,17 +14158,47 @@
       "fullName": "jjh138792/MirageForge",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-06T02:03:14.187Z",
-        "lastSuccessAt": "2026-12-06T02:03:14.187Z",
+        "lastAttemptAt": "2026-12-06T02:39:07.862Z",
+        "lastSuccessAt": "2026-12-06T02:39:07.862Z",
         "message": null,
         "status": "ok"
       },
       "id": "mirage_forge",
       "installationId": 177437801,
-      "maxStableVersionCode": 1300,
-      "maxVersionCode": 1300,
+      "maxStableVersionCode": 1400,
+      "maxVersionCode": 1400,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:361c0dd37fcd051a4df8d3d59494039b7ad650a6e3fc4bec389b41ded980e69b",
+            "id": 839179543,
+            "name": "MirageForge-Zygisk-1.4.0.zip",
+            "sha256": "361c0dd37fcd051a4df8d3d59494039b7ad650a6e3fc4bec389b41ded980e69b",
+            "size": 3384620,
+            "url": "https://github.com/jjh138792/MirageForge/releases/download/1.4.0/MirageForge-Zygisk-1.4.0.zip"
+          },
+          "body": "## MirageForge 1.4.0\n\n### 新功能\n- 新增统一守护中枢（UDS 私有 IPC）与 6 阶段飞行记录仪，支持按会话追踪配置装载、属性引擎、VFS 挂载、GOT/PLT、Java/Binder 与零驻留裁决\n- 新增 Per-Process 进程级隔离引擎（智能隔离 / 仅主进程 / 全进程 / 自定义规则），默认自动跳过 `isolatedProcess` 与 WebView 沙盒进程\n- 新增 GPU 双模式（安全兼容 / 全量标识），WebUI 支持双击或长按「伪装 GPU」行快速切换\n- 新增独立 OpenCL 伪装配置段（8 项可选参数），完全独立于 GLES/Vulkan，留空或为 0 时零挂钩原路放行\n- 新增内置「内核红队自检台」（CLI `audit` 命令 + WebUI 体检弹窗），实时核验进程矩阵、`maps` 零驻留、`smaps` 属性脏页、`mountinfo` 隔离挂载与宿主机 0 污染\n- 新增 WebUI 应用批量管理（批量绑模板 / 改策略 / 重启 / 恢复原生）与全量配置备份/一键还原（支持合并导入与覆盖还原）\n- 抽离通用 `BinderTxRouter`，在原有内存拦截基础上新增按需触发的 `IPackageManager.hasSystemFeature` 路由\n\n### 修复\n- 重构 ELF GOT/PLT 挂钩边界为基于内核 `/proc/self/maps` 区间与目标包名的默认全拒绝（Default-Deny）纯白名单，彻底杜绝误触系统库与厂商 GPU 驱动\n- 修复异构核宿主机（如 4+2+2）跨拓扑伪装（如 4+3+1）时共享 `policy` 符号链接导致的单核串频问题，改为 MountNS 目录级解耦\n- 移除 `AMediaDrm_getPropertyString` 越界挂钩，修复开启 GPU 伪装时误改 Widevine CDM 信息的问题\n- 收紧 Vulkan 安全兼容模式边界，仅覆写设备名并保留宿主机真实 `apiVersion`、`vendorID`、`deviceID` 与驱动信息\n- 重构 Native 崩溃信号处理器为 100% 异步信号安全实现，消除动态链接器持锁崩溃时的死锁风险\n\n### 改进\n- 全面收紧「未填即 0 改动」原则：清除编译器、模板与底层引擎中的默认假值脑补与强塞安全属性；自定义属性池（`CUSTOM_PROPS`）内容 100% 原样保留\n- WebUI 全部写入路径统一收口至 Rust CLI 单真理源原子落盘并热通知守护中枢，消除双编译器漂移与并发写盘竞态\n- 路由表 `routes.db` 升级至 v4 19 列格式（自动向下兼容旧版本）\n",
+          "htmlUrl": "https://github.com/jjh138792/MirageForge/releases/tag/1.4.0",
+          "immutable": true,
+          "name": "MirageForge 1.4.0",
+          "prerelease": false,
+          "prop": {
+            "author": "jjh138792",
+            "description": "千面万象，一念幻化 —— 基于 Zygisk 的应用级多机型伪装引擎。",
+            "id": "mirage_forge",
+            "name": "蜃楼工坊 · MirageForge",
+            "updateJson": "https://raw.githubusercontent.com/jjh138792/MirageForge/main/update.json",
+            "version": "1.4.0",
+            "versionCode": "1400"
+          },
+          "publishedAt": "2026-12-06T02:38:44Z",
+          "releaseId": 470841546,
+          "tag": "1.4.0",
+          "tagCommit": "cf1d683fb7920bc62481ddccc1ece7c51fd94d44",
+          "version": "1.4.0",
+          "versionCode": 1400
+        },
         {
           "asset": {
             "digest": "sha256:eb334102f98806b3f13341c98db3710df36e3be7f11159d993faf975d75c1061",
@@ -14581,21 +14611,25 @@
           "code": "version-not-newer",
           "message": "versionCode 1300 is already used by the release 1.3.0. Publish a new release with a versionCode above 1300.",
           "ok": false
+        },
+        "470841546": {
+          "checkedAt": "2026-12-06T02:39:07.862Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:eb334102f98806b3f13341c98db3710df36e3be7f11159d993faf975d75c1061",
-          "id": 803228916,
-          "name": "MirageForge-Zygisk-1.3.0.zip",
-          "sha256": "eb334102f98806b3f13341c98db3710df36e3be7f11159d993faf975d75c1061",
-          "size": 2748799,
-          "url": "https://github.com/jjh138792/MirageForge/releases/download/1.3.0/MirageForge-Zygisk-1.3.0.zip"
+          "digest": "sha256:361c0dd37fcd051a4df8d3d59494039b7ad650a6e3fc4bec389b41ded980e69b",
+          "id": 839179543,
+          "name": "MirageForge-Zygisk-1.4.0.zip",
+          "sha256": "361c0dd37fcd051a4df8d3d59494039b7ad650a6e3fc4bec389b41ded980e69b",
+          "size": 3384620,
+          "url": "https://github.com/jjh138792/MirageForge/releases/download/1.4.0/MirageForge-Zygisk-1.4.0.zip"
         },
-        "body": "## MirageForge 1.3.0\n\n### 新功能\n* 系统属性升级为「传统 Hook / 纯 COW / MountNS」三引擎自由切换，支持在属性区尾部原生插入跨品牌属性；移除独立 COW 开关，改为在「伪装系统属性」行双击或长按切换引擎\n* 新增「新安装应用自动加入伪装」，基于 Linux inotify 零耗电监听新装用户应用，内置 Root 管理器安全排除并支持自定义包名/前缀排除\n* 新增 Java 层 `ActivityManager.getMemoryInfo` 内存伪装，同步接管总内存与可用内存显示\n* 应用编辑页新增一键场景预设（极致隐匿 / 游戏高刷 / 全量伪装）、单应用专属局部覆写、可选 HDR / 杜比视界能力声明及实时生效态徽章\n* 新增全屏左右滑页手势，实时联动底部液态玻璃导航球形变与切页\n\n### 修复\n* 修复 Android 17 / Zygisk Next 真机下 MountNS VFS 挂载在进程特化阶段被清场回退的问题，改为两阶段独立通道挂载\n* 修复真机 Split APK 内嵌库及 Android 17 `libvulkan.so` 导致的 Vulkan 伪装失效问题\n* 修复 `cpufreq` 符号链接路径不匹配导致 MountNS 模式下仍触发多余 `VFS_OPEN` 的问题\n* 修复低内存宿主机伪装大内存时，可用内存按剩余比例缩放偏低的问题\n\n### 改进\n* 强化全方位反检测：无 Hook 场景支持 `DLCLOSE` 零驻留自卸载、补齐 `statfs/fstatfs` 文件系统魔数伪造、`mountinfo/maps` 深度清洗、中性暂存区即挂即蒸与 MountNS 纯内存活体动态波动\n* 大幅优化冷启动速度并收紧「0 改动」门控：MountNS 生效后彻底免挂文件 I/O PLT Hook，GOT 修补消除 `/proc/self/maps` 重复读盘并跳过无关系统与巨型驱动库\n* 老版本 `routes.db` 与 `config.json` 升级后自动无损迁移至新版 16 列格式\n",
-        "htmlUrl": "https://github.com/jjh138792/MirageForge/releases/tag/1.3.0",
+        "body": "## MirageForge 1.4.0\n\n### 新功能\n- 新增统一守护中枢（UDS 私有 IPC）与 6 阶段飞行记录仪，支持按会话追踪配置装载、属性引擎、VFS 挂载、GOT/PLT、Java/Binder 与零驻留裁决\n- 新增 Per-Process 进程级隔离引擎（智能隔离 / 仅主进程 / 全进程 / 自定义规则），默认自动跳过 `isolatedProcess` 与 WebView 沙盒进程\n- 新增 GPU 双模式（安全兼容 / 全量标识），WebUI 支持双击或长按「伪装 GPU」行快速切换\n- 新增独立 OpenCL 伪装配置段（8 项可选参数），完全独立于 GLES/Vulkan，留空或为 0 时零挂钩原路放行\n- 新增内置「内核红队自检台」（CLI `audit` 命令 + WebUI 体检弹窗），实时核验进程矩阵、`maps` 零驻留、`smaps` 属性脏页、`mountinfo` 隔离挂载与宿主机 0 污染\n- 新增 WebUI 应用批量管理（批量绑模板 / 改策略 / 重启 / 恢复原生）与全量配置备份/一键还原（支持合并导入与覆盖还原）\n- 抽离通用 `BinderTxRouter`，在原有内存拦截基础上新增按需触发的 `IPackageManager.hasSystemFeature` 路由\n\n### 修复\n- 重构 ELF GOT/PLT 挂钩边界为基于内核 `/proc/self/maps` 区间与目标包名的默认全拒绝（Default-Deny）纯白名单，彻底杜绝误触系统库与厂商 GPU 驱动\n- 修复异构核宿主机（如 4+2+2）跨拓扑伪装（如 4+3+1）时共享 `policy` 符号链接导致的单核串频问题，改为 MountNS 目录级解耦\n- 移除 `AMediaDrm_getPropertyString` 越界挂钩，修复开启 GPU 伪装时误改 Widevine CDM 信息的问题\n- 收紧 Vulkan 安全兼容模式边界，仅覆写设备名并保留宿主机真实 `apiVersion`、`vendorID`、`deviceID` 与驱动信息\n- 重构 Native 崩溃信号处理器为 100% 异步信号安全实现，消除动态链接器持锁崩溃时的死锁风险\n\n### 改进\n- 全面收紧「未填即 0 改动」原则：清除编译器、模板与底层引擎中的默认假值脑补与强塞安全属性；自定义属性池（`CUSTOM_PROPS`）内容 100% 原样保留\n- WebUI 全部写入路径统一收口至 Rust CLI 单真理源原子落盘并热通知守护中枢，消除双编译器漂移与并发写盘竞态\n- 路由表 `routes.db` 升级至 v4 19 列格式（自动向下兼容旧版本）\n",
+        "htmlUrl": "https://github.com/jjh138792/MirageForge/releases/tag/1.4.0",
         "immutable": true,
-        "name": "MirageForge 1.3.0",
+        "name": "MirageForge 1.4.0",
         "prerelease": false,
         "prop": {
           "author": "jjh138792",
@@ -14603,15 +14637,15 @@
           "id": "mirage_forge",
           "name": "蜃楼工坊 · MirageForge",
           "updateJson": "https://raw.githubusercontent.com/jjh138792/MirageForge/main/update.json",
-          "version": "1.3.0",
-          "versionCode": "1300"
+          "version": "1.4.0",
+          "versionCode": "1400"
         },
-        "publishedAt": "2026-11-28T04:32:30Z",
-        "releaseId": 461300346,
-        "tag": "1.3.0",
-        "tagCommit": "4ac9b584c2f338b726fcb94261de278b3248c98d",
-        "version": "1.3.0",
-        "versionCode": 1300
+        "publishedAt": "2026-12-06T02:38:44Z",
+        "releaseId": 470841546,
+        "tag": "1.4.0",
+        "tagCommit": "cf1d683fb7920bc62481ddccc1ece7c51fd94d44",
+        "version": "1.4.0",
+        "versionCode": 1400
       },
       "stars": {
         "count": 11,
