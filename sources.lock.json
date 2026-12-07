@@ -20265,17 +20265,47 @@
       "fullName": "VD171/VD-Installer",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-07T19:39:42.021Z",
-        "lastSuccessAt": "2026-12-07T19:39:42.021Z",
+        "lastAttemptAt": "2026-12-07T20:29:02.672Z",
+        "lastSuccessAt": "2026-12-07T20:29:02.672Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdinstaller",
       "installationId": 186637840,
-      "maxStableVersionCode": 100700,
-      "maxVersionCode": 100700,
+      "maxStableVersionCode": 100800,
+      "maxVersionCode": 100800,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:5405a634ccaf14753c50b0fa183d76cdeb5d87ba7555410549cd9d56f8aec3a9",
+            "id": 847243103,
+            "name": "VD-Installer-v1.08-universal.zip",
+            "sha256": "5405a634ccaf14753c50b0fa183d76cdeb5d87ba7555410549cd9d56f8aec3a9",
+            "size": 4101783,
+            "url": "https://github.com/VD171/VD-Installer/releases/download/v1.08/VD-Installer-v1.08-universal.zip"
+          },
+          "body": "- The flashless self-update now runs on boot as intended. An earlier build left the boot check inert because it never set the update engine environment, so updates only applied from the Updates tab. The boot path self-updates the fleet again.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.08",
+          "immutable": true,
+          "name": "v1.08",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
+            "id": "vdinstaller",
+            "name": "VDInstaller",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Installer/main/module/update.json",
+            "version": "v1.08",
+            "versionCode": "100800"
+          },
+          "publishedAt": "2026-12-07T20:27:31Z",
+          "releaseId": 472847464,
+          "tag": "v1.08",
+          "tagCommit": "466196b6b3dd1085903c784de3b9bc617302985a",
+          "version": "v1.08",
+          "versionCode": 100800
+        },
         {
           "asset": {
             "digest": "sha256:06a8d85c176e90d872bd941cfad440ab7170ad3b16308d9cc6db4ee217c2d5c2",
@@ -20444,21 +20474,25 @@
         "472795343": {
           "checkedAt": "2026-12-07T19:39:42.021Z",
           "ok": true
+        },
+        "472847464": {
+          "checkedAt": "2026-12-07T20:29:02.672Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:06a8d85c176e90d872bd941cfad440ab7170ad3b16308d9cc6db4ee217c2d5c2",
-          "id": 847081285,
-          "name": "VD-Installer-v1.07-universal.zip",
-          "sha256": "06a8d85c176e90d872bd941cfad440ab7170ad3b16308d9cc6db4ee217c2d5c2",
-          "size": 4101372,
-          "url": "https://github.com/VD171/VD-Installer/releases/download/v1.07/VD-Installer-v1.07-universal.zip"
+          "digest": "sha256:5405a634ccaf14753c50b0fa183d76cdeb5d87ba7555410549cd9d56f8aec3a9",
+          "id": 847243103,
+          "name": "VD-Installer-v1.08-universal.zip",
+          "sha256": "5405a634ccaf14753c50b0fa183d76cdeb5d87ba7555410549cd9d56f8aec3a9",
+          "size": 4101783,
+          "url": "https://github.com/VD171/VD-Installer/releases/download/v1.08/VD-Installer-v1.08-universal.zip"
         },
-        "body": "- The Play Protect verifier view now spots a leftover setting from an earlier change and offers to restore the stock default, your choice and never automatic.\n- A detached install reattaches its progress card when you reopen the WebUI, instead of showing an empty one.\n- Backgrounded installs are more resilient: they survive low memory, always clean up their staging, and take a cross-tool lock so two tools never clash while mounting a system app.\n- Setting or clearing a package's install source now targets that exact package, never a lookalike name.\n- All 22 languages updated for the new strings.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.07",
+        "body": "- The flashless self-update now runs on boot as intended. An earlier build left the boot check inert because it never set the update engine environment, so updates only applied from the Updates tab. The boot path self-updates the fleet again.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.08",
         "immutable": true,
-        "name": "v1.07",
+        "name": "v1.08",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -20466,15 +20500,15 @@
           "id": "vdinstaller",
           "name": "VDInstaller",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Installer/main/module/update.json",
-          "version": "v1.07",
-          "versionCode": "100700"
+          "version": "v1.08",
+          "versionCode": "100800"
         },
-        "publishedAt": "2026-12-07T19:39:17Z",
-        "releaseId": 472795343,
-        "tag": "v1.07",
-        "tagCommit": "58a27450bd4cf9e778c663731d6cb189207375fd",
-        "version": "v1.07",
-        "versionCode": 100700
+        "publishedAt": "2026-12-07T20:27:31Z",
+        "releaseId": 472847464,
+        "tag": "v1.08",
+        "tagCommit": "466196b6b3dd1085903c784de3b9bc617302985a",
+        "version": "v1.08",
+        "versionCode": 100800
       },
       "stars": {
         "count": 34,
