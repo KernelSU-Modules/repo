@@ -18400,17 +18400,78 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-07T13:50:21.941Z",
-        "lastSuccessAt": "2026-12-07T13:50:21.941Z",
+        "lastAttemptAt": "2026-12-07T13:56:46.491Z",
+        "lastSuccessAt": "2026-12-07T13:56:46.491Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
       "maxStableVersionCode": 1220,
-      "maxVersionCode": 1220,
-      "prerelease": null,
+      "maxVersionCode": 1300,
+      "prerelease": {
+        "asset": {
+          "digest": "sha256:f07b02c34bd71f679ceb294728f9567d1e330a0b9653d4586145b9535aa40446",
+          "id": 845797304,
+          "name": "ssmcp-magisk-arm64.zip",
+          "sha256": "f07b02c34bd71f679ceb294728f9567d1e330a0b9653d4586145b9535aa40446",
+          "size": 2017203,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.13.0/ssmcp-magisk-arm64.zip"
+        },
+        "body": "本次预发布提供 **ARM64 Android 模块 ZIP**，版本为 **v0.13.0 / 1300**。稳定版 latest 保持 **v0.12.20**。\n\n## 更新内容\n\n- **多目标连接**：同一个 SSMCP 进程可连接多个服务端，各目标独立重试。\n- **手机名称**：默认名称根据设备型号生成并持久化，已设置的自定义名称会保留。\n- **连接复用**：配合同版本接收端，WSS 隧道内的 HTTP 请求复用可用连接；已关闭或中断的连接会被丢弃，POST 请求不会自动重放。\n- **模块菜单**：状态查看、服务器信任、启动与升级流程已通过测试。\n\n## 安装与配置\n\n1. 下载本页的 `ssmcp-magisk-arm64.zip`。\n2. 打开模块管理器，选择“从本地安装”，选中下载的 ZIP。\n3. 按管理器提示完成安装与启用。\n4. 在模块配置中设置 `background.targets`，按模块菜单提示完成服务器信任和登录，并查看运行状态。\n\ntargets 可配置多个服务端，由同一个进程分别维护连接。本预览版通过精确下载链接手动安装。\n\n## 验证情况\n\n多目标独立重试、设备名称持久化、自定义名称保留及模块菜单相关测试已通过。连接复用回归中，连续 12 个请求后的 TCP 建连计数保持为 3（3 → 3）。\n\n**真实手机安装验收尚未完成，本次作为 Android 预览版提供。**\n\n## 构建信息\n\n- 架构：ARM64\n- 模块版本：v0.13.0\n- versionCode：1300\n- 源码提交：`a839931906dc9e26ff53fbba2745b505537a1960`\n- ZIP SHA-256：`f07b02c34bd71f679ceb294728f9567d1e330a0b9653d4586145b9535aa40446`\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.13.0",
+        "immutable": true,
+        "name": "v0.13.0 Android module preview",
+        "prerelease": true,
+        "prop": {
+          "author": "LIghtJUNction",
+          "description": "❌ Stopped",
+          "id": "ssmcp",
+          "metamodule": "false",
+          "name": "SSMCP",
+          "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+          "version": "v0.13.0",
+          "versionCode": "1300"
+        },
+        "publishedAt": "2026-12-07T13:56:30Z",
+        "releaseId": 472374517,
+        "tag": "v0.13.0",
+        "tagCommit": "a839931906dc9e26ff53fbba2745b505537a1960",
+        "version": "v0.13.0",
+        "versionCode": 1300
+      },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:f07b02c34bd71f679ceb294728f9567d1e330a0b9653d4586145b9535aa40446",
+            "id": 845797304,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "f07b02c34bd71f679ceb294728f9567d1e330a0b9653d4586145b9535aa40446",
+            "size": 2017203,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.13.0/ssmcp-magisk-arm64.zip"
+          },
+          "body": "本次预发布提供 **ARM64 Android 模块 ZIP**，版本为 **v0.13.0 / 1300**。稳定版 latest 保持 **v0.12.20**。\n\n## 更新内容\n\n- **多目标连接**：同一个 SSMCP 进程可连接多个服务端，各目标独立重试。\n- **手机名称**：默认名称根据设备型号生成并持久化，已设置的自定义名称会保留。\n- **连接复用**：配合同版本接收端，WSS 隧道内的 HTTP 请求复用可用连接；已关闭或中断的连接会被丢弃，POST 请求不会自动重放。\n- **模块菜单**：状态查看、服务器信任、启动与升级流程已通过测试。\n\n## 安装与配置\n\n1. 下载本页的 `ssmcp-magisk-arm64.zip`。\n2. 打开模块管理器，选择“从本地安装”，选中下载的 ZIP。\n3. 按管理器提示完成安装与启用。\n4. 在模块配置中设置 `background.targets`，按模块菜单提示完成服务器信任和登录，并查看运行状态。\n\ntargets 可配置多个服务端，由同一个进程分别维护连接。本预览版通过精确下载链接手动安装。\n\n## 验证情况\n\n多目标独立重试、设备名称持久化、自定义名称保留及模块菜单相关测试已通过。连接复用回归中，连续 12 个请求后的 TCP 建连计数保持为 3（3 → 3）。\n\n**真实手机安装验收尚未完成，本次作为 Android 预览版提供。**\n\n## 构建信息\n\n- 架构：ARM64\n- 模块版本：v0.13.0\n- versionCode：1300\n- 源码提交：`a839931906dc9e26ff53fbba2745b505537a1960`\n- ZIP SHA-256：`f07b02c34bd71f679ceb294728f9567d1e330a0b9653d4586145b9535aa40446`\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.13.0",
+          "immutable": true,
+          "name": "v0.13.0 Android module preview",
+          "prerelease": true,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.13.0",
+            "versionCode": "1300"
+          },
+          "publishedAt": "2026-12-07T13:56:30Z",
+          "releaseId": 472374517,
+          "tag": "v0.13.0",
+          "tagCommit": "a839931906dc9e26ff53fbba2745b505537a1960",
+          "version": "v0.13.0",
+          "versionCode": 1300
+        },
         {
           "asset": {
             "digest": "sha256:5fcb7da6ead70068971b7146c509c37617110df2ef75136d5780d2b04451cef1",
@@ -18681,36 +18742,6 @@
           "tagCommit": "dead01d7d6e27d5fd5dec088343bbd74cd7beff6",
           "version": "v0.12.12",
           "versionCode": 1212
-        },
-        {
-          "asset": {
-            "digest": "sha256:adda952087a0671ddc3889a7bb380975f98102193dd337b553c1408e55ffc6f9",
-            "id": 830343480,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "adda952087a0671ddc3889a7bb380975f98102193dd337b553c1408e55ffc6f9",
-            "size": 1898763,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.11/ssmcp-magisk-arm64.zip"
-          },
-          "body": "- Android Action now offers **Edit configuration**, **Save configuration**, and **Sign in with GitHub** in English and Simplified Chinese. Sign-in requires a saved connection target.\n- OAuth consent can register an available connection name to the signed-in account. This requires a receiver running the corresponding Meter update.\n- Additional publishers receive internal paths under `/mcp/_hosts` automatically. The `publisher` setting is no longer needed.\n- Includes the Android ARM64 module, desktop and server archives, and Arch packaging recipes.\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.11",
-          "immutable": true,
-          "name": "SSMCP v0.12.11",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ Stopped",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "version": "v0.12.11",
-            "versionCode": "1211"
-          },
-          "publishedAt": "2026-12-04T03:52:24Z",
-          "releaseId": 468666446,
-          "tag": "v0.12.11",
-          "tagCommit": "d11d7c41732a1b640169b5c5579a3c3c5d73783e",
-          "version": "v0.12.11",
-          "versionCode": 1211
         }
       ],
       "repositoryId": 1459020791,
@@ -18926,6 +18957,10 @@
           "code": "asset-none",
           "message": "Release paper-v0.2 has no asset matching \"ssmcp-magisk-arm64.zip\".",
           "ok": false
+        },
+        "472374517": {
+          "checkedAt": "2026-12-07T13:56:46.491Z",
+          "ok": true
         }
       },
       "stable": {
