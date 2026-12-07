@@ -1488,8 +1488,8 @@
         "versionCode": 782
       },
       "stars": {
-        "count": 448,
-        "fetchedAt": "2026-12-04T12:08:28.859Z",
+        "count": 449,
+        "fetchedAt": "2026-12-07T15:28:23.879Z",
         "fullName": "AlirezaParsi/COPG",
         "repositoryId": 950100740,
         "verified": "self"
@@ -19536,17 +19536,47 @@
       "fullName": "VD171/VD-Backup",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-03T13:58:58.837Z",
-        "lastSuccessAt": "2026-12-03T13:58:58.837Z",
+        "lastAttemptAt": "2026-12-07T15:28:23.879Z",
+        "lastSuccessAt": "2026-12-07T15:28:23.879Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdbackup",
       "installationId": 186637840,
-      "maxStableVersionCode": 102200,
-      "maxVersionCode": 102200,
+      "maxStableVersionCode": 102201,
+      "maxVersionCode": 102201,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:772be904c575d528e62833d942e09b18d8a519c6f026324fda00f5d08b63ad85",
+            "id": 846159878,
+            "name": "VD-Backup-v1.22.1-universal-lite.zip",
+            "sha256": "772be904c575d528e62833d942e09b18d8a519c6f026324fda00f5d08b63ad85",
+            "size": 65589663,
+            "url": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-universal-lite.zip"
+          },
+          "body": "Automated refresh of the bundled, pre-compiled upstream tools (Termux + ABX) to their latest versions. Source and SHA-256 of every binary are in bin/<abi>/PROVENANCE.json; see docs/BINARIES.md.",
+          "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.22.1",
+          "immutable": true,
+          "name": "VDBackup v1.22.1 (binary refresh)",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Full app and data backup & restore.",
+            "id": "vdbackup",
+            "name": "VDBackup",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Backup/main/module/update-universal-lite.json",
+            "version": "v1.22.1",
+            "versionCode": "102201"
+          },
+          "publishedAt": "2026-12-07T15:28:01Z",
+          "releaseId": 472500833,
+          "tag": "v1.22.1",
+          "tagCommit": "cf00d3a40a8c423e7574be191690ad1e51f7122b",
+          "version": "v1.22.1",
+          "versionCode": 102201
+        },
         {
           "asset": {
             "digest": "sha256:538b166b89685bc9a406e16c1b169648ec4259c8e0c3ba698e60183aee40be42",
@@ -19743,21 +19773,25 @@
         "467824271": {
           "checkedAt": "2026-12-03T13:58:58.837Z",
           "ok": true
+        },
+        "472500833": {
+          "checkedAt": "2026-12-07T15:28:23.879Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:538b166b89685bc9a406e16c1b169648ec4259c8e0c3ba698e60183aee40be42",
-          "id": 827434143,
-          "name": "VD-Backup-v1.22-universal-lite.zip",
-          "sha256": "538b166b89685bc9a406e16c1b169648ec4259c8e0c3ba698e60183aee40be42",
-          "size": 65582704,
-          "url": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-universal-lite.zip"
+          "digest": "sha256:772be904c575d528e62833d942e09b18d8a519c6f026324fda00f5d08b63ad85",
+          "id": 846159878,
+          "name": "VD-Backup-v1.22.1-universal-lite.zip",
+          "sha256": "772be904c575d528e62833d942e09b18d8a519c6f026324fda00f5d08b63ad85",
+          "size": 65589663,
+          "url": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-universal-lite.zip"
         },
-        "body": "New:\n\n- Restore an app as a system app. The restore dialog can now mount a backed-up APK under `/system` instead of installing it, so the app becomes a real system app at the next reboot and its data is applied then. The Backups tab also gains a **Mounted system apps** list that shows every app mounted as a system app, lets you unmount one, and checks whether each is actually hidden in HMA-OSS; mounting an app also suggests hiding it with HMA-OSS and its mount path with SUSFS.\n\nImproved:\n\n- The folder, file and destination pickers are now a real file browser: navigate your storage and pick a file or a folder (whichever the field expects), or create a new folder in place, instead of typing a path.\n\n- When an app is already mounted as a system app, mounting it again now asks for confirmation before it replaces the existing mount, instead of overwriting it silently.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.22",
+        "body": "Automated refresh of the bundled, pre-compiled upstream tools (Termux + ABX) to their latest versions. Source and SHA-256 of every binary are in bin/<abi>/PROVENANCE.json; see docs/BINARIES.md.",
+        "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.22.1",
         "immutable": true,
-        "name": "VDBackup v1.22",
+        "name": "VDBackup v1.22.1 (binary refresh)",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -19765,19 +19799,19 @@
           "id": "vdbackup",
           "name": "VDBackup",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Backup/main/module/update-universal-lite.json",
-          "version": "v1.22",
-          "versionCode": "102200"
+          "version": "v1.22.1",
+          "versionCode": "102201"
         },
-        "publishedAt": "2026-12-03T13:58:37Z",
-        "releaseId": 467824271,
-        "tag": "v1.22",
+        "publishedAt": "2026-12-07T15:28:01Z",
+        "releaseId": 472500833,
+        "tag": "v1.22.1",
         "tagCommit": "cf00d3a40a8c423e7574be191690ad1e51f7122b",
-        "version": "v1.22",
-        "versionCode": 102200
+        "version": "v1.22.1",
+        "versionCode": 102201
       },
       "stars": {
-        "count": 116,
-        "fetchedAt": "2026-12-07T04:17:23.294Z",
+        "count": 118,
+        "fetchedAt": "2026-12-07T15:28:23.879Z",
         "fullName": "VD171/VD-Backup",
         "repositoryId": 1444762742,
         "verified": "self"
