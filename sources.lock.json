@@ -6653,8 +6653,8 @@
         "versionCode": 19
       },
       "stars": {
-        "count": 28,
-        "fetchedAt": "2026-12-06T16:06:38.907Z",
+        "count": 29,
+        "fetchedAt": "2026-12-07T16:24:44.116Z",
         "fullName": "lihenggui/ADBlocker",
         "repositoryId": 1468163221,
         "verified": "self"
@@ -11306,9 +11306,9 @@
         "blobs": {
           "README.md": "f64aa82550c3739fdfa72629f6aeb299477e71e3",
           "docs/badges/android.svg": "8d00e779e4cb8df999628edb7b6f3403eb0ca81b",
-          "docs/badges/downloads.svg": "1ec6ca3bf95cb399e3828cba2aae8d8abbf7ce87",
+          "docs/badges/downloads.svg": "d88b8a50c34a0d69bf458ac2bf5da0a92b417afe",
           "docs/badges/release.svg": "bec112a00861d4415fcb60b731575e986706ea1d",
-          "docs/badges/stars.svg": "aeb006073a646642d48e019b7a0954f46e0a6975",
+          "docs/badges/stars.svg": "912a316fd85b51fbcc3840dac7395691220851ef",
           "docs/badges/telegram.svg": "58c2a13cc9f7496000903ed488b0d041b04ebb5c",
           "docs/hypercool-poster.jpg": "2e934867704ccb500e5cbcaef8f8621b85e23c29",
           "docs/hypercool-showcase.gif": "af806679c655484120e8d2b22db37b05ddc0565c",
@@ -11323,14 +11323,14 @@
           "icon.png": "ef54eccb2e57b4a3f6a4000205c2d1a2f88e9803",
           "module.yaml": "463e61ec7a937a827698f1e8ad7e0ce14475ecec"
         },
-        "commit": "cd2f80e9bbbd24afa1854f2ad47e282fd9a59b17",
-        "fetchedAt": "2026-12-06T14:45:50.634Z",
+        "commit": "fcd24030bd1e27cd7ee836849de9edd7f0ce07b4",
+        "fetchedAt": "2026-12-07T16:24:44.116Z",
         "files": {
           "README.md": "12c8fe68677afe8109a6892433f2f272326c50a659dcdb0e6017ee8f759af3b8",
           "docs/badges/android.svg": "62165f0be274f220066fb6cd66ce591e767341853a3158cf0074be578c5277b1",
-          "docs/badges/downloads.svg": "a567637a4888d102e5d73f2e707a09c5325867d2c5f4f96c5620516423e32bf0",
+          "docs/badges/downloads.svg": "2a6463bf3af85237a3c564d80908df243dbc1054df89d3b73b96a121ef974c1f",
           "docs/badges/release.svg": "e64721e02d06fa023027d5c7bafa57abfdb8d267ce952713688cbb308969f947",
-          "docs/badges/stars.svg": "5c1464909296c3133e75c471d94a34ba5d9be5223ab9e35aeaaa3f4d6b3937a8",
+          "docs/badges/stars.svg": "2fb77e78b5b7529051f291630a95c61aa698e07198cc0064ef38d6cedd57b8c8",
           "docs/badges/telegram.svg": "ea8191048dafffa0c11f5b11eb6437420734a9ab1f7bd4161f89f1d2c9ef83ff",
           "docs/hypercool-poster.jpg": "caa5cf73722d27988d3ff400e6bae2877c2c0d4d4adc12b9888aefe5f2679b6a",
           "docs/screenshots/v2.5.0/app-cache.jpg": "a1cf2240a0685c819a413b5e13b7b999e6681c19dff316211dfe4d61be662771",
@@ -11350,17 +11350,48 @@
       "fullName": "yudharn/HyperCool",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-06T14:45:50.634Z",
-        "lastSuccessAt": "2026-12-06T14:45:50.634Z",
+        "lastAttemptAt": "2026-12-07T16:24:44.116Z",
+        "lastSuccessAt": "2026-12-07T16:24:44.116Z",
         "message": null,
         "status": "ok"
       },
       "id": "hypercool",
       "installationId": 179696560,
-      "maxStableVersionCode": 257,
-      "maxVersionCode": 257,
+      "maxStableVersionCode": 258,
+      "maxVersionCode": 258,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:b417e8185ade1d129fafa4036ae3af0157b7bf123330f766664a08ddf53d7e88",
+            "id": 846395304,
+            "name": "HyperCool_v2.5.8.zip",
+            "sha256": "b417e8185ade1d129fafa4036ae3af0157b7bf123330f766664a08ddf53d7e88",
+            "size": 890559,
+            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.8/HyperCool_v2.5.8.zip"
+          },
+          "body": "\n- New: Stop app preloading (Xiaomi HyperOS / MIUI only, off by default) turns off the ROM's app prestart, preload, precache, smart cache, dex and startup-class preload and the Smart Power Control process restart for this boot.\n- Changed: Disable debug and trace props and Extra logging props off also clear more IMS, radio, Bluetooth snoop, logkit and display driver log switches.\n- New: No mobile data in background (Protected apps, off by default) uses Android's own Background data switch for the apps you pick; open apps and Wi-Fi are not affected.\n- Changed: Cooler charging supports the thermal levels of older Snapdragon kernels (`system_temp_level`) and, on kernels with no charger level, sets the charge current limit itself (the stock value comes back on Revert).\n- Changed: Bypass Charging also tries the charging switches of Google Pixel, wireless charging and more kernels, and the thermal levels of older Snapdragon phones as a current limit.\n\n",
+          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.8",
+          "immutable": true,
+          "name": "HyperCool v2.5.8",
+          "prerelease": false,
+          "prop": {
+            "author": "Yudharn",
+            "banner": "banner.jpg",
+            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
+            "id": "hypercool",
+            "name": "HyperCool - Heat & Battery Fix",
+            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
+            "version": "v2.5.8",
+            "versionCode": "258"
+          },
+          "publishedAt": "2026-12-07T16:24:22Z",
+          "releaseId": 472576682,
+          "tag": "v2.5.8",
+          "tagCommit": "fcd24030bd1e27cd7ee836849de9edd7f0ce07b4",
+          "version": "v2.5.8",
+          "versionCode": 258
+        },
         {
           "asset": {
             "digest": "sha256:4ea8bd454448624be1f4107f7ed2410a87a51d297bd9d935a6c97c3980debd2a",
@@ -11639,37 +11670,6 @@
           "tagCommit": "f6954da82bf055411e33dfd97f2c6896b9be1202",
           "version": "v2.4.1",
           "versionCode": 241
-        },
-        {
-          "asset": {
-            "digest": "sha256:d633bf3780e719f02dae68e2ceb7e1b5c912f4c307fd7bcd8ffefe7a087c3a75",
-            "id": 780353770,
-            "name": "HyperCool_v2.4.0.zip",
-            "sha256": "d633bf3780e719f02dae68e2ceb7e1b5c912f4c307fd7bcd8ffefe7a087c3a75",
-            "size": 413096,
-            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.4.0/HyperCool_v2.4.0.zip"
-          },
-          "body": "\n- New: Game battery mode — off by default. Games get Android's battery mode with a 60 FPS cap and a lower render resolution, so they run cooler. On Android 13 the games to use are picked from the list; on Android 14+ every installed game is detected automatically.\n- New: Pause charging / bypass charging — off by default. Charging pauses at the temperature or level you pick, or while a game is open, and the charger powers the phone instead. Kernels without a charging switch get bypass through a 0 mA charge current. Qualcomm and MediaTek.\n- New: Battery history and temperature warning — off by default. A 48 h chart of level, temperature and screen-on / screen-off drain on Home, and a notification when the battery gets too hot.\n- New: Leftover app folders — a new one-shot action finds Android/data and Android/obb folders of apps that are no longer installed, shows them and deletes them when you confirm.\n- New: Memory bus frequency cap — off by default, Qualcomm. The RAM and system cache bus stays below its top speed for less heat under heavy load, with a lock so the ROM cannot raise it again.\n- New: Lower screen resolution — off by default. The whole screen is drawn at 90, 80 or 75% with the same sizes on screen; the old values come back when it is turned off.\n- Changed: C-state aware scheduler — Energy Aware Scheduler now also prefers cores that are awake or lightly asleep, on kernels that have the switch.\n- Changed: Charge limit ~80% removed — the Xiaomi night charging limit and its keeper are gone. Use Pause / bypass charging instead; a limit set by an older version is released at the next boot.\n- Changed: More charging-switch candidates: also Samsung (ac / dc charging_enabled, batt_slate_mode, stop_charge), Huawei (huawei_charger), Oplus (oplus_chg, google charger), Nubia (nubia_charge), LG (lge-unified-nodes), Transsion (CCIChargerSwitch, smb1357) and generic nodes; the battery keeper records a switch that leaves the battery Discharging as a cut and rejects it while gaming.\n\n",
-          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.4.0",
-          "immutable": true,
-          "name": "HyperCool v2.4.0",
-          "prerelease": false,
-          "prop": {
-            "author": "Yudharn",
-            "banner": "banner.jpg",
-            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
-            "id": "hypercool",
-            "name": "HyperCool - Heat & Battery Fix",
-            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-            "version": "v2.4.0",
-            "versionCode": "240"
-          },
-          "publishedAt": "2026-11-22T20:25:10Z",
-          "releaseId": 454726737,
-          "tag": "v2.4.0",
-          "tagCommit": "22a127d0e90f7089e0654e3aee754808f327b93a",
-          "version": "v2.4.0",
-          "versionCode": 240
         }
       ],
       "repositoryId": 1446403674,
@@ -11811,21 +11811,25 @@
         "470180439": {
           "checkedAt": "2026-12-05T09:16:50.371Z",
           "ok": true
+        },
+        "472576682": {
+          "checkedAt": "2026-12-07T16:24:44.116Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:4ea8bd454448624be1f4107f7ed2410a87a51d297bd9d935a6c97c3980debd2a",
-          "id": 836032357,
-          "name": "HyperCool_v2.5.7.zip",
-          "sha256": "4ea8bd454448624be1f4107f7ed2410a87a51d297bd9d935a6c97c3980debd2a",
-          "size": 873841,
-          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.7/HyperCool_v2.5.7.zip"
+          "digest": "sha256:b417e8185ade1d129fafa4036ae3af0157b7bf123330f766664a08ddf53d7e88",
+          "id": 846395304,
+          "name": "HyperCool_v2.5.8.zip",
+          "sha256": "b417e8185ade1d129fafa4036ae3af0157b7bf123330f766664a08ddf53d7e88",
+          "size": 890559,
+          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.8/HyperCool_v2.5.8.zip"
         },
-        "body": "\n- Fixed: Bypass Charging now drops a charging switch only when the charger goes offline twice within 10 minutes, not after slips spread over days.\n- New: Bypass Charging also tries more Xiaomi, Oplus and MediaTek charging switches; a switch is kept only after the check shows that it works.\n- Fixed: Xiaomi navigation mode (`smart_chg`) is released in two steps (2, then 0 after 3 s), so charging comes back after a pause, a Revert or an uninstall.\n- Changed: Bypass Charging resumes 2 °C below the pause temperature (it was 3 °C).\n- Fixed: Revert, turning the module off and uninstalling also reset the JobScheduler flex policy (`x_job_limit` / `x_job_flex`).\n- Changed: Disable kernel touch boost is now Lighter kernel touch boost. By default it keeps the boost but cuts it to 40 ms and drops the big-core push; Off is still available for the old behaviour.\n- Changed: Adaptive refresh rate goes back to the idle rate 1 s after the last touch by default.\n- Changed: Background apps on little cores and Scheduler and governor tuning are on by default, and Recommended includes them; an update turns them on if they still held the old default.\n- Changed: The config moves to `cfg_ver=6`; existing values are migrated once. A config with the old Disable kernel touch boost on moves to Light (recommended).\n\n",
-        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.7",
+        "body": "\n- New: Stop app preloading (Xiaomi HyperOS / MIUI only, off by default) turns off the ROM's app prestart, preload, precache, smart cache, dex and startup-class preload and the Smart Power Control process restart for this boot.\n- Changed: Disable debug and trace props and Extra logging props off also clear more IMS, radio, Bluetooth snoop, logkit and display driver log switches.\n- New: No mobile data in background (Protected apps, off by default) uses Android's own Background data switch for the apps you pick; open apps and Wi-Fi are not affected.\n- Changed: Cooler charging supports the thermal levels of older Snapdragon kernels (`system_temp_level`) and, on kernels with no charger level, sets the charge current limit itself (the stock value comes back on Revert).\n- Changed: Bypass Charging also tries the charging switches of Google Pixel, wireless charging and more kernels, and the thermal levels of older Snapdragon phones as a current limit.\n\n",
+        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.8",
         "immutable": true,
-        "name": "HyperCool v2.5.7",
+        "name": "HyperCool v2.5.8",
         "prerelease": false,
         "prop": {
           "author": "Yudharn",
@@ -11834,15 +11838,15 @@
           "id": "hypercool",
           "name": "HyperCool - Heat & Battery Fix",
           "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-          "version": "v2.5.7",
-          "versionCode": "257"
+          "version": "v2.5.8",
+          "versionCode": "258"
         },
-        "publishedAt": "2026-12-05T09:16:28Z",
-        "releaseId": 470180439,
-        "tag": "v2.5.7",
-        "tagCommit": "382d4ee3ef3f00487ef2a56e659da1d3dc53b5ad",
-        "version": "v2.5.7",
-        "versionCode": 257
+        "publishedAt": "2026-12-07T16:24:22Z",
+        "releaseId": 472576682,
+        "tag": "v2.5.8",
+        "tagCommit": "fcd24030bd1e27cd7ee836849de9edd7f0ce07b4",
+        "version": "v2.5.8",
+        "versionCode": 258
       },
       "stars": {
         "count": 58,
