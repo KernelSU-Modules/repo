@@ -19490,26 +19490,26 @@
       "content": {
         "blobs": {
           "README.md": "a62527da99800d8e97427aaf319d2724426588b1",
-          "docs/screenshots/en/activitylog-dark.png": "c68fe54961d8f9e696e8f5699fa53644058ce23d",
-          "docs/screenshots/en/apps-dark.png": "634781f424dd3126436e014c6286a71ed7bf3f7d",
-          "docs/screenshots/en/destinations-dark.png": "ba28c99475d7aebe4f98ff1df9a6f214f7ddd96f",
-          "docs/screenshots/en/home-dark.png": "4a69fae72f916d43f90b13a31bc2af97ef5e5f13",
-          "docs/screenshots/en/schedule-dark.png": "4b72a64ff49625eb06c8840f84ac057447f51fb9",
-          "docs/screenshots/en/settings-dark.png": "b01a58a300a910a116ad0c176237b0c4a1a1f3df",
+          "docs/screenshots/en/activitylog-dark.png": "463cf1b48a60d66c0ffed0b95651aec9cc103a42",
+          "docs/screenshots/en/apps-dark.png": "b0757565c5345ec6126290463887f727d3e9899d",
+          "docs/screenshots/en/destinations-dark.png": "36fca0d41d1a2c0b8cf7888ce96d264a60ebd7ea",
+          "docs/screenshots/en/home-dark.png": "13a11993159fee9beac06f6dba2a143653dcebe9",
+          "docs/screenshots/en/schedule-dark.png": "424182a99b5eac2280c34c1b90cf8f7d29c6891e",
+          "docs/screenshots/en/settings-dark.png": "9a044c55baa5ebb6525a816432e3ad8db5158682",
           "module.yaml": "b13a953b33764a34cd9a5e56d2e4a951d089470c",
           "module/webroot/assets/logo-wordmark.png": "a93405b143f74b61c2b9977aabf041b8a094b721",
           "module/webroot/icon.png": "fb47a13f7dc9280ce34e2847b9f730bd759d6daf"
         },
-        "commit": "edb8e0ded619647a5809823c187b2701b0580b48",
-        "fetchedAt": "2026-12-07T19:39:42.021Z",
+        "commit": "014d6f55bcf436e2cc39991c6321410e320c5662",
+        "fetchedAt": "2026-12-07T20:18:22.523Z",
         "files": {
           "README.md": "a35214b7c8d3a92654f63c0e0f2a1b808561653028f4661e335a97d681781dad",
-          "docs/screenshots/en/activitylog-dark.png": "3d29014afa0db6c6cf16020d37233d9debf1610da4780f06947bdba230ed1088",
-          "docs/screenshots/en/apps-dark.png": "d1f498d798535252e549aa8c01ee4cfd90039e49ecbac1e5ba8394fc2f0f7e3c",
-          "docs/screenshots/en/destinations-dark.png": "f5bebb866268ecd1c12794c910cf6b4f306aadbe8371f8c85da81cc170effe3f",
-          "docs/screenshots/en/home-dark.png": "ea53e2edb4707e681c856739785dfa0ccf525c2676f5cc86401ad38afbc325df",
-          "docs/screenshots/en/schedule-dark.png": "63b59371ae754057c55a1d584378fde830881ccdf6f117756f3c40da13a852ba",
-          "docs/screenshots/en/settings-dark.png": "e9b65937537e959decd4f55b2eaeb9b42506afccfa5b1acf136dc900b2e58947",
+          "docs/screenshots/en/activitylog-dark.png": "407757941298a0029363c4abb8699d45ffb4ffd1dfd35153692c5c34d7c488c6",
+          "docs/screenshots/en/apps-dark.png": "e7e37952c71f997061148f05bd0f1a76de7f8cb02a279f1a3ac0d56677a05ac8",
+          "docs/screenshots/en/destinations-dark.png": "da118111a4bf105d92e10e91d257eb78408f9e80a09429b8d4b82708b6442ad1",
+          "docs/screenshots/en/home-dark.png": "af74503d424e983c1bcb934a8e8b0cc11ace913c0e8432b946794e399df06ad3",
+          "docs/screenshots/en/schedule-dark.png": "6bbd17c5f9b49013c9e13dc39a293e52375b7116de5755a8ac83f4c19faff424",
+          "docs/screenshots/en/settings-dark.png": "a93b1aac104ffd390effd14e6228f7a2bea28ae670b49f2a6495a99a6dfd7aa7",
           "module.yaml": "fb01943a24482b461d3633887b556310771cde5b7cec8022266ace06140ea9e9",
           "module/webroot/assets/logo-wordmark.png": "76fb192988a24bc51a852ade1e30419622362813e35c085d83993d0dbefb4afc",
           "module/webroot/icon.png": "e6e869bd4388e380cea8ea8b2419549fc8d6bca71697f8494d2b79bd0e1666a8"
@@ -19520,17 +19520,47 @@
       "fullName": "VD171/VD-Backup",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-07T19:39:42.021Z",
-        "lastSuccessAt": "2026-12-07T19:39:42.021Z",
+        "lastAttemptAt": "2026-12-07T20:18:22.523Z",
+        "lastSuccessAt": "2026-12-07T20:18:22.523Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdbackup",
       "installationId": 186637840,
-      "maxStableVersionCode": 102201,
-      "maxVersionCode": 102201,
+      "maxStableVersionCode": 102300,
+      "maxVersionCode": 102300,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:4a861bc3ac5dd6ddd83cc29b1c954a923b3e6fec2ae6b081c37280e1314620af",
+            "id": 847209607,
+            "name": "VD-Backup-v1.23-universal-lite.zip",
+            "sha256": "4a861bc3ac5dd6ddd83cc29b1c954a923b3e6fec2ae6b081c37280e1314620af",
+            "size": 65612301,
+            "url": "https://github.com/VD171/VD-Backup/releases/download/v1.23/VD-Backup-v1.23-universal-lite.zip"
+          },
+          "body": "New:\n\n- Retention can prune manual backups too. A new opt-in setting applies the \"keep last N\" limit to backups you start by hand, not only scheduled ones, so manual backups no longer pile up over time.\n\nImproved:\n\n- The app opens and moves around faster. The Apps and Backups tabs now read from a lightweight backup index instead of scanning every stored backup, the installed-apps list is cached between views, and file reads go through the raw storage mount, so startup and tab switches are noticeably quicker.\n\n- Full backups now compress on every CPU core, so a backup finishes faster.\n\n- Error messages that used to fall back to a generic code are now translated in all 22 languages.\n\nFixed:\n\n- A retention limit of 0 no longer deletes every backup, including the one just created. Retention always keeps at least one backup now, and the value cannot be set below 1.\n\n- An app kept only as a Mirror no longer shows a false \"Updated\" badge.\n\nHardened:\n\n- The install-source editor validates the installer package name before it touches the system package database, so a malformed value can no longer corrupt the edit.\n\n- The package-verifier control uses the modern consent setting and restores or removes it exactly, leaving no legacy flag behind.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.23",
+          "immutable": true,
+          "name": "VDBackup v1.23",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Full app and data backup & restore.",
+            "id": "vdbackup",
+            "name": "VDBackup",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Backup/main/module/update-universal-lite.json",
+            "version": "v1.23",
+            "versionCode": "102300"
+          },
+          "publishedAt": "2026-12-07T20:17:53Z",
+          "releaseId": 472835824,
+          "tag": "v1.23",
+          "tagCommit": "014d6f55bcf436e2cc39991c6321410e320c5662",
+          "version": "v1.23",
+          "versionCode": 102300
+        },
         {
           "asset": {
             "digest": "sha256:772be904c575d528e62833d942e09b18d8a519c6f026324fda00f5d08b63ad85",
@@ -19761,21 +19791,25 @@
         "472500833": {
           "checkedAt": "2026-12-07T15:28:23.879Z",
           "ok": true
+        },
+        "472835824": {
+          "checkedAt": "2026-12-07T20:18:22.523Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:772be904c575d528e62833d942e09b18d8a519c6f026324fda00f5d08b63ad85",
-          "id": 846159878,
-          "name": "VD-Backup-v1.22.1-universal-lite.zip",
-          "sha256": "772be904c575d528e62833d942e09b18d8a519c6f026324fda00f5d08b63ad85",
-          "size": 65589663,
-          "url": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-universal-lite.zip"
+          "digest": "sha256:4a861bc3ac5dd6ddd83cc29b1c954a923b3e6fec2ae6b081c37280e1314620af",
+          "id": 847209607,
+          "name": "VD-Backup-v1.23-universal-lite.zip",
+          "sha256": "4a861bc3ac5dd6ddd83cc29b1c954a923b3e6fec2ae6b081c37280e1314620af",
+          "size": 65612301,
+          "url": "https://github.com/VD171/VD-Backup/releases/download/v1.23/VD-Backup-v1.23-universal-lite.zip"
         },
-        "body": "Automated refresh of the bundled, pre-compiled upstream tools (Termux + ABX) to their latest versions. Source and SHA-256 of every binary are in bin/<abi>/PROVENANCE.json; see docs/BINARIES.md.",
-        "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.22.1",
+        "body": "New:\n\n- Retention can prune manual backups too. A new opt-in setting applies the \"keep last N\" limit to backups you start by hand, not only scheduled ones, so manual backups no longer pile up over time.\n\nImproved:\n\n- The app opens and moves around faster. The Apps and Backups tabs now read from a lightweight backup index instead of scanning every stored backup, the installed-apps list is cached between views, and file reads go through the raw storage mount, so startup and tab switches are noticeably quicker.\n\n- Full backups now compress on every CPU core, so a backup finishes faster.\n\n- Error messages that used to fall back to a generic code are now translated in all 22 languages.\n\nFixed:\n\n- A retention limit of 0 no longer deletes every backup, including the one just created. Retention always keeps at least one backup now, and the value cannot be set below 1.\n\n- An app kept only as a Mirror no longer shows a false \"Updated\" badge.\n\nHardened:\n\n- The install-source editor validates the installer package name before it touches the system package database, so a malformed value can no longer corrupt the edit.\n\n- The package-verifier control uses the modern consent setting and restores or removes it exactly, leaving no legacy flag behind.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.23",
         "immutable": true,
-        "name": "VDBackup v1.22.1 (binary refresh)",
+        "name": "VDBackup v1.23",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -19783,19 +19817,19 @@
           "id": "vdbackup",
           "name": "VDBackup",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Backup/main/module/update-universal-lite.json",
-          "version": "v1.22.1",
-          "versionCode": "102201"
+          "version": "v1.23",
+          "versionCode": "102300"
         },
-        "publishedAt": "2026-12-07T15:28:01Z",
-        "releaseId": 472500833,
-        "tag": "v1.22.1",
-        "tagCommit": "cf00d3a40a8c423e7574be191690ad1e51f7122b",
-        "version": "v1.22.1",
-        "versionCode": 102201
+        "publishedAt": "2026-12-07T20:17:53Z",
+        "releaseId": 472835824,
+        "tag": "v1.23",
+        "tagCommit": "014d6f55bcf436e2cc39991c6321410e320c5662",
+        "version": "v1.23",
+        "versionCode": 102300
       },
       "stars": {
-        "count": 119,
-        "fetchedAt": "2026-12-07T19:08:58.485Z",
+        "count": 120,
+        "fetchedAt": "2026-12-07T20:18:22.523Z",
         "fullName": "VD171/VD-Backup",
         "repositoryId": 1444762742,
         "verified": "self"
