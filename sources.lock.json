@@ -4581,17 +4581,50 @@
       "fullName": "Eikeitsu/QSC-Battery",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-05T06:59:02.157Z",
-        "lastSuccessAt": "2026-12-05T06:59:02.157Z",
+        "lastAttemptAt": "2026-12-07T10:46:03.362Z",
+        "lastSuccessAt": "2026-12-07T10:46:03.362Z",
         "message": null,
         "status": "ok"
       },
       "id": "QSC_Battery",
       "installationId": 170267359,
-      "maxStableVersionCode": 2026120501,
-      "maxVersionCode": 2026120501,
+      "maxStableVersionCode": 2026120701,
+      "maxVersionCode": 2026120701,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:7891785b9b69a386e62947c3cf7c6a334f9e55e1f2beade23377cd03e13bf74c",
+            "id": 845093681,
+            "name": "QSC-Battery_v2026.12.07-full.zip",
+            "sha256": "7891785b9b69a386e62947c3cf7c6a334f9e55e1f2beade23377cd03e13bf74c",
+            "size": 4763016,
+            "url": "https://github.com/Eikeitsu/QSC-Battery/releases/download/v2026.12.07/QSC-Battery_v2026.12.07-full.zip"
+          },
+          "body": "## 下载哪个？\n\n- **多数人**：`QSC-Battery_v*-full.zip`（双守护 + WebUI，可内嵌伴侣 APP；在线更新也指向它）\n- **只要脚本、包要小**：`…-lite.zip`（无 WebUI / 无内嵌 APK / 无守护）\n- **其它模块包**：`-rust` / `-c` 只带对应守护；`-sh` 有 WebUI、守护可后装\n- **`QSC-Battery_v*.apk`**：伴侣 APP；非 lite 模块刷入时也可选装，不必单独下\n- **`qscd-rust-*` / `qscd-c-*`**：事件守护单文件；一般由 full 自带或 WebUI 下载，**不要当模块刷**\n\n完整说明：[安装与升级](https://eikeitsu.github.io/QSC-Battery/guide/install.html)\n\n## 更新说明\n\n- **修复**：修复到达设置恢复充电的定量阈值时无法恢复充电的问题\n- **qscd能力**：增强qscd能力，从而减少shell脚本轮询\n\n<!-- qsc:versionCode=2026120701 -->\nversionCode=2026120701\n\n\n## What's Changed\n* [device-db-batch] 自动机型资料入库 by @Eikeitsu in https://github.com/Eikeitsu/QSC-Battery/pull/24\n\n## New Contributors\n* @Eikeitsu made their first contribution in https://github.com/Eikeitsu/QSC-Battery/pull/24\n\n**Full Changelog**: https://github.com/Eikeitsu/QSC-Battery/compare/v2026.12.05...v2026.12.07",
+          "htmlUrl": "https://github.com/Eikeitsu/QSC-Battery/releases/tag/v2026.12.07",
+          "immutable": true,
+          "name": "hotfix-qscd",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon.png",
+            "author": "top大佬, 许小墨",
+            "banner": "banner.png",
+            "description": "[🔎启动中 | 等待开机就绪] 电量/温度停充；电流控制为安装时可选。配置：config/config.conf，日志：data/log.log。",
+            "id": "QSC_Battery",
+            "name": "充电控制",
+            "updateJson": "https://eikeitsu.github.io/QSC-Battery/update.json",
+            "version": "2026.12.07",
+            "versionCode": "2026120701",
+            "webuiIcon": "icon.png"
+          },
+          "publishedAt": "2026-12-07T10:45:28Z",
+          "releaseId": 472149423,
+          "tag": "v2026.12.07",
+          "tagCommit": "de99cf180baf9716a278f0cf4bae61cfa90d3604",
+          "version": "2026.12.07",
+          "versionCode": 2026120701
+        },
         {
           "asset": {
             "digest": "sha256:ef004699ffbd79c81d2ef260765da227545e16a2d3d4bff08882e86b0af028f8",
@@ -4947,21 +4980,25 @@
         "470101148": {
           "checkedAt": "2026-12-05T06:59:02.157Z",
           "ok": true
+        },
+        "472149423": {
+          "checkedAt": "2026-12-07T10:46:03.362Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:ef004699ffbd79c81d2ef260765da227545e16a2d3d4bff08882e86b0af028f8",
-          "id": 835628955,
-          "name": "QSC-Battery_v2026.12.05-full.zip",
-          "sha256": "ef004699ffbd79c81d2ef260765da227545e16a2d3d4bff08882e86b0af028f8",
-          "size": 4749953,
-          "url": "https://github.com/Eikeitsu/QSC-Battery/releases/download/v2026.12.05/QSC-Battery_v2026.12.05-full.zip"
+          "digest": "sha256:7891785b9b69a386e62947c3cf7c6a334f9e55e1f2beade23377cd03e13bf74c",
+          "id": 845093681,
+          "name": "QSC-Battery_v2026.12.07-full.zip",
+          "sha256": "7891785b9b69a386e62947c3cf7c6a334f9e55e1f2beade23377cd03e13bf74c",
+          "size": 4763016,
+          "url": "https://github.com/Eikeitsu/QSC-Battery/releases/download/v2026.12.07/QSC-Battery_v2026.12.07-full.zip"
         },
-        "body": "## 下载哪个？\n\n- **多数人**：`QSC-Battery_v*-full.zip`（双守护 + WebUI，可内嵌伴侣 APP；在线更新也指向它）\n- **只要脚本、包要小**：`…-lite.zip`（无 WebUI / 无内嵌 APK / 无守护）\n- **其它模块包**：`-rust` / `-c` 只带对应守护；`-sh` 有 WebUI、守护可后装\n- **`QSC-Battery_v*.apk`**：伴侣 APP；非 lite 模块刷入时也可选装，不必单独下\n- **`qscd-rust-*` / `qscd-c-*`**：事件守护单文件；一般由 full 自带或 WebUI 下载，**不要当模块刷**\n\n完整说明：[安装与升级](https://eikeitsu.github.io/QSC-Battery/guide/install.html)\n\n## 更新说明\n\n- **禁止 USB/低速充电**：新增「禁止 USB/低速充电」（电量门槛默认 10%，只限 SDP 输入，不关 `usb/online`）；适用场景手机连接电脑传文件时不触发充电\n- **新机型适配（[#19](https://github.com/Eikeitsu/QSC-Battery/issues/19)）**：华硕 **ROG Phone 7（AI2205）**；内置候选补上 `asuslib/bypass_stop_charging`、`smartchg_stop_charging`\n- **修复智能插座通断电（[#11](https://github.com/Eikeitsu/QSC-Battery/issues/11)）**：停充后插座夜间断电、早间通电时，有的机型会一直当成「还插着」。现按适配器通断边沿识别断电/恢复（停充态结合 VBUS/MCA，不单信 online/UCSI）；通电后重新评估是否该充\n- **省电重构**：**深度驻停与亮屏解耦**，进档仍可参考息屏/夜间；退档与叫醒改为跟插拔、管理器进出，不再跟亮屏。SleepPlan 单点输出；DeferProbe / ExitConfirm 收拢原多层 sticky；文案「息屏深睡/息屏加强」→「深度驻停」；未插电下的 `deep_full_gap` / `FULL_MAX_GAP` 标明为兼容占位\n- **停充维持更稳、日志更好读**：假停充标记仅在恢复充电**成功**后清除；**线还插着、只是模块把充电停掉**时，不再误记成「已拔线」。维持巡检更省、同轮少重复探测；稳态间隔拉长少打扰；`maintain_stable` 不再误标 `wait_failed`；debug 下运行日志保留更久，方便对照一整晚通断\n- **修复插电反应过慢**：修复因省电深睡导致的模块日志延迟\n- **热更新体验**：必须重启的版本走完整更新且**保留配置**（与清空重装分开）。结束后简介不再卡「需重启」，关总开关也能显示「已关闭」；修好接管失败、服务起不来、空 pid / `verify_fail` 等误报\n- **请求适配更靠谱**：提交前先跑本机诊断再上传（诊断超时与网络超时分开）；有测开关结果会一并带上，避免空 Issue。测开关仍建议、不强求；禁止只交开关列表充数\n- **机型资料库与反馈**：远程预设查询（schema + Worker `GET /v1/preset` + WebUI）；上报 schema 对齐可选诊断字段；隐私仍默认同意、可关。APP / WebUI「机型资料库」可一键打开 GitHub 缺陷模板，并提示可先导出日志\n- **模块优化与工程整理**：清理死代码、假旋钮与极老 heartbeat 兼容；心跳写盘节流；守护文档推荐 Rust；大文件按域拆分（模块 shell / ChargeHero / XP / Worker）；文档写清 `bin/lib` 聚合入口与打包非递归收录规则\n- **充电调速补充**：旁路增加一加/OPPO 系统模式（`bypass_mode=oplus` → `settings` `bypass_charge_state`/`pass_through`，失败回落模拟）；仅一加原生支持旁路供电的手机可用，实现原理是使用adb指令打开旁路供电\n- **UI 文案**：WebUI/APP 对齐「充电保护 / 充电调速 / 旁路供电 / 禁 USB」\n\n<!-- qsc:versionCode=2026120501 -->\nversionCode=2026120501\n\n\n**Full Changelog**: https://github.com/Eikeitsu/QSC-Battery/compare/v2026.12.02...v2026.12.05",
-        "htmlUrl": "https://github.com/Eikeitsu/QSC-Battery/releases/tag/v2026.12.05",
+        "body": "## 下载哪个？\n\n- **多数人**：`QSC-Battery_v*-full.zip`（双守护 + WebUI，可内嵌伴侣 APP；在线更新也指向它）\n- **只要脚本、包要小**：`…-lite.zip`（无 WebUI / 无内嵌 APK / 无守护）\n- **其它模块包**：`-rust` / `-c` 只带对应守护；`-sh` 有 WebUI、守护可后装\n- **`QSC-Battery_v*.apk`**：伴侣 APP；非 lite 模块刷入时也可选装，不必单独下\n- **`qscd-rust-*` / `qscd-c-*`**：事件守护单文件；一般由 full 自带或 WebUI 下载，**不要当模块刷**\n\n完整说明：[安装与升级](https://eikeitsu.github.io/QSC-Battery/guide/install.html)\n\n## 更新说明\n\n- **修复**：修复到达设置恢复充电的定量阈值时无法恢复充电的问题\n- **qscd能力**：增强qscd能力，从而减少shell脚本轮询\n\n<!-- qsc:versionCode=2026120701 -->\nversionCode=2026120701\n\n\n## What's Changed\n* [device-db-batch] 自动机型资料入库 by @Eikeitsu in https://github.com/Eikeitsu/QSC-Battery/pull/24\n\n## New Contributors\n* @Eikeitsu made their first contribution in https://github.com/Eikeitsu/QSC-Battery/pull/24\n\n**Full Changelog**: https://github.com/Eikeitsu/QSC-Battery/compare/v2026.12.05...v2026.12.07",
+        "htmlUrl": "https://github.com/Eikeitsu/QSC-Battery/releases/tag/v2026.12.07",
         "immutable": true,
-        "name": "ROG",
+        "name": "hotfix-qscd",
         "prerelease": false,
         "prop": {
           "actionIcon": "icon.png",
@@ -4971,16 +5008,16 @@
           "id": "QSC_Battery",
           "name": "充电控制",
           "updateJson": "https://eikeitsu.github.io/QSC-Battery/update.json",
-          "version": "2026.12.05",
-          "versionCode": "2026120501",
+          "version": "2026.12.07",
+          "versionCode": "2026120701",
           "webuiIcon": "icon.png"
         },
-        "publishedAt": "2026-12-05T06:58:40Z",
-        "releaseId": 470101148,
-        "tag": "v2026.12.05",
-        "tagCommit": "6a073cae7a1fb5e06faee34d1cab4583e8355d81",
-        "version": "2026.12.05",
-        "versionCode": 2026120501
+        "publishedAt": "2026-12-07T10:45:28Z",
+        "releaseId": 472149423,
+        "tag": "v2026.12.07",
+        "tagCommit": "de99cf180baf9716a278f0cf4bae61cfa90d3604",
+        "version": "2026.12.07",
+        "versionCode": 2026120701
       },
       "stars": {
         "count": 88,
