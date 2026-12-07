@@ -19932,8 +19932,8 @@
         "versionCode": 101502
       },
       "stars": {
-        "count": 29,
-        "fetchedAt": "2026-12-05T08:28:19.557Z",
+        "count": 30,
+        "fetchedAt": "2026-12-07T11:48:38.478Z",
         "fullName": "VD171/VD-dropbear",
         "repositoryId": 1456819764,
         "verified": "self"
@@ -20125,8 +20125,8 @@
         "versionCode": 20
       },
       "stars": {
-        "count": 158,
-        "fetchedAt": "2026-12-05T14:26:19.875Z",
+        "count": 159,
+        "fetchedAt": "2026-12-07T11:48:38.478Z",
         "fullName": "VD171/VD-Google",
         "repositoryId": 1404566213,
         "verified": "self"
@@ -21768,17 +21768,47 @@
       "fullName": "XiaoTong6666/zygisk_fusehide",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-03T02:58:39.383Z",
-        "lastSuccessAt": "2026-12-03T02:58:39.383Z",
+        "lastAttemptAt": "2026-12-07T11:48:38.478Z",
+        "lastSuccessAt": "2026-12-07T11:48:38.478Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisk_fusehide",
       "installationId": 170178853,
-      "maxStableVersionCode": 237,
-      "maxVersionCode": 237,
+      "maxStableVersionCode": 238,
+      "maxVersionCode": 238,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c",
+            "id": 845313568,
+            "name": "FuseHide-1.238_238-349f5c6-release.zip",
+            "sha256": "35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c",
+            "size": 7432730,
+            "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v238-349f5c6/FuseHide-1.238_238-349f5c6-release.zip"
+          },
+          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.238`\n- **VersionCode:** `238`\n- **Commit:** [`349f5c6`](https://github.com/XiaoTong6666/FuseHide/commit/349f5c65eef80f455de5a01913b6fd0c913d7ce7)\n- **Build time:** `5m 04s`\n- **SHA256:** `35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c`\n\n## Message\n\n```text\nfix(fuse): correct snapshot caching, reply lifetimes and directory ordering, Meow\n\n```\n",
+          "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v238-349f5c6",
+          "immutable": true,
+          "name": "1.238",
+          "prerelease": false,
+          "prop": {
+            "author": "XiaoTong",
+            "description": "Hide /sdcard paths per-UID in the MediaProvider FUSE daemon via Zygisk",
+            "id": "zygisk_fusehide",
+            "name": "Zygisk - FuseHide",
+            "updateJson": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/pages/fusehide_zygisk.json",
+            "version": "1.238 (238-349f5c6-release)",
+            "versionCode": "238"
+          },
+          "publishedAt": "2026-12-07T11:48:18Z",
+          "releaseId": 472221320,
+          "tag": "v238-349f5c6",
+          "tagCommit": "ba2b1af1750d8f5fe0e3e331d9ab06b04483dddc",
+          "version": "1.238 (238-349f5c6-release)",
+          "versionCode": 238
+        },
         {
           "asset": {
             "digest": "sha256:6c9f8098177f828e6dd177d8724a7e870a032d98f9b92a20acacd9e9057321fd",
@@ -22048,36 +22078,6 @@
           "tagCommit": "9ddfda8efa541698be609e61fa23b44b03ebccb1",
           "version": "1.227 (227-c2067e2-release)",
           "versionCode": 227
-        },
-        {
-          "asset": {
-            "digest": "sha256:49e6ae735f0b18c07e101aead9a580bc655dbf8bd0bd62433d7ba102ee758971",
-            "id": 811193411,
-            "name": "FuseHide-1.226_226-751bdeb-release.zip",
-            "sha256": "49e6ae735f0b18c07e101aead9a580bc655dbf8bd0bd62433d7ba102ee758971",
-            "size": 7957018,
-            "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v226-751bdeb/FuseHide-1.226_226-751bdeb-release.zip"
-          },
-          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.226`\n- **VersionCode:** `226`\n- **Commit:** [`751bdeb`](https://github.com/XiaoTong6666/FuseHide/commit/751bdeb042dff45f71029c6e6a6a27b8d88020be)\n- **Build time:** `4m 44s`\n- **SHA256:** `49e6ae735f0b18c07e101aead9a580bc655dbf8bd0bd62433d7ba102ee758971`\n\n## Message\n\n```text\nrefactor(runtime): unify native lifecycle and capability verification, Meow\n\n提取 NativeRuntime，统一 v2/v3 宿主绑定、回调 admission/drain 和能力状态，保留 Native API ABI 及严格 backup 发布协议。\n\n抽取共享 LibraryMonitor，统一目标库识别与 phdr observer 所有权，保留 LSPosed 与 Zygisk 各自的事件来源及 bootstrap。\n\n将注入响应、Hook 安装流程、Session 覆盖、配置发布与缓存失效验证分别报告，避免仅凭初始化或广播成功宣称隐藏已生效。\n\n```\n",
-          "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v226-751bdeb",
-          "immutable": true,
-          "name": "1.226",
-          "prerelease": false,
-          "prop": {
-            "author": "XiaoTong",
-            "description": "Hide /sdcard paths per-UID in the MediaProvider FUSE daemon via Zygisk",
-            "id": "zygisk_fusehide",
-            "name": "Zygisk - FuseHide",
-            "updateJson": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/pages/fusehide_zygisk.json",
-            "version": "1.226 (226-751bdeb-release)",
-            "versionCode": "226"
-          },
-          "publishedAt": "2026-11-30T04:57:16Z",
-          "releaseId": 462933039,
-          "tag": "v226-751bdeb",
-          "tagCommit": "3d74e682b539b3b11600a3bb54f0465bb392d708",
-          "version": "1.226 (226-751bdeb-release)",
-          "versionCode": 226
         }
       ],
       "repositoryId": 1417162951,
@@ -22255,21 +22255,25 @@
         "466696719": {
           "checkedAt": "2026-12-03T02:58:39.383Z",
           "ok": true
+        },
+        "472221320": {
+          "checkedAt": "2026-12-07T11:48:38.478Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:6c9f8098177f828e6dd177d8724a7e870a032d98f9b92a20acacd9e9057321fd",
-          "id": 823467359,
-          "name": "FuseHide-1.237_237-98610d4-release.zip",
-          "sha256": "6c9f8098177f828e6dd177d8724a7e870a032d98f9b92a20acacd9e9057321fd",
+          "digest": "sha256:35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c",
+          "id": 845313568,
+          "name": "FuseHide-1.238_238-349f5c6-release.zip",
+          "sha256": "35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c",
           "size": 7432730,
-          "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v237-98610d4/FuseHide-1.237_237-98610d4-release.zip"
+          "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v238-349f5c6/FuseHide-1.238_238-349f5c6-release.zip"
         },
-        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.237`\n- **VersionCode:** `237`\n- **Commit:** [`98610d4`](https://github.com/XiaoTong6666/FuseHide/commit/98610d4e0ec6737693ee8eb4051e07ecd48dffa6)\n- **Build time:** `6m 47s`\n- **SHA256:** `6c9f8098177f828e6dd177d8724a7e870a032d98f9b92a20acacd9e9057321fd`\n\n## Message\n\n```text\nfix(zygisk): restrict static archive symbol exports, Meow\n\n```\n",
-        "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v237-98610d4",
+        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.238`\n- **VersionCode:** `238`\n- **Commit:** [`349f5c6`](https://github.com/XiaoTong6666/FuseHide/commit/349f5c65eef80f455de5a01913b6fd0c913d7ce7)\n- **Build time:** `5m 04s`\n- **SHA256:** `35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c`\n\n## Message\n\n```text\nfix(fuse): correct snapshot caching, reply lifetimes and directory ordering, Meow\n\n```\n",
+        "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v238-349f5c6",
         "immutable": true,
-        "name": "1.237",
+        "name": "1.238",
         "prerelease": false,
         "prop": {
           "author": "XiaoTong",
@@ -22277,15 +22281,15 @@
           "id": "zygisk_fusehide",
           "name": "Zygisk - FuseHide",
           "updateJson": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/pages/fusehide_zygisk.json",
-          "version": "1.237 (237-98610d4-release)",
-          "versionCode": "237"
+          "version": "1.238 (238-349f5c6-release)",
+          "versionCode": "238"
         },
-        "publishedAt": "2026-12-02T18:11:52Z",
-        "releaseId": 466696719,
-        "tag": "v237-98610d4",
-        "tagCommit": "e93f4a0b4f6860aac75cb3dc54a90556b5fc4062",
-        "version": "1.237 (237-98610d4-release)",
-        "versionCode": 237
+        "publishedAt": "2026-12-07T11:48:18Z",
+        "releaseId": 472221320,
+        "tag": "v238-349f5c6",
+        "tagCommit": "ba2b1af1750d8f5fe0e3e331d9ab06b04483dddc",
+        "version": "1.238 (238-349f5c6-release)",
+        "versionCode": 238
       },
       "stars": {
         "count": 43,
