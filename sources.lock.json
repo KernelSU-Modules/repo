@@ -18400,17 +18400,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-07T10:55:25.570Z",
-        "lastSuccessAt": "2026-12-07T10:55:25.570Z",
+        "lastAttemptAt": "2026-12-07T11:19:42.475Z",
+        "lastSuccessAt": "2026-12-07T11:19:42.475Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 1219,
-      "maxVersionCode": 1219,
+      "maxStableVersionCode": 1220,
+      "maxVersionCode": 1220,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:5fcb7da6ead70068971b7146c509c37617110df2ef75136d5780d2b04451cef1",
+            "id": 845200883,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "5fcb7da6ead70068971b7146c509c37617110df2ef75136d5780d2b04451cef1",
+            "size": 1971113,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.20/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP v0.12.20\n\n## Magisk connection recovery\n\nComplete HTTP requests now keep receiving their response after the caller closes its sending direction. This fixes a reproduced premature cancellation behind `connection closed before message completed`. Incomplete requests still fail, and a fully disconnected request is never replayed automatically.\n\nEstablished publishers retry lost connections with a bounded delay of 2, 4, 8, 16, and at most 30 seconds per idle channel. A receiver restart or temporary network loss no longer causes continuous two-second retry traffic. The module returns to Connected when a tunnel is available again.\n\n## Module controls and updates\n\n- The Action page recovers after temporary status-fetch failures and preserves unsaved configuration. Status requests time out after five seconds; retry intervals are capped at 15 seconds.\n- Check service status stays available during startup and recovery. Expired menu authorization gives a clear instruction to reopen Action.\n- Starting without a saved connection shows configuration guidance before launching the publisher.\n- Magisk and KernelSU can discover future versions through the new update feed. Install this release ZIP once to enable that feature.\n\nInstall `ssmcp-magisk-arm64.zip` over the existing module and reboot. Configuration, OAuth sign-in, and approved server identities are preserved. Reinitialize deliberately erases that state and is unnecessary for ordinary network recovery.\n\n## Validation\n\nLinux validation covers 34 passing Rust unit tests, the controlled Android TLS preflight, Magisk startup and upgrade preservation, JavaScript menu recovery, and the real HTTPS forwarding suite. The receiver-restart test keeps the original publisher alive, verifies that a fresh request succeeds after recovery, and checks that the interrupted request ran exactly once.\n\n## 中文\n\n修复请求发送结束后响应被提前截断的问题；断网后按 2、4、8、16、30 秒逐步重连。管理页短暂失联后自动恢复，保留未保存的配置，启动期间仍可查看状态。未配置连接时会直接提示先完成配置。\n\n覆盖安装本版 Magisk ZIP 并重启即可保留配置、登录和已批准的服务器身份。本版加入模块管理器更新入口，后续可在 Magisk 或 KernelSU 中检查更新。普通断网不需要重新初始化；已经中断的操作不会自动重放。\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.20",
+          "immutable": true,
+          "name": "SSMCP v0.12.20",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.12.20",
+            "versionCode": "1220"
+          },
+          "publishedAt": "2026-12-07T11:19:17Z",
+          "releaseId": 472161253,
+          "tag": "v0.12.20",
+          "tagCommit": "9533ea97dcc308343d5878c7d6c55b5dc15a2316",
+          "version": "v0.12.20",
+          "versionCode": 1220
+        },
         {
           "asset": {
             "digest": "sha256:8effbfc2aba784231d5d85a480bbc2c43be5333c193306d6fcfa1fc9b9b367f5",
@@ -18680,36 +18711,6 @@
           "tagCommit": "d11d7c41732a1b640169b5c5579a3c3c5d73783e",
           "version": "v0.12.11",
           "versionCode": 1211
-        },
-        {
-          "asset": {
-            "digest": "sha256:e62684755f8add03b992d42909995e09d49b270d5c6e654d5c9b16e13d38d5ab",
-            "id": 830115915,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "e62684755f8add03b992d42909995e09d49b270d5c6e654d5c9b16e13d38d5ab",
-            "size": 1861984,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.9/ssmcp-magisk-arm64.zip"
-          },
-          "body": "The Android module's Action menu now supports English and Simplified Chinese. The browser menu follows its preferred language and has a language selector. The terminal menu, module status, and first-run guide follow Android's language. Set `SSMCP_LANG=en` or `SSMCP_LANG=zh-CN` when launching the terminal menu to choose a language.\n\nReinitialize is available in both languages. It asks for confirmation, stops the publisher, clears saved state, and restores the bundled templates and the setup guide in the device's language.\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.9",
-          "immutable": true,
-          "name": "SSMCP v0.12.9",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ Stopped",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "version": "v0.12.9",
-            "versionCode": "1209"
-          },
-          "publishedAt": "2026-12-04T02:38:55Z",
-          "releaseId": 468613242,
-          "tag": "v0.12.9",
-          "tagCommit": "f186441ef0d0389e6282f18c806e99ed1014c972",
-          "version": "v0.12.9",
-          "versionCode": 1209
         }
       ],
       "repositoryId": 1459020791,
@@ -18915,21 +18916,25 @@
         "471328396": {
           "checkedAt": "2026-12-06T16:12:47.488Z",
           "ok": true
+        },
+        "472161253": {
+          "checkedAt": "2026-12-07T11:19:42.475Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:8effbfc2aba784231d5d85a480bbc2c43be5333c193306d6fcfa1fc9b9b367f5",
-          "id": 841592760,
+          "digest": "sha256:5fcb7da6ead70068971b7146c509c37617110df2ef75136d5780d2b04451cef1",
+          "id": 845200883,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "8effbfc2aba784231d5d85a480bbc2c43be5333c193306d6fcfa1fc9b9b367f5",
-          "size": 1964614,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.19/ssmcp-magisk-arm64.zip"
+          "sha256": "5fcb7da6ead70068971b7146c509c37617110df2ef75136d5780d2b04451cef1",
+          "size": 1971113,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.20/ssmcp-magisk-arm64.zip"
         },
-        "body": "- 局域网可自建 SSMCP 中继，使用 `ssmcp username@hostname.local` 连接。管理员可以在接收端创建、列出和撤销本地账号，发布端使用本地令牌和受信任的证书，无需 OAuth。\n- 客户端会在发送凭据前验证 TLS 并确认服务端身份。Android Magisk 的操作菜单也支持确认服务端信任。\n- 可直接调用挂载的工具，无需维持 shell 会话。CLI 的配置输入和诊断输出遵循 Unix 流约定。\n\n[局域网部署指南](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.19/README.zh-CN.md#局域网部署)\n\n- Run a private LAN relay and connect with `ssmcp username@hostname.local`. Create, list, and revoke local accounts on the receiver. Publishers use local tokens and trusted certificates without OAuth.\n- Verify and approve TLS server identities before sending credentials, including from the Android Magisk Action menu.\n- Call mounted tools without keeping a shell session open. CLI configuration input and diagnostics follow Unix stream conventions.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.19",
+        "body": "# SSMCP v0.12.20\n\n## Magisk connection recovery\n\nComplete HTTP requests now keep receiving their response after the caller closes its sending direction. This fixes a reproduced premature cancellation behind `connection closed before message completed`. Incomplete requests still fail, and a fully disconnected request is never replayed automatically.\n\nEstablished publishers retry lost connections with a bounded delay of 2, 4, 8, 16, and at most 30 seconds per idle channel. A receiver restart or temporary network loss no longer causes continuous two-second retry traffic. The module returns to Connected when a tunnel is available again.\n\n## Module controls and updates\n\n- The Action page recovers after temporary status-fetch failures and preserves unsaved configuration. Status requests time out after five seconds; retry intervals are capped at 15 seconds.\n- Check service status stays available during startup and recovery. Expired menu authorization gives a clear instruction to reopen Action.\n- Starting without a saved connection shows configuration guidance before launching the publisher.\n- Magisk and KernelSU can discover future versions through the new update feed. Install this release ZIP once to enable that feature.\n\nInstall `ssmcp-magisk-arm64.zip` over the existing module and reboot. Configuration, OAuth sign-in, and approved server identities are preserved. Reinitialize deliberately erases that state and is unnecessary for ordinary network recovery.\n\n## Validation\n\nLinux validation covers 34 passing Rust unit tests, the controlled Android TLS preflight, Magisk startup and upgrade preservation, JavaScript menu recovery, and the real HTTPS forwarding suite. The receiver-restart test keeps the original publisher alive, verifies that a fresh request succeeds after recovery, and checks that the interrupted request ran exactly once.\n\n## 中文\n\n修复请求发送结束后响应被提前截断的问题；断网后按 2、4、8、16、30 秒逐步重连。管理页短暂失联后自动恢复，保留未保存的配置，启动期间仍可查看状态。未配置连接时会直接提示先完成配置。\n\n覆盖安装本版 Magisk ZIP 并重启即可保留配置、登录和已批准的服务器身份。本版加入模块管理器更新入口，后续可在 Magisk 或 KernelSU 中检查更新。普通断网不需要重新初始化；已经中断的操作不会自动重放。\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.20",
         "immutable": true,
-        "name": "SSMCP v0.12.19",
+        "name": "SSMCP v0.12.20",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -18937,15 +18942,16 @@
           "id": "ssmcp",
           "metamodule": "false",
           "name": "SSMCP",
-          "version": "v0.12.19",
-          "versionCode": "1219"
+          "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+          "version": "v0.12.20",
+          "versionCode": "1220"
         },
-        "publishedAt": "2026-12-06T16:12:31Z",
-        "releaseId": 471328396,
-        "tag": "v0.12.19",
-        "tagCommit": "995145c733e82c538ee03d224b3de9af02c9324b",
-        "version": "v0.12.19",
-        "versionCode": 1219
+        "publishedAt": "2026-12-07T11:19:17Z",
+        "releaseId": 472161253,
+        "tag": "v0.12.20",
+        "tagCommit": "9533ea97dcc308343d5878c7d6c55b5dc15a2316",
+        "version": "v0.12.20",
+        "versionCode": 1220
       },
       "stars": {
         "count": 11,
