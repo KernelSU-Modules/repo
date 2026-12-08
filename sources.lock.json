@@ -584,8 +584,8 @@
         "versionCode": 13701
       },
       "stars": {
-        "count": 12,
-        "fetchedAt": "2026-12-01T06:18:06.003Z",
+        "count": 13,
+        "fetchedAt": "2026-12-08T12:55:44.114Z",
         "fullName": "fengwenhua/AD_Killer_By_NFQUEUE",
         "repositoryId": 1428389721,
         "verified": "self"
@@ -3027,17 +3027,47 @@
       "fullName": "ylh440104/KernelSU-Tuner",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-10T00:38:00.898Z",
-        "lastSuccessAt": "2026-11-10T00:38:00.898Z",
+        "lastAttemptAt": "2026-12-08T12:55:44.114Z",
+        "lastSuccessAt": "2026-12-08T12:55:44.114Z",
         "message": null,
         "status": "ok"
       },
       "id": "KernelSU-Tuner",
       "installationId": 170195272,
-      "maxStableVersionCode": 30060,
-      "maxVersionCode": 30060,
+      "maxStableVersionCode": 30061,
+      "maxVersionCode": 30061,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:a1a22f1126dd818dfef322dda892871cfb99f23927a36f0e594687fde45a3580",
+            "id": 850461915,
+            "name": "KernelSU-Tuner-30061-v3.6.1.zip",
+            "sha256": "a1a22f1126dd818dfef322dda892871cfb99f23927a36f0e594687fde45a3580",
+            "size": 108142,
+            "url": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.1/KernelSU-Tuner-30061-v3.6.1.zip"
+          },
+          "body": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nReading kernel nodes no longer spawns processes.\n\n`read1()`, `bk_save()`, `restore_pattern()` and the two spots in `display.sh` all used `head -n 1 | tr -d`. Each call forked two processes. They now use the shell builtin `read`, which forks nothing.\n\nWhy it matters: if a node blocks on read, `head` hangs and the `tr` on the other end of the pipe becomes an orphan, sitting in the background. With a profile apply touching dozens of nodes, and `restore_pattern` walking the whole backup list on every apply, those add up.\n\n`wipeshield` also got cheaper. It reads `/proc/<pid>/comm` first with the builtin and only looks at the full command line for shells and the commands it actually cares about. Measured at 816 processes, the number of command lines read per pass dropped from 816 to 7. Its interval is 30 seconds now.\n\nIf you already have orphaned processes, a reboot is needed to clear them.\n\nversionCode 30061.",
+          "htmlUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/tag/v3.6.1",
+          "immutable": true,
+          "name": "v3.6.1",
+          "prerelease": false,
+          "prop": {
+            "author": "ylh440104",
+            "description": "内核调优全家桶：四档预设、CPU/GPU/devfreq 频率控制、IO/VM/LMK/ZRAM/网络/DNS/显示调优、KSM/THP/schedtune/TCP/boost/fs 扩展调优、温控分区解锁、智能驾驶(省电+电量+定时联动)、电池守护、应用待机管理、per-app 策略与参数、自定义参数与预设、配置导入导出、变更预览、守护看门狗、防砖回滚、防格机三模式，全部可逆",
+            "id": "KernelSU-Tuner",
+            "name": "KernelSU Tuner",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/KernelSU-Tuner/update.json",
+            "version": "v3.6.1",
+            "versionCode": "30061"
+          },
+          "publishedAt": "2026-12-08T12:55:29Z",
+          "releaseId": 473735069,
+          "tag": "v3.6.1",
+          "tagCommit": "da02da2893c49384a08ed8ca1051c835c5da48aa",
+          "version": "v3.6.1",
+          "versionCode": 30061
+        },
         {
           "asset": {
             "digest": "sha256:c620e975d52ade79bea8bdfbbe1ebecb4674f8465eef65b8ca58eeabc6975a4e",
@@ -3307,36 +3337,6 @@
           "tagCommit": "5da016a35a1501ef5f8000d99440e497d586dd4d",
           "version": "v3.5.2",
           "versionCode": 30052
-        },
-        {
-          "asset": {
-            "digest": "sha256:976a5e794e2abafaa3af1d09421b8233327e1c9916588cdb5c2b38c446327923",
-            "id": 719821566,
-            "name": "KernelSU-Tuner-30051-v3.5.1.zip",
-            "sha256": "976a5e794e2abafaa3af1d09421b8233327e1c9916588cdb5c2b38c446327923",
-            "size": 103259,
-            "url": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.5.1/KernelSU-Tuner-30051-v3.5.1.zip"
-          },
-          "body": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nFour of the daemons could not actually be turned off. `autopilot`, `guard`, `appwatch` and `wipeshield` all started unconditionally when asked, and the watchdog asks every five minutes. So turning one off in the WebUI lasted until the next watchdog pass. Each one now checks its own switch first and refuses to start when it is disabled.\n\nThe watchdog also looked for `wipeshield.pid` while the script writes `shield.pid`, so it never saw the wipe guard as running. That is mapped now.\n\nThe language button stored your choice but nothing ever read it back. Both interfaces now check it on load, so picking English actually sticks.\n\nThe released zip was missing `module.yaml`, the icons, both READMEs, the license and the changelog. That was true of every release since 3.1.0. It now contains the full tree, which also means the GPL text ships with the binary.\n\nversionCode 30051.",
-          "htmlUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/tag/v3.5.1",
-          "immutable": true,
-          "name": "v3.5.1",
-          "prerelease": false,
-          "prop": {
-            "author": "ylh440104",
-            "description": "内核调优全家桶：四档预设、CPU/GPU/devfreq 频率控制、IO/VM/LMK/ZRAM/网络/DNS/显示调优、KSM/THP/schedtune/TCP/boost/fs 扩展调优、温控分区解锁、智能驾驶(省电+电量+定时联动)、电池守护、应用待机管理、per-app 策略与参数、自定义参数与预设、配置导入导出、变更预览、守护看门狗、防砖回滚、防格机三模式，全部可逆",
-            "id": "KernelSU-Tuner",
-            "name": "KernelSU Tuner",
-            "updateJson": "https://modules.kernelsu.org/api/v1/modules/KernelSU-Tuner/update.json",
-            "version": "v3.5.1",
-            "versionCode": "30051"
-          },
-          "publishedAt": "2026-11-07T06:15:47Z",
-          "releaseId": 437382257,
-          "tag": "v3.5.1",
-          "tagCommit": "fcd7135fe2c78c99050a837b32ac298dcc4cd724",
-          "version": "v3.5.1",
-          "versionCode": 30051
         }
       ],
       "repositoryId": 1414095668,
@@ -3424,21 +3424,25 @@
         "439809941": {
           "checkedAt": "2026-11-10T00:38:00.898Z",
           "ok": true
+        },
+        "473735069": {
+          "checkedAt": "2026-12-08T12:55:44.114Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:c620e975d52ade79bea8bdfbbe1ebecb4674f8465eef65b8ca58eeabc6975a4e",
-          "id": 729540684,
-          "name": "KernelSU-Tuner-30060-v3.6.0.zip",
-          "sha256": "c620e975d52ade79bea8bdfbbe1ebecb4674f8465eef65b8ca58eeabc6975a4e",
-          "size": 107758,
-          "url": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.0/KernelSU-Tuner-30060-v3.6.0.zip"
+          "digest": "sha256:a1a22f1126dd818dfef322dda892871cfb99f23927a36f0e594687fde45a3580",
+          "id": 850461915,
+          "name": "KernelSU-Tuner-30061-v3.6.1.zip",
+          "sha256": "a1a22f1126dd818dfef322dda892871cfb99f23927a36f0e594687fde45a3580",
+          "size": 108142,
+          "url": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.1/KernelSU-Tuner-30061-v3.6.1.zip"
         },
-        "body": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nThe white flash on opening the WebUI. It was two things stacked.\n\nThe `html` element had no background colour, only `body` did. Until `body` renders, the WebView paints the root element, which defaults to white. That is the flash you see. `html` now uses the same dark colour as `body`, and `color-scheme: dark` is set so form controls and scrollbars follow.\n\n`theme-color` is set too, which the WebView uses for its own loading surface.\n\nThe language redirect was worse. It lived in the script at the end of `body`, so if you had picked English before, opening the WebUI would fully load the Chinese page first, then jump to the English one. Two loads, two flashes. It is in `head` now and uses `location.replace`, so only one page loads and no extra history entry is created.\n\nAlso the first `load()` call now runs in `setTimeout(..., 0)`, so the browser paints the interface before doing any of the shell round-trips.\n\nExpect it to still take a moment to open. That is the manager creating the WebView and injecting the bridge, which the module cannot shorten. What is gone is the white part.\n\nversionCode 30060.",
-        "htmlUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/tag/v3.6.0",
+        "body": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nReading kernel nodes no longer spawns processes.\n\n`read1()`, `bk_save()`, `restore_pattern()` and the two spots in `display.sh` all used `head -n 1 | tr -d`. Each call forked two processes. They now use the shell builtin `read`, which forks nothing.\n\nWhy it matters: if a node blocks on read, `head` hangs and the `tr` on the other end of the pipe becomes an orphan, sitting in the background. With a profile apply touching dozens of nodes, and `restore_pattern` walking the whole backup list on every apply, those add up.\n\n`wipeshield` also got cheaper. It reads `/proc/<pid>/comm` first with the builtin and only looks at the full command line for shells and the commands it actually cares about. Measured at 816 processes, the number of command lines read per pass dropped from 816 to 7. Its interval is 30 seconds now.\n\nIf you already have orphaned processes, a reboot is needed to clear them.\n\nversionCode 30061.",
+        "htmlUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/tag/v3.6.1",
         "immutable": true,
-        "name": "v3.6.0",
+        "name": "v3.6.1",
         "prerelease": false,
         "prop": {
           "author": "ylh440104",
@@ -3446,15 +3450,15 @@
           "id": "KernelSU-Tuner",
           "name": "KernelSU Tuner",
           "updateJson": "https://modules.kernelsu.org/api/v1/modules/KernelSU-Tuner/update.json",
-          "version": "v3.6.0",
-          "versionCode": "30060"
+          "version": "v3.6.1",
+          "versionCode": "30061"
         },
-        "publishedAt": "2026-11-10T00:37:39Z",
-        "releaseId": 439809941,
-        "tag": "v3.6.0",
-        "tagCommit": "cdc9c7630744ed16f83f4f489cbe59c294a0667d",
-        "version": "v3.6.0",
-        "versionCode": 30060
+        "publishedAt": "2026-12-08T12:55:29Z",
+        "releaseId": 473735069,
+        "tag": "v3.6.1",
+        "tagCommit": "da02da2893c49384a08ed8ca1051c835c5da48aa",
+        "version": "v3.6.1",
+        "versionCode": 30061
       },
       "stars": {
         "count": 31,
@@ -5255,8 +5259,8 @@
         "versionCode": 22
       },
       "stars": {
-        "count": 195,
-        "fetchedAt": "2026-12-07T11:00:18.265Z",
+        "count": 196,
+        "fetchedAt": "2026-12-08T12:55:44.114Z",
         "fullName": "ahmed-alnassif/ReSuSFS",
         "repositoryId": 1352101411,
         "verified": "self"
@@ -13319,15 +13323,15 @@
       "content": {
         "blobs": {
           "app/src/main/res/drawable-nodpi/module_icon.png": "a3eff87a00382701a545ffaea10da5e404a8165c",
-          "docs/README.md": "d397e67eb825b576b2a3675c663792d5502b6c7e",
+          "docs/README.md": "15e9a4a6b5e5876b2860fe8e749e7f8e63124886",
           "docs/images/screenshot_1.jpg": "018e3409a1ab13707443fec9de8731923ad40950",
           "module.yaml": "8671b25a5347da8061432d9c1d3447c56fdc18e5"
         },
-        "commit": "c2c0864462e126161468755a8036493ef03e5873",
-        "fetchedAt": "2026-11-28T07:50:31.207Z",
+        "commit": "f55726bb031eea28ff3efd1997b4b80b7679d8df",
+        "fetchedAt": "2026-12-08T12:55:44.114Z",
         "files": {
           "app/src/main/res/drawable-nodpi/module_icon.png": "807cc18fde6f9e5f2c82628fd31867bbccaa5ba12dc0bd7345fb335483266ff9",
-          "docs/README.md": "6467ec630ed3b1ecfc702aa3cfdc1c855b369ffa686598d7f3d25d5cb22b8cbd",
+          "docs/README.md": "83c62495cbad8a9f451b60a6c63b4a695e52a0e231124eb130516ae4c2d048c9",
           "docs/images/screenshot_1.jpg": "5dcc076b0ad0fda2846b6974acad2c9e4a14734c68836bce9da379078e0ec4a9",
           "module.yaml": "b97cae2c6716dd7fcb3199b9ca22376cc08312f2b27c3f3cc54d475424db6751"
         },
@@ -13337,8 +13341,8 @@
       "fullName": "vincentng295/Magic_V2Ray",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-06T02:31:27.668Z",
-        "lastSuccessAt": "2026-12-06T02:31:27.668Z",
+        "lastAttemptAt": "2026-12-08T12:55:44.114Z",
+        "lastSuccessAt": "2026-12-08T12:55:44.114Z",
         "message": null,
         "status": "ok"
       },
@@ -13827,8 +13831,8 @@
         "versionCode": 225
       },
       "stars": {
-        "count": 87,
-        "fetchedAt": "2026-12-08T03:17:23.272Z",
+        "count": 88,
+        "fetchedAt": "2026-12-08T12:55:44.114Z",
         "fullName": "vincentng295/Magic_V2Ray",
         "repositoryId": 1256102852,
         "verified": "self"
@@ -19885,19 +19889,19 @@
         "blobs": {
           "README.md": "13e8ce37ab7ce827c7dc0f911a9a78dc9fd5ad8b",
           "module.yaml": "53df94b18509c4e8e6d757f58808a28faf02c135",
-          "module/webroot/assets/logo-wordmark.svg": "a31f0cde701f60f7d06a2b2d573dd5a848e66022",
+          "module/webroot/assets/logo-wordmark.svg": "04fc9a482d2ba7a6604b81f9c87e9151db659039",
           "module/webroot/icon.png": "72189a3ed2af366f9e9e3674cea05aee769637f2",
           "screenshots/keys.png": "41679fb33e675fc785ba09e7774d1c371c6f5896",
           "screenshots/passwords.png": "d1a0a4e64be028f6dc49e00429c797b3ab93453e",
           "screenshots/settings.png": "ee9b8b67bc65df6ca6298a6e78a13556f362b77d",
           "screenshots/status.png": "9d986135fa7e6bd599429be892ea01ffcc2efc77"
         },
-        "commit": "c2511fab7d2d899ed73b92af60ba005b2da84c0d",
-        "fetchedAt": "2026-12-07T19:08:58.485Z",
+        "commit": "d80105dc409274ef1a5508cdc56d4da7acf59b78",
+        "fetchedAt": "2026-12-08T12:55:44.114Z",
         "files": {
           "README.md": "d3dd131597a0c37c3e31d9f839bed18ac71a636069b9af35e28fab747f4e78ad",
           "module.yaml": "4b234277f6aa7f159e12114b1d1ea8d507f825c83c4124229c9fcdef1b2b0f46",
-          "module/webroot/assets/logo-wordmark.svg": "ec2fd8fbce1cb81bc9f8923140679cf8cad03424b07de340da1bc6169355f1c4",
+          "module/webroot/assets/logo-wordmark.svg": "2c5138c7830380a7d96b99eff69a092db1da963fce9c94c9e919d92f03f1b0cf",
           "module/webroot/icon.png": "4590f3c034f6957426b9af31e0af8f2710c59de1c1d1b1b7944cafb3ddcf7e63",
           "screenshots/keys.png": "430512015f55ae5e9078dcbc17021d80f7163cee52d2fec206153fd514c09050",
           "screenshots/passwords.png": "5fddc0c96487273226e715d2b65d7ee1a136ef379bb5c47e977405efd14dc085",
@@ -19910,8 +19914,8 @@
       "fullName": "VD171/VD-dropbear",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-07T19:08:58.485Z",
-        "lastSuccessAt": "2026-12-07T19:08:58.485Z",
+        "lastAttemptAt": "2026-12-08T12:55:44.114Z",
+        "lastSuccessAt": "2026-12-08T12:55:44.114Z",
         "message": null,
         "status": "ok"
       },
@@ -20273,8 +20277,8 @@
         "versionCode": 20
       },
       "stars": {
-        "count": 159,
-        "fetchedAt": "2026-12-07T11:48:38.478Z",
+        "count": 161,
+        "fetchedAt": "2026-12-08T12:55:44.114Z",
         "fullName": "VD171/VD-Google",
         "repositoryId": 1404566213,
         "verified": "self"
@@ -21472,8 +21476,8 @@
         "versionCode": 10176
       },
       "stars": {
-        "count": 185,
-        "fetchedAt": "2026-12-07T11:00:18.265Z",
+        "count": 187,
+        "fetchedAt": "2026-12-08T12:55:44.114Z",
         "fullName": "Rouyashiki/YukiZygisk",
         "repositoryId": 1297024368,
         "verified": "self"
@@ -22799,8 +22803,8 @@
         "versionCode": 519
       },
       "stars": {
-        "count": 129,
-        "fetchedAt": "2026-12-07T11:00:18.265Z",
+        "count": 130,
+        "fetchedAt": "2026-12-08T12:55:44.114Z",
         "fullName": "Rouyashiki/ZNNext",
         "repositoryId": 1348255159,
         "verified": "self"
