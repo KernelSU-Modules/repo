@@ -9999,8 +9999,8 @@
         "versionCode": 155
       },
       "stars": {
-        "count": 532,
-        "fetchedAt": "2026-12-07T19:39:42.021Z",
+        "count": 534,
+        "fetchedAt": "2026-12-08T20:39:45.102Z",
         "fullName": "eltavine/Duck-ToolBox",
         "repositoryId": 1196357682,
         "verified": "self"
@@ -11349,8 +11349,8 @@
         "versionCode": 602006999
       },
       "stars": {
-        "count": 1924,
-        "fetchedAt": "2026-12-07T19:39:42.021Z",
+        "count": 1927,
+        "fetchedAt": "2026-12-08T20:39:45.102Z",
         "fullName": "Hybrid-Mount/meta-hybrid_mount",
         "repositoryId": 1103029590,
         "verified": "self"
@@ -15964,8 +15964,8 @@
         "versionCode": 182
       },
       "stars": {
-        "count": 847,
-        "fetchedAt": "2026-12-07T19:39:42.021Z",
+        "count": 852,
+        "fetchedAt": "2026-12-08T20:39:45.102Z",
         "fullName": "qwq233/OhMyKeymint",
         "repositoryId": 1068442938,
         "verified": "self"
@@ -16438,8 +16438,8 @@
         "versionCode": 490
       },
       "stars": {
-        "count": 4291,
-        "fetchedAt": "2026-12-07T19:39:42.021Z",
+        "count": 4295,
+        "fetchedAt": "2026-12-08T20:39:45.102Z",
         "fullName": "KOWX712/PlayIntegrityFix",
         "repositoryId": 908441330,
         "verified": "self"
@@ -19941,8 +19941,8 @@
         "versionCode": 102300
       },
       "stars": {
-        "count": 120,
-        "fetchedAt": "2026-12-07T20:18:22.523Z",
+        "count": 121,
+        "fetchedAt": "2026-12-08T20:39:45.102Z",
         "fullName": "VD171/VD-Backup",
         "repositoryId": 1444762742,
         "verified": "self"
@@ -20187,17 +20187,48 @@
       "fullName": "VD171/VD-Google",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-07T19:08:58.485Z",
-        "lastSuccessAt": "2026-12-07T19:08:58.485Z",
+        "lastAttemptAt": "2026-12-08T20:39:45.102Z",
+        "lastSuccessAt": "2026-12-08T20:39:45.102Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdgoogle",
       "installationId": 186637840,
-      "maxStableVersionCode": 20,
-      "maxVersionCode": 20,
+      "maxStableVersionCode": 101602,
+      "maxVersionCode": 101602,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:6ce3970fbbd4f41235977f6953f3b65cdd6e431a92b25867e3eafe36fed53be4",
+            "id": 852208841,
+            "name": "VDGoogle-WebUI-v1.16.2.zip",
+            "sha256": "6ce3970fbbd4f41235977f6953f3b65cdd6e431a92b25867e3eafe36fed53be4",
+            "size": 4812700,
+            "url": "https://github.com/VD171/VD-Google/releases/download/v1.16.2/VDGoogle-WebUI-v1.16.2.zip"
+          },
+          "body": "\n- The diagnostics export now reports the real \"fresh in the last 30 days\" capability-cache count instead of always showing the total.\n- Clearing the Wallet security check now keeps the file's original owner and permissions, so it works reliably on stricter ROMs.\n- Reading your data is faster: each database is copied once per refresh instead of once per query.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.16.2",
+          "immutable": true,
+          "name": "VD Google v1.16.2",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. No internet. Open the WebUI from your root manager.",
+            "id": "vdgoogle",
+            "minMagisk": "20400",
+            "name": "VD Google",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
+            "version": "v1.16.2",
+            "versionCode": "101602"
+          },
+          "publishedAt": "2026-12-08T20:39:18Z",
+          "releaseId": 474306304,
+          "tag": "v1.16.2",
+          "tagCommit": "e24b8ffefb420d47ad8cbb418f551670ca1c7528",
+          "version": "v1.16.2",
+          "versionCode": 101602
+        },
         {
           "asset": {
             "digest": "sha256:a85e5c58d8a45fe74c234a9bdee222a9dc0e5d87a3dfb1cecc85b8d47e736de7",
@@ -20307,21 +20338,25 @@
         "462511324": {
           "checkedAt": "2026-12-01T13:44:04.615Z",
           "ok": true
+        },
+        "474306304": {
+          "checkedAt": "2026-12-08T20:39:45.102Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:a85e5c58d8a45fe74c234a9bdee222a9dc0e5d87a3dfb1cecc85b8d47e736de7",
-          "id": 809144488,
-          "name": "VDGoogle-WebUI-v1.16.1.zip",
-          "sha256": "a85e5c58d8a45fe74c234a9bdee222a9dc0e5d87a3dfb1cecc85b8d47e736de7",
-          "size": 4812447,
-          "url": "https://github.com/VD171/VD-Google/releases/download/v1.16.1/VDGoogle-WebUI-v1.16.1.zip"
+          "digest": "sha256:6ce3970fbbd4f41235977f6953f3b65cdd6e431a92b25867e3eafe36fed53be4",
+          "id": 852208841,
+          "name": "VDGoogle-WebUI-v1.16.2.zip",
+          "sha256": "6ce3970fbbd4f41235977f6953f3b65cdd6e431a92b25867e3eafe36fed53be4",
+          "size": 4812700,
+          "url": "https://github.com/VD171/VD-Google/releases/download/v1.16.2/VDGoogle-WebUI-v1.16.2.zip"
         },
-        "body": "\n- Maintenance release: no functional changes.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.16.1",
+        "body": "\n- The diagnostics export now reports the real \"fresh in the last 30 days\" capability-cache count instead of always showing the total.\n- Clearing the Wallet security check now keeps the file's original owner and permissions, so it works reliably on stricter ROMs.\n- Reading your data is faster: each database is copied once per refresh instead of once per query.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.16.2",
         "immutable": true,
-        "name": "VD Google v1.16.1",
+        "name": "VD Google v1.16.2",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -20330,15 +20365,15 @@
           "minMagisk": "20400",
           "name": "VD Google",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
-          "version": "v1.16.1",
-          "versionCode": "20"
+          "version": "v1.16.2",
+          "versionCode": "101602"
         },
-        "publishedAt": "2026-11-29T16:59:38Z",
-        "releaseId": 462511324,
-        "tag": "v1.16.1",
-        "tagCommit": "6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9",
-        "version": "v1.16.1",
-        "versionCode": 20
+        "publishedAt": "2026-12-08T20:39:18Z",
+        "releaseId": 474306304,
+        "tag": "v1.16.2",
+        "tagCommit": "e24b8ffefb420d47ad8cbb418f551670ca1c7528",
+        "version": "v1.16.2",
+        "versionCode": 101602
       },
       "stars": {
         "count": 161,
@@ -23092,8 +23127,8 @@
       },
       "stable": null,
       "stars": {
-        "count": 11359,
-        "fetchedAt": "2026-12-07T19:39:42.021Z",
+        "count": 11380,
+        "fetchedAt": "2026-12-08T20:39:45.102Z",
         "fullName": "Dr-TSNG/ZygiskNext",
         "repositoryId": 594330628,
         "verified": "self"
