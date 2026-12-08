@@ -6425,17 +6425,46 @@
       "fullName": "lihenggui/ADBlocker",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-07T19:08:58.485Z",
-        "lastSuccessAt": "2026-12-07T19:08:58.485Z",
+        "lastAttemptAt": "2026-12-08T03:58:29.331Z",
+        "lastSuccessAt": "2026-12-08T03:58:29.331Z",
         "message": null,
         "status": "ok"
       },
       "id": "adblocker",
       "installationId": 183938023,
-      "maxStableVersionCode": 19,
-      "maxVersionCode": 19,
+      "maxStableVersionCode": 20,
+      "maxVersionCode": 20,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:3f00fb7de54664ed1aea2846e8cb7562aea0cd27e082913e65ab8447ee383e44",
+            "id": 848638536,
+            "name": "adblocker-v0.1.19.apk.zip",
+            "sha256": "3f00fb7de54664ed1aea2846e8cb7562aea0cd27e082913e65ab8447ee383e44",
+            "size": 23356722,
+            "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.19/adblocker-v0.1.19.apk.zip"
+          },
+          "body": "## What's Changed\n* Surface outdated root module status in Settings and detach service.sh by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/124\n* Add responsive home screen widget by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/125\n* Update dependencies and serde_json for two advisories by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/138\n* Keep only README Chinese screenshot tests by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/123\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.18...v0.1.19",
+          "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.19",
+          "immutable": true,
+          "name": "v0.1.19",
+          "prerelease": false,
+          "prop": {
+            "author": "Mercury Li",
+            "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
+            "id": "adblocker",
+            "name": "ADBlocker",
+            "version": "v0.1.19",
+            "versionCode": "20"
+          },
+          "publishedAt": "2026-12-08T03:58:06Z",
+          "releaseId": 473215766,
+          "tag": "v0.1.19",
+          "tagCommit": "d0690e1fec25ba593ffd05f1cbd60efc1d1fac58",
+          "version": "v0.1.19",
+          "versionCode": 20
+        },
         {
           "asset": {
             "digest": "sha256:f27ccd8234a4d241dcb9f24b1883b0e66b4b1b4f8a2c1915a4f9deafaa29f145",
@@ -6627,36 +6656,40 @@
         "469874799": {
           "checkedAt": "2026-12-05T00:15:59.636Z",
           "ok": true
+        },
+        "473215766": {
+          "checkedAt": "2026-12-08T03:58:29.331Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:f27ccd8234a4d241dcb9f24b1883b0e66b4b1b4f8a2c1915a4f9deafaa29f145",
-          "id": 834548278,
-          "name": "adblocker-v0.1.18.apk.zip",
-          "sha256": "f27ccd8234a4d241dcb9f24b1883b0e66b4b1b4f8a2c1915a4f9deafaa29f145",
-          "size": 22276521,
-          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.18/adblocker-v0.1.18.apk.zip"
+          "digest": "sha256:3f00fb7de54664ed1aea2846e8cb7562aea0cd27e082913e65ab8447ee383e44",
+          "id": 848638536,
+          "name": "adblocker-v0.1.19.apk.zip",
+          "sha256": "3f00fb7de54664ed1aea2846e8cb7562aea0cd27e082913e65ab8447ee383e44",
+          "size": 23356722,
+          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.19/adblocker-v0.1.19.apk.zip"
         },
-        "body": "## What's Changed\n* Move DNS, stealth, and userscript settings into dedicated sub-screens by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/121\n* Add User apps scope, smooth scope switching, and CI screenshot workflow by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/122\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.17...v0.1.18",
-        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.18",
+        "body": "## What's Changed\n* Surface outdated root module status in Settings and detach service.sh by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/124\n* Add responsive home screen widget by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/125\n* Update dependencies and serde_json for two advisories by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/138\n* Keep only README Chinese screenshot tests by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/123\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.18...v0.1.19",
+        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.19",
         "immutable": true,
-        "name": "v0.1.18",
+        "name": "v0.1.19",
         "prerelease": false,
         "prop": {
           "author": "Mercury Li",
           "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
           "id": "adblocker",
           "name": "ADBlocker",
-          "version": "v0.1.18",
-          "versionCode": "19"
+          "version": "v0.1.19",
+          "versionCode": "20"
         },
-        "publishedAt": "2026-12-05T00:15:40Z",
-        "releaseId": 469874799,
-        "tag": "v0.1.18",
-        "tagCommit": "fbe20bad3ba9e90d7336463ce8121c17aba5aab5",
-        "version": "v0.1.18",
-        "versionCode": 19
+        "publishedAt": "2026-12-08T03:58:06Z",
+        "releaseId": 473215766,
+        "tag": "v0.1.19",
+        "tagCommit": "d0690e1fec25ba593ffd05f1cbd60efc1d1fac58",
+        "version": "v0.1.19",
+        "versionCode": 20
       },
       "stars": {
         "count": 29,
