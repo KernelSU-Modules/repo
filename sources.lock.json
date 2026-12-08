@@ -3684,14 +3684,14 @@
     "MagicNet": {
       "content": {
         "blobs": {
-          "README.md": "c57e77514e21115a9457674183a43069b57673cc",
+          "README.md": "ba70445b84dca0a5ad3465ced971d8f389ce3474",
           "icon.png": "926257fcbd9316dcfe7844695071347395680fdb",
           "module.yaml": "f465bff455fc03751f2fff8d8f00b082127c0d5d"
         },
-        "commit": "0c9663ed2fb8ce4d00fa6dfaaa3b99314cf9fe29",
-        "fetchedAt": "2026-12-08T00:19:15.398Z",
+        "commit": "c6ced783947e8073543046fd03d667a93157c348",
+        "fetchedAt": "2026-12-08T19:32:59.748Z",
         "files": {
-          "README.md": "efc43c5009e52139bba9598dcc15a8891ecf588bddc695fdc1db064b2fc60033",
+          "README.md": "2f5854286814a62ebb3dea78a0af3704aa86f5ac63b536cd7adc603fe7e2a7b5",
           "icon.png": "3c34d4d23d484c3b39b56cec30a58911cb3cb01c090fb054883aa3b0dea6bf1e",
           "module.yaml": "5f9e544c585e35d408fc6484cbe95e0d74faaf923f1cb8cb2fa322da48177a48"
         },
@@ -3701,8 +3701,8 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-08T19:21:08.207Z",
-        "lastSuccessAt": "2026-12-08T19:21:08.207Z",
+        "lastAttemptAt": "2026-12-08T19:32:59.748Z",
+        "lastSuccessAt": "2026-12-08T19:32:59.748Z",
         "message": null,
         "status": "ok"
       },
@@ -18499,8 +18499,8 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-08T19:06:02.046Z",
-        "lastSuccessAt": "2026-12-08T19:06:02.046Z",
+        "lastAttemptAt": "2026-12-08T19:32:59.748Z",
+        "lastSuccessAt": "2026-12-08T19:32:59.748Z",
         "message": null,
         "status": "ok"
       },
@@ -19062,6 +19062,12 @@
         "474200526": {
           "checkedAt": "2026-12-08T19:06:02.046Z",
           "ok": true
+        },
+        "474232569": {
+          "checkedAt": "2026-12-08T19:32:59.748Z",
+          "code": "asset-none",
+          "message": "Release promo-config-to-infrastructure-v3 has no asset matching \"ssmcp-magisk-arm64.zip\".",
+          "ok": false
         }
       },
       "stable": {
