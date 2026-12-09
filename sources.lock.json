@@ -3684,14 +3684,14 @@
     "MagicNet": {
       "content": {
         "blobs": {
-          "README.md": "134e140900f5c578910c0086ca1009d8122b9273",
+          "README.md": "24974ddad064567da935fdf9ff762aad03f89ca7",
           "icon.png": "926257fcbd9316dcfe7844695071347395680fdb",
           "module.yaml": "f465bff455fc03751f2fff8d8f00b082127c0d5d"
         },
-        "commit": "037b5699a155ac44552ab4727fd782faeb5220f8",
-        "fetchedAt": "2026-12-09T14:56:43.891Z",
+        "commit": "16de45247762fe5b3d9e1525ffac5a023b05e034",
+        "fetchedAt": "2026-12-09T16:11:06.222Z",
         "files": {
-          "README.md": "f02be28ecc8a83c30c235115237b9973b1ef986e718e18275127d99bddf0be97",
+          "README.md": "7dba09c1f15924c5166429acfaebd1f8742c34202dade95e4b834a90e7cc5b09",
           "icon.png": "3c34d4d23d484c3b39b56cec30a58911cb3cb01c090fb054883aa3b0dea6bf1e",
           "module.yaml": "5f9e544c585e35d408fc6484cbe95e0d74faaf923f1cb8cb2fa322da48177a48"
         },
@@ -3701,17 +3701,47 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-09T14:56:43.891Z",
-        "lastSuccessAt": "2026-12-09T14:56:43.891Z",
+        "lastAttemptAt": "2026-12-09T16:11:06.222Z",
+        "lastSuccessAt": "2026-12-09T16:11:06.222Z",
         "message": null,
         "status": "ok"
       },
       "id": "MagicNet",
       "installationId": 172483675,
-      "maxStableVersionCode": 10624,
-      "maxVersionCode": 10624,
+      "maxStableVersionCode": 10625,
+      "maxVersionCode": 10625,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:e689fac7d5aa2b8a5849c79ddfa1165b93cc05d6c6264221e3b668a06142fabd",
+            "id": 856152111,
+            "name": "MagicNet-full.zip",
+            "sha256": "e689fac7d5aa2b8a5849c79ddfa1165b93cc05d6c6264221e3b668a06142fabd",
+            "size": 61603564,
+            "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.7/MagicNet-full.zip"
+          },
+          "body": "# MagicNet v1.9.7\n\n本版本修复 [#464](https://github.com/LIghtJUNction/MagicNet/issues/464) 中订阅下载依赖透明代理 DNS 的问题，并简化导入失败后的恢复操作。\n\n## 订阅下载\n\n- 系统 DNS 失败、超时或返回 fake-IP 等不可用地址时，普通公网 HTTPS 订阅自动使用加密 DNS 引导，无需新增设置。\n- DNS 引导复用现有 AliDNS 地址，只发送订阅域名与 A/AAAA 查询类型；完整订阅链接和 Token 不会发送给解析服务。\n- 清空订阅信任列表后恢复默认公网引导。明确配置的 NAS、局域网和 Tailnet 来源继续遵守原有授权。\n- 保留 HTTPS 证书校验、完整地址检查、逐次跳转检查及下载时间上限。新版 curl 隐藏重定向用户名时，仍从原始响应头拒绝含用户凭据的跳转。\n\n## 导入失败后的操作\n\n- 下载、格式转换、配置检查、启用和保存失败分别显示对应说明与下一步操作。\n- 失败提示提供“重试导入”和“检查来源”，当前输入的订阅草稿会保留。\n- 重试 URL 导入时使用当前草稿；本地文件导入失败时显示“重新选择文件”。\n- 失败提示覆盖简体中文、英文和俄文，适配手机窄屏。\n\n升级沿用现有配置与订阅。下载失败时继续保留上一次有效配置。\n\n\nRecipe snapshot: f600af416ce572dd2933874d24bf1e521bfc0b99\nSource commit: faf48e5e18f9745c29c96b6d8b66cb29d5c3f1f0\n\n<!-- magicnet-release run=48329846593 artifact=16304862998 snapshot=f600af416ce572dd2933874d24bf1e521bfc0b99 -->\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.7",
+          "immutable": true,
+          "name": "MagicNet-10625-v1.9.7",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
+            "id": "MagicNet",
+            "name": "MagicNet",
+            "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
+            "version": "v1.9.7",
+            "versionCode": "10625"
+          },
+          "publishedAt": "2026-12-09T16:10:58Z",
+          "releaseId": 475462587,
+          "tag": "v1.9.7",
+          "tagCommit": "f600af416ce572dd2933874d24bf1e521bfc0b99",
+          "version": "v1.9.7",
+          "versionCode": 10625
+        },
         {
           "asset": {
             "digest": "sha256:bb5f6f25d190b230e2a6242474393c3b3f0774abe1354da8c00fb35362861c59",
@@ -3981,36 +4011,6 @@
           "tagCommit": "ebbefe01bd29680faf21d000860c606638f56ee1",
           "version": "v1.8.7",
           "versionCode": 10615
-        },
-        {
-          "asset": {
-            "digest": "sha256:578e6acfcf6fb46dd2ff191eedf9b7c2d167d20c2928779bb975cd78e7212358",
-            "id": 731277021,
-            "name": "MagicNet-full.zip",
-            "sha256": "578e6acfcf6fb46dd2ff191eedf9b7c2d167d20c2928779bb975cd78e7212358",
-            "size": 68531953,
-            "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.8.6/MagicNet-full.zip"
-          },
-          "body": "# MagicNet v1.8.6\n\n新增可恢复的系统证书禁用策略：支持 SHA-256 指纹、完整主体精确匹配及大小写无关关键词匹配；默认禁用大陆公共 CA 策略，支持预览、幂等禁用、持久恢复和卸载还原模块管理的项。\n\n命令：`/data/adb/modules/MagicNet/certificate-policy preview|disable|restore|status`。自带信任库的应用可能不受系统禁用影响。\n\n构建、完整质量门禁及资产校验通过。正式 Android 验收两次未通过（上联重连超时、netd 网络权限证据不足），本次按维护者明确授权跳过该门禁直接发布；不代表完整 Android 验收或物理设备安装通过。\n\nSource commit: 406938e3e396676770a5a9b4911006f19db1c338\nRecipe snapshot: 63b062c0e4cff469195036e106100afc3afd3d3f\nBuild: https://github.com/LIghtJUNction/MagicNet/actions/runs/42796283786\n<!-- magicnet-release run=42796283786 artifact=13756203637 snapshot=63b062c0e4cff469195036e106100afc3afd3d3f -->\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.8.6",
-          "immutable": true,
-          "name": "MagicNet-10614-v1.8.6",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
-            "id": "MagicNet",
-            "name": "MagicNet",
-            "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
-            "version": "v1.8.6",
-            "versionCode": "10614"
-          },
-          "publishedAt": "2026-11-10T12:03:04Z",
-          "releaseId": 440303794,
-          "tag": "v1.8.6",
-          "tagCommit": "63b062c0e4cff469195036e106100afc3afd3d3f",
-          "version": "v1.8.6",
-          "versionCode": 10614
         }
       ],
       "repositoryId": 998453022,
@@ -4282,21 +4282,25 @@
           "code": "asset-none",
           "message": "Release promo-2026-12-09-signal-v1 has no asset matching \"MagicNet-full.zip\".",
           "ok": false
+        },
+        "475462587": {
+          "checkedAt": "2026-12-09T16:11:06.222Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:bb5f6f25d190b230e2a6242474393c3b3f0774abe1354da8c00fb35362861c59",
-          "id": 827692342,
+          "digest": "sha256:e689fac7d5aa2b8a5849c79ddfa1165b93cc05d6c6264221e3b668a06142fabd",
+          "id": 856152111,
           "name": "MagicNet-full.zip",
-          "sha256": "bb5f6f25d190b230e2a6242474393c3b3f0774abe1354da8c00fb35362861c59",
-          "size": 61600528,
-          "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.6/MagicNet-full.zip"
+          "sha256": "e689fac7d5aa2b8a5849c79ddfa1165b93cc05d6c6264221e3b668a06142fabd",
+          "size": 61603564,
+          "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.7/MagicNet-full.zip"
         },
-        "body": "# MagicNet v1.9.6\n\nSource: [465457bbb72e98abd9f0133beb189efb1d6161b5](https://github.com/LIghtJUNction/magicnet-android/commit/465457bbb72e98abd9f0133beb189efb1d6161b5)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: da561727eef7bbde705e85daadd92a7e3f9c3334\nSource commit: 465457bbb72e98abd9f0133beb189efb1d6161b5\n\n<!-- magicnet-release run=47118103807 artifact=15733157044 snapshot=da561727eef7bbde705e85daadd92a7e3f9c3334 -->\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.6",
+        "body": "# MagicNet v1.9.7\n\n本版本修复 [#464](https://github.com/LIghtJUNction/MagicNet/issues/464) 中订阅下载依赖透明代理 DNS 的问题，并简化导入失败后的恢复操作。\n\n## 订阅下载\n\n- 系统 DNS 失败、超时或返回 fake-IP 等不可用地址时，普通公网 HTTPS 订阅自动使用加密 DNS 引导，无需新增设置。\n- DNS 引导复用现有 AliDNS 地址，只发送订阅域名与 A/AAAA 查询类型；完整订阅链接和 Token 不会发送给解析服务。\n- 清空订阅信任列表后恢复默认公网引导。明确配置的 NAS、局域网和 Tailnet 来源继续遵守原有授权。\n- 保留 HTTPS 证书校验、完整地址检查、逐次跳转检查及下载时间上限。新版 curl 隐藏重定向用户名时，仍从原始响应头拒绝含用户凭据的跳转。\n\n## 导入失败后的操作\n\n- 下载、格式转换、配置检查、启用和保存失败分别显示对应说明与下一步操作。\n- 失败提示提供“重试导入”和“检查来源”，当前输入的订阅草稿会保留。\n- 重试 URL 导入时使用当前草稿；本地文件导入失败时显示“重新选择文件”。\n- 失败提示覆盖简体中文、英文和俄文，适配手机窄屏。\n\n升级沿用现有配置与订阅。下载失败时继续保留上一次有效配置。\n\n\nRecipe snapshot: f600af416ce572dd2933874d24bf1e521bfc0b99\nSource commit: faf48e5e18f9745c29c96b6d8b66cb29d5c3f1f0\n\n<!-- magicnet-release run=48329846593 artifact=16304862998 snapshot=f600af416ce572dd2933874d24bf1e521bfc0b99 -->\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.7",
         "immutable": true,
-        "name": "MagicNet-10624-v1.9.6",
+        "name": "MagicNet-10625-v1.9.7",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -4304,15 +4308,15 @@
           "id": "MagicNet",
           "name": "MagicNet",
           "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
-          "version": "v1.9.6",
-          "versionCode": "10624"
+          "version": "v1.9.7",
+          "versionCode": "10625"
         },
-        "publishedAt": "2026-12-03T15:05:01Z",
-        "releaseId": 467914091,
-        "tag": "v1.9.6",
-        "tagCommit": "da561727eef7bbde705e85daadd92a7e3f9c3334",
-        "version": "v1.9.6",
-        "versionCode": 10624
+        "publishedAt": "2026-12-09T16:10:58Z",
+        "releaseId": 475462587,
+        "tag": "v1.9.7",
+        "tagCommit": "f600af416ce572dd2933874d24bf1e521bfc0b99",
+        "version": "v1.9.7",
+        "versionCode": 10625
       },
       "stars": {
         "count": 246,
