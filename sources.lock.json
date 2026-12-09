@@ -3461,8 +3461,8 @@
         "versionCode": 30061
       },
       "stars": {
-        "count": 31,
-        "fetchedAt": "2026-12-05T19:07:20.227Z",
+        "count": 32,
+        "fetchedAt": "2026-12-09T12:04:10.472Z",
         "fullName": "ylh440104/KernelSU-Tuner",
         "repositoryId": 1414095668,
         "verified": "self"
@@ -4578,7 +4578,7 @@
     "QSC_Battery": {
       "content": {
         "blobs": {
-          "README.md": "1a8b704b9ad99f842f759960e80a19135ba0f8c5",
+          "README.md": "51ce6cf23cfa9d54c03395d5e718601a4f25f3ad",
           "docs/public/screenshots/webui-config.png": "ac1e7a925a022253604a389c9b93886ccdb8e7e5",
           "docs/public/screenshots/webui-log.png": "68ac03da74bbad0f76a172e72e63d34afbcdf0b9",
           "docs/public/screenshots/webui-more.png": "e53f0bc60883b04d02d1d624679d695b2dc94b7f",
@@ -4586,10 +4586,10 @@
           "module.yaml": "9ccd1e17007d6f35fef08d4c529189e98875dc8e",
           "module/icon.png": "4be08ff11dff3a0cf150c2b0ff5879e4baddfc5c"
         },
-        "commit": "6d92b2c3320f91d50ebfec0a486ef312dd1bf99c",
-        "fetchedAt": "2026-12-09T07:26:55.861Z",
+        "commit": "f3ad0005c2f2c2cf916021ecb00d95ec3c07eeb2",
+        "fetchedAt": "2026-12-09T12:04:10.472Z",
         "files": {
-          "README.md": "3840b2fd51d60c69f8e4c37100adf826daa69ebf89ea7af595d3ee52e3653ad2",
+          "README.md": "d9887dd9ebe565d00838c284294639711c7e44675ab996e11bf6058add1a5e3a",
           "docs/public/screenshots/webui-config.png": "ba01d1c8d4cd5c19f5e73b477c9c26da901bf0e2bdf4d7abf2d5cd910f7dfb39",
           "docs/public/screenshots/webui-log.png": "e708ff14eddd1e019d4105c24346474ffe4186ddeec9e18b45ffcf95e67f3cf7",
           "docs/public/screenshots/webui-more.png": "8ab4ef031b11cfad07b510448230044c15c1aa87ac5eb87e5cb10347aafcec8a",
@@ -4603,8 +4603,8 @@
       "fullName": "Eikeitsu/QSC-Battery",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-09T09:56:38.698Z",
-        "lastSuccessAt": "2026-12-09T09:56:38.698Z",
+        "lastAttemptAt": "2026-12-09T12:04:10.472Z",
+        "lastSuccessAt": "2026-12-09T12:04:10.472Z",
         "message": null,
         "status": "ok"
       },
@@ -18526,13 +18526,13 @@
       "content": {
         "blobs": {
           "module.yaml": "47113560ae099784506b0b66efef4b97e30583be",
-          "packaging/magisk/README.md": "c99b21920b4b0119b20cf92af125a0c451b636d9"
+          "packaging/magisk/README.md": "7ec1f87c21533716e9342e7ff81134443966499b"
         },
-        "commit": "fb79813f397b4fafef42389cffefdf9b82a7a700",
-        "fetchedAt": "2026-12-07T13:50:21.941Z",
+        "commit": "6493b0ef2af1a074a5883ac71b2fdfffd7b81c46",
+        "fetchedAt": "2026-12-09T12:04:10.472Z",
         "files": {
           "module.yaml": "fb79196f53c4d1e1089724b00717c250b150cca6fb602cc7b89f93661d585e80",
-          "packaging/magisk/README.md": "f395d31cdfed0680653949b2f9887dd582c7d1863943cdfcd3315197cd8cea2f"
+          "packaging/magisk/README.md": "f8abc44b2c80b88f5e0ef948a396f6ec88772a28c26632ae9b7c4a1253de5e0a"
         },
         "manifestPath": "module.yaml",
         "ref": "main"
@@ -18540,17 +18540,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-09T01:29:41.046Z",
-        "lastSuccessAt": "2026-12-09T01:29:41.046Z",
+        "lastAttemptAt": "2026-12-09T12:04:10.472Z",
+        "lastSuccessAt": "2026-12-09T12:04:10.472Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 1700,
-      "maxVersionCode": 1700,
+      "maxStableVersionCode": 1802,
+      "maxVersionCode": 1802,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:2a71879563be51ac06581ece91b53e8359ac83521c92fa7ed7cb40ba2d767521",
+            "id": 855203434,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "2a71879563be51ac06581ece91b53e8359ac83521c92fa7ed7cb40ba2d767521",
+            "size": 2113313,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.18.2/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP v0.18.2\n\n## 按模块拆分配置\n\n本版支持与主配置相邻的 `.d` 目录：`config.toml` 对应 `config.d/`，`-F work.toml` 对应 `work.d/`。主文件先加载，再按文件名读取目录内非隐藏的普通 `*.toml` 文件。子目录、符号链接和其他后缀不参与加载；将片段改名为 `.toml.disabled` 即可停用。\n\n模块通过现有 `resources`、`mounts` 和 `imports` 声明接入。所有相对路径仍以主配置所在目录为基准。重复显式配置报出冲突文件；同一 host 的不同字段可以分散在不同片段，单个命名 resource 保持完整定义，imports 按顺序追加。\n\n普通发布端和 Magisk 发布端会检测片段的增删改名与内容变化，每 500 ms 采样一次，连续两次一致后更新挂载。无效配置保留最后有效挂载；连接参数和设备名变更需要重启。系统级 systemd 服务使用私有运行时快照，重启时读取最新配置。\n\n[目录规则、冲突处理和示例](https://github.com/LIghtJUNction/ssmcp/blob/v0.18.2/docs/configuration.d.md)\n\n## 配置检查与 Magisk 同步\n\n跨平台命令 `ssmcp -F FILE --check-config` 校验配置结构并列出来源文件，检查过程不执行资源，也不发起登录。主配置编辑器按组合结果校验，保存时保留片段文件。\n\nMagisk 模块在 `/data/adb/ssmcp/config.d/` 创建权限为 `0700` 的目录，升级保留现有片段。Action 菜单识别片段内的连接与设备名称；服务器身份确认绑定当时的主文件和片段快照，配置变化后需重新确认当前身份。\n\n## 设备间文件传输\n\n本版沿用 v0.16.0 提供的设备间复制：在根 MCP shell 中调用 `transfer 源路径 目标路径`。数据由源设备经接收端流式转发到目标设备，文件内容无需进入模型沙箱或 MCP JSON。\n\n用 `transfer status ID` 查询进度，状态为 `complete` 时目标已完成长度、SHA-256 校验和发布。暂停任务可在原传输状态有效时通过 `transfer resume ID` 继续；服务重启后重新创建任务。默认不覆盖已有文件。\n\n[设备互传、恢复条件和权限](https://github.com/LIghtJUNction/ssmcp/blob/v0.18.2/docs/file-transfer.md#copy-between-connected-devices)\n\n## 验证记录\n\n正式构建、发布和设备安装结果随对应发布验证记录提供。本说明描述功能和使用规则。\n\n## 发布记录\n\n冻结源码为 6493b0ef2af1a074a5883ac71b2fdfffd7b81c46。六个原生平台均已完成[构建与原生测试](https://github.com/LIghtJUNction/ssmcp/actions/runs/48296325416)，Android 模块使用同一源码。18 份制品的大小、SHA-256 与构建身份记录在 RELEASE-MANIFEST.json。\n\nLinux 构建包含真实隔离接收器和发布端之间的公网 HTTPS 文件接收、原有上传下载及设备间复制回归。更新过程中保留现有配置、凭据与权限；服务重启会重建连接，进行中的内存任务须重新创建。\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.18.2",
+          "immutable": true,
+          "name": "SSMCP v0.18.2 — Modular configuration directories",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.18.2",
+            "versionCode": "1802"
+          },
+          "publishedAt": "2026-12-09T12:04:06Z",
+          "releaseId": 475122777,
+          "tag": "v0.18.2",
+          "tagCommit": "6493b0ef2af1a074a5883ac71b2fdfffd7b81c46",
+          "version": "v0.18.2",
+          "versionCode": 1802
+        },
         {
           "asset": {
             "digest": "sha256:51137cf60fb2d59da39019a6a919c894b7669d809e3c88cd95ec9903486320e4",
@@ -18828,36 +18859,6 @@
           "tagCommit": "995145c733e82c538ee03d224b3de9af02c9324b",
           "version": "v0.12.19",
           "versionCode": 1219
-        },
-        {
-          "asset": {
-            "digest": "sha256:3359f8fb48febd37db8bbfc7aa1cd7994727385e51ce2c26c35d1dadd3b9f582",
-            "id": 840870800,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "3359f8fb48febd37db8bbfc7aa1cd7994727385e51ce2c26c35d1dadd3b9f582",
-            "size": 1933512,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.18/ssmcp-magisk-arm64.zip"
-          },
-          "body": "- The Standalone root shell can discover connected devices with `ls /_hosts`, open their mounts, and resume tool calls across connector sessions.\n- Publishers can use a stable `publisher_name` to keep their device paths across restarts.\n- Free and paid accounts can publish multiple devices under a shared account traffic quota. The metered regression opens ten simultaneous devices on one free account and checks that excess traffic is denied.\n\n同一个 Standalone 连接现在可以发现并调用多台设备上的挂载。设备可配置固定发布名。免费账号与付费账号都支持多设备，流量按账号累计。\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.18",
-          "immutable": true,
-          "name": "SSMCP v0.12.18",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ Stopped",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "version": "v0.12.18",
-            "versionCode": "1218"
-          },
-          "publishedAt": "2026-12-06T12:36:17Z",
-          "releaseId": 471173229,
-          "tag": "v0.12.18",
-          "tagCommit": "741684fd3c8a87dbe4ad18f7cc5b97ef57a0c442",
-          "version": "v0.12.18",
-          "versionCode": 1218
         }
       ],
       "repositoryId": 1459020791,
@@ -19125,21 +19126,25 @@
         "474545927": {
           "checkedAt": "2026-12-09T01:15:03.290Z",
           "ok": true
+        },
+        "475122777": {
+          "checkedAt": "2026-12-09T12:04:10.472Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:51137cf60fb2d59da39019a6a919c894b7669d809e3c88cd95ec9903486320e4",
-          "id": 853103992,
+          "digest": "sha256:2a71879563be51ac06581ece91b53e8359ac83521c92fa7ed7cb40ba2d767521",
+          "id": 855203434,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "51137cf60fb2d59da39019a6a919c894b7669d809e3c88cd95ec9903486320e4",
-          "size": 2085723,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.17.0/ssmcp-magisk-arm64.zip"
+          "sha256": "2a71879563be51ac06581ece91b53e8359ac83521c92fa7ed7cb40ba2d767521",
+          "size": 2113313,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.18.2/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.17.0\n\n## 通过 MCP 接收 ChatGPT 文件\n\n本版新增独立的 `receive_file` 工具。ChatGPT 把已上传、已选择或工具返回的文件引用交给 SSMCP，接收端从临时 HTTPS 地址下载，再通过设备现有连接投递到明确授权的原生挂载目录。模型沙箱无需访问 SSMCP 上传接口，手机与电脑也无需开放入站端口。\n\n文件内容留在数据通道中，MCP 仅传递文件引用、目标路径、任务编号、进度与回执。下载与投递在后台进行，沿用 `transfer status/list/resume/cancel` 管理任务。\n\n## 文件完整性与授权\n\n接收端先检查目标权限、路径、只读状态和覆盖规则，再下载文件；投递时重新检查。文件流写入私有临时存储，计算字节数与 SHA-256，再交给现有上传接口校验与原子发布。默认不覆盖已有文件。\n\n调用方可以给出预期大小与摘要。没有预期摘要时，回执只表明已计算摘要并验证投递过程，不声称已与原始来源独立比对。任务仍绑定创建它的账号和确切访问凭证，不能凭任务编号绕过 WAG、目录权限或口令锁。\n\n来源必须是 HTTPS 443 地址。实现拒绝私网与保留地址、URL 用户信息、片段与重定向，检查解析结果并固定实际连接地址，验证 TLS 证书。签名 URL 与调用者凭据不会进入普通进度回执，也不会转发为来源站点的鉴权信息。\n\n## 使用与兼容\n\n`receive_file` 需要本版接收端和目标发布端。旧的 HTTPS 上传下载与设备间复制接口保持兼容。新工具使用 OpenAI 官方 `openai/fileParams` 元数据，通用 MCP files 扩展仍处草案阶段，当前版本保持原有能力声明。\n\n只有平台可提供的实际文件引用可以传入；本地路径或文件 ID 还需要平台解析成临时下载地址。临时地址过期后需要新引用。更新服务端与客户端后，连接平台若缓存旧工具目录，仍须刷新工具发现。服务器测试通过与 ChatGPT 实际注入文件参数分别验收。\n\n[使用方法、状态与恢复条件](https://github.com/LIghtJUNction/ssmcp/blob/742bd574e823cc1d6f63357dabd9b656d8c66ee9/docs/file-transfer.md#receive-a-chatgpt-file) · [OpenAI 文件参数规范](https://developers.openai.com/plugins/reference#file-apis)\n\n## 验证范围\n\nRust 测试覆盖输入结构与网络边界；`tests/receive-file.py` 使用真实隔离接收器、发布端及固定提交的公开 HTTPS 文件，检查工具元数据、落盘摘要、中文路径、默认不覆盖、摘要/大小不符、只读与路径保护和任务身份隔离。原有 URL 与设备复制测试作为回归门槛。\n\n正式构建、安装、两站部署及在线客户端升级的实际结果，以对应发布清单和验证记录为准。\n\n## 发布记录\n\n冻结源码为 742bd574e823cc1d6f63357dabd9b656d8c66ee9。六个原生平台均已完成[构建与原生测试](https://github.com/LIghtJUNction/ssmcp/actions/runs/48201304295)，Android 模块使用同一源码。18 份制品的大小、SHA-256 与构建身份记录在 RELEASE-MANIFEST.json。\n\nLinux 构建包含真实隔离接收器和发布端之间的公网 HTTPS 文件接收、原有上传下载及设备间复制回归。更新过程中保留现有配置、凭据与权限；服务重启会重建连接，进行中的内存任务须重新创建。\n\n## 安装与在线验收结果\n\n六个平台的[公开安装器验证](https://github.com/LIghtJUNction/ssmcp/actions/runs/48203146865)全部通过。两个独立接收端、六个在线发布客户端、Android 模块及 Omarchy 插件均已升级；运行中二进制的版本和 SHA-256 与正式制品一致。AUR 的 ssmcp 与 ssmcp-bin 均已公开更新为 0.17.0-1。\n\n在线测试通过两个接收端到 Linux 目录、Standalone 到 Android 下载目录的三条文件接收路径，均检查实际落盘字节与摘要并清理测试文件。ChatGPT 新增文件参数工具需要刷新连接器工具目录后在新会话启用，本次会话的自动文件引用注入尚待该步骤验收。\n\n[完整验证记录](https://github.com/LIghtJUNction/ssmcp/blob/77a034766e5bc95dcd2851fa98d037fba5ef1bac/docs/validation-0.17.0.md)\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.17.0",
+        "body": "# SSMCP v0.18.2\n\n## 按模块拆分配置\n\n本版支持与主配置相邻的 `.d` 目录：`config.toml` 对应 `config.d/`，`-F work.toml` 对应 `work.d/`。主文件先加载，再按文件名读取目录内非隐藏的普通 `*.toml` 文件。子目录、符号链接和其他后缀不参与加载；将片段改名为 `.toml.disabled` 即可停用。\n\n模块通过现有 `resources`、`mounts` 和 `imports` 声明接入。所有相对路径仍以主配置所在目录为基准。重复显式配置报出冲突文件；同一 host 的不同字段可以分散在不同片段，单个命名 resource 保持完整定义，imports 按顺序追加。\n\n普通发布端和 Magisk 发布端会检测片段的增删改名与内容变化，每 500 ms 采样一次，连续两次一致后更新挂载。无效配置保留最后有效挂载；连接参数和设备名变更需要重启。系统级 systemd 服务使用私有运行时快照，重启时读取最新配置。\n\n[目录规则、冲突处理和示例](https://github.com/LIghtJUNction/ssmcp/blob/v0.18.2/docs/configuration.d.md)\n\n## 配置检查与 Magisk 同步\n\n跨平台命令 `ssmcp -F FILE --check-config` 校验配置结构并列出来源文件，检查过程不执行资源，也不发起登录。主配置编辑器按组合结果校验，保存时保留片段文件。\n\nMagisk 模块在 `/data/adb/ssmcp/config.d/` 创建权限为 `0700` 的目录，升级保留现有片段。Action 菜单识别片段内的连接与设备名称；服务器身份确认绑定当时的主文件和片段快照，配置变化后需重新确认当前身份。\n\n## 设备间文件传输\n\n本版沿用 v0.16.0 提供的设备间复制：在根 MCP shell 中调用 `transfer 源路径 目标路径`。数据由源设备经接收端流式转发到目标设备，文件内容无需进入模型沙箱或 MCP JSON。\n\n用 `transfer status ID` 查询进度，状态为 `complete` 时目标已完成长度、SHA-256 校验和发布。暂停任务可在原传输状态有效时通过 `transfer resume ID` 继续；服务重启后重新创建任务。默认不覆盖已有文件。\n\n[设备互传、恢复条件和权限](https://github.com/LIghtJUNction/ssmcp/blob/v0.18.2/docs/file-transfer.md#copy-between-connected-devices)\n\n## 验证记录\n\n正式构建、发布和设备安装结果随对应发布验证记录提供。本说明描述功能和使用规则。\n\n## 发布记录\n\n冻结源码为 6493b0ef2af1a074a5883ac71b2fdfffd7b81c46。六个原生平台均已完成[构建与原生测试](https://github.com/LIghtJUNction/ssmcp/actions/runs/48296325416)，Android 模块使用同一源码。18 份制品的大小、SHA-256 与构建身份记录在 RELEASE-MANIFEST.json。\n\nLinux 构建包含真实隔离接收器和发布端之间的公网 HTTPS 文件接收、原有上传下载及设备间复制回归。更新过程中保留现有配置、凭据与权限；服务重启会重建连接，进行中的内存任务须重新创建。\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.18.2",
         "immutable": true,
-        "name": "SSMCP v0.17.0 — Receive ChatGPT files through MCP",
+        "name": "SSMCP v0.18.2 — Modular configuration directories",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -19148,15 +19153,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.17.0",
-          "versionCode": "1700"
+          "version": "v0.18.2",
+          "versionCode": "1802"
         },
-        "publishedAt": "2026-12-09T01:14:40Z",
-        "releaseId": 474545927,
-        "tag": "v0.17.0",
-        "tagCommit": "742bd574e823cc1d6f63357dabd9b656d8c66ee9",
-        "version": "v0.17.0",
-        "versionCode": 1700
+        "publishedAt": "2026-12-09T12:04:06Z",
+        "releaseId": 475122777,
+        "tag": "v0.18.2",
+        "tagCommit": "6493b0ef2af1a074a5883ac71b2fdfffd7b81c46",
+        "version": "v0.18.2",
+        "versionCode": 1802
       },
       "stars": {
         "count": 14,
@@ -20239,8 +20244,8 @@
         "versionCode": 101600
       },
       "stars": {
-        "count": 30,
-        "fetchedAt": "2026-12-07T11:48:38.478Z",
+        "count": 31,
+        "fetchedAt": "2026-12-09T12:04:10.472Z",
         "fullName": "VD171/VD-dropbear",
         "repositoryId": 1456819764,
         "verified": "self"
@@ -22764,8 +22769,8 @@
         "versionCode": 239
       },
       "stars": {
-        "count": 43,
-        "fetchedAt": "2026-12-06T16:48:18.173Z",
+        "count": 44,
+        "fetchedAt": "2026-12-09T12:04:10.472Z",
         "fullName": "XiaoTong6666/zygisk_fusehide",
         "repositoryId": 1417162951,
         "verified": "self"
