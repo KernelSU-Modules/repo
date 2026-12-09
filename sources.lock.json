@@ -2609,8 +2609,8 @@
         "versionCode": 50210
       },
       "stars": {
-        "count": 79,
-        "fetchedAt": "2026-12-06T19:21:17.782Z",
+        "count": 80,
+        "fetchedAt": "2026-12-09T09:56:38.698Z",
         "fullName": "Eikeitsu/CertBridge",
         "repositoryId": 1306329220,
         "verified": "self"
@@ -4603,17 +4603,50 @@
       "fullName": "Eikeitsu/QSC-Battery",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-09T07:26:55.861Z",
-        "lastSuccessAt": "2026-12-09T07:26:55.861Z",
+        "lastAttemptAt": "2026-12-09T09:56:38.698Z",
+        "lastSuccessAt": "2026-12-09T09:56:38.698Z",
         "message": null,
         "status": "ok"
       },
       "id": "QSC_Battery",
       "installationId": 170267359,
-      "maxStableVersionCode": 2026120701,
-      "maxVersionCode": 2026120701,
+      "maxStableVersionCode": 2026120901,
+      "maxVersionCode": 2026120901,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:2281929bd6d7cbcdc562fb0c517f7f59a31a026c70a04c8345c992288a4ac05c",
+            "id": 854755818,
+            "name": "QSC-Battery_v2026.12.09-full.zip",
+            "sha256": "2281929bd6d7cbcdc562fb0c517f7f59a31a026c70a04c8345c992288a4ac05c",
+            "size": 4852672,
+            "url": "https://github.com/Eikeitsu/QSC-Battery/releases/download/v2026.12.09/QSC-Battery_v2026.12.09-full.zip"
+          },
+          "body": "## 下载哪个？\n\n- **多数人**：`QSC-Battery_v*-full.zip`（双守护 + WebUI，可内嵌伴侣 APP；在线更新也指向它）\n- **只要脚本、包要小**：`…-lite.zip`（无 WebUI / 无内嵌 APK / 无守护）\n- **其它模块包**：`-rust` / `-c` 只带对应守护；`-sh` 有 WebUI、守护可后装\n- **`QSC-Battery_v*.apk`**：伴侣 APP；非 lite 模块刷入时也可选装，不必单独下\n- **`qscd-rust-*` / `qscd-c-*`**：事件守护单文件；一般由 full 自带或 WebUI 下载，**不要当模块刷**\n\n完整说明：[安装与升级](https://eikeitsu.github.io/QSC-Battery/guide/install.html)\n\n## 更新说明\n\n### 中文\n\n> 关于最近添加的请求适配功能，最近 GitHub 上收到了很多 issues，但是貌似有一些机型是已适配的，如果真的需要请求适配可以在请求适配之后到对应的机型 issues 下留言，及时与开发者沟通，目前已收到 20 多个机型适配但是没有真人留言，无法跟进对应的机型适配\n> 关于 bug 反馈，如果机型已适配，只是有 bug，请通过缺陷反馈创建 issues，本模块是基于 qsc 定量停充_独立开关版模块全面重构的，难免有一些 bug，开发者只有 Redmi K60 与 REDMI K90 Ultra 两台手机用于测试，其它机型资料来自社区用户提供\n\n- **国际化**：模块支持中英文多语言\n- **移除「停充持锁」**（`stop_hold_wakelock`）：K90U 及其它小米新机型的新停充方案不需要持锁；魅族问题也无法靠持锁解决，且 auto 在 MCA 机息屏时会挡 Doze。升级后残留的内核锁会在安装时释放。当初引入这个功能的目的是为了解决魅族的一些问题，但是由于缺少有效日志文件，并没有解决问题，魅族用户在使用过程中遇到问题请到 Github 真人反馈，目前只有 MEIZU 20/Pro 两个机型的 issues，并且缺少机型诊断信息，无法完成适配\n- **「拔线立刻还原节点」更名为「拔线恢复充电」**：仅改名，行为不变。\n- **「温控开关 / 温控停充」统一为「温度停充」**（WebUI、策略名、日志标签、模块日志）：仅改名，行为不变；用以区分系统温控，本模块不涉及任何系统温控文件。\n\n### English\n\n> Regarding the recently added device adaptation requests: GitHub has received many issues lately, but some of these devices are already adapted. If you really need a device adaptation, please leave a comment under the corresponding device issue after submitting the request so you can communicate with the developers in time. So far we have received requests for more than 20 devices, but none of them have a real person commenting, so we cannot follow up on those device adaptations.\n> Regarding bug reports: if the device is already adapted and only has a bug, please open an issue using the bug report template. This module is a full rewrite of the QuantitativeStopCharging_switch_magisk, so some bugs are unavoidable. The developers only have a Redmi K60 and a REDMI K90 Ultra for testing; data for other devices comes from community users.\n\n- **i18n**: Multilingual support (zh-CN / en-US) across WebUI, companion app, and module scripts\n- **Removed \"Stop wakelock\"** (`stop_hold_wakelock`): The new stop route on K90U and other new Xiaomi models does not need a wakelock. A wakelock also did not solve the Meizu issue, and on MCA devices `auto` blocked Doze while the screen was off. Any leftover kernel wakelock is released on install. The feature was originally added to address some Meizu problems, but without usable log files it never resolved them. Meizu users who run into problems, please report them on GitHub. So far there are only issues for two models, MEIZU 20/Pro, and without device diagnostics the adaptation cannot be completed.\n- **Renamed \"Restore nodes immediately when unplugged\" to \"Resume charging on unplug\"**: label only, behavior unchanged.\n- **Unified \"Temperature control\" and \"Temp stop\" as \"Temperature stop\"** (WebUI, strategy name, log badges, module logs): label only, behavior unchanged. This avoids confusion with system thermal control: this module does not touch any system thermal files.\n\n<!-- qsc:versionCode=2026120901 -->\nversionCode=2026120901\n\n\n**Full Changelog**: https://github.com/Eikeitsu/QSC-Battery/compare/v2026.12.07...v2026.12.09",
+          "htmlUrl": "https://github.com/Eikeitsu/QSC-Battery/releases/tag/v2026.12.09",
+          "immutable": true,
+          "name": "i18n",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon.png",
+            "author": "top大佬, 许小墨",
+            "banner": "banner.png",
+            "description": "[🔎启动中 | 等待开机就绪] 电量/温度停充；电流控制为安装时可选。配置：config/config.conf，日志：data/log.log。",
+            "id": "QSC_Battery",
+            "name": "充电控制",
+            "updateJson": "https://eikeitsu.github.io/QSC-Battery/update.json",
+            "version": "2026.12.09",
+            "versionCode": "2026120901",
+            "webuiIcon": "icon.png"
+          },
+          "publishedAt": "2026-12-09T09:56:16Z",
+          "releaseId": 474973909,
+          "tag": "v2026.12.09",
+          "tagCommit": "d3dc5777e0c4678ff4157d77002d724dfbf973a3",
+          "version": "2026.12.09",
+          "versionCode": 2026120901
+        },
         {
           "asset": {
             "digest": "sha256:7891785b9b69a386e62947c3cf7c6a334f9e55e1f2beade23377cd03e13bf74c",
@@ -5006,21 +5039,25 @@
         "472149423": {
           "checkedAt": "2026-12-07T10:46:03.362Z",
           "ok": true
+        },
+        "474973909": {
+          "checkedAt": "2026-12-09T09:56:38.698Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:7891785b9b69a386e62947c3cf7c6a334f9e55e1f2beade23377cd03e13bf74c",
-          "id": 845093681,
-          "name": "QSC-Battery_v2026.12.07-full.zip",
-          "sha256": "7891785b9b69a386e62947c3cf7c6a334f9e55e1f2beade23377cd03e13bf74c",
-          "size": 4763016,
-          "url": "https://github.com/Eikeitsu/QSC-Battery/releases/download/v2026.12.07/QSC-Battery_v2026.12.07-full.zip"
+          "digest": "sha256:2281929bd6d7cbcdc562fb0c517f7f59a31a026c70a04c8345c992288a4ac05c",
+          "id": 854755818,
+          "name": "QSC-Battery_v2026.12.09-full.zip",
+          "sha256": "2281929bd6d7cbcdc562fb0c517f7f59a31a026c70a04c8345c992288a4ac05c",
+          "size": 4852672,
+          "url": "https://github.com/Eikeitsu/QSC-Battery/releases/download/v2026.12.09/QSC-Battery_v2026.12.09-full.zip"
         },
-        "body": "## 下载哪个？\n\n- **多数人**：`QSC-Battery_v*-full.zip`（双守护 + WebUI，可内嵌伴侣 APP；在线更新也指向它）\n- **只要脚本、包要小**：`…-lite.zip`（无 WebUI / 无内嵌 APK / 无守护）\n- **其它模块包**：`-rust` / `-c` 只带对应守护；`-sh` 有 WebUI、守护可后装\n- **`QSC-Battery_v*.apk`**：伴侣 APP；非 lite 模块刷入时也可选装，不必单独下\n- **`qscd-rust-*` / `qscd-c-*`**：事件守护单文件；一般由 full 自带或 WebUI 下载，**不要当模块刷**\n\n完整说明：[安装与升级](https://eikeitsu.github.io/QSC-Battery/guide/install.html)\n\n## 更新说明\n\n- **修复**：修复到达设置恢复充电的定量阈值时无法恢复充电的问题\n- **qscd能力**：增强qscd能力，从而减少shell脚本轮询\n\n<!-- qsc:versionCode=2026120701 -->\nversionCode=2026120701\n\n\n## What's Changed\n* [device-db-batch] 自动机型资料入库 by @Eikeitsu in https://github.com/Eikeitsu/QSC-Battery/pull/24\n\n## New Contributors\n* @Eikeitsu made their first contribution in https://github.com/Eikeitsu/QSC-Battery/pull/24\n\n**Full Changelog**: https://github.com/Eikeitsu/QSC-Battery/compare/v2026.12.05...v2026.12.07",
-        "htmlUrl": "https://github.com/Eikeitsu/QSC-Battery/releases/tag/v2026.12.07",
+        "body": "## 下载哪个？\n\n- **多数人**：`QSC-Battery_v*-full.zip`（双守护 + WebUI，可内嵌伴侣 APP；在线更新也指向它）\n- **只要脚本、包要小**：`…-lite.zip`（无 WebUI / 无内嵌 APK / 无守护）\n- **其它模块包**：`-rust` / `-c` 只带对应守护；`-sh` 有 WebUI、守护可后装\n- **`QSC-Battery_v*.apk`**：伴侣 APP；非 lite 模块刷入时也可选装，不必单独下\n- **`qscd-rust-*` / `qscd-c-*`**：事件守护单文件；一般由 full 自带或 WebUI 下载，**不要当模块刷**\n\n完整说明：[安装与升级](https://eikeitsu.github.io/QSC-Battery/guide/install.html)\n\n## 更新说明\n\n### 中文\n\n> 关于最近添加的请求适配功能，最近 GitHub 上收到了很多 issues，但是貌似有一些机型是已适配的，如果真的需要请求适配可以在请求适配之后到对应的机型 issues 下留言，及时与开发者沟通，目前已收到 20 多个机型适配但是没有真人留言，无法跟进对应的机型适配\n> 关于 bug 反馈，如果机型已适配，只是有 bug，请通过缺陷反馈创建 issues，本模块是基于 qsc 定量停充_独立开关版模块全面重构的，难免有一些 bug，开发者只有 Redmi K60 与 REDMI K90 Ultra 两台手机用于测试，其它机型资料来自社区用户提供\n\n- **国际化**：模块支持中英文多语言\n- **移除「停充持锁」**（`stop_hold_wakelock`）：K90U 及其它小米新机型的新停充方案不需要持锁；魅族问题也无法靠持锁解决，且 auto 在 MCA 机息屏时会挡 Doze。升级后残留的内核锁会在安装时释放。当初引入这个功能的目的是为了解决魅族的一些问题，但是由于缺少有效日志文件，并没有解决问题，魅族用户在使用过程中遇到问题请到 Github 真人反馈，目前只有 MEIZU 20/Pro 两个机型的 issues，并且缺少机型诊断信息，无法完成适配\n- **「拔线立刻还原节点」更名为「拔线恢复充电」**：仅改名，行为不变。\n- **「温控开关 / 温控停充」统一为「温度停充」**（WebUI、策略名、日志标签、模块日志）：仅改名，行为不变；用以区分系统温控，本模块不涉及任何系统温控文件。\n\n### English\n\n> Regarding the recently added device adaptation requests: GitHub has received many issues lately, but some of these devices are already adapted. If you really need a device adaptation, please leave a comment under the corresponding device issue after submitting the request so you can communicate with the developers in time. So far we have received requests for more than 20 devices, but none of them have a real person commenting, so we cannot follow up on those device adaptations.\n> Regarding bug reports: if the device is already adapted and only has a bug, please open an issue using the bug report template. This module is a full rewrite of the QuantitativeStopCharging_switch_magisk, so some bugs are unavoidable. The developers only have a Redmi K60 and a REDMI K90 Ultra for testing; data for other devices comes from community users.\n\n- **i18n**: Multilingual support (zh-CN / en-US) across WebUI, companion app, and module scripts\n- **Removed \"Stop wakelock\"** (`stop_hold_wakelock`): The new stop route on K90U and other new Xiaomi models does not need a wakelock. A wakelock also did not solve the Meizu issue, and on MCA devices `auto` blocked Doze while the screen was off. Any leftover kernel wakelock is released on install. The feature was originally added to address some Meizu problems, but without usable log files it never resolved them. Meizu users who run into problems, please report them on GitHub. So far there are only issues for two models, MEIZU 20/Pro, and without device diagnostics the adaptation cannot be completed.\n- **Renamed \"Restore nodes immediately when unplugged\" to \"Resume charging on unplug\"**: label only, behavior unchanged.\n- **Unified \"Temperature control\" and \"Temp stop\" as \"Temperature stop\"** (WebUI, strategy name, log badges, module logs): label only, behavior unchanged. This avoids confusion with system thermal control: this module does not touch any system thermal files.\n\n<!-- qsc:versionCode=2026120901 -->\nversionCode=2026120901\n\n\n**Full Changelog**: https://github.com/Eikeitsu/QSC-Battery/compare/v2026.12.07...v2026.12.09",
+        "htmlUrl": "https://github.com/Eikeitsu/QSC-Battery/releases/tag/v2026.12.09",
         "immutable": true,
-        "name": "hotfix-qscd",
+        "name": "i18n",
         "prerelease": false,
         "prop": {
           "actionIcon": "icon.png",
@@ -5030,16 +5067,16 @@
           "id": "QSC_Battery",
           "name": "充电控制",
           "updateJson": "https://eikeitsu.github.io/QSC-Battery/update.json",
-          "version": "2026.12.07",
-          "versionCode": "2026120701",
+          "version": "2026.12.09",
+          "versionCode": "2026120901",
           "webuiIcon": "icon.png"
         },
-        "publishedAt": "2026-12-07T10:45:28Z",
-        "releaseId": 472149423,
-        "tag": "v2026.12.07",
-        "tagCommit": "de99cf180baf9716a278f0cf4bae61cfa90d3604",
-        "version": "2026.12.07",
-        "versionCode": 2026120701
+        "publishedAt": "2026-12-09T09:56:16Z",
+        "releaseId": 474973909,
+        "tag": "v2026.12.09",
+        "tagCommit": "d3dc5777e0c4678ff4157d77002d724dfbf973a3",
+        "version": "2026.12.09",
+        "versionCode": 2026120901
       },
       "stars": {
         "count": 90,
