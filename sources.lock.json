@@ -12994,8 +12994,8 @@
         "versionCode": 40005
       },
       "stars": {
-        "count": 50,
-        "fetchedAt": "2026-12-06T00:51:03.400Z",
+        "count": 51,
+        "fetchedAt": "2026-12-09T05:12:02.925Z",
         "fullName": "cyanmint/lkm4ctr",
         "repositoryId": 1313308146,
         "verified": "self"
@@ -20467,17 +20467,47 @@
       "fullName": "VD171/VD-Installer",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-07T20:29:02.672Z",
-        "lastSuccessAt": "2026-12-07T20:29:02.672Z",
+        "lastAttemptAt": "2026-12-09T05:12:02.925Z",
+        "lastSuccessAt": "2026-12-09T05:12:02.925Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdinstaller",
       "installationId": 186637840,
-      "maxStableVersionCode": 100800,
-      "maxVersionCode": 100800,
+      "maxStableVersionCode": 100900,
+      "maxVersionCode": 100900,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:be6152530aaffcf7cad71697b762bff0a3ed5d6718c82d282b651be6d0b2eb5b",
+            "id": 853832891,
+            "name": "VD-Installer-v1.09-universal.zip",
+            "sha256": "be6152530aaffcf7cad71697b762bff0a3ed5d6718c82d282b651be6d0b2eb5b",
+            "size": 4102365,
+            "url": "https://github.com/VD171/VD-Installer/releases/download/v1.09/VD-Installer-v1.09-universal.zip"
+          },
+          "body": "- A backgrounded install no longer stalls if another operation is wedged. The cleanup step that checks whether a sibling operation is still running now gives up after a few seconds instead of waiting forever, so the busy marker and the wakelock are always released.\n- The Updates tab now follows the light and dark theme for its secondary text and its warning highlight, instead of fixed colors.\n- Documentation cross-links now resolve correctly on the web, they were missing the file extension.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.09",
+          "immutable": true,
+          "name": "v1.09",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
+            "id": "vdinstaller",
+            "name": "VDInstaller",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Installer/main/module/update.json",
+            "version": "v1.09",
+            "versionCode": "100900"
+          },
+          "publishedAt": "2026-12-09T05:11:40Z",
+          "releaseId": 474712800,
+          "tag": "v1.09",
+          "tagCommit": "663cd9211eda95b26ff44005e0ed04e2c27efb25",
+          "version": "v1.09",
+          "versionCode": 100900
+        },
         {
           "asset": {
             "digest": "sha256:5405a634ccaf14753c50b0fa183d76cdeb5d87ba7555410549cd9d56f8aec3a9",
@@ -20680,21 +20710,25 @@
         "472847464": {
           "checkedAt": "2026-12-07T20:29:02.672Z",
           "ok": true
+        },
+        "474712800": {
+          "checkedAt": "2026-12-09T05:12:02.925Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:5405a634ccaf14753c50b0fa183d76cdeb5d87ba7555410549cd9d56f8aec3a9",
-          "id": 847243103,
-          "name": "VD-Installer-v1.08-universal.zip",
-          "sha256": "5405a634ccaf14753c50b0fa183d76cdeb5d87ba7555410549cd9d56f8aec3a9",
-          "size": 4101783,
-          "url": "https://github.com/VD171/VD-Installer/releases/download/v1.08/VD-Installer-v1.08-universal.zip"
+          "digest": "sha256:be6152530aaffcf7cad71697b762bff0a3ed5d6718c82d282b651be6d0b2eb5b",
+          "id": 853832891,
+          "name": "VD-Installer-v1.09-universal.zip",
+          "sha256": "be6152530aaffcf7cad71697b762bff0a3ed5d6718c82d282b651be6d0b2eb5b",
+          "size": 4102365,
+          "url": "https://github.com/VD171/VD-Installer/releases/download/v1.09/VD-Installer-v1.09-universal.zip"
         },
-        "body": "- The flashless self-update now runs on boot as intended. An earlier build left the boot check inert because it never set the update engine environment, so updates only applied from the Updates tab. The boot path self-updates the fleet again.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.08",
+        "body": "- A backgrounded install no longer stalls if another operation is wedged. The cleanup step that checks whether a sibling operation is still running now gives up after a few seconds instead of waiting forever, so the busy marker and the wakelock are always released.\n- The Updates tab now follows the light and dark theme for its secondary text and its warning highlight, instead of fixed colors.\n- Documentation cross-links now resolve correctly on the web, they were missing the file extension.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.09",
         "immutable": true,
-        "name": "v1.08",
+        "name": "v1.09",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -20702,15 +20736,15 @@
           "id": "vdinstaller",
           "name": "VDInstaller",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Installer/main/module/update.json",
-          "version": "v1.08",
-          "versionCode": "100800"
+          "version": "v1.09",
+          "versionCode": "100900"
         },
-        "publishedAt": "2026-12-07T20:27:31Z",
-        "releaseId": 472847464,
-        "tag": "v1.08",
-        "tagCommit": "466196b6b3dd1085903c784de3b9bc617302985a",
-        "version": "v1.08",
-        "versionCode": 100800
+        "publishedAt": "2026-12-09T05:11:40Z",
+        "releaseId": 474712800,
+        "tag": "v1.09",
+        "tagCommit": "663cd9211eda95b26ff44005e0ed04e2c27efb25",
+        "version": "v1.09",
+        "versionCode": 100900
       },
       "stars": {
         "count": 37,
