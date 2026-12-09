@@ -18588,46 +18588,16 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-09T23:26:13.102Z",
-        "lastSuccessAt": "2026-12-09T23:26:13.102Z",
+        "lastAttemptAt": "2026-12-09T23:30:23.634Z",
+        "lastSuccessAt": "2026-12-09T23:30:23.634Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 1802,
+      "maxStableVersionCode": 1804,
       "maxVersionCode": 1804,
-      "prerelease": {
-        "asset": {
-          "digest": "sha256:568d4c734d86b8cd9fb7927d993fd7d4511ffa99cb80726786b49ab564d8eeec",
-          "id": 857729738,
-          "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "568d4c734d86b8cd9fb7927d993fd7d4511ffa99cb80726786b49ab564d8eeec",
-          "size": 2113529,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.18.4/ssmcp-magisk-arm64.zip"
-        },
-        "body": "# SSMCP v0.18.4\n\n## 文件引用兼容性\n\n旧版按字符白名单校验平台文件标识符，可能在下载前拒绝已经展开的文件引用。本版将 `file_id` 视为不透明来源元数据，限制长度为 4096 字节，不再要求特定字符格式。常规文件 ID 在传输回执中保持可读；其他值以 SHA-256 指纹记录，避免回显本地路径、控制字符或签名 URL。\n\n该标识符不参与授权、源地址选择或目标路径解析。未展开的文件参数仍会被拒绝。HTTPS、证书验证、SSRF 防护、挂载权限、覆盖规则、8 GiB 上限和文件完整性校验保持不变。\n\n新增对非标准标识符、元数据脱敏和超长输入的回归用例，以及通过真实 MCP 和发布端接收带非标准标识符文件的集成用例。实际平台文件引用的兼容性以部署后的端到端验收为准。\n\n[文件传输说明](file-transfer.md#receive-a-chatgpt-file)\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.18.4",
-        "immutable": true,
-        "name": "SSMCP v0.18.4",
-        "prerelease": true,
-        "prop": {
-          "author": "LIghtJUNction",
-          "description": "❌ Stopped",
-          "id": "ssmcp",
-          "metamodule": "false",
-          "name": "SSMCP",
-          "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.18.4",
-          "versionCode": "1804"
-        },
-        "publishedAt": "2026-12-09T23:26:19Z",
-        "releaseId": 475957407,
-        "tag": "v0.18.4",
-        "tagCommit": "5a5ffc9927519b81b7401601ad2353e37a853147",
-        "version": "v0.18.4",
-        "versionCode": 1804
-      },
+      "prerelease": null,
       "releases": [
         {
           "asset": {
@@ -18642,7 +18612,7 @@
           "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.18.4",
           "immutable": true,
           "name": "SSMCP v0.18.4",
-          "prerelease": true,
+          "prerelease": false,
           "prop": {
             "author": "LIghtJUNction",
             "description": "❌ Stopped",
@@ -19221,17 +19191,17 @@
       },
       "stable": {
         "asset": {
-          "digest": "sha256:2a71879563be51ac06581ece91b53e8359ac83521c92fa7ed7cb40ba2d767521",
-          "id": 855203434,
+          "digest": "sha256:568d4c734d86b8cd9fb7927d993fd7d4511ffa99cb80726786b49ab564d8eeec",
+          "id": 857729738,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "2a71879563be51ac06581ece91b53e8359ac83521c92fa7ed7cb40ba2d767521",
-          "size": 2113313,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.18.2/ssmcp-magisk-arm64.zip"
+          "sha256": "568d4c734d86b8cd9fb7927d993fd7d4511ffa99cb80726786b49ab564d8eeec",
+          "size": 2113529,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.18.4/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.18.2\n\n## 按模块拆分配置\n\n本版支持与主配置相邻的 `.d` 目录：`config.toml` 对应 `config.d/`，`-F work.toml` 对应 `work.d/`。主文件先加载，再按文件名读取目录内非隐藏的普通 `*.toml` 文件。子目录、符号链接和其他后缀不参与加载；将片段改名为 `.toml.disabled` 即可停用。\n\n模块通过现有 `resources`、`mounts` 和 `imports` 声明接入。所有相对路径仍以主配置所在目录为基准。重复显式配置报出冲突文件；同一 host 的不同字段可以分散在不同片段，单个命名 resource 保持完整定义，imports 按顺序追加。\n\n普通发布端和 Magisk 发布端会检测片段的增删改名与内容变化，每 500 ms 采样一次，连续两次一致后更新挂载。无效配置保留最后有效挂载；连接参数和设备名变更需要重启。系统级 systemd 服务使用私有运行时快照，重启时读取最新配置。\n\n[目录规则、冲突处理和示例](https://github.com/LIghtJUNction/ssmcp/blob/v0.18.2/docs/configuration.d.md)\n\n## 配置检查与 Magisk 同步\n\n跨平台命令 `ssmcp -F FILE --check-config` 校验配置结构并列出来源文件，检查过程不执行资源，也不发起登录。主配置编辑器按组合结果校验，保存时保留片段文件。\n\nMagisk 模块在 `/data/adb/ssmcp/config.d/` 创建权限为 `0700` 的目录，升级保留现有片段。Action 菜单识别片段内的连接与设备名称；服务器身份确认绑定当时的主文件和片段快照，配置变化后需重新确认当前身份。\n\n## 设备间文件传输\n\n本版沿用 v0.16.0 提供的设备间复制：在根 MCP shell 中调用 `transfer 源路径 目标路径`。数据由源设备经接收端流式转发到目标设备，文件内容无需进入模型沙箱或 MCP JSON。\n\n用 `transfer status ID` 查询进度，状态为 `complete` 时目标已完成长度、SHA-256 校验和发布。暂停任务可在原传输状态有效时通过 `transfer resume ID` 继续；服务重启后重新创建任务。默认不覆盖已有文件。\n\n[设备互传、恢复条件和权限](https://github.com/LIghtJUNction/ssmcp/blob/v0.18.2/docs/file-transfer.md#copy-between-connected-devices)\n\n## 验证记录\n\n正式构建、发布和六台设备安装结果见[发布验证记录](https://github.com/LIghtJUNction/ssmcp/blob/64bba43b4a32e84a76300ece79ca7d39a9059277/docs/validation-0.18.2.md)。本说明描述功能和使用规则。\n\n## 发布记录\n\n冻结源码为 6493b0ef2af1a074a5883ac71b2fdfffd7b81c46。六个原生平台均已完成[构建与原生测试](https://github.com/LIghtJUNction/ssmcp/actions/runs/48296325416)，Android 模块使用同一源码。18 份制品的大小、SHA-256 与构建身份记录在 RELEASE-MANIFEST.json。\n\nLinux 构建包含真实隔离接收器和发布端之间的公网 HTTPS 文件接收、原有上传下载及设备间复制回归。更新过程中保留现有配置、凭据与权限；服务重启会重建连接，进行中的内存任务须重新创建。\n\n六台在线设备及两个独立接收端均已升级到 0.18.2，Magisk 模块版本为 v0.18.2 / 1802，AUR 两个包为 0.18.2-1。真实设备互传的结果、一次手机源文件准备失败与原文件重试成功的记录，均见上述验证报告。\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.18.2",
+        "body": "# SSMCP v0.18.4\n\n## 文件引用兼容性\n\n旧版按字符白名单校验平台文件标识符，可能在下载前拒绝已经展开的文件引用。本版将 `file_id` 视为不透明来源元数据，限制长度为 4096 字节，不再要求特定字符格式。常规文件 ID 在传输回执中保持可读；其他值以 SHA-256 指纹记录，避免回显本地路径、控制字符或签名 URL。\n\n该标识符不参与授权、源地址选择或目标路径解析。未展开的文件参数仍会被拒绝。HTTPS、证书验证、SSRF 防护、挂载权限、覆盖规则、8 GiB 上限和文件完整性校验保持不变。\n\n新增对非标准标识符、元数据脱敏和超长输入的回归用例，以及通过真实 MCP 和发布端接收带非标准标识符文件的集成用例。实际平台文件引用的兼容性以部署后的端到端验收为准。\n\n[文件传输说明](file-transfer.md#receive-a-chatgpt-file)\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.18.4",
         "immutable": true,
-        "name": "SSMCP v0.18.2 — Modular configuration directories",
+        "name": "SSMCP v0.18.4",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -19240,15 +19210,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.18.2",
-          "versionCode": "1802"
+          "version": "v0.18.4",
+          "versionCode": "1804"
         },
-        "publishedAt": "2026-12-09T12:04:06Z",
-        "releaseId": 475122777,
-        "tag": "v0.18.2",
-        "tagCommit": "6493b0ef2af1a074a5883ac71b2fdfffd7b81c46",
-        "version": "v0.18.2",
-        "versionCode": 1802
+        "publishedAt": "2026-12-09T23:26:19Z",
+        "releaseId": 475957407,
+        "tag": "v0.18.4",
+        "tagCommit": "5a5ffc9927519b81b7401601ad2353e37a853147",
+        "version": "v0.18.4",
+        "versionCode": 1804
       },
       "stars": {
         "count": 14,
