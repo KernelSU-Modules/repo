@@ -1498,7 +1498,7 @@
     "COPG-VD": {
       "content": {
         "blobs": {
-          "README.md": "67945b67bc96a0809b037726f02f9751e107d5d8",
+          "README.md": "125c629066d13af689dc8173960fc381f4a39bc5",
           "docs/screenshots/en/device.png": "4dba4f4f0e1e9650bf430ef43b7b95bdb98b4cbb",
           "docs/screenshots/en/spoofing.png": "ae704a96ae952c52f93c9e78430159530afab014",
           "docs/screenshots/en/system.png": "b51806b6f208e28ad7966211b7e9d4402022ad8a",
@@ -1507,10 +1507,10 @@
           "module.yaml": "aa3f5b98552f6d4d8afa48ee076988f3914db026",
           "module/webroot/icon.png": "49a308b480838015800e0953844c4430ef44b4e3"
         },
-        "commit": "4a04aca0faf76bcd0d4467aab38808682a6b3c5f",
-        "fetchedAt": "2026-12-07T19:08:58.485Z",
+        "commit": "97aae380bf856fac6e122b794e683332d83128f5",
+        "fetchedAt": "2026-12-09T17:14:37.690Z",
         "files": {
-          "README.md": "98837412be8ae7e75e2bfe8a54123f5e1a912f4775c81589c766c42955f86ef4",
+          "README.md": "56cf6866bb2449faac6f58bf11ae7b00b6d3bf541a9fb3040efc9a00285ea82d",
           "docs/screenshots/en/device.png": "716ae004ae8fff0ab98853abd0423d0f1f2e37dfa57a4106aa463c17fa5227fb",
           "docs/screenshots/en/spoofing.png": "1d3918dca4ad59093a83df07e0306ff456c2516c0970ecf378e78637f240d05f",
           "docs/screenshots/en/system.png": "159d6a366bc9c266b3b64933e472c3d67f16727ee251b0cb52b896fdedff79ed",
@@ -1525,8 +1525,8 @@
       "fullName": "VD171/COPG-VD",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-07T19:08:58.485Z",
-        "lastSuccessAt": "2026-12-07T19:08:58.485Z",
+        "lastAttemptAt": "2026-12-09T17:14:37.690Z",
+        "lastSuccessAt": "2026-12-09T17:14:37.690Z",
         "message": null,
         "status": "ok"
       },
@@ -1771,8 +1771,8 @@
         "versionCode": 602000
       },
       "stars": {
-        "count": 192,
-        "fetchedAt": "2026-12-08T19:19:23.223Z",
+        "count": 193,
+        "fetchedAt": "2026-12-09T17:14:37.690Z",
         "fullName": "VD171/COPG-VD",
         "repositoryId": 1120312669,
         "verified": "self"
@@ -20330,17 +20330,48 @@
       "fullName": "VD171/VD-Google",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-08T20:39:45.102Z",
-        "lastSuccessAt": "2026-12-08T20:39:45.102Z",
+        "lastAttemptAt": "2026-12-09T17:14:37.690Z",
+        "lastSuccessAt": "2026-12-09T17:14:37.690Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdgoogle",
       "installationId": 186637840,
-      "maxStableVersionCode": 101602,
-      "maxVersionCode": 101602,
+      "maxStableVersionCode": 101603,
+      "maxVersionCode": 101603,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:19b8f84879579116a79048bd73112f4a66e5cd8fd93dddf435d7d29fffd72f1d",
+            "id": 856397486,
+            "name": "VDGoogle-WebUI-v1.16.3.zip",
+            "sha256": "19b8f84879579116a79048bd73112f4a66e5cd8fd93dddf435d7d29fffd72f1d",
+            "size": 4812702,
+            "url": "https://github.com/VD171/VD-Google/releases/download/v1.16.3/VDGoogle-WebUI-v1.16.3.zip"
+          },
+          "body": "\n- Fixed a regression in 1.16.2 where the app could fail to get root on some setups; root access is restored.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.16.3",
+          "immutable": true,
+          "name": "VD Google v1.16.3",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. No internet. Open the WebUI from your root manager.",
+            "id": "vdgoogle",
+            "minMagisk": "20400",
+            "name": "VD Google",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
+            "version": "v1.16.3",
+            "versionCode": "101603"
+          },
+          "publishedAt": "2026-12-09T17:14:07Z",
+          "releaseId": 475550503,
+          "tag": "v1.16.3",
+          "tagCommit": "ac8671546d31e3a70c4f0af94ccbcb89e426b8ec",
+          "version": "v1.16.3",
+          "versionCode": 101603
+        },
         {
           "asset": {
             "digest": "sha256:6ce3970fbbd4f41235977f6953f3b65cdd6e431a92b25867e3eafe36fed53be4",
@@ -20485,21 +20516,25 @@
         "474306304": {
           "checkedAt": "2026-12-08T20:39:45.102Z",
           "ok": true
+        },
+        "475550503": {
+          "checkedAt": "2026-12-09T17:14:37.690Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:6ce3970fbbd4f41235977f6953f3b65cdd6e431a92b25867e3eafe36fed53be4",
-          "id": 852208841,
-          "name": "VDGoogle-WebUI-v1.16.2.zip",
-          "sha256": "6ce3970fbbd4f41235977f6953f3b65cdd6e431a92b25867e3eafe36fed53be4",
-          "size": 4812700,
-          "url": "https://github.com/VD171/VD-Google/releases/download/v1.16.2/VDGoogle-WebUI-v1.16.2.zip"
+          "digest": "sha256:19b8f84879579116a79048bd73112f4a66e5cd8fd93dddf435d7d29fffd72f1d",
+          "id": 856397486,
+          "name": "VDGoogle-WebUI-v1.16.3.zip",
+          "sha256": "19b8f84879579116a79048bd73112f4a66e5cd8fd93dddf435d7d29fffd72f1d",
+          "size": 4812702,
+          "url": "https://github.com/VD171/VD-Google/releases/download/v1.16.3/VDGoogle-WebUI-v1.16.3.zip"
         },
-        "body": "\n- The diagnostics export now reports the real \"fresh in the last 30 days\" capability-cache count instead of always showing the total.\n- Clearing the Wallet security check now keeps the file's original owner and permissions, so it works reliably on stricter ROMs.\n- Reading your data is faster: each database is copied once per refresh instead of once per query.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.16.2",
+        "body": "\n- Fixed a regression in 1.16.2 where the app could fail to get root on some setups; root access is restored.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.16.3",
         "immutable": true,
-        "name": "VD Google v1.16.2",
+        "name": "VD Google v1.16.3",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -20508,15 +20543,15 @@
           "minMagisk": "20400",
           "name": "VD Google",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
-          "version": "v1.16.2",
-          "versionCode": "101602"
+          "version": "v1.16.3",
+          "versionCode": "101603"
         },
-        "publishedAt": "2026-12-08T20:39:18Z",
-        "releaseId": 474306304,
-        "tag": "v1.16.2",
-        "tagCommit": "e24b8ffefb420d47ad8cbb418f551670ca1c7528",
-        "version": "v1.16.2",
-        "versionCode": 101602
+        "publishedAt": "2026-12-09T17:14:07Z",
+        "releaseId": 475550503,
+        "tag": "v1.16.3",
+        "tagCommit": "ac8671546d31e3a70c4f0af94ccbcb89e426b8ec",
+        "version": "v1.16.3",
+        "versionCode": 101603
       },
       "stars": {
         "count": 162,
