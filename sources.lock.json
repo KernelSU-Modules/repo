@@ -21070,17 +21070,48 @@
       "fullName": "Rouyashiki/YukiZygisk",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-09T06:26:37.759Z",
-        "lastSuccessAt": "2026-12-09T06:26:37.759Z",
+        "lastAttemptAt": "2026-12-09T07:43:23.247Z",
+        "lastSuccessAt": "2026-12-09T07:43:23.247Z",
         "message": null,
         "status": "ok"
       },
       "id": "yukizygisk",
       "installationId": 170233846,
-      "maxStableVersionCode": 10181,
-      "maxVersionCode": 10181,
+      "maxStableVersionCode": 10183,
+      "maxVersionCode": 10183,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:68389d00181464ca7c9df02fb7dd6711afc72167682aeddf4a6bbb9b107a74d9",
+            "id": 854310411,
+            "name": "YukiZygisk-v0.6.0-10183-all-kmi-arm64-v8a.zip",
+            "sha256": "68389d00181464ca7c9df02fb7dd6711afc72167682aeddf4a6bbb9b107a74d9",
+            "size": 4061313,
+            "url": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48253670909/YukiZygisk-v0.6.0-10183-all-kmi-arm64-v8a.zip"
+          },
+          "body": "Automated all-KMI module build.\n\n- Version: `v0.6.0-10183`\n- Version code: `10183`\n- Ref: `main`\n- Commit: `e7d2aad0696ec5637a2ebc78b1665e2a0bdb9ade`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48253670909\n",
+          "htmlUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-48253670909",
+          "immutable": true,
+          "name": "YukiZygisk v0.6.0-10183 (CI 96)",
+          "prerelease": false,
+          "prop": {
+            "author": "Rouyashiki Developers",
+            "description": "Standalone kernel-level Zygisk",
+            "id": "yukizygisk",
+            "name": "YukiZygisk",
+            "updateJson": "https://yukizygiskupdates.rouyashiki.org/update.json",
+            "version": "v0.6.0-10183",
+            "versionCode": "10183",
+            "webuiIcon": "icon.png"
+          },
+          "publishedAt": "2026-12-09T07:43:00Z",
+          "releaseId": 474831549,
+          "tag": "ci-48253670909",
+          "tagCommit": "e7d2aad0696ec5637a2ebc78b1665e2a0bdb9ade",
+          "version": "v0.6.0-10183",
+          "versionCode": 10183
+        },
         {
           "asset": {
             "digest": "sha256:cef9506be0a6f6997930edc7b87f31a0ac9d31a4febd942dbbfc764d47050bec",
@@ -21359,37 +21390,6 @@
           "tagCommit": "59283826d9fd19f630c0e463f0c78798d4f8ad8c",
           "version": "v0.5.0-10170",
           "versionCode": 10170
-        },
-        {
-          "asset": {
-            "digest": "sha256:65eeb2c91b04d77de63ea3439c6aa3dd8c62e79a576eebb9464687a5461e5616",
-            "id": 826842136,
-            "name": "YukiZygisk-v0.5.0-10169-all-kmi-arm64-v8a.zip",
-            "sha256": "65eeb2c91b04d77de63ea3439c6aa3dd8c62e79a576eebb9464687a5461e5616",
-            "size": 3703117,
-            "url": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47093159516/YukiZygisk-v0.5.0-10169-all-kmi-arm64-v8a.zip"
-          },
-          "body": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10169`\n- Version code: `10169`\n- Ref: `main`\n- Commit: `cbd48333708f712d1b20c04d70063d3cd7c47415`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/47093159516\n",
-          "htmlUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-47093159516",
-          "immutable": true,
-          "name": "YukiZygisk v0.5.0-10169 (CI 84)",
-          "prerelease": false,
-          "prop": {
-            "author": "Rouyashiki Developers",
-            "description": "Standalone kernel-level Zygisk",
-            "id": "yukizygisk",
-            "name": "YukiZygisk",
-            "updateJson": "https://yukizygiskupdates.rouyashiki.org/update.json",
-            "version": "v0.5.0-10169",
-            "versionCode": "10169",
-            "webuiIcon": "icon.png"
-          },
-          "publishedAt": "2026-12-03T11:14:38Z",
-          "releaseId": 467629108,
-          "tag": "ci-47093159516",
-          "tagCommit": "cbd48333708f712d1b20c04d70063d3cd7c47415",
-          "version": "v0.5.0-10169",
-          "versionCode": 10169
         }
       ],
       "repositoryId": 1297024368,
@@ -21641,21 +21641,25 @@
         "474766881": {
           "checkedAt": "2026-12-09T06:26:37.759Z",
           "ok": true
+        },
+        "474831549": {
+          "checkedAt": "2026-12-09T07:43:23.247Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:cef9506be0a6f6997930edc7b87f31a0ac9d31a4febd942dbbfc764d47050bec",
-          "id": 854056158,
-          "name": "YukiZygisk-v0.5.1-10181-all-kmi-arm64-v8a.zip",
-          "sha256": "cef9506be0a6f6997930edc7b87f31a0ac9d31a4febd942dbbfc764d47050bec",
-          "size": 4061481,
-          "url": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48243225537/YukiZygisk-v0.5.1-10181-all-kmi-arm64-v8a.zip"
+          "digest": "sha256:68389d00181464ca7c9df02fb7dd6711afc72167682aeddf4a6bbb9b107a74d9",
+          "id": 854310411,
+          "name": "YukiZygisk-v0.6.0-10183-all-kmi-arm64-v8a.zip",
+          "sha256": "68389d00181464ca7c9df02fb7dd6711afc72167682aeddf4a6bbb9b107a74d9",
+          "size": 4061313,
+          "url": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48253670909/YukiZygisk-v0.6.0-10183-all-kmi-arm64-v8a.zip"
         },
-        "body": "Automated all-KMI module build.\n\n- Version: `v0.5.1-10181`\n- Version code: `10181`\n- Ref: `main`\n- Commit: `ff504e411e6ffe940b54263ad28f1c1aab6088f5`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48243225537\n",
-        "htmlUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-48243225537",
+        "body": "Automated all-KMI module build.\n\n- Version: `v0.6.0-10183`\n- Version code: `10183`\n- Ref: `main`\n- Commit: `e7d2aad0696ec5637a2ebc78b1665e2a0bdb9ade`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48253670909\n",
+        "htmlUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-48253670909",
         "immutable": true,
-        "name": "YukiZygisk v0.5.1-10181 (CI 95)",
+        "name": "YukiZygisk v0.6.0-10183 (CI 96)",
         "prerelease": false,
         "prop": {
           "author": "Rouyashiki Developers",
@@ -21663,16 +21667,16 @@
           "id": "yukizygisk",
           "name": "YukiZygisk",
           "updateJson": "https://yukizygiskupdates.rouyashiki.org/update.json",
-          "version": "v0.5.1-10181",
-          "versionCode": "10181",
+          "version": "v0.6.0-10183",
+          "versionCode": "10183",
           "webuiIcon": "icon.png"
         },
-        "publishedAt": "2026-12-09T06:26:21Z",
-        "releaseId": 474766881,
-        "tag": "ci-48243225537",
-        "tagCommit": "ff504e411e6ffe940b54263ad28f1c1aab6088f5",
-        "version": "v0.5.1-10181",
-        "versionCode": 10181
+        "publishedAt": "2026-12-09T07:43:00Z",
+        "releaseId": 474831549,
+        "tag": "ci-48253670909",
+        "tagCommit": "e7d2aad0696ec5637a2ebc78b1665e2a0bdb9ade",
+        "version": "v0.6.0-10183",
+        "versionCode": 10183
       },
       "stars": {
         "count": 190,
