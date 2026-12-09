@@ -7971,7 +7971,7 @@
     "big_brother": {
       "content": {
         "blobs": {
-          "README.md": "3649e7c11233ae651d94d1ef1995ec7b7d9ddbee",
+          "README.md": "8f25a6682007a3aec11b37ffaa6f4bfed6e91cb3",
           "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "1378a2f23ce14feda0cadd303a9371c58253560a",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/1_overview.png": "3b59e53d3ec209eff1a24a393c18b9ba1fea7159",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/2_app_detail.png": "c3b85067088b87629b3aac297fb2a7565d0f0455",
@@ -7979,10 +7979,10 @@
           "fastlane/metadata/android/en-US/images/tenInchScreenshots/1_list_detail.png": "ea9673cb7b2933c9c1d3831d9d06521ea3bd667c",
           "module.yaml": "877cf8927db7a56970e14ea52ff13eca48d3f78b"
         },
-        "commit": "264b39a40b437c44cc53a060904b220919c97ca3",
-        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "commit": "859badf4b607a7937c65d708f76ebe99d1ae1d76",
+        "fetchedAt": "2026-12-09T23:26:13.102Z",
         "files": {
-          "README.md": "741893965d648560ecc0b57a3bd845603dbc89209109f3a7f5a391d408952b1c",
+          "README.md": "aa43c90fddb12e5bb029aba35acfabac207754665b6104683a5b040fbb0b5d5b",
           "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "87c8594cf10ecc5745ac2991240535bdcb6d18fa7a1e4b3fe0c6d5b717ada636",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/1_overview.png": "5c31cbcbe90ae7807b60d281ca4ed4c780ae491610f66766003f2ec4416b13de",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/2_app_detail.png": "11086b21f519182f8d98a1dc1ba80fb1e0efc31931b19cef5e5c7a15f450892f",
@@ -7996,8 +7996,8 @@
       "fullName": "lihenggui/bigbrother",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-02T01:46:04.270Z",
-        "lastSuccessAt": "2026-12-02T01:46:04.270Z",
+        "lastAttemptAt": "2026-12-09T23:26:13.102Z",
+        "lastSuccessAt": "2026-12-09T23:26:13.102Z",
         "message": null,
         "status": "ok"
       },
@@ -18588,28 +18588,28 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-09T14:56:43.891Z",
-        "lastSuccessAt": "2026-12-09T14:56:43.891Z",
+        "lastAttemptAt": "2026-12-09T23:26:13.102Z",
+        "lastSuccessAt": "2026-12-09T23:26:13.102Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
       "maxStableVersionCode": 1802,
-      "maxVersionCode": 1803,
+      "maxVersionCode": 1804,
       "prerelease": {
         "asset": {
-          "digest": "sha256:336e9d7e76d785ea597d2b1132b80db29ed612ee7ca072a0a12a9b0fd5275aeb",
-          "id": 855849512,
+          "digest": "sha256:568d4c734d86b8cd9fb7927d993fd7d4511ffa99cb80726786b49ab564d8eeec",
+          "id": 857729738,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "336e9d7e76d785ea597d2b1132b80db29ed612ee7ca072a0a12a9b0fd5275aeb",
-          "size": 2113491,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.18.3/ssmcp-magisk-arm64.zip"
+          "sha256": "568d4c734d86b8cd9fb7927d993fd7d4511ffa99cb80726786b49ab564d8eeec",
+          "size": 2113529,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.18.4/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.18.3\n\n## ChatGPT 文件接收说明与错误恢复\n\n`receive_file` 的工具描述明确区分客户端输入和服务器参数：客户端要求本地路径时，传入现有文件的绝对路径；客户端提供文件选择器或引用输入时，选择对应文件。ChatGPT 随后通过 `openai/fileParams` 提供包含 `download_url` 和 `file_id` 的文件对象。\n\n服务器收到未展开的文件 ID、本地路径或缺少必要字段的对象时，会指出文件输入尚未由客户端展开，并提示正确调用方式。非法文件标识符也提供重新选择文件的步骤。错误消息不回显输入内容或签名下载地址。\n\n自带操作指南和[文件传输文档](file-transfer.md#receive-a-chatgpt-file)同步说明两层参数，避免把模型侧的文件 ID 填入要求本地路径的字段。现有 HTTPS、证书、地址、挂载权限、文件大小和 SHA-256 校验继续生效。\n\n## 兼容与验证\n\n接收端保留原有结构化文件协议；发布端无需新增权限或修改配置。增加未展开输入、必要字段类型及错误内容脱敏回归，覆盖真实 MCP 调用拒绝后不创建传输任务的行为。\n\n真实 ChatGPT 文件输入已通过当前 0.18.2 接收端送达 Android 手机：343,412 字节，原图 SHA-256 与手机文件一致。该结果验证正确客户端输入的传输路径；本版修正调用说明与错误恢复，不将此前的调用失败描述为已确认的传输协议故障。\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.18.3",
+        "body": "# SSMCP v0.18.4\n\n## 文件引用兼容性\n\n旧版按字符白名单校验平台文件标识符，可能在下载前拒绝已经展开的文件引用。本版将 `file_id` 视为不透明来源元数据，限制长度为 4096 字节，不再要求特定字符格式。常规文件 ID 在传输回执中保持可读；其他值以 SHA-256 指纹记录，避免回显本地路径、控制字符或签名 URL。\n\n该标识符不参与授权、源地址选择或目标路径解析。未展开的文件参数仍会被拒绝。HTTPS、证书验证、SSRF 防护、挂载权限、覆盖规则、8 GiB 上限和文件完整性校验保持不变。\n\n新增对非标准标识符、元数据脱敏和超长输入的回归用例，以及通过真实 MCP 和发布端接收带非标准标识符文件的集成用例。实际平台文件引用的兼容性以部署后的端到端验收为准。\n\n[文件传输说明](file-transfer.md#receive-a-chatgpt-file)\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.18.4",
         "immutable": true,
-        "name": "SSMCP v0.18.3",
+        "name": "SSMCP v0.18.4",
         "prerelease": true,
         "prop": {
           "author": "LIghtJUNction",
@@ -18618,17 +18618,48 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.18.3",
-          "versionCode": "1803"
+          "version": "v0.18.4",
+          "versionCode": "1804"
         },
-        "publishedAt": "2026-12-09T14:56:43Z",
-        "releaseId": 475356263,
-        "tag": "v0.18.3",
-        "tagCommit": "97f9b205086143ae99ecc2d4566948b9eda63fdf",
-        "version": "v0.18.3",
-        "versionCode": 1803
+        "publishedAt": "2026-12-09T23:26:19Z",
+        "releaseId": 475957407,
+        "tag": "v0.18.4",
+        "tagCommit": "5a5ffc9927519b81b7401601ad2353e37a853147",
+        "version": "v0.18.4",
+        "versionCode": 1804
       },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:568d4c734d86b8cd9fb7927d993fd7d4511ffa99cb80726786b49ab564d8eeec",
+            "id": 857729738,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "568d4c734d86b8cd9fb7927d993fd7d4511ffa99cb80726786b49ab564d8eeec",
+            "size": 2113529,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.18.4/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP v0.18.4\n\n## 文件引用兼容性\n\n旧版按字符白名单校验平台文件标识符，可能在下载前拒绝已经展开的文件引用。本版将 `file_id` 视为不透明来源元数据，限制长度为 4096 字节，不再要求特定字符格式。常规文件 ID 在传输回执中保持可读；其他值以 SHA-256 指纹记录，避免回显本地路径、控制字符或签名 URL。\n\n该标识符不参与授权、源地址选择或目标路径解析。未展开的文件参数仍会被拒绝。HTTPS、证书验证、SSRF 防护、挂载权限、覆盖规则、8 GiB 上限和文件完整性校验保持不变。\n\n新增对非标准标识符、元数据脱敏和超长输入的回归用例，以及通过真实 MCP 和发布端接收带非标准标识符文件的集成用例。实际平台文件引用的兼容性以部署后的端到端验收为准。\n\n[文件传输说明](file-transfer.md#receive-a-chatgpt-file)\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.18.4",
+          "immutable": true,
+          "name": "SSMCP v0.18.4",
+          "prerelease": true,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.18.4",
+            "versionCode": "1804"
+          },
+          "publishedAt": "2026-12-09T23:26:19Z",
+          "releaseId": 475957407,
+          "tag": "v0.18.4",
+          "tagCommit": "5a5ffc9927519b81b7401601ad2353e37a853147",
+          "version": "v0.18.4",
+          "versionCode": 1804
+        },
         {
           "asset": {
             "digest": "sha256:336e9d7e76d785ea597d2b1132b80db29ed612ee7ca072a0a12a9b0fd5275aeb",
@@ -18907,37 +18938,6 @@
           "tagCommit": "a839931906dc9e26ff53fbba2745b505537a1960",
           "version": "v0.13.0",
           "versionCode": 1300
-        },
-        {
-          "asset": {
-            "digest": "sha256:5fcb7da6ead70068971b7146c509c37617110df2ef75136d5780d2b04451cef1",
-            "id": 845200883,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "5fcb7da6ead70068971b7146c509c37617110df2ef75136d5780d2b04451cef1",
-            "size": 1971113,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.20/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.12.20\n\n## Magisk connection recovery\n\nComplete HTTP requests now keep receiving their response after the caller closes its sending direction. This fixes a reproduced premature cancellation behind `connection closed before message completed`. Incomplete requests still fail, and a fully disconnected request is never replayed automatically.\n\nEstablished publishers retry lost connections with a bounded delay of 2, 4, 8, 16, and at most 30 seconds per idle channel. A receiver restart or temporary network loss no longer causes continuous two-second retry traffic. The module returns to Connected when a tunnel is available again.\n\n## Module controls and updates\n\n- The Action page recovers after temporary status-fetch failures and preserves unsaved configuration. Status requests time out after five seconds; retry intervals are capped at 15 seconds.\n- Check service status stays available during startup and recovery. Expired menu authorization gives a clear instruction to reopen Action.\n- Starting without a saved connection shows configuration guidance before launching the publisher.\n- Magisk and KernelSU can discover future versions through the new update feed. Install this release ZIP once to enable that feature.\n\nInstall `ssmcp-magisk-arm64.zip` over the existing module and reboot. Configuration, OAuth sign-in, and approved server identities are preserved. Reinitialize deliberately erases that state and is unnecessary for ordinary network recovery.\n\n## Validation\n\nLinux validation covers 34 passing Rust unit tests, the controlled Android TLS preflight, Magisk startup and upgrade preservation, JavaScript menu recovery, and the real HTTPS forwarding suite. The receiver-restart test keeps the original publisher alive, verifies that a fresh request succeeds after recovery, and checks that the interrupted request ran exactly once.\n\n## 中文\n\n修复请求发送结束后响应被提前截断的问题；断网后按 2、4、8、16、30 秒逐步重连。管理页短暂失联后自动恢复，保留未保存的配置，启动期间仍可查看状态。未配置连接时会直接提示先完成配置。\n\n覆盖安装本版 Magisk ZIP 并重启即可保留配置、登录和已批准的服务器身份。本版加入模块管理器更新入口，后续可在 Magisk 或 KernelSU 中检查更新。普通断网不需要重新初始化；已经中断的操作不会自动重放。\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.12.20",
-          "immutable": true,
-          "name": "SSMCP v0.12.20",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ Stopped",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.12.20",
-            "versionCode": "1220"
-          },
-          "publishedAt": "2026-12-07T11:19:17Z",
-          "releaseId": 472161253,
-          "tag": "v0.12.20",
-          "tagCommit": "9533ea97dcc308343d5878c7d6c55b5dc15a2316",
-          "version": "v0.12.20",
-          "versionCode": 1220
         }
       ],
       "repositoryId": 1459020791,
@@ -19212,6 +19212,10 @@
         },
         "475356263": {
           "checkedAt": "2026-12-09T14:56:43.891Z",
+          "ok": true
+        },
+        "475957407": {
+          "checkedAt": "2026-12-09T23:26:13.102Z",
           "ok": true
         }
       },
