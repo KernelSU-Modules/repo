@@ -5129,8 +5129,8 @@
         "versionCode": 2026120901
       },
       "stars": {
-        "count": 90,
-        "fetchedAt": "2026-12-09T08:50:45.243Z",
+        "count": 89,
+        "fetchedAt": "2026-12-10T23:28:46.282Z",
         "fullName": "Eikeitsu/QSC-Battery",
         "repositoryId": 1302628725,
         "verified": "self"
@@ -11544,17 +11544,48 @@
       "fullName": "yudharn/HyperCool",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-10T20:43:46.821Z",
-        "lastSuccessAt": "2026-12-10T20:43:46.821Z",
+        "lastAttemptAt": "2026-12-10T23:28:46.282Z",
+        "lastSuccessAt": "2026-12-10T23:28:46.282Z",
         "message": null,
         "status": "ok"
       },
       "id": "hypercool",
       "installationId": 179696560,
-      "maxStableVersionCode": 259,
-      "maxVersionCode": 259,
+      "maxStableVersionCode": 260,
+      "maxVersionCode": 260,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:147757a1dca1fcc05b04fa2f39dadfc4034de4984c5d94655cbd479023804709",
+            "id": 862808317,
+            "name": "HyperCool_v2.6.0.zip",
+            "sha256": "147757a1dca1fcc05b04fa2f39dadfc4034de4984c5d94655cbd479023804709",
+            "size": 919483,
+            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.6.0/HyperCool_v2.6.0.zip"
+          },
+          "body": "\n- New: Apply now in the bottom bar applies the settings that can change live, without a reboot: CPU/GPU caps, refresh rate, Heat guard, Cooler charging and Bypass Charging, the screen-off and battery keepers, app lists and buckets, Doze and the other ROM settings. Turning a cap off puts the stock limits back first. Settings that only apply at boot still say \"Restart to apply\".\n- New: Extra logging props off clears more switches: MIUI/HyperOS log levels and debug toggles, vendor kernel/RIL/modem logging, traced perf, StrictMode and ANR reporting.\n- Changed: The Apply now texts are translated in every WebUI language.\n- Fixed: Adaptive refresh rate no longer drops to an auto 30 Hz idle rate, which blanked the screen on some panels.\n- Fixed: The unsaved-changes text in the bottom bar no longer collides with the Save button.\n\n",
+          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.6.0",
+          "immutable": true,
+          "name": "HyperCool v2.6.0",
+          "prerelease": false,
+          "prop": {
+            "author": "Yudharn",
+            "banner": "banner.jpg",
+            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
+            "id": "hypercool",
+            "name": "HyperCool - Heat & Battery Fix",
+            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
+            "version": "v2.6.0",
+            "versionCode": "260"
+          },
+          "publishedAt": "2026-12-10T23:28:26Z",
+          "releaseId": 477458171,
+          "tag": "v2.6.0",
+          "tagCommit": "18c227ea7cdf520b556bb0d8ad1257c03f2dc858",
+          "version": "v2.6.0",
+          "versionCode": 260
+        },
         {
           "asset": {
             "digest": "sha256:b344731be38b99cab3725ab4691d7ae702b09e66132231bfd981dd393ffda561",
@@ -11833,37 +11864,6 @@
           "tagCommit": "1e58080ba53c58028c00328516c4ed1eaa8643d8",
           "version": "v2.5.0",
           "versionCode": 250
-        },
-        {
-          "asset": {
-            "digest": "sha256:61526471272aad72a2e98b1bfd0259a7a615774e9ca11f8767b83418365a6b79",
-            "id": 800551750,
-            "name": "HyperCool_v2.4.2.zip",
-            "sha256": "61526471272aad72a2e98b1bfd0259a7a615774e9ca11f8767b83418365a6b79",
-            "size": 424059,
-            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.4.2/HyperCool_v2.4.2.zip"
-          },
-          "body": "\n- Fixed: Bluetooth and NFC are put back reliably after a screen-off. The radio restore read its save file on stdin, so a `settings get` inside the loop could consume the next line: the Bluetooth entry after Location and the NFC entry after mobile data were skipped, and the emptied save file lost them, leaving those radios off. The save files are now read on fd 3, so every entry is handled; the same fix covers the fallback used at boot, on Revert and when the module is disabled.\n- Fixed: Heat guard's `settings get` no longer reads the keeper's stdin.\n\n",
-          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.4.2",
-          "immutable": true,
-          "name": "HyperCool v2.4.2",
-          "prerelease": false,
-          "prop": {
-            "author": "Yudharn",
-            "banner": "banner.jpg",
-            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
-            "id": "hypercool",
-            "name": "HyperCool - Heat & Battery Fix",
-            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-            "version": "v2.4.2",
-            "versionCode": "242"
-          },
-          "publishedAt": "2026-11-27T13:12:33Z",
-          "releaseId": 460619152,
-          "tag": "v2.4.2",
-          "tagCommit": "7cf8f78312f0f13310de2a8510d2703a82801ae6",
-          "version": "v2.4.2",
-          "versionCode": 242
         }
       ],
       "repositoryId": 1446403674,
@@ -12013,21 +12013,25 @@
         "476188734": {
           "checkedAt": "2026-12-10T04:51:41.709Z",
           "ok": true
+        },
+        "477458171": {
+          "checkedAt": "2026-12-10T23:28:46.282Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:b344731be38b99cab3725ab4691d7ae702b09e66132231bfd981dd393ffda561",
-          "id": 858725675,
-          "name": "HyperCool_v2.5.9.zip",
-          "sha256": "b344731be38b99cab3725ab4691d7ae702b09e66132231bfd981dd393ffda561",
-          "size": 904679,
-          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.9/HyperCool_v2.5.9.zip"
+          "digest": "sha256:147757a1dca1fcc05b04fa2f39dadfc4034de4984c5d94655cbd479023804709",
+          "id": 862808317,
+          "name": "HyperCool_v2.6.0.zip",
+          "sha256": "147757a1dca1fcc05b04fa2f39dadfc4034de4984c5d94655cbd479023804709",
+          "size": 919483,
+          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.6.0/HyperCool_v2.6.0.zip"
         },
-        "body": "\n- New: Cooler charging has an \"Only when the battery is warm\" temperature: the current limit is held from that temperature up and let go 2 °C under it, so charging slows down before Bypass Charging pauses it.\n- New: Top battery use offers Block in background and No mobile data in background for the app you tap, and Recent activity offers No mobile data in background too.\n- New: Reset counters on Home clears Android's battery usage counters (`dumpsys batterystats --reset`), so drain can be compared from a fresh start. Battery history is kept.\n- Changed: Fewer background jobs (Strong), Aggressive Doze (Maximum) and Adaptive refresh rate are on by default; an update turns them on only while they still hold the old default.\n- Changed: The config moves to `cfg_ver=7`; existing values are migrated once.\n- Changed: Adaptive refresh rate starts right after boot with the rates of the last boot, instead of waiting for the boot apply delay; the apply restarts it with the current settings.\n- Changed: Fewer background jobs counts a batch size held at Android's own maximum (Android 15) as applied instead of a failure, and the flexible-jobs wording now says \"prefer charging\".\n- Changed: The text of Reduce leftover kernel logging now names the soft-lockup and hung-task debug detectors that it also turns off (the hardware watchdog stays on).\n- Removed: Adaptive screen-off power profile. The screen-off keeper still serves Keep Wi-Fi on, Location / Bluetooth, mobile data / NFC, sensors paused, wake lock and alarm hunters, hibernation, F2FS cleanup, app optimization and the drain alert. An old config keeps the unused keys harmlessly.\n- Fixed: Sensors paused for apps during screen-off does not pause anything when the call or audio check cannot be read, instead of treating an empty answer as \"no call, no audio\".\n\n",
-        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.9",
+        "body": "\n- New: Apply now in the bottom bar applies the settings that can change live, without a reboot: CPU/GPU caps, refresh rate, Heat guard, Cooler charging and Bypass Charging, the screen-off and battery keepers, app lists and buckets, Doze and the other ROM settings. Turning a cap off puts the stock limits back first. Settings that only apply at boot still say \"Restart to apply\".\n- New: Extra logging props off clears more switches: MIUI/HyperOS log levels and debug toggles, vendor kernel/RIL/modem logging, traced perf, StrictMode and ANR reporting.\n- Changed: The Apply now texts are translated in every WebUI language.\n- Fixed: Adaptive refresh rate no longer drops to an auto 30 Hz idle rate, which blanked the screen on some panels.\n- Fixed: The unsaved-changes text in the bottom bar no longer collides with the Save button.\n\n",
+        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.6.0",
         "immutable": true,
-        "name": "HyperCool v2.5.9",
+        "name": "HyperCool v2.6.0",
         "prerelease": false,
         "prop": {
           "author": "Yudharn",
@@ -12036,15 +12040,15 @@
           "id": "hypercool",
           "name": "HyperCool - Heat & Battery Fix",
           "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-          "version": "v2.5.9",
-          "versionCode": "259"
+          "version": "v2.6.0",
+          "versionCode": "260"
         },
-        "publishedAt": "2026-12-10T04:51:19Z",
-        "releaseId": 476188734,
-        "tag": "v2.5.9",
-        "tagCommit": "c14901c37dfd07ea9654f24bcb36672ba79fe5f1",
-        "version": "v2.5.9",
-        "versionCode": 259
+        "publishedAt": "2026-12-10T23:28:26Z",
+        "releaseId": 477458171,
+        "tag": "v2.6.0",
+        "tagCommit": "18c227ea7cdf520b556bb0d8ad1257c03f2dc858",
+        "version": "v2.6.0",
+        "versionCode": 260
       },
       "stars": {
         "count": 65,
