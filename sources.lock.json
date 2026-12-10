@@ -6785,8 +6785,8 @@
         "versionCode": 20
       },
       "stars": {
-        "count": 30,
-        "fetchedAt": "2026-12-09T14:56:43.891Z",
+        "count": 32,
+        "fetchedAt": "2026-12-10T15:28:51.527Z",
         "fullName": "lihenggui/ADBlocker",
         "repositoryId": 1468163221,
         "verified": "self"
@@ -13470,30 +13470,30 @@
       "fullName": "vincentng295/Magic_V2Ray",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-08T14:56:17.396Z",
-        "lastSuccessAt": "2026-12-08T14:56:17.396Z",
+        "lastAttemptAt": "2026-12-10T15:28:51.527Z",
+        "lastSuccessAt": "2026-12-10T15:28:51.527Z",
         "message": null,
         "status": "ok"
       },
       "id": "magic_v2ray",
       "installationId": 184380681,
-      "maxStableVersionCode": 227,
-      "maxVersionCode": 227,
+      "maxStableVersionCode": 229,
+      "maxVersionCode": 229,
       "prerelease": null,
       "releases": [
         {
           "asset": {
-            "digest": "sha256:cede7d33f7ca338c45ed69aa2465df4849d079f091db11545107f4a9cbe6fb6e",
-            "id": 850921755,
-            "name": "magic_v2ray-v7.0-stub.zip",
-            "sha256": "cede7d33f7ca338c45ed69aa2465df4849d079f091db11545107f4a9cbe6fb6e",
-            "size": 3446,
-            "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v7.0/magic_v2ray-v7.0-stub.zip"
+            "digest": "sha256:4a8b59b4b78090e8f4004fd11aaa920d3bdf9e886e97fb94938feb2d28436453",
+            "id": 861004236,
+            "name": "magic_v2ray-v7.0.1-stub.zip",
+            "sha256": "4a8b59b4b78090e8f4004fd11aaa920d3bdf9e886e97fb94938feb2d28436453",
+            "size": 3451,
+            "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v7.0.1/magic_v2ray-v7.0.1-stub.zip"
           },
-          "body": "# Magic V2Ray v7.0 Release Notes\n\n## Security\n\n- **Terms of use.** The app now shows the Terms of Use & Disclaimer (`TERM.md`) on first launch and whenever the terms version changes. Nothing runs (root check, module install, engine) until they are accepted; Decline closes the app.\n- **No more fwmark 255.** Xray now runs under a dedicated UID (`999909999`, a user that never exists), so no other VPN (tun0, Tailscale, ...) can ever capture its sockets. Tun redirect rules bypass that UID directly, the \"hide proxy ports\" REJECT rules exempt it, and `tcping` and node probes run under it as well.\n- **Remote WebUI is locked down by design.** It never starts without a user name and password (stored only as a PBKDF2-HMAC-SHA256 hash), uses HttpOnly / SameSite=Strict session cookies with idle and absolute expiry, a per-session CSRF token, same-origin checks, per-address brute-force lockout, connection limits and a strict CSP. There is no remote shell: every operation is a typed API endpoint with whitelisted verbs, file names and arguments.\n- Remote HTTP requests made on behalf of a browser refuse loopback, link-local and multicast targets (new `blockLocal` option), including every redirect.\n\n## New\n\n- **Expose WebUI.** Serve the control board over HTTP so a browser on another device can open it (App settings → Expose WebUI). Configure listen address (IPv4 / IPv6, default `0.0.0.0,::`), port (default 8080), user name and password. Works in root mode (daemon next to the service) and non-root mode (foreground service). The traffic is not encrypted: use it on a trusted network or behind a VPN / tunnel.\n  - Remote pages support node latency / IP checks, geo database management (list, download, upload, rename, delete), installed-app pickers with icons, Xray log reading and clearing, the latency monitor, the Traffic Monitor (root), and clipboard fallbacks for plain-HTTP pages.\n  - A login page with favicon, a logout link, and password change from the remote page.\n  - Firewall bypass rules keep the panel reachable (IPv4 and IPv6) while the engine runs, including during restarts and hotspot use.\n- **Android 17 support.** `targetSdk` / `compileSdk` 37, the `ACCESS_LOCAL_NETWORK` permission is requested in non-root mode, system-bar insets are handled for edge-to-edge, and Back uses the predictive back callback.\n- **16 KB page size support.** Xray, the helper and BusyBox are linked with 16 KB alignment.\n- App favicons (SVG / PNG) for the control board.\n\n## Improvements\n\n- **Custom config.json (professional mode).** `sockopt.mark = 255` is no longer required. A leftover mark is reported as a warning and removed when saving.\n- When upgrading from `config.v2.json`, the config is migrated once to `config.v3.json` with `sockopt.mark = 255` stripped. External sessions, exports and the DNS refresh helper use `config.v3.json` too.\n- A pinned upstream interface is now enforced with a UID routing rule instead of an fwmark rule. With \"auto\", Xray simply follows the default network. Old fwmark rules are removed on upgrade without a reboot.\n- BusyBox is now built from source (`native/busybox`) instead of downloaded, with a separate CI cache.\n- The remote panel no longer hangs during core restarts: requests have timeouts, restarts are followed by status polling, and subprocess output is drained asynchronously.\n\n## Build\n\n- Gradle 9.4.1+, Android Gradle Plugin 9.2.1, Android SDK platform `android-37.0`, NDK r27+ (for BusyBox). Docs updated.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)\n",
-          "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v7.0",
+          "body": "# Magic V2Ray v7.0.1 Release Notes\n\nFix bugs that cannot test TCP/HTTP and check IP after introducing Remote WebUI\n\n# Magic V2Ray v7.0 Release Notes\n\n## Security\n\n- **Terms of use.** The app now shows the Terms of Use & Disclaimer (`TERM.md`) on first launch and whenever the terms version changes. Nothing runs (root check, module install, engine) until they are accepted; Decline closes the app.\n- **No more fwmark 255.** Xray now runs under a dedicated UID (`999909999`, a user that never exists), so no other VPN (tun0, Tailscale, ...) can ever capture its sockets. Tun redirect rules bypass that UID directly, the \"hide proxy ports\" REJECT rules exempt it, and `tcping` and node probes run under it as well.\n- **Remote WebUI is locked down by design.** It never starts without a user name and password (stored only as a PBKDF2-HMAC-SHA256 hash), uses HttpOnly / SameSite=Strict session cookies with idle and absolute expiry, a per-session CSRF token, same-origin checks, per-address brute-force lockout, connection limits and a strict CSP. There is no remote shell: every operation is a typed API endpoint with whitelisted verbs, file names and arguments.\n- Remote HTTP requests made on behalf of a browser refuse loopback, link-local and multicast targets (new `blockLocal` option), including every redirect.\n\n## New\n\n- **Expose WebUI.** Serve the control board over HTTP so a browser on another device can open it (App settings → Expose WebUI). Configure listen address (IPv4 / IPv6, default `0.0.0.0,::`), port (default 8080), user name and password. Works in root mode (daemon next to the service) and non-root mode (foreground service). The traffic is not encrypted: use it on a trusted network or behind a VPN / tunnel.\n  - Remote pages support node latency / IP checks, geo database management (list, download, upload, rename, delete), installed-app pickers with icons, Xray log reading and clearing, the latency monitor, the Traffic Monitor (root), and clipboard fallbacks for plain-HTTP pages.\n  - A login page with favicon, a logout link, and password change from the remote page.\n  - Firewall bypass rules keep the panel reachable (IPv4 and IPv6) while the engine runs, including during restarts and hotspot use.\n- **Android 17 support.** `targetSdk` / `compileSdk` 37, the `ACCESS_LOCAL_NETWORK` permission is requested in non-root mode, system-bar insets are handled for edge-to-edge, and Back uses the predictive back callback.\n- **16 KB page size support.** Xray, the helper and BusyBox are linked with 16 KB alignment.\n- App favicons (SVG / PNG) for the control board.\n\n## Improvements\n\n- **Custom config.json (professional mode).** `sockopt.mark = 255` is no longer required. A leftover mark is reported as a warning and removed when saving.\n- When upgrading from `config.v2.json`, the config is migrated once to `config.v3.json` with `sockopt.mark = 255` stripped. External sessions, exports and the DNS refresh helper use `config.v3.json` too.\n- A pinned upstream interface is now enforced with a UID routing rule instead of an fwmark rule. With \"auto\", Xray simply follows the default network. Old fwmark rules are removed on upgrade without a reboot.\n- BusyBox is now built from source (`native/busybox`) instead of downloaded, with a separate CI cache.\n- The remote panel no longer hangs during core restarts: requests have timeouts, restarts are followed by status polling, and subprocess output is drained asynchronously.\n\n## Build\n\n- Gradle 9.4.1+, Android Gradle Plugin 9.2.1, Android SDK platform `android-37.0`, NDK r27+ (for BusyBox). Docs updated.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)\n",
+          "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v7.0.1",
           "immutable": true,
-          "name": "v7.0",
+          "name": "v7.0.1",
           "prerelease": false,
           "prop": {
             "author": "HuskyDG @vincentng295",
@@ -13502,15 +13502,15 @@
             "id": "magic_v2ray",
             "name": "Magic V2Ray",
             "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
-            "version": "v7.0",
-            "versionCode": "227"
+            "version": "v7.0.1",
+            "versionCode": "229"
           },
-          "publishedAt": "2026-12-08T14:55:38Z",
-          "releaseId": 473893865,
-          "tag": "v7.0",
-          "tagCommit": "85881be2d21cd002033cc22f4d45c40ffae12aa5",
-          "version": "v7.0",
-          "versionCode": 227
+          "publishedAt": "2026-12-10T15:28:23Z",
+          "releaseId": 476888224,
+          "tag": "v7.0.1",
+          "tagCommit": "e03b7b9eeee53afc679a6674f401491e59160e51",
+          "version": "v7.0.1",
+          "versionCode": 229
         },
         {
           "asset": {
@@ -13961,21 +13961,25 @@
         "473893865": {
           "checkedAt": "2026-12-08T14:56:17.396Z",
           "ok": true
+        },
+        "476888224": {
+          "checkedAt": "2026-12-10T15:28:51.527Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:cede7d33f7ca338c45ed69aa2465df4849d079f091db11545107f4a9cbe6fb6e",
-          "id": 850921755,
-          "name": "magic_v2ray-v7.0-stub.zip",
-          "sha256": "cede7d33f7ca338c45ed69aa2465df4849d079f091db11545107f4a9cbe6fb6e",
-          "size": 3446,
-          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v7.0/magic_v2ray-v7.0-stub.zip"
+          "digest": "sha256:4a8b59b4b78090e8f4004fd11aaa920d3bdf9e886e97fb94938feb2d28436453",
+          "id": 861004236,
+          "name": "magic_v2ray-v7.0.1-stub.zip",
+          "sha256": "4a8b59b4b78090e8f4004fd11aaa920d3bdf9e886e97fb94938feb2d28436453",
+          "size": 3451,
+          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v7.0.1/magic_v2ray-v7.0.1-stub.zip"
         },
-        "body": "# Magic V2Ray v7.0 Release Notes\n\n## Security\n\n- **Terms of use.** The app now shows the Terms of Use & Disclaimer (`TERM.md`) on first launch and whenever the terms version changes. Nothing runs (root check, module install, engine) until they are accepted; Decline closes the app.\n- **No more fwmark 255.** Xray now runs under a dedicated UID (`999909999`, a user that never exists), so no other VPN (tun0, Tailscale, ...) can ever capture its sockets. Tun redirect rules bypass that UID directly, the \"hide proxy ports\" REJECT rules exempt it, and `tcping` and node probes run under it as well.\n- **Remote WebUI is locked down by design.** It never starts without a user name and password (stored only as a PBKDF2-HMAC-SHA256 hash), uses HttpOnly / SameSite=Strict session cookies with idle and absolute expiry, a per-session CSRF token, same-origin checks, per-address brute-force lockout, connection limits and a strict CSP. There is no remote shell: every operation is a typed API endpoint with whitelisted verbs, file names and arguments.\n- Remote HTTP requests made on behalf of a browser refuse loopback, link-local and multicast targets (new `blockLocal` option), including every redirect.\n\n## New\n\n- **Expose WebUI.** Serve the control board over HTTP so a browser on another device can open it (App settings → Expose WebUI). Configure listen address (IPv4 / IPv6, default `0.0.0.0,::`), port (default 8080), user name and password. Works in root mode (daemon next to the service) and non-root mode (foreground service). The traffic is not encrypted: use it on a trusted network or behind a VPN / tunnel.\n  - Remote pages support node latency / IP checks, geo database management (list, download, upload, rename, delete), installed-app pickers with icons, Xray log reading and clearing, the latency monitor, the Traffic Monitor (root), and clipboard fallbacks for plain-HTTP pages.\n  - A login page with favicon, a logout link, and password change from the remote page.\n  - Firewall bypass rules keep the panel reachable (IPv4 and IPv6) while the engine runs, including during restarts and hotspot use.\n- **Android 17 support.** `targetSdk` / `compileSdk` 37, the `ACCESS_LOCAL_NETWORK` permission is requested in non-root mode, system-bar insets are handled for edge-to-edge, and Back uses the predictive back callback.\n- **16 KB page size support.** Xray, the helper and BusyBox are linked with 16 KB alignment.\n- App favicons (SVG / PNG) for the control board.\n\n## Improvements\n\n- **Custom config.json (professional mode).** `sockopt.mark = 255` is no longer required. A leftover mark is reported as a warning and removed when saving.\n- When upgrading from `config.v2.json`, the config is migrated once to `config.v3.json` with `sockopt.mark = 255` stripped. External sessions, exports and the DNS refresh helper use `config.v3.json` too.\n- A pinned upstream interface is now enforced with a UID routing rule instead of an fwmark rule. With \"auto\", Xray simply follows the default network. Old fwmark rules are removed on upgrade without a reboot.\n- BusyBox is now built from source (`native/busybox`) instead of downloaded, with a separate CI cache.\n- The remote panel no longer hangs during core restarts: requests have timeouts, restarts are followed by status polling, and subprocess output is drained asynchronously.\n\n## Build\n\n- Gradle 9.4.1+, Android Gradle Plugin 9.2.1, Android SDK platform `android-37.0`, NDK r27+ (for BusyBox). Docs updated.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)\n",
-        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v7.0",
+        "body": "# Magic V2Ray v7.0.1 Release Notes\n\nFix bugs that cannot test TCP/HTTP and check IP after introducing Remote WebUI\n\n# Magic V2Ray v7.0 Release Notes\n\n## Security\n\n- **Terms of use.** The app now shows the Terms of Use & Disclaimer (`TERM.md`) on first launch and whenever the terms version changes. Nothing runs (root check, module install, engine) until they are accepted; Decline closes the app.\n- **No more fwmark 255.** Xray now runs under a dedicated UID (`999909999`, a user that never exists), so no other VPN (tun0, Tailscale, ...) can ever capture its sockets. Tun redirect rules bypass that UID directly, the \"hide proxy ports\" REJECT rules exempt it, and `tcping` and node probes run under it as well.\n- **Remote WebUI is locked down by design.** It never starts without a user name and password (stored only as a PBKDF2-HMAC-SHA256 hash), uses HttpOnly / SameSite=Strict session cookies with idle and absolute expiry, a per-session CSRF token, same-origin checks, per-address brute-force lockout, connection limits and a strict CSP. There is no remote shell: every operation is a typed API endpoint with whitelisted verbs, file names and arguments.\n- Remote HTTP requests made on behalf of a browser refuse loopback, link-local and multicast targets (new `blockLocal` option), including every redirect.\n\n## New\n\n- **Expose WebUI.** Serve the control board over HTTP so a browser on another device can open it (App settings → Expose WebUI). Configure listen address (IPv4 / IPv6, default `0.0.0.0,::`), port (default 8080), user name and password. Works in root mode (daemon next to the service) and non-root mode (foreground service). The traffic is not encrypted: use it on a trusted network or behind a VPN / tunnel.\n  - Remote pages support node latency / IP checks, geo database management (list, download, upload, rename, delete), installed-app pickers with icons, Xray log reading and clearing, the latency monitor, the Traffic Monitor (root), and clipboard fallbacks for plain-HTTP pages.\n  - A login page with favicon, a logout link, and password change from the remote page.\n  - Firewall bypass rules keep the panel reachable (IPv4 and IPv6) while the engine runs, including during restarts and hotspot use.\n- **Android 17 support.** `targetSdk` / `compileSdk` 37, the `ACCESS_LOCAL_NETWORK` permission is requested in non-root mode, system-bar insets are handled for edge-to-edge, and Back uses the predictive back callback.\n- **16 KB page size support.** Xray, the helper and BusyBox are linked with 16 KB alignment.\n- App favicons (SVG / PNG) for the control board.\n\n## Improvements\n\n- **Custom config.json (professional mode).** `sockopt.mark = 255` is no longer required. A leftover mark is reported as a warning and removed when saving.\n- When upgrading from `config.v2.json`, the config is migrated once to `config.v3.json` with `sockopt.mark = 255` stripped. External sessions, exports and the DNS refresh helper use `config.v3.json` too.\n- A pinned upstream interface is now enforced with a UID routing rule instead of an fwmark rule. With \"auto\", Xray simply follows the default network. Old fwmark rules are removed on upgrade without a reboot.\n- BusyBox is now built from source (`native/busybox`) instead of downloaded, with a separate CI cache.\n- The remote panel no longer hangs during core restarts: requests have timeouts, restarts are followed by status polling, and subprocess output is drained asynchronously.\n\n## Build\n\n- Gradle 9.4.1+, Android Gradle Plugin 9.2.1, Android SDK platform `android-37.0`, NDK r27+ (for BusyBox). Docs updated.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)\n",
+        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v7.0.1",
         "immutable": true,
-        "name": "v7.0",
+        "name": "v7.0.1",
         "prerelease": false,
         "prop": {
           "author": "HuskyDG @vincentng295",
@@ -13984,15 +13988,15 @@
           "id": "magic_v2ray",
           "name": "Magic V2Ray",
           "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
-          "version": "v7.0",
-          "versionCode": "227"
+          "version": "v7.0.1",
+          "versionCode": "229"
         },
-        "publishedAt": "2026-12-08T14:55:38Z",
-        "releaseId": 473893865,
-        "tag": "v7.0",
-        "tagCommit": "85881be2d21cd002033cc22f4d45c40ffae12aa5",
-        "version": "v7.0",
-        "versionCode": 227
+        "publishedAt": "2026-12-10T15:28:23Z",
+        "releaseId": 476888224,
+        "tag": "v7.0.1",
+        "tagCommit": "e03b7b9eeee53afc679a6674f401491e59160e51",
+        "version": "v7.0.1",
+        "versionCode": 229
       },
       "stars": {
         "count": 94,
@@ -15657,8 +15661,8 @@
         "versionCode": 1134
       },
       "stars": {
-        "count": 1530,
-        "fetchedAt": "2026-12-09T14:56:43.891Z",
+        "count": 1533,
+        "fetchedAt": "2026-12-10T15:28:51.527Z",
         "fullName": "Fanju6/NetProxy-Magisk",
         "repositoryId": 981411467,
         "requested": "Fanju6/NetProxy-Magisk",
