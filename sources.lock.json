@@ -7557,36 +7557,18 @@
     "auriya": {
       "content": {
         "blobs": {
-          "README.md": "3dad0df79064eacefb2615d3ddfc2ea0170ac76f",
-          "doc/asset/config.png": "fe0eef250b12b957f5ce95fc88fe53d891d29452",
-          "doc/asset/cusztomi.png": "89866238ffb889a361e01bb3ef379e8002d93eac",
-          "doc/asset/floating.png": "6c237f7353930aef59bb878a4fd57697cf7c19a8",
-          "doc/asset/fps-result.png": "76d2e19b5461f718cac531ecaaa505ad872e42b4",
-          "doc/asset/fps.png": "94e84f4a12c93be2880957c196a1dade418fe551",
-          "doc/asset/game.png": "c9d54723548242e5d8422a8c922c04871ec61277",
-          "doc/asset/home.png": "d3a5b1c68716817599717023feb45509d62ed393",
+          "README.md": "74a05b07939af3d47966eda8a1dff32298a56838",
           "doc/asset/icon.png": "f181e0a1a7f52cfb30d2fc958006f1ca3220d240",
           "doc/asset/logo.png": "2880479cdbbca455f12fba86e92b384e9a698341",
-          "doc/asset/settings.png": "71376bed790c6248ce8890ed08ea6bc32916dd78",
-          "doc/asset/tuing.png": "871b70526d1ab4df1a893a4dbc6a728608806ebc",
-          "module.yaml": "f31c0612aae983fbbd9f42178c474e616bd8fbf1"
+          "module.yaml": "6dbc68ae3e8adbe0cfae60e71d4caebecd18dbe3"
         },
-        "commit": "eefcf2b58725c20fc47f09af99463c172c269483",
-        "fetchedAt": "2026-11-18T01:23:15.169Z",
+        "commit": "2d502f2f73dc91eb7264f5d21a52689ff6bf06d5",
+        "fetchedAt": "2026-12-10T17:42:39.437Z",
         "files": {
-          "README.md": "4d017c949187e6452d2f6fd952b8ededd6f60eafca9385beebddafac016aa8d9",
-          "doc/asset/config.png": "3a88aad0e746864b1c43e6b4cfd108b4ada22710a144a6b7fb984526b1849803",
-          "doc/asset/cusztomi.png": "79ede5281dc7dba7c5f9ed5fb15518696b566a317b04196063120f0518d5c593",
-          "doc/asset/floating.png": "c8b4f8b0285dc00d4238bb6631ba0b78f41f06ed99f72594e18144a6922ba529",
-          "doc/asset/fps-result.png": "8fde1579c170a73cfc70fc1d45be40f01b3b4a4dbb4f9fc32276ab50e7b790c9",
-          "doc/asset/fps.png": "ad6391eb731e988c9fd03d46e9a785e0ce1fe0042a343d676bfcc86feddf2a13",
-          "doc/asset/game.png": "3a2c52f2b09e3f9a2a952f91e36c23b5f37f806494686c5abb1e8afa338b845b",
-          "doc/asset/home.png": "ab756f7919bd4386254f4c54d108e40ce0c18e2c3b35b8c6440a67962022fbbc",
+          "README.md": "a3946de790c6755bbfcdac4f2a95abb2fac310341a2a824952bf084a362327f4",
           "doc/asset/icon.png": "fa21522f92290d3d4b50f633dc2c12f84370592f35a51d861afc75c0d3a7b2e9",
           "doc/asset/logo.png": "ea2dc01924a53089568f0859dd48793cee5f73743609b69122f22a6a0002b642",
-          "doc/asset/settings.png": "e446744f464106f2f58dca179d10d0bcc3e9e16c772b5f174440e7d86e235f65",
-          "doc/asset/tuing.png": "c9cd4367c21a631f6c1857abbeb82c2e796d5169db91d27f548f96231c7eb5cf",
-          "module.yaml": "9bb04ee48b7dd63becbc9ceb98c2b7e24a365d87c0d448e5728a4a82b70239fc"
+          "module.yaml": "02ee6b8032d83d859a596c641838680cee431abc3b5ce7c22649cb770812f2a9"
         },
         "manifestPath": "module.yaml",
         "ref": "main"
@@ -7594,17 +7576,47 @@
       "fullName": "pavelc4/auriya",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-18T01:23:15.169Z",
-        "lastSuccessAt": "2026-11-18T01:23:15.169Z",
+        "lastAttemptAt": "2026-12-10T17:42:39.437Z",
+        "lastSuccessAt": "2026-12-10T17:42:39.437Z",
         "message": null,
         "status": "ok"
       },
       "id": "auriya",
       "installationId": 174663539,
-      "maxStableVersionCode": 870,
-      "maxVersionCode": 870,
+      "maxStableVersionCode": 1108,
+      "maxVersionCode": 1108,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:b715f24c8ef7d92b53489edc44467d6c3f6f6dbd9ea3a34e053d4e1d21f32ad9",
+            "id": 861523203,
+            "name": "auriya-2.3.0-1108-cfbbf67-release.zip",
+            "sha256": "b715f24c8ef7d92b53489edc44467d6c3f6f6dbd9ea3a34e053d4e1d21f32ad9",
+            "size": 4673703,
+            "url": "https://github.com/pavelc4/auriya/releases/download/v2.3.0/auriya-2.3.0-1108-cfbbf67-release.zip"
+          },
+          "body": "## What's Changed\n* chore(deps): bump sysinfo from 0.40.0 to 0.40.1 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/151\n* chore(deps): bump uuid from 1.29.0 to 1.29.2 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/153\n* chore(deps): bump gradle-wrapper from 9.8.2 to 9.9.0 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/159\n* chore(deps): bump agp from 9.5.0 to 9.5.1 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/158\n* chore(deps): bump toml from 1.1.8+spec-1.1.0 to 1.2.1+spec-1.1.0 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/157\n* chore(deps): bump notify from 8.2.1 to 8.2.2 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/156\n* chore(deps): bump rsbinder from 0.12.0 to 0.13.0 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/155\n* chore(deps): bump loom from 0.7.2 to 0.7.3 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/154\n* Cn by @BaiQiYu in https://github.com/pavelc4/auriya/pull/160\n* New Crowdin updates by @pavelc4 in https://github.com/pavelc4/auriya/pull/162\n* New Crowdin updates by @pavelc4 in https://github.com/pavelc4/auriya/pull/163\n* chore(deps): bump nix from 0.31.3 to 0.32.0 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/166\n* chore(deps): bump gradle-wrapper from 9.9.0 to 9.9.1 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/167\n* chore(deps): bump sysinfo from 0.40.1 to 0.40.3 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/164\n* chore(deps): bump kala-ebpf from `ff4c4a9` to `22be621` by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/165\n* chore(deps): bump notify from 8.2.2 to 9.0.0 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/169\n* chore(deps): bump sysinfo from 0.40.3 to 0.40.4 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/170\n* chore(deps): bump toml from 1.2.1+spec-1.1.0 to 1.2.2+spec-1.1.0 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/171\n* chore(deps): bump clap from 4.6.7 to 4.6.9 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/172\n* chore(deps): bump anyhow from 1.0.104 to 1.0.105 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/173\n* chore(deps): bump uuid from 1.29.2 to 1.29.3 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/174\n* chore(deps): bump agp from 9.5.1 to 9.5.3 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/175\n* chore(deps): bump gradle-wrapper from 9.9.1 to 9.9.2 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/176\n* chore(deps): bump androidx.compose:compose-bom from 2026.09.00 to 2026.11.01 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/177\n* chore(deps): bump gradle-wrapper from 9.9.2 to 9.9.3 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/178\n* chore(deps): bump serde_json from 1.0.154 to 1.0.157 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/182\n* chore(deps): bump memchr from 2.8.3 to 2.8.4 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/183\n* chore(deps): bump sysinfo from 0.40.4 to 0.40.5 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/184\n* chore(deps): bump androidx.compose:compose-bom from 2026.11.01 to 2026.12.00 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/186\n* chore(deps): bump kotlin from 2.4.21 to 2.5.0 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/185\n\n## New Contributors\n* @BaiQiYu made their first contribution in https://github.com/pavelc4/auriya/pull/160\n\n**Full Changelog**: https://github.com/pavelc4/auriya/compare/v2.2.2...v2.3.0",
+          "htmlUrl": "https://github.com/pavelc4/auriya/releases/tag/v2.3.0",
+          "immutable": true,
+          "name": "Auriya v2.3.0",
+          "prerelease": false,
+          "prop": {
+            "author": "Pavelc4",
+            "description": "Ferris, let's goo!\nstatus: ready 🚀",
+            "id": "auriya",
+            "name": "Auriya",
+            "updateJson": "https://raw.githubusercontent.com/pavelc4/auriya/main/update.json",
+            "version": "2.3.0 (1108-cfbbf67-release)",
+            "versionCode": "1108"
+          },
+          "publishedAt": "2026-12-10T17:42:07Z",
+          "releaseId": 477058495,
+          "tag": "v2.3.0",
+          "tagCommit": "cfbbf67d556706583c68f4eac6e3bc892c367241",
+          "version": "2.3.0 (1108-cfbbf67-release)",
+          "versionCode": 1108
+        },
         {
           "asset": {
             "digest": "sha256:a37b9e0ec5bae1052dd1c193a73087071db5b40cd623e6254e86b421b6ccbbcb",
@@ -7751,21 +7763,25 @@
         "432773165": {
           "checkedAt": "2026-11-03T14:03:29.079Z",
           "ok": true
+        },
+        "477058495": {
+          "checkedAt": "2026-12-10T17:42:39.437Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:a37b9e0ec5bae1052dd1c193a73087071db5b40cd623e6254e86b421b6ccbbcb",
-          "id": 705817357,
-          "name": "auriya-2.2.2-870-d62e265-release.zip",
-          "sha256": "a37b9e0ec5bae1052dd1c193a73087071db5b40cd623e6254e86b421b6ccbbcb",
-          "size": 4027697,
-          "url": "https://github.com/pavelc4/auriya/releases/download/v2.2.2/auriya-2.2.2-870-d62e265-release.zip"
+          "digest": "sha256:b715f24c8ef7d92b53489edc44467d6c3f6f6dbd9ea3a34e053d4e1d21f32ad9",
+          "id": 861523203,
+          "name": "auriya-2.3.0-1108-cfbbf67-release.zip",
+          "sha256": "b715f24c8ef7d92b53489edc44467d6c3f6f6dbd9ea3a34e053d4e1d21f32ad9",
+          "size": 4673703,
+          "url": "https://github.com/pavelc4/auriya/releases/download/v2.3.0/auriya-2.3.0-1108-cfbbf67-release.zip"
         },
-        "body": "**Full Changelog**: https://github.com/pavelc4/auriya/compare/v2.2.1...v2.2.2",
-        "htmlUrl": "https://github.com/pavelc4/auriya/releases/tag/v2.2.2",
+        "body": "## What's Changed\n* chore(deps): bump sysinfo from 0.40.0 to 0.40.1 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/151\n* chore(deps): bump uuid from 1.29.0 to 1.29.2 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/153\n* chore(deps): bump gradle-wrapper from 9.8.2 to 9.9.0 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/159\n* chore(deps): bump agp from 9.5.0 to 9.5.1 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/158\n* chore(deps): bump toml from 1.1.8+spec-1.1.0 to 1.2.1+spec-1.1.0 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/157\n* chore(deps): bump notify from 8.2.1 to 8.2.2 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/156\n* chore(deps): bump rsbinder from 0.12.0 to 0.13.0 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/155\n* chore(deps): bump loom from 0.7.2 to 0.7.3 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/154\n* Cn by @BaiQiYu in https://github.com/pavelc4/auriya/pull/160\n* New Crowdin updates by @pavelc4 in https://github.com/pavelc4/auriya/pull/162\n* New Crowdin updates by @pavelc4 in https://github.com/pavelc4/auriya/pull/163\n* chore(deps): bump nix from 0.31.3 to 0.32.0 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/166\n* chore(deps): bump gradle-wrapper from 9.9.0 to 9.9.1 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/167\n* chore(deps): bump sysinfo from 0.40.1 to 0.40.3 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/164\n* chore(deps): bump kala-ebpf from `ff4c4a9` to `22be621` by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/165\n* chore(deps): bump notify from 8.2.2 to 9.0.0 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/169\n* chore(deps): bump sysinfo from 0.40.3 to 0.40.4 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/170\n* chore(deps): bump toml from 1.2.1+spec-1.1.0 to 1.2.2+spec-1.1.0 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/171\n* chore(deps): bump clap from 4.6.7 to 4.6.9 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/172\n* chore(deps): bump anyhow from 1.0.104 to 1.0.105 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/173\n* chore(deps): bump uuid from 1.29.2 to 1.29.3 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/174\n* chore(deps): bump agp from 9.5.1 to 9.5.3 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/175\n* chore(deps): bump gradle-wrapper from 9.9.1 to 9.9.2 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/176\n* chore(deps): bump androidx.compose:compose-bom from 2026.09.00 to 2026.11.01 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/177\n* chore(deps): bump gradle-wrapper from 9.9.2 to 9.9.3 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/178\n* chore(deps): bump serde_json from 1.0.154 to 1.0.157 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/182\n* chore(deps): bump memchr from 2.8.3 to 2.8.4 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/183\n* chore(deps): bump sysinfo from 0.40.4 to 0.40.5 by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/184\n* chore(deps): bump androidx.compose:compose-bom from 2026.11.01 to 2026.12.00 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/186\n* chore(deps): bump kotlin from 2.4.21 to 2.5.0 in /android by @dependabot[bot] in https://github.com/pavelc4/auriya/pull/185\n\n## New Contributors\n* @BaiQiYu made their first contribution in https://github.com/pavelc4/auriya/pull/160\n\n**Full Changelog**: https://github.com/pavelc4/auriya/compare/v2.2.2...v2.3.0",
+        "htmlUrl": "https://github.com/pavelc4/auriya/releases/tag/v2.3.0",
         "immutable": true,
-        "name": "Auriya v2.2.2",
+        "name": "Auriya v2.3.0",
         "prerelease": false,
         "prop": {
           "author": "Pavelc4",
@@ -7773,15 +7789,15 @@
           "id": "auriya",
           "name": "Auriya",
           "updateJson": "https://raw.githubusercontent.com/pavelc4/auriya/main/update.json",
-          "version": "2.2.2 (870-d62e265-release)",
-          "versionCode": "870"
+          "version": "2.3.0 (1108-cfbbf67-release)",
+          "versionCode": "1108"
         },
-        "publishedAt": "2026-11-03T14:02:50Z",
-        "releaseId": 432773165,
-        "tag": "v2.2.2",
-        "tagCommit": "d62e2654a89c0e709afbd07188be4880bfb02e16",
-        "version": "2.2.2 (870-d62e265-release)",
-        "versionCode": 870
+        "publishedAt": "2026-12-10T17:42:07Z",
+        "releaseId": 477058495,
+        "tag": "v2.3.0",
+        "tagCommit": "cfbbf67d556706583c68f4eac6e3bc892c367241",
+        "version": "2.3.0 (1108-cfbbf67-release)",
+        "versionCode": 1108
       },
       "stars": {
         "count": 48,
@@ -7971,7 +7987,7 @@
     "big_brother": {
       "content": {
         "blobs": {
-          "README.md": "cc2806d3d97a611ba3105e47ec947a2073901780",
+          "README.md": "97988daef4c6e8503ba93d0866dd0d4c28021b3f",
           "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "1378a2f23ce14feda0cadd303a9371c58253560a",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/1_overview.png": "3b59e53d3ec209eff1a24a393c18b9ba1fea7159",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/2_app_detail.png": "c3b85067088b87629b3aac297fb2a7565d0f0455",
@@ -7979,10 +7995,10 @@
           "fastlane/metadata/android/en-US/images/tenInchScreenshots/1_list_detail.png": "ea9673cb7b2933c9c1d3831d9d06521ea3bd667c",
           "module.yaml": "877cf8927db7a56970e14ea52ff13eca48d3f78b"
         },
-        "commit": "4aed4b45f6d2855d78cc1804a9294216053540a5",
-        "fetchedAt": "2026-12-10T16:29:48.155Z",
+        "commit": "2e71120b7b23d2a5b8a6324a668cfe3e594367ae",
+        "fetchedAt": "2026-12-10T17:42:39.437Z",
         "files": {
-          "README.md": "27af149e02a7a116de04a46d2c06ccbaf428d94c62ce89598e74748e5ffb0a4e",
+          "README.md": "e61a99e141eb8da16744ff2cb937e6340fef37caa57216a8e53a7c4c406e2efb",
           "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "87c8594cf10ecc5745ac2991240535bdcb6d18fa7a1e4b3fe0c6d5b717ada636",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/1_overview.png": "5c31cbcbe90ae7807b60d281ca4ed4c780ae491610f66766003f2ec4416b13de",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/2_app_detail.png": "11086b21f519182f8d98a1dc1ba80fb1e0efc31931b19cef5e5c7a15f450892f",
@@ -7996,8 +8012,8 @@
       "fullName": "lihenggui/bigbrother",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-10T16:29:48.155Z",
-        "lastSuccessAt": "2026-12-10T16:29:48.155Z",
+        "lastAttemptAt": "2026-12-10T17:42:39.437Z",
+        "lastSuccessAt": "2026-12-10T17:42:39.437Z",
         "message": null,
         "status": "ok"
       },
