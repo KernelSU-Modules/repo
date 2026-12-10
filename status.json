@@ -107,11 +107,11 @@
       }
     },
     "COPG-VD": {
-      "contentCommit": "97aae380bf856fac6e122b794e683332d83128f5",
+      "contentCommit": "b43779e852acff1d9b281dfabd139e7b8c30670f",
       "fullName": "VD171/COPG-VD",
       "health": "ok",
       "installation": "present",
-      "lastSuccessAt": "2026-12-09T17:16:17.253Z",
+      "lastSuccessAt": "2026-12-10T05:22:51.954Z",
       "maxVersionCode": 602100,
       "message": null,
       "repositoryId": 1120312669,
@@ -1189,19 +1189,25 @@
     "menghua_ace5pro": {
       "contentCommit": "ba13d49ed82019d1d825fb19d749aa0fe2e97a04",
       "fullName": "Menghua-ovo/ace5pro-menghua-tool",
-      "health": "ok",
+      "health": "error",
       "installation": "present",
       "lastSuccessAt": null,
       "maxVersionCode": null,
-      "message": null,
+      "message": "asset-none: Release V1.0.0 has no asset matching \"ace5pro-menghua-tool-*.zip\".",
       "repositoryId": 1485539387,
       "request": {
-        "checkedAt": "2026-12-10T05:13:31.221Z",
+        "checkedAt": "2026-12-10T05:22:51.954Z",
         "commit": "ba13d49ed82019d1d825fb19d749aa0fe2e97a04",
-        "issues": [],
-        "latestTag": "V1.1.0",
-        "ok": true,
-        "releaseId": 476204310,
+        "issues": [
+          {
+            "code": "asset-none",
+            "message": "Release V1.0.0 has no asset matching \"ace5pro-menghua-tool-*.zip\".",
+            "severity": "error"
+          }
+        ],
+        "latestTag": "V1.0.0",
+        "ok": false,
+        "releaseId": 476210530,
         "repositoryId": 1485539387,
         "submissionId": "xmm3plp9fc"
       },
