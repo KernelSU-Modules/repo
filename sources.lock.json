@@ -3804,14 +3804,14 @@
     "MagicNet": {
       "content": {
         "blobs": {
-          "README.md": "13f22e721362f27d0a2a62497fcdc5d936355ada",
+          "README.md": "97f62cc1e2eaef3d95c59e96f2d2c2372ece92a9",
           "icon.png": "926257fcbd9316dcfe7844695071347395680fdb",
           "module.yaml": "f465bff455fc03751f2fff8d8f00b082127c0d5d"
         },
-        "commit": "6b101c2dffa00c701748b1ff96e84508d3cb603a",
-        "fetchedAt": "2026-12-11T13:30:25.613Z",
+        "commit": "1331ccd72500ca541193aa51a370d8c979e40caf",
+        "fetchedAt": "2026-12-11T20:33:02.961Z",
         "files": {
-          "README.md": "bed2fb5ce72a09c8e21a14276003100221cd32f78612d62bfc727563ea8d66fe",
+          "README.md": "38010e2b75f6b3ee66a71f02f4d4e65deaccca27aa5c2e8ddb8bd540a131734f",
           "icon.png": "3c34d4d23d484c3b39b56cec30a58911cb3cb01c090fb054883aa3b0dea6bf1e",
           "module.yaml": "5f9e544c585e35d408fc6484cbe95e0d74faaf923f1cb8cb2fa322da48177a48"
         },
@@ -3821,8 +3821,8 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-11T13:30:25.613Z",
-        "lastSuccessAt": "2026-12-11T13:30:25.613Z",
+        "lastAttemptAt": "2026-12-11T20:33:02.961Z",
+        "lastSuccessAt": "2026-12-11T20:33:02.961Z",
         "message": null,
         "status": "ok"
       },
@@ -4473,8 +4473,8 @@
         "versionCode": 10629
       },
       "stars": {
-        "count": 247,
-        "fetchedAt": "2026-12-11T06:28:52.165Z",
+        "count": 246,
+        "fetchedAt": "2026-12-11T20:33:02.961Z",
         "fullName": "LIghtJUNction/MagicNet",
         "repositoryId": 998453022,
         "verified": "self"
@@ -18953,17 +18953,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-11T19:43:41.798Z",
-        "lastSuccessAt": "2026-12-11T19:43:41.798Z",
+        "lastAttemptAt": "2026-12-11T20:33:02.961Z",
+        "lastSuccessAt": "2026-12-11T20:33:02.961Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 2200,
-      "maxVersionCode": 2200,
+      "maxStableVersionCode": 2301,
+      "maxVersionCode": 2301,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:260e40ffba865ae6e69e28108212798e1cc943f6420a3a749625a931122b76fb",
+            "id": 867137286,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "260e40ffba865ae6e69e28108212798e1cc943f6420a3a749625a931122b76fb",
+            "size": 2533736,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.23.1/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP v0.23.1\n\n## 设备互传\n\n- 两端和中继均升级后，源设备边读边算 SHA-256，目标设备校验成功后才发布文件。旧设备自动沿用原流程。\n- 传输段随速度在 1–32 MiB 间调整。遇到暂时断线，已开始投递的任务会按目标端确认的位置自动续传，最多重试六次。\n- 新协议下，持续传输的设备互传任务最长可运行六小时。端点连续 15 分钟没有数据进展时凭证失效。公开链接和 `receive_file` 仍为 15 分钟。重启进程或授权过期后需新建任务。\n- `transfer status ID` 分别显示两段隧道的压缩前字节数、实际载荷、压缩块数和重试进度。计费规则不变。\n- Android 管理器和附带管理器的 Magisk 包同步至 0.2.4。\n\n## 传输配置\n\n设备端在 `config.d/30-transfer.toml` 设置压缩和单遍校验。原生中继在自己的 TOML 中设置自动续传、自适应分段、起始大小和单遍校验。默认自动启用。可用 `--check-config` 先检查配置。请先升级程序，再添加配置，重启对应服务后生效。\n\n## Device transfers\n\nUpgraded peers compute SHA-256 in one pass and publish only after verification. Interrupted deliveries retry up to six times from confirmed offsets. Segments adapt between 1 and 32 MiB. Per-leg WebSocket payload counters include HTTP headers and retries, excluding WebSocket framing and TLS.\n\nStreaming copies run for up to six hours with a 15-minute publisher inactivity timeout. Existing authorization limits still apply. Older publishers, public URLs and `receive_file` keep their 15-minute lifetimes. Restarted processes require a fresh job.\n\nPublisher and relay settings are now explicit. Both binaries accept `-F FILE --check-config`. Upgrade before adding the new settings and restart the service after validation.\n\n[Transfer guide](https://github.com/LIghtJUNction/ssmcp/blob/v0.23.1/docs/file-transfer.md)\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.23.1",
+          "immutable": true,
+          "name": "SSMCP v0.23.1 · Streaming verification & automatic resume / 单遍校验与自动续传",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.23.1",
+            "versionCode": "2301"
+          },
+          "publishedAt": "2026-12-11T20:32:56Z",
+          "releaseId": 478803641,
+          "tag": "v0.23.1",
+          "tagCommit": "4190383e66ded99f2045b312300e2cc756282bae",
+          "version": "v0.23.1",
+          "versionCode": 2301
+        },
         {
           "asset": {
             "digest": "sha256:2ae2675cb60b9efe5c88c8577da846779a560957c59e1aeae4b1f0586a00470b",
@@ -19242,37 +19273,6 @@
           "tagCommit": "6493b0ef2af1a074a5883ac71b2fdfffd7b81c46",
           "version": "v0.18.2",
           "versionCode": 1802
-        },
-        {
-          "asset": {
-            "digest": "sha256:51137cf60fb2d59da39019a6a919c894b7669d809e3c88cd95ec9903486320e4",
-            "id": 853103992,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "51137cf60fb2d59da39019a6a919c894b7669d809e3c88cd95ec9903486320e4",
-            "size": 2085723,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.17.0/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.17.0\n\n## 通过 MCP 接收 ChatGPT 文件\n\n本版新增独立的 `receive_file` 工具。ChatGPT 把已上传、已选择或工具返回的文件引用交给 SSMCP，接收端从临时 HTTPS 地址下载，再通过设备现有连接投递到明确授权的原生挂载目录。模型沙箱无需访问 SSMCP 上传接口，手机与电脑也无需开放入站端口。\n\n文件内容留在数据通道中，MCP 仅传递文件引用、目标路径、任务编号、进度与回执。下载与投递在后台进行，沿用 `transfer status/list/resume/cancel` 管理任务。\n\n## 文件完整性与授权\n\n接收端先检查目标权限、路径、只读状态和覆盖规则，再下载文件；投递时重新检查。文件流写入私有临时存储，计算字节数与 SHA-256，再交给现有上传接口校验与原子发布。默认不覆盖已有文件。\n\n调用方可以给出预期大小与摘要。没有预期摘要时，回执只表明已计算摘要并验证投递过程，不声称已与原始来源独立比对。任务仍绑定创建它的账号和确切访问凭证，不能凭任务编号绕过 WAG、目录权限或口令锁。\n\n来源必须是 HTTPS 443 地址。实现拒绝私网与保留地址、URL 用户信息、片段与重定向，检查解析结果并固定实际连接地址，验证 TLS 证书。签名 URL 与调用者凭据不会进入普通进度回执，也不会转发为来源站点的鉴权信息。\n\n## 使用与兼容\n\n`receive_file` 需要本版接收端和目标发布端。旧的 HTTPS 上传下载与设备间复制接口保持兼容。新工具使用 OpenAI 官方 `openai/fileParams` 元数据，通用 MCP files 扩展仍处草案阶段，当前版本保持原有能力声明。\n\n只有平台可提供的实际文件引用可以传入；本地路径或文件 ID 还需要平台解析成临时下载地址。临时地址过期后需要新引用。更新服务端与客户端后，连接平台若缓存旧工具目录，仍须刷新工具发现。服务器测试通过与 ChatGPT 实际注入文件参数分别验收。\n\n[使用方法、状态与恢复条件](https://github.com/LIghtJUNction/ssmcp/blob/742bd574e823cc1d6f63357dabd9b656d8c66ee9/docs/file-transfer.md#receive-a-chatgpt-file) · [OpenAI 文件参数规范](https://developers.openai.com/plugins/reference#file-apis)\n\n## 验证范围\n\nRust 测试覆盖输入结构与网络边界；`tests/receive-file.py` 使用真实隔离接收器、发布端及固定提交的公开 HTTPS 文件，检查工具元数据、落盘摘要、中文路径、默认不覆盖、摘要/大小不符、只读与路径保护和任务身份隔离。原有 URL 与设备复制测试作为回归门槛。\n\n正式构建、安装、两站部署及在线客户端升级的实际结果，以对应发布清单和验证记录为准。\n\n## 发布记录\n\n冻结源码为 742bd574e823cc1d6f63357dabd9b656d8c66ee9。六个原生平台均已完成[构建与原生测试](https://github.com/LIghtJUNction/ssmcp/actions/runs/48201304295)，Android 模块使用同一源码。18 份制品的大小、SHA-256 与构建身份记录在 RELEASE-MANIFEST.json。\n\nLinux 构建包含真实隔离接收器和发布端之间的公网 HTTPS 文件接收、原有上传下载及设备间复制回归。更新过程中保留现有配置、凭据与权限；服务重启会重建连接，进行中的内存任务须重新创建。\n\n## 安装与在线验收结果\n\n六个平台的[公开安装器验证](https://github.com/LIghtJUNction/ssmcp/actions/runs/48203146865)全部通过。两个独立接收端、六个在线发布客户端、Android 模块及 Omarchy 插件均已升级；运行中二进制的版本和 SHA-256 与正式制品一致。AUR 的 ssmcp 与 ssmcp-bin 均已公开更新为 0.17.0-1。\n\n在线测试通过两个接收端到 Linux 目录、Standalone 到 Android 下载目录的三条文件接收路径，均检查实际落盘字节与摘要并清理测试文件。ChatGPT 新增文件参数工具需要刷新连接器工具目录后在新会话启用，本次会话的自动文件引用注入尚待该步骤验收。\n\n[完整验证记录](https://github.com/LIghtJUNction/ssmcp/blob/77a034766e5bc95dcd2851fa98d037fba5ef1bac/docs/validation-0.17.0.md)\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.17.0",
-          "immutable": true,
-          "name": "SSMCP v0.17.0 — Receive ChatGPT files through MCP",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ Stopped",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.17.0",
-            "versionCode": "1700"
-          },
-          "publishedAt": "2026-12-09T01:14:40Z",
-          "releaseId": 474545927,
-          "tag": "v0.17.0",
-          "tagCommit": "742bd574e823cc1d6f63357dabd9b656d8c66ee9",
-          "version": "v0.17.0",
-          "versionCode": 1700
         }
       ],
       "repositoryId": 1459020791,
@@ -19636,21 +19636,25 @@
           "code": "asset-none",
           "message": "Release android-v0.2.3 has no asset matching \"ssmcp-magisk-arm64.zip\".",
           "ok": false
+        },
+        "478803641": {
+          "checkedAt": "2026-12-11T20:33:02.961Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:2ae2675cb60b9efe5c88c8577da846779a560957c59e1aeae4b1f0586a00470b",
-          "id": 866953450,
+          "digest": "sha256:260e40ffba865ae6e69e28108212798e1cc943f6420a3a749625a931122b76fb",
+          "id": 867137286,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "2ae2675cb60b9efe5c88c8577da846779a560957c59e1aeae4b1f0586a00470b",
-          "size": 2522681,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.22.0/ssmcp-magisk-arm64.zip"
+          "sha256": "260e40ffba865ae6e69e28108212798e1cc943f6420a3a749625a931122b76fb",
+          "size": 2533736,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.23.1/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.22.0\n\n## 文件传输自动压缩\n\n升级中继和设备端后，上传、下载、设备互传和 `receive_file` 的设备传输段会自动协商 LZ4。小于 1 KiB 的块直接发送。试压缩至少节省 5% 时才发送压缩块。遇到视频和压缩包等难以继续压缩的内容，发送端会减少尝试次数。旧版端点继续使用原协议。\n\n命令和配置保持不变。续传偏移、进度、计量和 SHA-256 仍按原始文件计算。Android 发布端在成功保存支持的媒体文件后会请求系统刷新媒体库。本版还修复了账户根目录下 `receive_file` 的发现和调用。\n\n## Automatic transfer compression\n\nUpdated native relays and publishers negotiate LZ4 on file channels. Blocks smaller than 1 KiB stay literal. Larger blocks use compression when it saves at least 5%, with less frequent sampling for low-yield data. Existing clients keep working without configuration changes. HTTP ranges, resume offsets, progress, metering and SHA-256 refer to the original bytes.\n\nAndroid publishers request a media scan after a supported media file is committed. The account root again advertises and dispatches `receive_file`.\n\n[Transfer guide](https://github.com/LIghtJUNction/ssmcp/blob/v0.22.0/docs/file-transfer.md)\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.22.0",
+        "body": "# SSMCP v0.23.1\n\n## 设备互传\n\n- 两端和中继均升级后，源设备边读边算 SHA-256，目标设备校验成功后才发布文件。旧设备自动沿用原流程。\n- 传输段随速度在 1–32 MiB 间调整。遇到暂时断线，已开始投递的任务会按目标端确认的位置自动续传，最多重试六次。\n- 新协议下，持续传输的设备互传任务最长可运行六小时。端点连续 15 分钟没有数据进展时凭证失效。公开链接和 `receive_file` 仍为 15 分钟。重启进程或授权过期后需新建任务。\n- `transfer status ID` 分别显示两段隧道的压缩前字节数、实际载荷、压缩块数和重试进度。计费规则不变。\n- Android 管理器和附带管理器的 Magisk 包同步至 0.2.4。\n\n## 传输配置\n\n设备端在 `config.d/30-transfer.toml` 设置压缩和单遍校验。原生中继在自己的 TOML 中设置自动续传、自适应分段、起始大小和单遍校验。默认自动启用。可用 `--check-config` 先检查配置。请先升级程序，再添加配置，重启对应服务后生效。\n\n## Device transfers\n\nUpgraded peers compute SHA-256 in one pass and publish only after verification. Interrupted deliveries retry up to six times from confirmed offsets. Segments adapt between 1 and 32 MiB. Per-leg WebSocket payload counters include HTTP headers and retries, excluding WebSocket framing and TLS.\n\nStreaming copies run for up to six hours with a 15-minute publisher inactivity timeout. Existing authorization limits still apply. Older publishers, public URLs and `receive_file` keep their 15-minute lifetimes. Restarted processes require a fresh job.\n\nPublisher and relay settings are now explicit. Both binaries accept `-F FILE --check-config`. Upgrade before adding the new settings and restart the service after validation.\n\n[Transfer guide](https://github.com/LIghtJUNction/ssmcp/blob/v0.23.1/docs/file-transfer.md)\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.23.1",
         "immutable": true,
-        "name": "SSMCP v0.22.0 · Adaptive file compression / 文件自动压缩",
+        "name": "SSMCP v0.23.1 · Streaming verification & automatic resume / 单遍校验与自动续传",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -19659,15 +19663,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.22.0",
-          "versionCode": "2200"
+          "version": "v0.23.1",
+          "versionCode": "2301"
         },
-        "publishedAt": "2026-12-11T19:42:36Z",
-        "releaseId": 478753899,
-        "tag": "v0.22.0",
-        "tagCommit": "13b9b0ad1c86126c19d7cf40d55909f3c5503ccd",
-        "version": "v0.22.0",
-        "versionCode": 2200
+        "publishedAt": "2026-12-11T20:32:56Z",
+        "releaseId": 478803641,
+        "tag": "v0.23.1",
+        "tagCommit": "4190383e66ded99f2045b312300e2cc756282bae",
+        "version": "v0.23.1",
+        "versionCode": 2301
       },
       "stars": {
         "count": 15,
