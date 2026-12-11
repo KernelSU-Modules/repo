@@ -12735,17 +12735,47 @@
       "fullName": "NativeStar/KernelSUGrantToast",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-21T12:38:08.813Z",
-        "lastSuccessAt": "2026-11-21T12:38:08.813Z",
+        "lastAttemptAt": "2026-12-11T15:36:34.769Z",
+        "lastSuccessAt": "2026-12-11T15:36:34.769Z",
         "message": null,
         "status": "ok"
       },
       "id": "ksuGrantToast",
       "installationId": 171001753,
-      "maxStableVersionCode": 16,
-      "maxVersionCode": 16,
+      "maxStableVersionCode": 17,
+      "maxVersionCode": 17,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:1a229ea64ae03832621a5fbf288f902c7918cfc2177e69b9afea047222f49c87",
+            "id": 866004889,
+            "name": "KernelSUGrantToast.zip",
+            "sha256": "1a229ea64ae03832621a5fbf288f902c7918cfc2177e69b9afea047222f49c87",
+            "size": 642906,
+            "url": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.6/KernelSUGrantToast.zip"
+          },
+          "body": "修复设备启动后 模块初始化尚未完成时收到提权事件导致崩溃\r\n修复模块崩溃后可能无法再次启动\r\n在模块崩溃时写入`/data/adb/ksu/log/grant_toast_crash.log`日志文件以便反馈\r\nFix a crash caused by privilege escalation events being received before module initialization completes after device boot.\r\nFix an issue where the module may fail to restart after crashing.\r\nWrite crash logs to `/data/adb/ksu/log/grant_toast_crash.log` when the module crashes to facilitate bug reports.",
+          "htmlUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/tag/2.6",
+          "immutable": true,
+          "name": "2.6",
+          "prerelease": false,
+          "prop": {
+            "author": "NativeStar",
+            "description": "(❌Disabled)Show a root granted toast like Magisk.",
+            "id": "ksuGrantToast",
+            "name": "KernelSU Grant Toast",
+            "updateJson": "https://raw.githubusercontent.com/NativeStar/KernelSUGrantToast/master/update.json",
+            "version": "2.6",
+            "versionCode": "17"
+          },
+          "publishedAt": "2026-12-11T15:35:37Z",
+          "releaseId": 478424326,
+          "tag": "2.6",
+          "tagCommit": "8b5e3e6ff1c48315391ba02078aefc83f388b8f1",
+          "version": "2.6",
+          "versionCode": 17
+        },
         {
           "asset": {
             "digest": "sha256:ff255330202a0a12625ec9d7d90faf395dfdf9096f79075aee75627574f5e7a1",
@@ -12904,21 +12934,25 @@
         "453680474": {
           "checkedAt": "2026-11-21T12:38:08.813Z",
           "ok": true
+        },
+        "478424326": {
+          "checkedAt": "2026-12-11T15:36:34.769Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:ff255330202a0a12625ec9d7d90faf395dfdf9096f79075aee75627574f5e7a1",
-          "id": 775533545,
+          "digest": "sha256:1a229ea64ae03832621a5fbf288f902c7918cfc2177e69b9afea047222f49c87",
+          "id": 866004889,
           "name": "KernelSUGrantToast.zip",
-          "sha256": "ff255330202a0a12625ec9d7d90faf395dfdf9096f79075aee75627574f5e7a1",
-          "size": 642554,
-          "url": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.5/KernelSUGrantToast.zip"
+          "sha256": "1a229ea64ae03832621a5fbf288f902c7918cfc2177e69b9afea047222f49c87",
+          "size": 642906,
+          "url": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.6/KernelSUGrantToast.zip"
         },
-        "body": "新增\"审计\"功能 当弹出提权提醒时写入日志 可在WebUI中查看(相比原始SuLog日志更简单 普通人可以很轻松的阅读 代价是丢失大量信息)\r\n新增俄语翻译by [LegacyFreeman](https://github.com/LegacyFreeman)\r\n尝试优化WebUI启动速度\r\n修复软重启后低概率触发模块描述异常\r\n微调WebUI部分页面的布局\r\n\r\nAdded an \"Audit\" feature that records an audit log whenever a privilege grant toast is shown; the\r\nlog can be viewed in the WebUI (it is simpler than the original SuLog logs and easy for ordinary\r\nusers to read, at the cost of losing a lot of information).\r\nAdded Russian translation by [LegacyFreeman](https://github.com/LegacyFreeman).\r\nAttempted to optimize WebUI startup speed.\r\nFixed a module description anomaly that could rarely occur after a soft reboot.\r\nFine-tuned the layout of some WebUI pages.",
-        "htmlUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/tag/2.5",
+        "body": "修复设备启动后 模块初始化尚未完成时收到提权事件导致崩溃\r\n修复模块崩溃后可能无法再次启动\r\n在模块崩溃时写入`/data/adb/ksu/log/grant_toast_crash.log`日志文件以便反馈\r\nFix a crash caused by privilege escalation events being received before module initialization completes after device boot.\r\nFix an issue where the module may fail to restart after crashing.\r\nWrite crash logs to `/data/adb/ksu/log/grant_toast_crash.log` when the module crashes to facilitate bug reports.",
+        "htmlUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/tag/2.6",
         "immutable": true,
-        "name": "2.5",
+        "name": "2.6",
         "prerelease": false,
         "prop": {
           "author": "NativeStar",
@@ -12926,15 +12960,15 @@
           "id": "ksuGrantToast",
           "name": "KernelSU Grant Toast",
           "updateJson": "https://raw.githubusercontent.com/NativeStar/KernelSUGrantToast/master/update.json",
-          "version": "2.5",
-          "versionCode": "16"
+          "version": "2.6",
+          "versionCode": "17"
         },
-        "publishedAt": "2026-11-21T12:37:48Z",
-        "releaseId": 453680474,
-        "tag": "2.5",
-        "tagCommit": "b8e99347d83bcda63251e9cae41f3b69259574d6",
-        "version": "2.5",
-        "versionCode": 16
+        "publishedAt": "2026-12-11T15:35:37Z",
+        "releaseId": 478424326,
+        "tag": "2.6",
+        "tagCommit": "8b5e3e6ff1c48315391ba02078aefc83f388b8f1",
+        "version": "2.6",
+        "versionCode": 17
       },
       "stars": {
         "count": 69,
