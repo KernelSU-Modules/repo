@@ -1562,17 +1562,49 @@
       "fullName": "VD171/COPG-VD",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-10T08:40:05.797Z",
-        "lastSuccessAt": "2026-12-10T08:40:05.797Z",
+        "lastAttemptAt": "2026-12-11T22:13:05.052Z",
+        "lastSuccessAt": "2026-12-11T22:13:05.052Z",
         "message": null,
         "status": "ok"
       },
       "id": "COPG-VD",
       "installationId": 186637840,
-      "maxStableVersionCode": 602100,
-      "maxVersionCode": 602100,
+      "maxStableVersionCode": 602200,
+      "maxVersionCode": 602200,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:415d7e11cbdc459fb425899efba84a7998576c46de29c5ab2bedd986c60b3009",
+            "id": 867477861,
+            "name": "COPG-VD-v6.22-vd.zip",
+            "sha256": "415d7e11cbdc459fb425899efba84a7998576c46de29c5ab2bedd986c60b3009",
+            "size": 906970,
+            "url": "https://github.com/VD171/COPG-VD/releases/download/v6.22-vd/COPG-VD-v6.22-vd.zip"
+          },
+          "body": "\n- The fingerprint auto-update is now signed end to end. The feed publishes a detached signature for every resource, and the module verifies it before applying anything, refusing an unsigned or tampered profile (fail-closed). The feed has its own signing key, separate from the module-release key, so a compromise of one never forges the other.\n- The WebUI moves to the shared look used across the modules: a three-way theme (automatic, dark or light) that can follow your system, self-hosted fonts, and a cleaner, consistent interface.\n- The \"restart Play Services\" action now also restarts the Play Store, matching what saving your configuration already did, so a fresh integrity check sees the current profile everywhere.\n- Coherence: the verified-boot state and API-level properties are adjusted only when your device already exposes them, mirroring a stock device instead of adding values stock would not have.\n- The self-updater is sturdier: it no longer resumes an outdated or downgrade update after you reflash a newer build, even before the next reboot.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.22-vd",
+          "immutable": true,
+          "name": "v6.22-vd",
+          "prerelease": false,
+          "prop": {
+            "author": "fork by VD171",
+            "description": "Spoof your device.",
+            "id": "COPG-VD",
+            "minMagisk": "20.4",
+            "name": "COPG-VD",
+            "support": "https://t.me/Priv8_VD",
+            "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
+            "version": "v6.22-vd",
+            "versionCode": "602200"
+          },
+          "publishedAt": "2026-12-11T22:12:37Z",
+          "releaseId": 478904755,
+          "tag": "v6.22-vd",
+          "tagCommit": "7ab62a762df7db9dc1c6c347b44c8f77f3583d4a",
+          "version": "v6.22-vd",
+          "versionCode": 602200
+        },
         {
           "asset": {
             "digest": "sha256:727a8231b63131c739da51b11a4376a112c6ba93a6d5db22c77d864110b6b65e",
@@ -1809,21 +1841,25 @@
         "475553290": {
           "checkedAt": "2026-12-09T17:16:17.253Z",
           "ok": true
+        },
+        "478904755": {
+          "checkedAt": "2026-12-11T22:13:05.052Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:727a8231b63131c739da51b11a4376a112c6ba93a6d5db22c77d864110b6b65e",
-          "id": 856405312,
-          "name": "COPG-VD-v6.21-vd.zip",
-          "sha256": "727a8231b63131c739da51b11a4376a112c6ba93a6d5db22c77d864110b6b65e",
-          "size": 899197,
-          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.21-vd/COPG-VD-v6.21-vd.zip"
+          "digest": "sha256:415d7e11cbdc459fb425899efba84a7998576c46de29c5ab2bedd986c60b3009",
+          "id": 867477861,
+          "name": "COPG-VD-v6.22-vd.zip",
+          "sha256": "415d7e11cbdc459fb425899efba84a7998576c46de29c5ab2bedd986c60b3009",
+          "size": 906970,
+          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.22-vd/COPG-VD-v6.22-vd.zip"
         },
-        "body": "\n- The Android version spoof now applies reliably in the scoped modes (Play Store, whitelist, blacklist). Before, in those modes the version policy was read from a place the app process cannot reach, so the version fields were silently left unspoofed and the attempt could leave a detectable trace; the policy is now resolved once up front, in a context that can read it, and reused.\n- Coherence: in global mode the board-level first-API-level property is adjusted only when your device already exposes it, matching the many stock devices that do not (creating it where stock has none was itself a giveaway). The product-level first-API-level is still set as before.\n- The WebUI now saves configuration values that contain backslashes or other special characters without corrupting them on write.\n- The bundled example configuration shows process_overrides as an object, which is what the module reads (an array was silently ignored).\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.21-vd",
+        "body": "\n- The fingerprint auto-update is now signed end to end. The feed publishes a detached signature for every resource, and the module verifies it before applying anything, refusing an unsigned or tampered profile (fail-closed). The feed has its own signing key, separate from the module-release key, so a compromise of one never forges the other.\n- The WebUI moves to the shared look used across the modules: a three-way theme (automatic, dark or light) that can follow your system, self-hosted fonts, and a cleaner, consistent interface.\n- The \"restart Play Services\" action now also restarts the Play Store, matching what saving your configuration already did, so a fresh integrity check sees the current profile everywhere.\n- Coherence: the verified-boot state and API-level properties are adjusted only when your device already exposes them, mirroring a stock device instead of adding values stock would not have.\n- The self-updater is sturdier: it no longer resumes an outdated or downgrade update after you reflash a newer build, even before the next reboot.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.22-vd",
         "immutable": true,
-        "name": "v6.21-vd",
+        "name": "v6.22-vd",
         "prerelease": false,
         "prop": {
           "author": "fork by VD171",
@@ -1833,15 +1869,15 @@
           "name": "COPG-VD",
           "support": "https://t.me/Priv8_VD",
           "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
-          "version": "v6.21-vd",
-          "versionCode": "602100"
+          "version": "v6.22-vd",
+          "versionCode": "602200"
         },
-        "publishedAt": "2026-12-09T17:16:19Z",
-        "releaseId": 475553290,
-        "tag": "v6.21-vd",
-        "tagCommit": "97aae380bf856fac6e122b794e683332d83128f5",
-        "version": "v6.21-vd",
-        "versionCode": 602100
+        "publishedAt": "2026-12-11T22:12:37Z",
+        "releaseId": 478904755,
+        "tag": "v6.22-vd",
+        "tagCommit": "7ab62a762df7db9dc1c6c347b44c8f77f3583d4a",
+        "version": "v6.22-vd",
+        "versionCode": 602200
       },
       "stars": {
         "count": 194,
@@ -9542,8 +9578,8 @@
         "versionCode": 5
       },
       "stars": {
-        "count": 9,
-        "fetchedAt": "2026-12-01T13:44:04.615Z",
+        "count": 10,
+        "fetchedAt": "2026-12-11T22:13:05.052Z",
         "fullName": "VD171/deadhand",
         "repositoryId": 1331346728,
         "verified": "self"
@@ -18809,8 +18845,8 @@
         "versionCode": 2
       },
       "stars": {
-        "count": 26,
-        "fetchedAt": "2026-11-26T07:25:00.535Z",
+        "count": 27,
+        "fetchedAt": "2026-12-11T22:13:05.052Z",
         "fullName": "LeanxModulostk/SmallBattery",
         "repositoryId": 681883979,
         "verified": "self"
@@ -20189,26 +20225,26 @@
       "content": {
         "blobs": {
           "README.md": "6bc1bbe9df242ea314d9209b53e85ae07e2685c1",
-          "docs/screenshots/en/activitylog-dark.png": "f31c78dca30a30bf85cc58919ecca95868ef7c5d",
-          "docs/screenshots/en/apps-dark.png": "512b0543773343f7f5de8904285806c413ec3466",
-          "docs/screenshots/en/destinations-dark.png": "6dd24b1e4b6dd5b02cc0537a1e2a79d1b7396b5f",
-          "docs/screenshots/en/home-dark.png": "ab19455addbf4f97edd57b7f973f2dd68fa877c6",
-          "docs/screenshots/en/schedule-dark.png": "0e4779ecf733835b1d0ead2973387adc0b09e1bc",
-          "docs/screenshots/en/settings-dark.png": "ea86c073b3d0983f687fdfd84253affd4253b84e",
+          "docs/screenshots/en/activitylog-dark.png": "c68fe54961d8f9e696e8f5699fa53644058ce23d",
+          "docs/screenshots/en/apps-dark.png": "634781f424dd3126436e014c6286a71ed7bf3f7d",
+          "docs/screenshots/en/destinations-dark.png": "ba28c99475d7aebe4f98ff1df9a6f214f7ddd96f",
+          "docs/screenshots/en/home-dark.png": "4a69fae72f916d43f90b13a31bc2af97ef5e5f13",
+          "docs/screenshots/en/schedule-dark.png": "4b72a64ff49625eb06c8840f84ac057447f51fb9",
+          "docs/screenshots/en/settings-dark.png": "b01a58a300a910a116ad0c176237b0c4a1a1f3df",
           "module.yaml": "b13a953b33764a34cd9a5e56d2e4a951d089470c",
           "module/webroot/assets/logo-wordmark.png": "a93405b143f74b61c2b9977aabf041b8a094b721",
           "module/webroot/icon.png": "fb47a13f7dc9280ce34e2847b9f730bd759d6daf"
         },
-        "commit": "a140bef3852b19b1b58651605e5a1a4fbd8829e4",
-        "fetchedAt": "2026-12-10T08:40:05.797Z",
+        "commit": "fa1f6dfdd249baa26ddbad1098b3caf3a2546e3c",
+        "fetchedAt": "2026-12-11T22:13:05.052Z",
         "files": {
           "README.md": "0132f4b68dbcbaffba82c433f0fce7291475aa579917e4f34fd8290e7a33cb45",
-          "docs/screenshots/en/activitylog-dark.png": "f1ba6cb155fa865d830cd876683b6ff5354fd998e00e775097353a1928af7f67",
-          "docs/screenshots/en/apps-dark.png": "810294361c76c7fc5511ed38c71db75c5f06ab5d165780dc0fedddf04031b80d",
-          "docs/screenshots/en/destinations-dark.png": "0dcdda6b934f90d3b6ba7f5b36c647780c3b934ab60bb2793be5bd3f95dc84b2",
-          "docs/screenshots/en/home-dark.png": "7d3169591d52265a836a9de30d779dc6f4543d55f5f61f1aa068dd0d0c25b241",
-          "docs/screenshots/en/schedule-dark.png": "b1e688a6432368c64a5e7e6dc2d7f5193bdf1636d1081665e31f3f852b0e7860",
-          "docs/screenshots/en/settings-dark.png": "2696f14f18ef9f8977c3b224b6c731dc3b998a07854d1fa59d933167691aeed6",
+          "docs/screenshots/en/activitylog-dark.png": "3d29014afa0db6c6cf16020d37233d9debf1610da4780f06947bdba230ed1088",
+          "docs/screenshots/en/apps-dark.png": "d1f498d798535252e549aa8c01ee4cfd90039e49ecbac1e5ba8394fc2f0f7e3c",
+          "docs/screenshots/en/destinations-dark.png": "f5bebb866268ecd1c12794c910cf6b4f306aadbe8371f8c85da81cc170effe3f",
+          "docs/screenshots/en/home-dark.png": "ea53e2edb4707e681c856739785dfa0ccf525c2676f5cc86401ad38afbc325df",
+          "docs/screenshots/en/schedule-dark.png": "63b59371ae754057c55a1d584378fde830881ccdf6f117756f3c40da13a852ba",
+          "docs/screenshots/en/settings-dark.png": "e9b65937537e959decd4f55b2eaeb9b42506afccfa5b1acf136dc900b2e58947",
           "module.yaml": "fb01943a24482b461d3633887b556310771cde5b7cec8022266ace06140ea9e9",
           "module/webroot/assets/logo-wordmark.png": "76fb192988a24bc51a852ade1e30419622362813e35c085d83993d0dbefb4afc",
           "module/webroot/icon.png": "e6e869bd4388e380cea8ea8b2419549fc8d6bca71697f8494d2b79bd0e1666a8"
@@ -20219,8 +20255,8 @@
       "fullName": "VD171/VD-Backup",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-10T08:40:05.797Z",
-        "lastSuccessAt": "2026-12-10T08:40:05.797Z",
+        "lastAttemptAt": "2026-12-11T22:13:05.052Z",
+        "lastSuccessAt": "2026-12-11T22:13:05.052Z",
         "message": null,
         "status": "ok"
       },
@@ -20561,8 +20597,8 @@
         "versionCode": 102400
       },
       "stars": {
-        "count": 122,
-        "fetchedAt": "2026-12-11T08:43:11.415Z",
+        "count": 124,
+        "fetchedAt": "2026-12-11T22:13:05.052Z",
         "fullName": "VD171/VD-Backup",
         "repositoryId": 1444762742,
         "verified": "self"
@@ -20870,8 +20906,8 @@
         "versionCode": 101800
       },
       "stars": {
-        "count": 31,
-        "fetchedAt": "2026-12-09T12:04:10.472Z",
+        "count": 32,
+        "fetchedAt": "2026-12-11T22:13:05.052Z",
         "fullName": "VD171/VD-dropbear",
         "repositoryId": 1456819764,
         "verified": "self"
