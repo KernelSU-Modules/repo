@@ -3784,8 +3784,8 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-11T07:38:13.222Z",
-        "lastSuccessAt": "2026-12-11T07:38:13.222Z",
+        "lastAttemptAt": "2026-12-11T07:45:58.681Z",
+        "lastSuccessAt": "2026-12-11T07:45:58.681Z",
         "message": null,
         "status": "ok"
       },
@@ -3804,7 +3804,7 @@
             "size": 52930453,
             "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.11/MagicNet-full.zip"
           },
-          "body": "# MagicNet v1.9.11\n\nSource: [90d70ea76d77d7cbcb340eeee4b3206c537356e8](https://github.com/LIghtJUNction/magicnet-android/commit/90d70ea76d77d7cbcb340eeee4b3206c537356e8)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 5768526c94e29f666d66a2aabc1b232c7284360e\nSource commit: 90d70ea76d77d7cbcb340eeee4b3206c537356e8\n\n<!-- magicnet-release run=48734406646 artifact=16496752451 snapshot=5768526c94e29f666d66a2aabc1b232c7284360e -->\n",
+          "body": "# MagicNet v1.9.11 · 修复内置更新器\n\n## 这次修复\n\n- **合法更新包被拒绝**：修复 v1.9.9 / v1.9.10 内置更新器遗漏 curl 许可证目录，导致官方更新包无法通过预检的问题。\n- **统一组件归属校验**：Rust 更新器与 Go 安装器均只允许 `bin-curl` 清单声明 `licenses/curl/` 内的普通文件，保留原有路径、链接与哈希校验。\n- **增加真实包回归**：CI 直接校验本次构建生成的 `MagicNet-core.zip`。\n\n## 如何升级\n\n如果旧内置更新器拒绝更新包，请下载本版 [**MagicNet-full.zip**](https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.11/MagicNet-full.zip)，在 **KernelSU 管理器**中直接升级，保留现有配置，按提示重启后生效。\n\n从 v1.9.9 直接升级，也会获得 [v1.9.10](https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.10) 已发布的 Google 应用联网限制自动恢复。\n\n## 构建与验证\n\n[固定源码](https://github.com/LIghtJUNction/magicnet-android/commit/90d70ea76d77d7cbcb340eeee4b3206c537356e8) · [正式发布检查：全部通过](https://github.com/LIghtJUNction/MagicNet/actions/runs/48734406646)\n\nRecipe snapshot: 5768526c94e29f666d66a2aabc1b232c7284360e\nSource commit: 90d70ea76d77d7cbcb340eeee4b3206c537356e8\n\n<!-- magicnet-release run=48734406646 artifact=16496752451 snapshot=5768526c94e29f666d66a2aabc1b232c7284360e -->\n",
           "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.11",
           "immutable": true,
           "name": "MagicNet-10629-v1.9.11",
@@ -4414,7 +4414,7 @@
           "size": 52930453,
           "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.11/MagicNet-full.zip"
         },
-        "body": "# MagicNet v1.9.11\n\nSource: [90d70ea76d77d7cbcb340eeee4b3206c537356e8](https://github.com/LIghtJUNction/magicnet-android/commit/90d70ea76d77d7cbcb340eeee4b3206c537356e8)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 5768526c94e29f666d66a2aabc1b232c7284360e\nSource commit: 90d70ea76d77d7cbcb340eeee4b3206c537356e8\n\n<!-- magicnet-release run=48734406646 artifact=16496752451 snapshot=5768526c94e29f666d66a2aabc1b232c7284360e -->\n",
+        "body": "# MagicNet v1.9.11 · 修复内置更新器\n\n## 这次修复\n\n- **合法更新包被拒绝**：修复 v1.9.9 / v1.9.10 内置更新器遗漏 curl 许可证目录，导致官方更新包无法通过预检的问题。\n- **统一组件归属校验**：Rust 更新器与 Go 安装器均只允许 `bin-curl` 清单声明 `licenses/curl/` 内的普通文件，保留原有路径、链接与哈希校验。\n- **增加真实包回归**：CI 直接校验本次构建生成的 `MagicNet-core.zip`。\n\n## 如何升级\n\n如果旧内置更新器拒绝更新包，请下载本版 [**MagicNet-full.zip**](https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.11/MagicNet-full.zip)，在 **KernelSU 管理器**中直接升级，保留现有配置，按提示重启后生效。\n\n从 v1.9.9 直接升级，也会获得 [v1.9.10](https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.10) 已发布的 Google 应用联网限制自动恢复。\n\n## 构建与验证\n\n[固定源码](https://github.com/LIghtJUNction/magicnet-android/commit/90d70ea76d77d7cbcb340eeee4b3206c537356e8) · [正式发布检查：全部通过](https://github.com/LIghtJUNction/MagicNet/actions/runs/48734406646)\n\nRecipe snapshot: 5768526c94e29f666d66a2aabc1b232c7284360e\nSource commit: 90d70ea76d77d7cbcb340eeee4b3206c537356e8\n\n<!-- magicnet-release run=48734406646 artifact=16496752451 snapshot=5768526c94e29f666d66a2aabc1b232c7284360e -->\n",
         "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.11",
         "immutable": true,
         "name": "MagicNet-10629-v1.9.11",
