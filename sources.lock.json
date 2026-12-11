@@ -3528,7 +3528,7 @@
       "fullName": "starlifezzz/Logd_Disabler_ColorOS16",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-11T06:32:43.633Z",
+        "lastAttemptAt": "2026-12-11T06:37:58.618Z",
         "lastSuccessAt": "2026-11-16T12:50:15.693Z",
         "message": "content-invalid: module.yaml or a referenced file is invalid on branch \"main\" (manifest-id-mismatch)",
         "status": "stale"
@@ -3678,6 +3678,12 @@
         "447020302": {
           "checkedAt": "2026-11-16T12:50:15.693Z",
           "ok": true
+        },
+        "477765494": {
+          "checkedAt": "2026-12-11T06:37:58.618Z",
+          "code": "prop-id-mismatch",
+          "message": "module.prop id \"coloros_optimize\" does not equal the registered ID \"Logd_Disabler_ColorOS16\".",
+          "ok": false
         }
       },
       "stable": {
