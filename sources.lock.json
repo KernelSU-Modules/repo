@@ -3509,18 +3509,22 @@
     "Logd_Disabler_ColorOS16": {
       "content": {
         "blobs": {
+          ".github/screenshot-boot.png": "3a5aaeb91f1fad21802db459269e8373ef0bb629",
+          ".github/screenshot.png": "17ad3f569b15a306950120227f9f9766333b431d",
           ".github/sponsor/alipay.jpg": "6e2af242768ebf88ca948a2f9fd2d573cd197c6e",
           ".github/sponsor/wechat.png": "33bcdd45c8811dff22b7fd034aeaa4b7c436557c",
-          "README.md": "0e1497f0c5bc09d58973c6543c6caed6a7126925",
-          "module.yaml": "ce75d53503a415357137bc0c501d030d7712d59b"
+          "README.md": "7bcbf933a87562b8de19e18cd5459febffa140db",
+          "module.yaml": "31ff875977813da51283fb8b6c6ef6ce399e0a41"
         },
-        "commit": "d4cf4e84d3374043181d39d5192b3518f2742e5c",
-        "fetchedAt": "2026-11-16T12:50:15.693Z",
+        "commit": "63a64a4653bb7e1e9e59cb48727c65e6b90e4a10",
+        "fetchedAt": "2026-12-11T07:21:31.625Z",
         "files": {
+          ".github/screenshot-boot.png": "f7f771266a493c509e00b5acc63e1ba68655f3ff1de6e06703e81d023f0ff9e4",
+          ".github/screenshot.png": "d297b0dcaa7acc6dae1bfdd565e882d7c5e9d61401c628ccbe20eaa4fd67876d",
           ".github/sponsor/alipay.jpg": "0e3d7cca49ce06d3d3bbfec5e7983507f03e28c322dd0aae9e97182da10c5954",
           ".github/sponsor/wechat.png": "0966113dc6b3e7e5bcc046f87860f92e9edafca2cf0233bfb017edda1529cbc0",
-          "README.md": "f850ffff4e2159508e397a5acff103faee091e244cfd11ba84040a3f4a240a9a",
-          "module.yaml": "1c805e10cd827dfc87ea864b6c4e859fb80b3b4ce2211c6c32d24a434dfa8122"
+          "README.md": "f65cce5cf628e5dc94de372abe68e7f458d50f07d7013c1ed546f1e29fda9358",
+          "module.yaml": "99c8a1f91275a73066bd7cbd16c45823186d5158beee52e94851f896169712b3"
         },
         "manifestPath": "module.yaml",
         "ref": "main"
@@ -3528,17 +3532,48 @@
       "fullName": "starlifezzz/Logd_Disabler_ColorOS16",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-11T06:37:58.618Z",
-        "lastSuccessAt": "2026-11-16T12:50:15.693Z",
-        "message": "content-invalid: module.yaml or a referenced file is invalid on branch \"main\" (manifest-id-mismatch)",
-        "status": "stale"
+        "lastAttemptAt": "2026-12-11T07:21:31.625Z",
+        "lastSuccessAt": "2026-12-11T07:21:31.625Z",
+        "message": null,
+        "status": "ok"
       },
       "id": "Logd_Disabler_ColorOS16",
       "installationId": 177777871,
-      "maxStableVersionCode": 62,
-      "maxVersionCode": 62,
+      "maxStableVersionCode": 66,
+      "maxVersionCode": 66,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:fcb05a1bda0543950a22a30d6db3fc3dcc66a71bcb96123b01f58714380bec90",
+            "id": 864224838,
+            "name": "Logd_Disabler_ColorOS16-66-v2.3.33.zip",
+            "sha256": "fcb05a1bda0543950a22a30d6db3fc3dcc66a71bcb96123b01f58714380bec90",
+            "size": 654054,
+            "url": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/download/v2.3.33/Logd_Disabler_ColorOS16-66-v2.3.33.zip"
+          },
+          "body": "**Full Changelog**: https://github.com/starlifezzz/Logd_Disabler_ColorOS16/compare/v2.3.32...v2.3.33",
+          "htmlUrl": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/tag/v2.3.33",
+          "immutable": true,
+          "name": "v2.3.33",
+          "prerelease": false,
+          "prop": {
+            "author": "zhangchongjie",
+            "description": "基于Web UI的ColorOS系统优化模块（v2.3.33：COS17 适配 + metamodule 补偿 + 进程取证优化）",
+            "id": "Logd_Disabler_ColorOS16",
+            "name": "ColorOS 优化",
+            "updateJson": "https://raw.githubusercontent.com/starlifezzz/Logd_Disabler_ColorOS16/main/update.json",
+            "version": "v2.3.33",
+            "versionCode": "66",
+            "webui": "true"
+          },
+          "publishedAt": "2026-12-11T07:21:06Z",
+          "releaseId": 477801914,
+          "tag": "v2.3.33",
+          "tagCommit": "27ca500d7ff3e503e4e0e6ce0ba979b78957676e",
+          "version": "v2.3.33",
+          "versionCode": 66
+        },
         {
           "asset": {
             "digest": "sha256:4ebad2ba0dec00bbbe3217ce4cb34c073734def5600732b8944b781982733ead",
@@ -3684,38 +3719,42 @@
           "code": "prop-id-mismatch",
           "message": "module.prop id \"coloros_optimize\" does not equal the registered ID \"Logd_Disabler_ColorOS16\".",
           "ok": false
+        },
+        "477801914": {
+          "checkedAt": "2026-12-11T07:21:31.625Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:4ebad2ba0dec00bbbe3217ce4cb34c073734def5600732b8944b781982733ead",
-          "id": 754798131,
-          "name": "Logd_Disabler_ColorOS16-62-v2.3.29.zip",
-          "sha256": "4ebad2ba0dec00bbbe3217ce4cb34c073734def5600732b8944b781982733ead",
-          "size": 642548,
-          "url": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/download/v2.3.29/Logd_Disabler_ColorOS16-62-v2.3.29.zip"
+          "digest": "sha256:fcb05a1bda0543950a22a30d6db3fc3dcc66a71bcb96123b01f58714380bec90",
+          "id": 864224838,
+          "name": "Logd_Disabler_ColorOS16-66-v2.3.33.zip",
+          "sha256": "fcb05a1bda0543950a22a30d6db3fc3dcc66a71bcb96123b01f58714380bec90",
+          "size": 654054,
+          "url": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/download/v2.3.33/Logd_Disabler_ColorOS16-66-v2.3.33.zip"
         },
-        "body": "**Full Changelog**: https://github.com/starlifezzz/Logd_Disabler_ColorOS16/compare/v2.3.23...v2.3.29",
-        "htmlUrl": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/tag/v2.3.29",
+        "body": "**Full Changelog**: https://github.com/starlifezzz/Logd_Disabler_ColorOS16/compare/v2.3.32...v2.3.33",
+        "htmlUrl": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/tag/v2.3.33",
         "immutable": true,
-        "name": "v2.3.29",
+        "name": "v2.3.33",
         "prerelease": false,
         "prop": {
           "author": "zhangchongjie",
-          "description": "基于Web UI的ColorOS16系统优化模块",
+          "description": "基于Web UI的ColorOS系统优化模块（v2.3.33：COS17 适配 + metamodule 补偿 + 进程取证优化）",
           "id": "Logd_Disabler_ColorOS16",
-          "name": "ColorOS16 优化版",
+          "name": "ColorOS 优化",
           "updateJson": "https://raw.githubusercontent.com/starlifezzz/Logd_Disabler_ColorOS16/main/update.json",
-          "version": "v2.3.29",
-          "versionCode": "62",
+          "version": "v2.3.33",
+          "versionCode": "66",
           "webui": "true"
         },
-        "publishedAt": "2026-11-16T12:37:00Z",
-        "releaseId": 447020302,
-        "tag": "v2.3.29",
-        "tagCommit": "3324a9c6ce21852e190f68ff587bbeb17d3a7928",
-        "version": "v2.3.29",
-        "versionCode": 62
+        "publishedAt": "2026-12-11T07:21:06Z",
+        "releaseId": 477801914,
+        "tag": "v2.3.33",
+        "tagCommit": "27ca500d7ff3e503e4e0e6ce0ba979b78957676e",
+        "version": "v2.3.33",
+        "versionCode": 66
       },
       "stars": {
         "count": 28,
