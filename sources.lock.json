@@ -8022,17 +8022,46 @@
       "fullName": "lihenggui/bigbrother",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-10T19:45:52.043Z",
-        "lastSuccessAt": "2026-12-10T19:45:52.043Z",
+        "lastAttemptAt": "2026-12-11T00:14:41.095Z",
+        "lastSuccessAt": "2026-12-11T00:14:41.095Z",
         "message": null,
         "status": "ok"
       },
       "id": "big_brother",
       "installationId": 183938023,
-      "maxStableVersionCode": 15,
-      "maxVersionCode": 15,
+      "maxStableVersionCode": 16,
+      "maxVersionCode": 16,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:7399e2cdc7692e088d0de9e3c55d223ae38775207bffac1be958bca2b76b72c0",
+            "id": 862950653,
+            "name": "big_brother-v0.6.2.apk.zip",
+            "sha256": "7399e2cdc7692e088d0de9e3c55d223ae38775207bffac1be958bca2b76b72c0",
+            "size": 10071271,
+            "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.2/big_brother-v0.6.2.apk.zip"
+          },
+          "body": "## What's Changed\n* Run screenshot tests in CI, trim Chinese shots, and smooth preset toggles by @lihenggui in https://github.com/lihenggui/bigbrother/pull/231\n* Update dependencies to their latest stable versions by @lihenggui in https://github.com/lihenggui/bigbrother/pull/240\n* Regenerate the baseline and startup profiles by @github-actions[bot] in https://github.com/lihenggui/bigbrother/pull/232\n* Clear the app's lint warnings by @lihenggui in https://github.com/lihenggui/bigbrother/pull/241\n* Ask about apps every device has or none has in the canary by @lihenggui in https://github.com/lihenggui/bigbrother/pull/243\n* Record what apps do with the screen by @lihenggui in https://github.com/lihenggui/bigbrother/pull/242\n* Record SIM details, cell tower listening and network usage by app by @lihenggui in https://github.com/lihenggui/bigbrother/pull/244\n* Withhold the privileged permissions that pass over a jailed app's app ops by @lihenggui in https://github.com/lihenggui/bigbrother/pull/245\n* Report the permission hook as missing only for apps granted what it withholds by @lihenggui in https://github.com/lihenggui/bigbrother/pull/247\n* Withhold the privileged permissions that capture the screen and audio by @lihenggui in https://github.com/lihenggui/bigbrother/pull/248\n* Ask the user each time an app with screen content on captures the screen by @lihenggui in https://github.com/lihenggui/bigbrother/pull/249\n* Find the module processes by their command when a pid file is empty by @lihenggui in https://github.com/lihenggui/bigbrother/pull/250\n* Tighten the recovery from unreadable module pid files by @lihenggui in https://github.com/lihenggui/bigbrother/pull/251\n* Export the module's state with the logs by @lihenggui in https://github.com/lihenggui/bigbrother/pull/252\n* Sync the boot marker to the disk by @lihenggui in https://github.com/lihenggui/bigbrother/pull/253\n* Withhold the device's MAC addresses with device identifiers by @lihenggui in https://github.com/lihenggui/bigbrother/pull/254\n* Withhold the system services' dumps with the items they hold by @lihenggui in https://github.com/lihenggui/bigbrother/pull/255\n* Read a binder call's arguments only as far as its parcel goes by @lihenggui in https://github.com/lihenggui/bigbrother/pull/259\n* Withhold the system logs with the items they hold most by @lihenggui in https://github.com/lihenggui/bigbrother/pull/256\n* Report the items a native service keeps an earlier answer for by @lihenggui in https://github.com/lihenggui/bigbrother/pull/257\n* Refuse the identifiers and phone number by their other grants too by @lihenggui in https://github.com/lihenggui/bigbrother/pull/258\n* Make CI fail only on real problems and run fewer permission shards by @lihenggui in https://github.com/lihenggui/bigbrother/pull/260\n* Watch the screen again after a failure early in boot by @lihenggui in https://github.com/lihenggui/bigbrother/pull/261\n* Harden Jail hook status, audio sync, and process group filtering by @lihenggui in https://github.com/lihenggui/bigbrother/pull/262\n* Release v0.6.2 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/263\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.6.1...v0.6.2",
+          "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.6.2",
+          "immutable": true,
+          "name": "v0.6.2",
+          "prerelease": false,
+          "prop": {
+            "author": "Mercury Li",
+            "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
+            "id": "big_brother",
+            "name": "Big Brother",
+            "version": "v0.6.2",
+            "versionCode": "16"
+          },
+          "publishedAt": "2026-12-11T00:14:23Z",
+          "releaseId": 477493237,
+          "tag": "v0.6.2",
+          "tagCommit": "8dba40c360c9ba31c5189db3e5036647b88719f5",
+          "version": "v0.6.2",
+          "versionCode": 16
+        },
         {
           "asset": {
             "digest": "sha256:63c4c1accd9f917581cbd07d90be29db6a70ba62456245f709eb9c547186c26f",
@@ -8137,36 +8166,40 @@
         "465700106": {
           "checkedAt": "2026-12-02T01:46:04.270Z",
           "ok": true
+        },
+        "477493237": {
+          "checkedAt": "2026-12-11T00:14:41.095Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:63c4c1accd9f917581cbd07d90be29db6a70ba62456245f709eb9c547186c26f",
-          "id": 820135090,
-          "name": "big_brother-v0.6.1.apk.zip",
-          "sha256": "63c4c1accd9f917581cbd07d90be29db6a70ba62456245f709eb9c547186c26f",
-          "size": 9933931,
-          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.1/big_brother-v0.6.1.apk.zip"
+          "digest": "sha256:7399e2cdc7692e088d0de9e3c55d223ae38775207bffac1be958bca2b76b72c0",
+          "id": 862950653,
+          "name": "big_brother-v0.6.2.apk.zip",
+          "sha256": "7399e2cdc7692e088d0de9e3c55d223ae38775207bffac1be958bca2b76b72c0",
+          "size": 10071271,
+          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.2/big_brother-v0.6.2.apk.zip"
         },
-        "body": "## What's Changed\n* Split Jail control plane into sandbox.db and bound telemetry with FIFO eviction by @lihenggui in https://github.com/lihenggui/bigbrother/pull/229\n* Release v0.6.1 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/230\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.6.0...v0.6.1",
-        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.6.1",
+        "body": "## What's Changed\n* Run screenshot tests in CI, trim Chinese shots, and smooth preset toggles by @lihenggui in https://github.com/lihenggui/bigbrother/pull/231\n* Update dependencies to their latest stable versions by @lihenggui in https://github.com/lihenggui/bigbrother/pull/240\n* Regenerate the baseline and startup profiles by @github-actions[bot] in https://github.com/lihenggui/bigbrother/pull/232\n* Clear the app's lint warnings by @lihenggui in https://github.com/lihenggui/bigbrother/pull/241\n* Ask about apps every device has or none has in the canary by @lihenggui in https://github.com/lihenggui/bigbrother/pull/243\n* Record what apps do with the screen by @lihenggui in https://github.com/lihenggui/bigbrother/pull/242\n* Record SIM details, cell tower listening and network usage by app by @lihenggui in https://github.com/lihenggui/bigbrother/pull/244\n* Withhold the privileged permissions that pass over a jailed app's app ops by @lihenggui in https://github.com/lihenggui/bigbrother/pull/245\n* Report the permission hook as missing only for apps granted what it withholds by @lihenggui in https://github.com/lihenggui/bigbrother/pull/247\n* Withhold the privileged permissions that capture the screen and audio by @lihenggui in https://github.com/lihenggui/bigbrother/pull/248\n* Ask the user each time an app with screen content on captures the screen by @lihenggui in https://github.com/lihenggui/bigbrother/pull/249\n* Find the module processes by their command when a pid file is empty by @lihenggui in https://github.com/lihenggui/bigbrother/pull/250\n* Tighten the recovery from unreadable module pid files by @lihenggui in https://github.com/lihenggui/bigbrother/pull/251\n* Export the module's state with the logs by @lihenggui in https://github.com/lihenggui/bigbrother/pull/252\n* Sync the boot marker to the disk by @lihenggui in https://github.com/lihenggui/bigbrother/pull/253\n* Withhold the device's MAC addresses with device identifiers by @lihenggui in https://github.com/lihenggui/bigbrother/pull/254\n* Withhold the system services' dumps with the items they hold by @lihenggui in https://github.com/lihenggui/bigbrother/pull/255\n* Read a binder call's arguments only as far as its parcel goes by @lihenggui in https://github.com/lihenggui/bigbrother/pull/259\n* Withhold the system logs with the items they hold most by @lihenggui in https://github.com/lihenggui/bigbrother/pull/256\n* Report the items a native service keeps an earlier answer for by @lihenggui in https://github.com/lihenggui/bigbrother/pull/257\n* Refuse the identifiers and phone number by their other grants too by @lihenggui in https://github.com/lihenggui/bigbrother/pull/258\n* Make CI fail only on real problems and run fewer permission shards by @lihenggui in https://github.com/lihenggui/bigbrother/pull/260\n* Watch the screen again after a failure early in boot by @lihenggui in https://github.com/lihenggui/bigbrother/pull/261\n* Harden Jail hook status, audio sync, and process group filtering by @lihenggui in https://github.com/lihenggui/bigbrother/pull/262\n* Release v0.6.2 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/263\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.6.1...v0.6.2",
+        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.6.2",
         "immutable": true,
-        "name": "v0.6.1",
+        "name": "v0.6.2",
         "prerelease": false,
         "prop": {
           "author": "Mercury Li",
           "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
           "id": "big_brother",
           "name": "Big Brother",
-          "version": "v0.6.1",
-          "versionCode": "15"
+          "version": "v0.6.2",
+          "versionCode": "16"
         },
-        "publishedAt": "2026-12-02T01:45:40Z",
-        "releaseId": 465700106,
-        "tag": "v0.6.1",
-        "tagCommit": "6c7ac2a2bf947372a64e9ae6721084a10696092f",
-        "version": "v0.6.1",
-        "versionCode": 15
+        "publishedAt": "2026-12-11T00:14:23Z",
+        "releaseId": 477493237,
+        "tag": "v0.6.2",
+        "tagCommit": "8dba40c360c9ba31c5189db3e5036647b88719f5",
+        "version": "v0.6.2",
+        "versionCode": 16
       },
       "stars": {
         "count": 13,
