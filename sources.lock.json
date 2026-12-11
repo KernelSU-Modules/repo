@@ -21171,17 +21171,47 @@
       "fullName": "VD171/VD-Installer",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-10T08:40:05.797Z",
-        "lastSuccessAt": "2026-12-10T08:40:05.797Z",
+        "lastAttemptAt": "2026-12-11T21:47:41.025Z",
+        "lastSuccessAt": "2026-12-11T21:47:41.025Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdinstaller",
       "installationId": 186637840,
-      "maxStableVersionCode": 100900,
-      "maxVersionCode": 100900,
+      "maxStableVersionCode": 101000,
+      "maxVersionCode": 101000,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:cb62674218d5430b5f6c3e95f6f3667dade5762fa98442f2bf5919be83d7ea43",
+            "id": 867396642,
+            "name": "VD-Installer-v1.10-universal.zip",
+            "sha256": "cb62674218d5430b5f6c3e95f6f3667dade5762fa98442f2bf5919be83d7ea43",
+            "size": 4155225,
+            "url": "https://github.com/VD171/VD-Installer/releases/download/v1.10/VD-Installer-v1.10-universal.zip"
+          },
+          "body": "- Options gains a Theme control that switches between System, Dark and Light, plus an Interface scale slider that resizes the whole interface. The WebUI now ships a self-hosted font so it looks the same on every device.\n- Updating an already-installed app now reads the package name straight from the APK, so the Play Store install source is applied on updates too and the result names the app.\n- Installing an APK directly as a privileged system app now generates its privileged-permission allowlist automatically.\n- Installing from a split folder whose path contains a space no longer fails.\n- Mounting an app as a system app is now safe against a rare timing window when two mounts start at once.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.10",
+          "immutable": true,
+          "name": "v1.10",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
+            "id": "vdinstaller",
+            "name": "VDInstaller",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Installer/main/module/update.json",
+            "version": "v1.10",
+            "versionCode": "101000"
+          },
+          "publishedAt": "2026-12-11T21:47:13Z",
+          "releaseId": 478874977,
+          "tag": "v1.10",
+          "tagCommit": "f03d928e343854142050d2bb463de34831c49aec",
+          "version": "v1.10",
+          "versionCode": 101000
+        },
         {
           "asset": {
             "digest": "sha256:be6152530aaffcf7cad71697b762bff0a3ed5d6718c82d282b651be6d0b2eb5b",
@@ -21418,21 +21448,25 @@
         "474712800": {
           "checkedAt": "2026-12-09T05:12:02.925Z",
           "ok": true
+        },
+        "478874977": {
+          "checkedAt": "2026-12-11T21:47:41.025Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:be6152530aaffcf7cad71697b762bff0a3ed5d6718c82d282b651be6d0b2eb5b",
-          "id": 853832891,
-          "name": "VD-Installer-v1.09-universal.zip",
-          "sha256": "be6152530aaffcf7cad71697b762bff0a3ed5d6718c82d282b651be6d0b2eb5b",
-          "size": 4102365,
-          "url": "https://github.com/VD171/VD-Installer/releases/download/v1.09/VD-Installer-v1.09-universal.zip"
+          "digest": "sha256:cb62674218d5430b5f6c3e95f6f3667dade5762fa98442f2bf5919be83d7ea43",
+          "id": 867396642,
+          "name": "VD-Installer-v1.10-universal.zip",
+          "sha256": "cb62674218d5430b5f6c3e95f6f3667dade5762fa98442f2bf5919be83d7ea43",
+          "size": 4155225,
+          "url": "https://github.com/VD171/VD-Installer/releases/download/v1.10/VD-Installer-v1.10-universal.zip"
         },
-        "body": "- A backgrounded install no longer stalls if another operation is wedged. The cleanup step that checks whether a sibling operation is still running now gives up after a few seconds instead of waiting forever, so the busy marker and the wakelock are always released.\n- The Updates tab now follows the light and dark theme for its secondary text and its warning highlight, instead of fixed colors.\n- Documentation cross-links now resolve correctly on the web, they were missing the file extension.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.09",
+        "body": "- Options gains a Theme control that switches between System, Dark and Light, plus an Interface scale slider that resizes the whole interface. The WebUI now ships a self-hosted font so it looks the same on every device.\n- Updating an already-installed app now reads the package name straight from the APK, so the Play Store install source is applied on updates too and the result names the app.\n- Installing an APK directly as a privileged system app now generates its privileged-permission allowlist automatically.\n- Installing from a split folder whose path contains a space no longer fails.\n- Mounting an app as a system app is now safe against a rare timing window when two mounts start at once.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.10",
         "immutable": true,
-        "name": "v1.09",
+        "name": "v1.10",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -21440,15 +21474,15 @@
           "id": "vdinstaller",
           "name": "VDInstaller",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Installer/main/module/update.json",
-          "version": "v1.09",
-          "versionCode": "100900"
+          "version": "v1.10",
+          "versionCode": "101000"
         },
-        "publishedAt": "2026-12-09T05:11:40Z",
-        "releaseId": 474712800,
-        "tag": "v1.09",
-        "tagCommit": "663cd9211eda95b26ff44005e0ed04e2c27efb25",
-        "version": "v1.09",
-        "versionCode": 100900
+        "publishedAt": "2026-12-11T21:47:13Z",
+        "releaseId": 478874977,
+        "tag": "v1.10",
+        "tagCommit": "f03d928e343854142050d2bb463de34831c49aec",
+        "version": "v1.10",
+        "versionCode": 101000
       },
       "stars": {
         "count": 40,
