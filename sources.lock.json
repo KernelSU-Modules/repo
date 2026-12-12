@@ -6297,14 +6297,14 @@
     "adbdisabler": {
       "content": {
         "blobs": {
-          "README.md": "3932a73009438df93ac79732d59b02892b24960a",
+          "README.md": "02f62bed7755f53601d26e303c826f107523efd2",
           "icon.png": "817783387052396d8ba5e42c85c82036a60c655f",
           "module.yaml": "f1106dafec13a587155f9b47e1c4701b1a6357af"
         },
-        "commit": "9022c3c85db1ddb3050c4265fd9baf8f737fa2f6",
-        "fetchedAt": "2026-12-12T02:49:09.214Z",
+        "commit": "3520906059d4d06308b4763ae61440853e5efa33",
+        "fetchedAt": "2026-12-12T03:33:36.755Z",
         "files": {
-          "README.md": "7d3f0053cb572d47ac4ec6207ed27697d3bdeaca05a03157e02de3dadc7666f3",
+          "README.md": "5f085929b5a921c452f1a7999c53a03f1fda2f6af2c8f9d78dc682f49b81d363",
           "icon.png": "e7734a970891d0f7eba81e96ad2f7c0720d6679e8d7645d04d732316fe765ab6",
           "module.yaml": "45510c3d35d5b11d05e8ee785eab871b3b633895412e8f9c487ebc1462bd2898"
         },
@@ -6314,17 +6314,50 @@
       "fullName": "Shuos118/ADB-Disabler",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-12T03:25:26.543Z",
-        "lastSuccessAt": "2026-12-12T03:25:26.543Z",
+        "lastAttemptAt": "2026-12-12T03:33:36.755Z",
+        "lastSuccessAt": "2026-12-12T03:33:36.755Z",
         "message": null,
         "status": "ok"
       },
       "id": "adbdisabler",
       "installationId": 179488269,
-      "maxStableVersionCode": 10103,
-      "maxVersionCode": 10103,
+      "maxStableVersionCode": 10104,
+      "maxVersionCode": 10104,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:1e3ba1721ecafcd4c04a7896b80c407ce1ae3e919d290375812f6a5faf6156af",
+            "id": 868425209,
+            "name": "ADB-Disabler-1.1.4.zip",
+            "sha256": "1e3ba1721ecafcd4c04a7896b80c407ce1ae3e919d290375812f6a5faf6156af",
+            "size": 188065,
+            "url": "https://github.com/Shuos118/ADB-Disabler/releases/download/1.1.4/ADB-Disabler-1.1.4.zip"
+          },
+          "body": "### ADB Disabler\n## 本次更新日志\n\n- 新增 update.json，支持在模块管理器内检查更新\n- module.prop 增加 updateJson 字段，并补充 CHANGELOG 更新日志\n- 更新检查使用 jsDelivr 镜像，国内网络可直接访问\n\n开机后关闭 adb 开发者选项和 OEM 解锁\n\n## 安装\n\n下载 `ADB-Disabler-1.1.4.zip`，在管理器里刷入，重启。\n\n- Magisk 20.4+\n- KernelSU 0.9.0+\n- APatch 10.7+\n\n## 关闭项\n\n| 项目 | 时机 |\n|---|---|\n| adb 开关 | 开机完成后 |\n| adbd 进程 | 开机完成后 |\n| 开发者选项 | 开机完成后 |\n| ro.debuggable | post-fs-data |\n| ro.adb.secure | post-fs-data |\n| OEM 解锁 | post-fs-data |\n| USB 组合 | post-fs-data |\n",
+          "htmlUrl": "https://github.com/Shuos118/ADB-Disabler/releases/tag/1.1.4",
+          "immutable": true,
+          "name": "ADB Disabler v1.1.4",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon.png",
+            "author": "Shuoh118",
+            "description": "Blocks adb,dev options,OEM unlock at boot",
+            "id": "adbdisabler",
+            "name": "ADB Disabler",
+            "updateJson": "https://cdn.jsdelivr.net/gh/Shuos118/ADB-Disabler@main/update.json",
+            "version": "1.1.4",
+            "versionCode": "10104",
+            "webui": "1",
+            "webuiIcon": "icon.png"
+          },
+          "publishedAt": "2026-12-12T03:33:11Z",
+          "releaseId": 479127291,
+          "tag": "1.1.4",
+          "tagCommit": "3520906059d4d06308b4763ae61440853e5efa33",
+          "version": "1.1.4",
+          "versionCode": 10104
+        },
         {
           "asset": {
             "digest": "sha256:b52ce0f6a59fab3f1e0b3f8df5e54a707021cbf7a2994472ed3132c04787c38e",
@@ -6648,21 +6681,25 @@
         "479122783": {
           "checkedAt": "2026-12-12T03:25:26.543Z",
           "ok": true
+        },
+        "479127291": {
+          "checkedAt": "2026-12-12T03:33:36.755Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:b52ce0f6a59fab3f1e0b3f8df5e54a707021cbf7a2994472ed3132c04787c38e",
-          "id": 868403363,
-          "name": "ADB-Disabler-1.1.3.zip",
-          "sha256": "b52ce0f6a59fab3f1e0b3f8df5e54a707021cbf7a2994472ed3132c04787c38e",
-          "size": 188015,
-          "url": "https://github.com/Shuos118/ADB-Disabler/releases/download/1.1.3/ADB-Disabler-1.1.3.zip"
+          "digest": "sha256:1e3ba1721ecafcd4c04a7896b80c407ce1ae3e919d290375812f6a5faf6156af",
+          "id": 868425209,
+          "name": "ADB-Disabler-1.1.4.zip",
+          "sha256": "1e3ba1721ecafcd4c04a7896b80c407ce1ae3e919d290375812f6a5faf6156af",
+          "size": 188065,
+          "url": "https://github.com/Shuos118/ADB-Disabler/releases/download/1.1.4/ADB-Disabler-1.1.4.zip"
         },
-        "body": "### ADB Disabler\n## 本次更新日志\n\n- 新增动作按钮脚本，可在管理器里一键重新应用全部防护\n- 新增卸载脚本，卸载时恢复 OEM 解锁相关属性并清理运行目录\n- WebUI 版本信息同步更新，并清理多语言中的冗余文案\n\n开机后关闭 adb 开发者选项和 OEM 解锁\n\n## 安装\n\n下载 `ADB-Disabler-1.1.3.zip`，在管理器里刷入，重启。\n\n- Magisk 20.4+\n- KernelSU 0.9.0+\n- APatch 10.7+\n\n## 关闭项\n\n| 项目 | 时机 |\n|---|---|\n| adb 开关 | 开机完成后 |\n| adbd 进程 | 开机完成后 |\n| 开发者选项 | 开机完成后 |\n| ro.debuggable | post-fs-data |\n| ro.adb.secure | post-fs-data |\n| OEM 解锁 | post-fs-data |\n| USB 组合 | post-fs-data |\n",
-        "htmlUrl": "https://github.com/Shuos118/ADB-Disabler/releases/tag/1.1.3",
+        "body": "### ADB Disabler\n## 本次更新日志\n\n- 新增 update.json，支持在模块管理器内检查更新\n- module.prop 增加 updateJson 字段，并补充 CHANGELOG 更新日志\n- 更新检查使用 jsDelivr 镜像，国内网络可直接访问\n\n开机后关闭 adb 开发者选项和 OEM 解锁\n\n## 安装\n\n下载 `ADB-Disabler-1.1.4.zip`，在管理器里刷入，重启。\n\n- Magisk 20.4+\n- KernelSU 0.9.0+\n- APatch 10.7+\n\n## 关闭项\n\n| 项目 | 时机 |\n|---|---|\n| adb 开关 | 开机完成后 |\n| adbd 进程 | 开机完成后 |\n| 开发者选项 | 开机完成后 |\n| ro.debuggable | post-fs-data |\n| ro.adb.secure | post-fs-data |\n| OEM 解锁 | post-fs-data |\n| USB 组合 | post-fs-data |\n",
+        "htmlUrl": "https://github.com/Shuos118/ADB-Disabler/releases/tag/1.1.4",
         "immutable": true,
-        "name": "ADB Disabler v1.1.3",
+        "name": "ADB Disabler v1.1.4",
         "prerelease": false,
         "prop": {
           "actionIcon": "icon.png",
@@ -6670,17 +6707,18 @@
           "description": "Blocks adb,dev options,OEM unlock at boot",
           "id": "adbdisabler",
           "name": "ADB Disabler",
-          "version": "1.1.3",
-          "versionCode": "10103",
+          "updateJson": "https://cdn.jsdelivr.net/gh/Shuos118/ADB-Disabler@main/update.json",
+          "version": "1.1.4",
+          "versionCode": "10104",
           "webui": "1",
           "webuiIcon": "icon.png"
         },
-        "publishedAt": "2026-12-12T03:25:07Z",
-        "releaseId": 479122783,
-        "tag": "1.1.3",
-        "tagCommit": "9022c3c85db1ddb3050c4265fd9baf8f737fa2f6",
-        "version": "1.1.3",
-        "versionCode": 10103
+        "publishedAt": "2026-12-12T03:33:11Z",
+        "releaseId": 479127291,
+        "tag": "1.1.4",
+        "tagCommit": "3520906059d4d06308b4763ae61440853e5efa33",
+        "version": "1.1.4",
+        "versionCode": 10104
       },
       "stars": {
         "count": 3,
@@ -6693,7 +6731,7 @@
     "adblocker": {
       "content": {
         "blobs": {
-          "README.md": "048f126a7e2060770c774b7d42d376e524b07ec2",
+          "README.md": "497ae4a43c97b6280109b59728455d18ab126957",
           "android/feature/activity/impl/src/test/screenshots/Activity_phone.png": "2340f174b8412e2a6d773ebf76cdff3a30bde06f",
           "android/feature/apps/impl/src/test/screenshots/AppsAll_phone.png": "b48e4689185909b63db26f56ccd488027be9097d",
           "android/feature/filters/impl/src/test/screenshots/Filters_phone.png": "aab941dd48d18f2a555eecca2b4740493a7f6ffc",
@@ -6701,10 +6739,10 @@
           "assets/icon.png": "b66ea9ff272d898b182acbd7622f8be8cd6270e4",
           "module.yaml": "75afa5077eb153311eee70f7d477ea3956950f3f"
         },
-        "commit": "efb2cc44b653b617928b4e80b68f890f2df05dd4",
-        "fetchedAt": "2026-12-12T02:49:09.214Z",
+        "commit": "fe5dc809fe3a13e63a4e3792cceb165813d33f3e",
+        "fetchedAt": "2026-12-12T03:33:36.755Z",
         "files": {
-          "README.md": "c37a05a1c563d742abdf5b0ade254a3ea7f003ef32a8d2df71c1ebe34fda3561",
+          "README.md": "3c07eb94b49ab9203adad6a43fefe507b3b845be02c736784c2a73037c1dbc7f",
           "android/feature/activity/impl/src/test/screenshots/Activity_phone.png": "edcbf752aab3415bdd524bc684f3a668f0c9c1045cbb49235e801e0f424ae3a1",
           "android/feature/apps/impl/src/test/screenshots/AppsAll_phone.png": "6600947e470684d020024f145aef126b2eff229d4712a014ddbddc749030ee83",
           "android/feature/filters/impl/src/test/screenshots/Filters_phone.png": "fbd904ed3d3a4f012897d67d01bc2472e515888c139fcc6aa7cc3c72e23d8e45",
@@ -6718,8 +6756,8 @@
       "fullName": "lihenggui/ADBlocker",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-12T02:49:09.214Z",
-        "lastSuccessAt": "2026-12-12T02:49:09.214Z",
+        "lastAttemptAt": "2026-12-12T03:33:36.755Z",
+        "lastSuccessAt": "2026-12-12T03:33:36.755Z",
         "message": null,
         "status": "ok"
       },
