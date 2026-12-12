@@ -19143,17 +19143,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-11T21:19:39.112Z",
-        "lastSuccessAt": "2026-12-11T21:19:39.112Z",
+        "lastAttemptAt": "2026-12-12T10:44:55.131Z",
+        "lastSuccessAt": "2026-12-12T10:44:55.131Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 2400,
-      "maxVersionCode": 2400,
+      "maxStableVersionCode": 2401,
+      "maxVersionCode": 2401,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:2bf641ab08dcdbc31eb55d95fa856ee344394066c2d3d153dd619bf6c3152129",
+            "id": 869676052,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "2bf641ab08dcdbc31eb55d95fa856ee344394066c2d3d153dd619bf6c3152129",
+            "size": 2587453,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.24.1/ssmcp-magisk-arm64.zip"
+          },
+          "body": "## SSMCP 0.24.1\n\n- 隧道复用 WebSocket 读取缓冲区，减少传输时的内存分配。\n- Magisk 面板按需读取日志，页面进入后台时暂停轮询，空闲时保留当前视图。\n- Android 管理器 0.2.5 每页显示 24 项，目录、资源和工具均可翻页，工具超过 150 项后仍能查看。安装结果跟随界面语言。\n- 文件系统子命令可直接查看帮助。安装脚本遇到缺失的参数值时会标明对应选项。\n\n## Changes\n\n- Reuse the read buffer for raw and literal WebSocket frames.\n- Load Magisk logs on demand, pause polling in the background and skip unchanged menu updates.\n- Browse Android directories, resources and tools in pages of 24, including tools beyond the previous 150-item limit. Manager 0.2.5 displays installation results in the current language.\n- Show filesystem help before setup and report missing installer option values without consuming the next flag.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.24.1",
+          "immutable": true,
+          "name": "SSMCP v0.24.1 · Tunnel and mobile performance / 隧道与移动端性能优化",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.24.1",
+            "versionCode": "2401"
+          },
+          "publishedAt": "2026-12-12T10:44:57Z",
+          "releaseId": 479385357,
+          "tag": "v0.24.1",
+          "tagCommit": "c05504875cb2106f1ee9d3b01e3a00d167a4fc71",
+          "version": "v0.24.1",
+          "versionCode": 2401
+        },
         {
           "asset": {
             "digest": "sha256:482fa194cae5c295e44db7b44005c58e4e0eb7d45947a7cb546653027d46252a",
@@ -19432,37 +19463,6 @@
           "tagCommit": "5a5ffc9927519b81b7401601ad2353e37a853147",
           "version": "v0.18.4",
           "versionCode": 1804
-        },
-        {
-          "asset": {
-            "digest": "sha256:336e9d7e76d785ea597d2b1132b80db29ed612ee7ca072a0a12a9b0fd5275aeb",
-            "id": 855849512,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "336e9d7e76d785ea597d2b1132b80db29ed612ee7ca072a0a12a9b0fd5275aeb",
-            "size": 2113491,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.18.3/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.18.3\n\n## ChatGPT 文件接收说明与错误恢复\n\n`receive_file` 的工具描述明确区分客户端输入和服务器参数：客户端要求本地路径时，传入现有文件的绝对路径；客户端提供文件选择器或引用输入时，选择对应文件。ChatGPT 随后通过 `openai/fileParams` 提供包含 `download_url` 和 `file_id` 的文件对象。\n\n服务器收到未展开的文件 ID、本地路径或缺少必要字段的对象时，会指出文件输入尚未由客户端展开，并提示正确调用方式。非法文件标识符也提供重新选择文件的步骤。错误消息不回显输入内容或签名下载地址。\n\n自带操作指南和[文件传输文档](file-transfer.md#receive-a-chatgpt-file)同步说明两层参数，避免把模型侧的文件 ID 填入要求本地路径的字段。现有 HTTPS、证书、地址、挂载权限、文件大小和 SHA-256 校验继续生效。\n\n## 兼容与验证\n\n接收端保留原有结构化文件协议；发布端无需新增权限或修改配置。增加未展开输入、必要字段类型及错误内容脱敏回归，覆盖真实 MCP 调用拒绝后不创建传输任务的行为。\n\n真实 ChatGPT 文件输入已通过当前 0.18.2 接收端送达 Android 手机：343,412 字节，原图 SHA-256 与手机文件一致。该结果验证正确客户端输入的传输路径；本版修正调用说明与错误恢复，不将此前的调用失败描述为已确认的传输协议故障。\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.18.3",
-          "immutable": true,
-          "name": "SSMCP v0.18.3",
-          "prerelease": true,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ Stopped",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.18.3",
-            "versionCode": "1803"
-          },
-          "publishedAt": "2026-12-09T14:56:43Z",
-          "releaseId": 475356263,
-          "tag": "v0.18.3",
-          "tagCommit": "97f9b205086143ae99ecc2d4566948b9eda63fdf",
-          "version": "v0.18.3",
-          "versionCode": 1803
         }
       ],
       "repositoryId": 1459020791,
@@ -19840,21 +19840,31 @@
         "478848094": {
           "checkedAt": "2026-12-11T21:19:39.112Z",
           "ok": true
+        },
+        "479385302": {
+          "checkedAt": "2026-12-12T10:44:55.131Z",
+          "code": "asset-none",
+          "message": "Release android-v0.2.5 has no asset matching \"ssmcp-magisk-arm64.zip\".",
+          "ok": false
+        },
+        "479385357": {
+          "checkedAt": "2026-12-12T10:44:55.131Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:482fa194cae5c295e44db7b44005c58e4e0eb7d45947a7cb546653027d46252a",
-          "id": 867299757,
+          "digest": "sha256:2bf641ab08dcdbc31eb55d95fa856ee344394066c2d3d153dd619bf6c3152129",
+          "id": 869676052,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "482fa194cae5c295e44db7b44005c58e4e0eb7d45947a7cb546653027d46252a",
-          "size": 2584105,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.24.0/ssmcp-magisk-arm64.zip"
+          "sha256": "2bf641ab08dcdbc31eb55d95fa856ee344394066c2d3d153dd619bf6c3152129",
+          "size": 2587453,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.24.1/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.24.0 — authenticated relay selection\n\n## What changes\n\n- New local CLI: `ssmcp route SOURCE DEST` reports eligible receiver choices, and `ssmcp transfer SOURCE DEST` starts a file copy on the selected receiver. Both source and destination must be visible on that receiver.\n- The chooser prefers an *already configured and trusted* native LAN receiver (`.local` with an actual private/local remote address and private LAN credential) when `[routing].prefer_lan` is enabled. Otherwise it chooses by measured authenticated request latency, breaking ties deterministically.\n- Unavailable, unauthorized and incompatible receivers cannot be selected. The receiving MCP principal must have a **separate consumer grant**; a publisher's credential cannot issue file operations.\n- `ssmcp route login TARGET` supports a dedicated MCP consumer authorization, with `--browser` and `--device-code` options.\n- Existing transfers retain SHA-256 verification, staging, atomic publication, explicit overwrite protection, and recovery behavior. After uncertain submission the CLI will not replay a transfer on another server.\n- Up to 12 candidates can be configured in `[background].targets`. Optional `[routing]` configuration supports `.d` fragments and detects duplicate or unknown keys. `ssmcp --check-config` validates the setting.\n- Updated reference documentation, CLI help, offline tests and platform packaging defaults.\n\n## Practical limits\n\nThe feature uses **local receiver preference**, not a direct publisher-to-publisher P2P data socket or NAT traversal. Both devices still send their file bytes through the chosen receiver. It does not modify an existing root MCP tool connection or grant new permissions. Separate OAuth MCP authorization or an explicitly provisioned LAN account is required before the new CLI can operate.\n\n## Validation\n\nThe isolated three-receiver TLS test completes real file copies with identical SHA-256, exercises a two-receiver LAN preference and failover, verifies a public fallback after LAN receiver failures, and confirms publisher-only authorization cannot be used as an MCP consumer credential. It also checks an absent device fails without writing any file. The test is **not** a real-world LAN or P2P bandwidth benchmark.\n\nSee [routing guide](https://github.com/LIghtJUNction/ssmcp/blob/v0.24.0/docs/routing.md) and [file transfer guide](https://github.com/LIghtJUNction/ssmcp/blob/v0.24.0/docs/file-transfer.md).\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.24.0",
+        "body": "## SSMCP 0.24.1\n\n- 隧道复用 WebSocket 读取缓冲区，减少传输时的内存分配。\n- Magisk 面板按需读取日志，页面进入后台时暂停轮询，空闲时保留当前视图。\n- Android 管理器 0.2.5 每页显示 24 项，目录、资源和工具均可翻页，工具超过 150 项后仍能查看。安装结果跟随界面语言。\n- 文件系统子命令可直接查看帮助。安装脚本遇到缺失的参数值时会标明对应选项。\n\n## Changes\n\n- Reuse the read buffer for raw and literal WebSocket frames.\n- Load Magisk logs on demand, pause polling in the background and skip unchanged menu updates.\n- Browse Android directories, resources and tools in pages of 24, including tools beyond the previous 150-item limit. Manager 0.2.5 displays installation results in the current language.\n- Show filesystem help before setup and report missing installer option values without consuming the next flag.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.24.1",
         "immutable": true,
-        "name": "SSMCP v0.24.0 · Authenticated relay routing / 已授权中继选路",
+        "name": "SSMCP v0.24.1 · Tunnel and mobile performance / 隧道与移动端性能优化",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -19863,15 +19873,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.24.0",
-          "versionCode": "2400"
+          "version": "v0.24.1",
+          "versionCode": "2401"
         },
-        "publishedAt": "2026-12-11T21:19:09Z",
-        "releaseId": 478848094,
-        "tag": "v0.24.0",
-        "tagCommit": "115d590923a34386bcffcaa2a455eb181fda9886",
-        "version": "v0.24.0",
-        "versionCode": 2400
+        "publishedAt": "2026-12-12T10:44:57Z",
+        "releaseId": 479385357,
+        "tag": "v0.24.1",
+        "tagCommit": "c05504875cb2106f1ee9d3b01e3a00d167a4fc71",
+        "version": "v0.24.1",
+        "versionCode": 2401
       },
       "stars": {
         "count": 16,
