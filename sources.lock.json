@@ -6314,17 +6314,49 @@
       "fullName": "Shuos118/ADB-Disabler",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-12T02:49:09.214Z",
-        "lastSuccessAt": "2026-12-12T02:49:09.214Z",
+        "lastAttemptAt": "2026-12-12T03:25:26.543Z",
+        "lastSuccessAt": "2026-12-12T03:25:26.543Z",
         "message": null,
         "status": "ok"
       },
       "id": "adbdisabler",
       "installationId": 179488269,
-      "maxStableVersionCode": 10102,
-      "maxVersionCode": 10102,
+      "maxStableVersionCode": 10103,
+      "maxVersionCode": 10103,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:b52ce0f6a59fab3f1e0b3f8df5e54a707021cbf7a2994472ed3132c04787c38e",
+            "id": 868403363,
+            "name": "ADB-Disabler-1.1.3.zip",
+            "sha256": "b52ce0f6a59fab3f1e0b3f8df5e54a707021cbf7a2994472ed3132c04787c38e",
+            "size": 188015,
+            "url": "https://github.com/Shuos118/ADB-Disabler/releases/download/1.1.3/ADB-Disabler-1.1.3.zip"
+          },
+          "body": "### ADB Disabler\n## 本次更新日志\n\n- 新增动作按钮脚本，可在管理器里一键重新应用全部防护\n- 新增卸载脚本，卸载时恢复 OEM 解锁相关属性并清理运行目录\n- WebUI 版本信息同步更新，并清理多语言中的冗余文案\n\n开机后关闭 adb 开发者选项和 OEM 解锁\n\n## 安装\n\n下载 `ADB-Disabler-1.1.3.zip`，在管理器里刷入，重启。\n\n- Magisk 20.4+\n- KernelSU 0.9.0+\n- APatch 10.7+\n\n## 关闭项\n\n| 项目 | 时机 |\n|---|---|\n| adb 开关 | 开机完成后 |\n| adbd 进程 | 开机完成后 |\n| 开发者选项 | 开机完成后 |\n| ro.debuggable | post-fs-data |\n| ro.adb.secure | post-fs-data |\n| OEM 解锁 | post-fs-data |\n| USB 组合 | post-fs-data |\n",
+          "htmlUrl": "https://github.com/Shuos118/ADB-Disabler/releases/tag/1.1.3",
+          "immutable": true,
+          "name": "ADB Disabler v1.1.3",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon.png",
+            "author": "Shuoh118",
+            "description": "Blocks adb,dev options,OEM unlock at boot",
+            "id": "adbdisabler",
+            "name": "ADB Disabler",
+            "version": "1.1.3",
+            "versionCode": "10103",
+            "webui": "1",
+            "webuiIcon": "icon.png"
+          },
+          "publishedAt": "2026-12-12T03:25:07Z",
+          "releaseId": 479122783,
+          "tag": "1.1.3",
+          "tagCommit": "9022c3c85db1ddb3050c4265fd9baf8f737fa2f6",
+          "version": "1.1.3",
+          "versionCode": 10103
+        },
         {
           "asset": {
             "digest": "sha256:afdf1866a8385251a2e1db981f4b69d1ae6bb8532ae8797a184d000473524c86",
@@ -6612,21 +6644,25 @@
         "470023178": {
           "checkedAt": "2026-12-05T04:37:28.940Z",
           "ok": true
+        },
+        "479122783": {
+          "checkedAt": "2026-12-12T03:25:26.543Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:afdf1866a8385251a2e1db981f4b69d1ae6bb8532ae8797a184d000473524c86",
-          "id": 835266297,
-          "name": "ADB-Disabler-1.1.2.zip",
-          "sha256": "afdf1866a8385251a2e1db981f4b69d1ae6bb8532ae8797a184d000473524c86",
-          "size": 187302,
-          "url": "https://github.com/Shuos118/ADB-Disabler/releases/download/1.1.2/ADB-Disabler-1.1.2.zip"
+          "digest": "sha256:b52ce0f6a59fab3f1e0b3f8df5e54a707021cbf7a2994472ed3132c04787c38e",
+          "id": 868403363,
+          "name": "ADB-Disabler-1.1.3.zip",
+          "sha256": "b52ce0f6a59fab3f1e0b3f8df5e54a707021cbf7a2994472ed3132c04787c38e",
+          "size": 188015,
+          "url": "https://github.com/Shuos118/ADB-Disabler/releases/download/1.1.3/ADB-Disabler-1.1.3.zip"
         },
-        "body": "### ADB Disabler\r\n## 本次更新日志\r\n\r\n- 更新module.yaml\r\n\r\n开机后关闭 adb 开发者选项和 OEM 解锁\r\n\r\n## 安装\r\n\r\n下载 `ADB-Disabler-1.1.2.zip`，在管理器里刷入，重启。\r\n\r\n- Magisk 20.4+\r\n- KernelSU 0.9.0+\r\n- APatch 10.7+\r\n\r\n## 关闭项\r\n\r\n| 项目 | 时机 |\r\n|---|---|\r\n| adb 开关 | 开机完成后 |\r\n| adbd 进程 | 开机完成后 |\r\n| 开发者选项 | 开机完成后 |\r\n| ro.debuggable | post-fs-data |\r\n| ro.adb.secure | post-fs-data |\r\n| OEM 解锁 | post-fs-data |\r\n| USB 组合 | post-fs-data |\r\n",
-        "htmlUrl": "https://github.com/Shuos118/ADB-Disabler/releases/tag/1.1.2",
+        "body": "### ADB Disabler\n## 本次更新日志\n\n- 新增动作按钮脚本，可在管理器里一键重新应用全部防护\n- 新增卸载脚本，卸载时恢复 OEM 解锁相关属性并清理运行目录\n- WebUI 版本信息同步更新，并清理多语言中的冗余文案\n\n开机后关闭 adb 开发者选项和 OEM 解锁\n\n## 安装\n\n下载 `ADB-Disabler-1.1.3.zip`，在管理器里刷入，重启。\n\n- Magisk 20.4+\n- KernelSU 0.9.0+\n- APatch 10.7+\n\n## 关闭项\n\n| 项目 | 时机 |\n|---|---|\n| adb 开关 | 开机完成后 |\n| adbd 进程 | 开机完成后 |\n| 开发者选项 | 开机完成后 |\n| ro.debuggable | post-fs-data |\n| ro.adb.secure | post-fs-data |\n| OEM 解锁 | post-fs-data |\n| USB 组合 | post-fs-data |\n",
+        "htmlUrl": "https://github.com/Shuos118/ADB-Disabler/releases/tag/1.1.3",
         "immutable": true,
-        "name": "ADB Disabler v1.1.2",
+        "name": "ADB Disabler v1.1.3",
         "prerelease": false,
         "prop": {
           "actionIcon": "icon.png",
@@ -6634,17 +6670,17 @@
           "description": "Blocks adb,dev options,OEM unlock at boot",
           "id": "adbdisabler",
           "name": "ADB Disabler",
-          "version": "1.1.2",
-          "versionCode": "10102",
+          "version": "1.1.3",
+          "versionCode": "10103",
           "webui": "1",
           "webuiIcon": "icon.png"
         },
-        "publishedAt": "2026-12-05T04:37:14Z",
-        "releaseId": 470023178,
-        "tag": "1.1.2",
-        "tagCommit": "4c78293e57b3c5b80efc16eac36071a7a1ff59e7",
-        "version": "1.1.2",
-        "versionCode": 10102
+        "publishedAt": "2026-12-12T03:25:07Z",
+        "releaseId": 479122783,
+        "tag": "1.1.3",
+        "tagCommit": "9022c3c85db1ddb3050c4265fd9baf8f737fa2f6",
+        "version": "1.1.3",
+        "versionCode": 10103
       },
       "stars": {
         "count": 3,
