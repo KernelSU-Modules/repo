@@ -2720,8 +2720,8 @@
         "versionCode": 50210
       },
       "stars": {
-        "count": 84,
-        "fetchedAt": "2026-12-11T13:30:25.613Z",
+        "count": 85,
+        "fetchedAt": "2026-12-12T13:36:11.760Z",
         "fullName": "Eikeitsu/CertBridge",
         "repositoryId": 1306329220,
         "verified": "self"
@@ -3003,8 +3003,8 @@
         "versionCode": 454
       },
       "stars": {
-        "count": 32,
-        "fetchedAt": "2026-12-11T13:30:25.613Z",
+        "count": 31,
+        "fetchedAt": "2026-12-12T13:36:11.760Z",
         "fullName": "yunyu614/AutoPurge-Pro",
         "repositoryId": 1442603685,
         "verified": "self"
@@ -10895,13 +10895,13 @@
     "galaxy_watch_nfc_provide": {
       "content": {
         "blobs": {
-          "README.md": "ee94d7e37e94ff8d82191f03dbdd61ab64ecd886",
+          "README.md": "d12b30ec0bab4bbc6d86fffd50cbe97a19bbc37a",
           "module.yaml": "2870bb78ddc1492be0ccf4b88d72de7d45114b9d"
         },
-        "commit": "34c8b0fed3cd30163a412dffe78199c3d5563a9a",
-        "fetchedAt": "2026-11-16T12:15:03.847Z",
+        "commit": "4bf737892b6804db28f7fec8df07303f4154c3fa",
+        "fetchedAt": "2026-12-12T13:36:11.760Z",
         "files": {
-          "README.md": "08fadcefd01a482f376818d54eee4745319be2e3a16a793f4fd1b5cbcb6902d3",
+          "README.md": "fabb1f2b5b2d9150b131d56029fdf53c7fec4ea3440031ec5d702d5f24f9d6f6",
           "module.yaml": "98869ae0020530db0157ad5d8246a0e7dcf1abc87bb11031862fba961b069078"
         },
         "manifestPath": "module.yaml",
@@ -10910,17 +10910,47 @@
       "fullName": "gohj99/galaxy_watch_nfc_provide",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-16T12:15:03.847Z",
-        "lastSuccessAt": "2026-11-16T12:15:03.847Z",
+        "lastAttemptAt": "2026-12-12T13:36:11.760Z",
+        "lastSuccessAt": "2026-12-12T13:36:11.760Z",
         "message": null,
         "status": "ok"
       },
       "id": "galaxy_watch_nfc_provide",
       "installationId": 181934897,
-      "maxStableVersionCode": 108,
-      "maxVersionCode": 108,
+      "maxStableVersionCode": 109,
+      "maxVersionCode": 109,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:4574050e9d865567a13d156886b1774cf8ec5506e61d581adc3c33cc191400ef",
+            "id": 870250542,
+            "name": "galaxy_watch_nfc_provide-v1.0.9.zip",
+            "sha256": "4574050e9d865567a13d156886b1774cf8ec5506e61d581adc3c33cc191400ef",
+            "size": 27351,
+            "url": "https://github.com/gohj99/galaxy_watch_nfc_provide/releases/download/v1.0.9/galaxy_watch_nfc_provide-v1.0.9.zip"
+          },
+          "body": "**Full Changelog**: https://github.com/gohj99/galaxy_watch_nfc_provide/compare/v1.0.8...v1.0.9",
+          "htmlUrl": "https://github.com/gohj99/galaxy_watch_nfc_provide/releases/tag/v1.0.9",
+          "immutable": true,
+          "name": "v1.0.9",
+          "prerelease": false,
+          "prop": {
+            "author": "gohj99",
+            "description": "Device-derived NFC polling with editable NXP and Samsung routing configuration copies managed by Magic Mount-rs, plus optional guarded UID tooling.",
+            "id": "galaxy_watch_nfc_provide",
+            "name": "Galaxy Watch NFC Provide",
+            "updateJson": "https://raw.githubusercontent.com/gohj99/galaxy_watch_nfc_provide/master/update.json",
+            "version": "1.0.9",
+            "versionCode": "109"
+          },
+          "publishedAt": "2026-12-12T13:35:49Z",
+          "releaseId": 479502221,
+          "tag": "v1.0.9",
+          "tagCommit": "4bf737892b6804db28f7fec8df07303f4154c3fa",
+          "version": "1.0.9",
+          "versionCode": 109
+        },
         {
           "asset": {
             "digest": "sha256:ca8418092ff7c662d03334017ceafbfc9f3b19485d12e5f207bf50a27eb2a6b0",
@@ -10968,36 +10998,41 @@
         "445386409": {
           "checkedAt": "2026-11-16T12:15:03.847Z",
           "ok": true
+        },
+        "479502221": {
+          "checkedAt": "2026-12-12T13:36:11.760Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:ca8418092ff7c662d03334017ceafbfc9f3b19485d12e5f207bf50a27eb2a6b0",
-          "id": 747875338,
-          "name": "galaxy_watch_nfc_provide-v1.0.8.zip",
-          "sha256": "ca8418092ff7c662d03334017ceafbfc9f3b19485d12e5f207bf50a27eb2a6b0",
-          "size": 27301,
-          "url": "https://github.com/gohj99/galaxy_watch_nfc_provide/releases/download/v1.0.8/galaxy_watch_nfc_provide-v1.0.8.zip"
+          "digest": "sha256:4574050e9d865567a13d156886b1774cf8ec5506e61d581adc3c33cc191400ef",
+          "id": 870250542,
+          "name": "galaxy_watch_nfc_provide-v1.0.9.zip",
+          "sha256": "4574050e9d865567a13d156886b1774cf8ec5506e61d581adc3c33cc191400ef",
+          "size": 27351,
+          "url": "https://github.com/gohj99/galaxy_watch_nfc_provide/releases/download/v1.0.9/galaxy_watch_nfc_provide-v1.0.9.zip"
         },
-        "body": "**Full Changelog**: https://github.com/gohj99/galaxy_watch_nfc_provide/compare/v1.0.7...v1.0.8",
-        "htmlUrl": "https://github.com/gohj99/galaxy_watch_nfc_provide/releases/tag/v1.0.8",
+        "body": "**Full Changelog**: https://github.com/gohj99/galaxy_watch_nfc_provide/compare/v1.0.8...v1.0.9",
+        "htmlUrl": "https://github.com/gohj99/galaxy_watch_nfc_provide/releases/tag/v1.0.9",
         "immutable": true,
-        "name": "v1.0.8",
+        "name": "v1.0.9",
         "prerelease": false,
         "prop": {
           "author": "gohj99",
           "description": "Device-derived NFC polling with editable NXP and Samsung routing configuration copies managed by Magic Mount-rs, plus optional guarded UID tooling.",
           "id": "galaxy_watch_nfc_provide",
           "name": "Galaxy Watch NFC Provide",
-          "version": "1.0.8",
-          "versionCode": "108"
+          "updateJson": "https://raw.githubusercontent.com/gohj99/galaxy_watch_nfc_provide/master/update.json",
+          "version": "1.0.9",
+          "versionCode": "109"
         },
-        "publishedAt": "2026-11-14T15:18:42Z",
-        "releaseId": 445386409,
-        "tag": "v1.0.8",
-        "tagCommit": "34c8b0fed3cd30163a412dffe78199c3d5563a9a",
-        "version": "1.0.8",
-        "versionCode": 108
+        "publishedAt": "2026-12-12T13:35:49Z",
+        "releaseId": 479502221,
+        "tag": "v1.0.9",
+        "tagCommit": "4bf737892b6804db28f7fec8df07303f4154c3fa",
+        "version": "1.0.9",
+        "versionCode": 109
       },
       "stars": {
         "count": 1,
@@ -13803,8 +13838,8 @@
         "versionCode": 402000
       },
       "stars": {
-        "count": 673,
-        "fetchedAt": "2026-12-11T13:30:25.613Z",
+        "count": 674,
+        "fetchedAt": "2026-12-12T13:36:11.760Z",
         "fullName": "Tools-cx-app/meta-magic_mount-rs",
         "repositoryId": 1154057975,
         "requested": "Tools-cx-app/meta-magic_mount-rs",
@@ -20274,8 +20309,8 @@
         "versionCode": 1
       },
       "stars": {
-        "count": 9,
-        "fetchedAt": "2026-12-11T13:30:25.613Z",
+        "count": 10,
+        "fetchedAt": "2026-12-12T13:36:11.760Z",
         "fullName": "PEMessage/tailscale-bindhosts",
         "repositoryId": 1445398567,
         "verified": "self"
@@ -23786,8 +23821,8 @@
         "versionCode": 241
       },
       "stars": {
-        "count": 45,
-        "fetchedAt": "2026-12-11T13:30:25.613Z",
+        "count": 46,
+        "fetchedAt": "2026-12-12T13:36:11.760Z",
         "fullName": "XiaoTong6666/zygisk_fusehide",
         "repositoryId": 1417162951,
         "verified": "self"
