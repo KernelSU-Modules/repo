@@ -23793,17 +23793,48 @@
       "fullName": "VeryBaaad/ZNNext",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-12T10:22:44.469Z",
-        "lastSuccessAt": "2026-12-12T10:22:44.469Z",
-        "message": "stable-unavailable: the stable release (versionCode 519) was deleted or marked as prerelease and no older release is left; the module is hidden until a release with a versionCode above 519 is published.",
+        "lastAttemptAt": "2026-12-12T11:03:22.914Z",
+        "lastSuccessAt": "2026-12-12T11:03:22.914Z",
+        "message": null,
         "status": "ok"
       },
       "id": "zygisknextsu",
       "installationId": 191972712,
-      "maxStableVersionCode": 519,
-      "maxVersionCode": 519,
+      "maxStableVersionCode": 521,
+      "maxVersionCode": 521,
       "prerelease": null,
-      "releases": [],
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:f9276c52c7f3167fcdc3eea05fd407298b0c06760d52da8cbd36cb586e79112d",
+            "id": 869734005,
+            "name": "ZNNext-v3.0.0-521-59cf8bf-release.zip",
+            "sha256": "f9276c52c7f3167fcdc3eea05fd407298b0c06760d52da8cbd36cb586e79112d",
+            "size": 5190573,
+            "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.0.0/ZNNext-v3.0.0-521-59cf8bf-release.zip"
+          },
+          "body": "## What's Changed\n* feat(hook)!: plugin-based hook engines by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/277\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.23.0...v3.0.0\n",
+          "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.0.0",
+          "immutable": true,
+          "name": "v3.0.0",
+          "prerelease": false,
+          "prop": {
+            "author": "VeryBaaad",
+            "description": "Standalone Zygisk Next module loader.",
+            "id": "zygisknextsu",
+            "name": "ZNNext",
+            "updateJson": "https://raw.githubusercontent.com/VeryBaaad/ZNNext/refs/heads/update/update.json",
+            "version": "v3.0.0 (521-59cf8bf-release)",
+            "versionCode": "521"
+          },
+          "publishedAt": "2026-12-12T11:02:57Z",
+          "releaseId": 479397753,
+          "tag": "v3.0.0",
+          "tagCommit": "59cf8bfac887e1c5a09e543a8b8c6c495d891608",
+          "version": "v3.0.0 (521-59cf8bf-release)",
+          "versionCode": 521
+        }
+      ],
       "repositoryId": 1348255159,
       "seen": {
         "429785635": {
@@ -23985,9 +24016,42 @@
           "code": "version-not-newer",
           "message": "versionCode 519 was already accepted for this module (the release is gone); versionCodes cannot be reused. Use a versionCode above 519.",
           "ok": false
+        },
+        "479397753": {
+          "checkedAt": "2026-12-12T11:03:22.914Z",
+          "ok": true
         }
       },
-      "stable": null,
+      "stable": {
+        "asset": {
+          "digest": "sha256:f9276c52c7f3167fcdc3eea05fd407298b0c06760d52da8cbd36cb586e79112d",
+          "id": 869734005,
+          "name": "ZNNext-v3.0.0-521-59cf8bf-release.zip",
+          "sha256": "f9276c52c7f3167fcdc3eea05fd407298b0c06760d52da8cbd36cb586e79112d",
+          "size": 5190573,
+          "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.0.0/ZNNext-v3.0.0-521-59cf8bf-release.zip"
+        },
+        "body": "## What's Changed\n* feat(hook)!: plugin-based hook engines by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/277\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.23.0...v3.0.0\n",
+        "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.0.0",
+        "immutable": true,
+        "name": "v3.0.0",
+        "prerelease": false,
+        "prop": {
+          "author": "VeryBaaad",
+          "description": "Standalone Zygisk Next module loader.",
+          "id": "zygisknextsu",
+          "name": "ZNNext",
+          "updateJson": "https://raw.githubusercontent.com/VeryBaaad/ZNNext/refs/heads/update/update.json",
+          "version": "v3.0.0 (521-59cf8bf-release)",
+          "versionCode": "521"
+        },
+        "publishedAt": "2026-12-12T11:02:57Z",
+        "releaseId": 479397753,
+        "tag": "v3.0.0",
+        "tagCommit": "59cf8bfac887e1c5a09e543a8b8c6c495d891608",
+        "version": "v3.0.0 (521-59cf8bf-release)",
+        "versionCode": 521
+      },
       "stars": {
         "count": 134,
         "fetchedAt": "2026-12-12T09:16:24.314Z",
