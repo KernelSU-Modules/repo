@@ -3572,8 +3572,8 @@
         "versionCode": 30061
       },
       "stars": {
-        "count": 32,
-        "fetchedAt": "2026-12-09T12:04:10.472Z",
+        "count": 33,
+        "fetchedAt": "2026-12-12T04:16:27.113Z",
         "fullName": "ylh440104/KernelSU-Tuner",
         "repositoryId": 1414095668,
         "verified": "self"
@@ -8048,14 +8048,14 @@
     "autousb": {
       "content": {
         "blobs": {
-          "README.md": "e2e441b4fa0434af5d81d102083e8616ca83dee8",
+          "README.md": "728ab1391b81825818dcf1f68dd0643fb23afa4c",
           "icon.png": "135d88203172057f15bed66bbca3b668c58b1aba",
           "module.yaml": "313bef435abc57a896cf7b457e535fca9fc538aa"
         },
-        "commit": "bee78143e71c20777e3622c759c99f253e0f4f2b",
-        "fetchedAt": "2026-12-05T05:15:54.885Z",
+        "commit": "bd58b018d13862dcd04411a94e703de4b1591052",
+        "fetchedAt": "2026-12-12T04:16:27.113Z",
         "files": {
-          "README.md": "51e02c38438e39c8532dc0e408da81ef881423a23deeee7a60af299eec78b452",
+          "README.md": "ef46e73c13548c274cdf2c6aad80ca68e0d1d5799c4965eccd91441984f8dcfe",
           "icon.png": "79e9414f0d5b939188aa82b6c6f8b31a29cfbe0439cec424167148d5e7d0a7d7",
           "module.yaml": "1277f77c440e5fadb1d2b1516ed32c9b87d7855c1fa26881b998def12f6502fb"
         },
@@ -8065,17 +8065,50 @@
       "fullName": "Shuos118/Auto-USB",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-05T05:15:54.885Z",
-        "lastSuccessAt": "2026-12-05T05:15:54.885Z",
+        "lastAttemptAt": "2026-12-12T04:16:27.113Z",
+        "lastSuccessAt": "2026-12-12T04:16:27.113Z",
         "message": null,
         "status": "ok"
       },
       "id": "autousb",
       "installationId": 179488269,
-      "maxStableVersionCode": 10101,
-      "maxVersionCode": 10101,
+      "maxStableVersionCode": 10102,
+      "maxVersionCode": 10102,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:ce1bda2d4121ec8c17c321d6fb3969e30875fd0775611aaa2eabe754e07aac7a",
+            "id": 868543172,
+            "name": "autousb-1.1.2.zip",
+            "sha256": "ce1bda2d4121ec8c17c321d6fb3969e30875fd0775611aaa2eabe754e07aac7a",
+            "size": 233445,
+            "url": "https://github.com/Shuos118/Auto-USB/releases/download/1.1.2/autousb-1.1.2.zip"
+          },
+          "body": "# Auto USB v1.1.2\n\n## Changelog\n\n- Diagnostics now shows the USB debugging state and the number of authorized ADB hosts\n- The log sheet refreshes automatically every 2 seconds while it is open\n- Added shell regression tests and a GitHub Actions CI workflow\n\n## Features\n\n- Five modes with one-tap locking\n\n- ADB turns on when the cable is plugged in and off when it is unplugged\n\n- MIUIX-style WebUI with light/dark themes\n\n## Support\n\n| Item | Requirement |\n|---|---|\n| Manager | Magisk / KernelSU / APatch |\n| Android | 8.0 (API 26) and above |\n| Architecture | Any — pure shell + front-end |\n\n## Install\n\n1. Download from [Releases](../../releases)\n2. Flash it in your manager\n3. Reboot\n4. Open the WebUI and pick a mode\n\n## Command reference\n\n```sh\nsu -c autousbctl status\nsu -c autousbctl lock on ptp\nsu -c autousbctl lock off\nsu -c autousbctl log 60\n```\n\n\n----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\n\n# Auto USB v1.1.2\n\n## 本次更新日志如下\n\n- 诊断信息新增 USB 调试状态与已授权主机数量\n- 日志面板打开时每 2 秒自动刷新\n- 新增脚本回归测试与 GitHub Actions CI\n\n## 功能\n\n- 五种模式一键锁定\n\n- 插线自动开启 adb，拔线关闭\n\n- MIUIX 风格 WebUI，支持深浅色切换\n\n## 支持\n\n| 项目 | 要求 |\n|---|---|\n| 管理器 | Magisk / KernelSU / APatch |\n| Android | 8.0 (API 26) 及以上 |\n| 架构 | 不限，纯 shell + 前端 |\n\n## 安装\n\n1. 从[Releases](../../releases)下载\n2. 在管理器里刷入\n3. 重启\n4. 打开 WebUI 选模式\n\n## 命令速查\n\n```sh\nsu -c autousbctl status\nsu -c autousbctl lock on ptp\nsu -c autousbctl lock off\nsu -c autousbctl log 60\n```\n",
+          "htmlUrl": "https://github.com/Shuos118/Auto-USB/releases/tag/1.1.2",
+          "immutable": true,
+          "name": "Auto USB v1.1.2",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon.png",
+            "author": "Shuoh118",
+            "description": "Plug in to automatically turn on USB Automatically turns off when unplugged",
+            "id": "autousb",
+            "name": "Auto USB",
+            "updateJson": "https://cdn.jsdelivr.net/gh/Shuos118/Auto-USB@main/update.json",
+            "version": "1.1.2",
+            "versionCode": "10102",
+            "webui": "1",
+            "webuiIcon": "icon.png"
+          },
+          "publishedAt": "2026-12-12T04:16:05Z",
+          "releaseId": 479150751,
+          "tag": "1.1.2",
+          "tagCommit": "bd58b018d13862dcd04411a94e703de4b1591052",
+          "version": "1.1.2",
+          "versionCode": 10102
+        },
         {
           "asset": {
             "digest": "sha256:900f6f09f7df5f80a18f51256bdce7bd89b5b4b6facd3dbc71a4660903304a2a",
@@ -8180,21 +8213,25 @@
         "470043612": {
           "checkedAt": "2026-12-05T05:15:54.885Z",
           "ok": true
+        },
+        "479150751": {
+          "checkedAt": "2026-12-12T04:16:27.113Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:900f6f09f7df5f80a18f51256bdce7bd89b5b4b6facd3dbc71a4660903304a2a",
-          "id": 835358079,
-          "name": "autousb-1.1.1.zip",
-          "sha256": "900f6f09f7df5f80a18f51256bdce7bd89b5b4b6facd3dbc71a4660903304a2a",
-          "size": 232664,
-          "url": "https://github.com/Shuos118/Auto-USB/releases/download/1.1.1/autousb-1.1.1.zip"
+          "digest": "sha256:ce1bda2d4121ec8c17c321d6fb3969e30875fd0775611aaa2eabe754e07aac7a",
+          "id": 868543172,
+          "name": "autousb-1.1.2.zip",
+          "sha256": "ce1bda2d4121ec8c17c321d6fb3969e30875fd0775611aaa2eabe754e07aac7a",
+          "size": 233445,
+          "url": "https://github.com/Shuos118/Auto-USB/releases/download/1.1.2/autousb-1.1.2.zip"
         },
-        "body": "# Auto USB v1.1.1\n\n## Changelog\n\n- WebUI language panel with 10 languages\n  (简体中文 / 繁體中文 / English / 日本語 / 한국어 / Русский / Español / Deutsch / Français / Português)\n- The language panel uses a compact popover, and the fade-out mask on the list disappears once you scroll to the bottom\n\n## Features\n\n- Five modes with one-tap locking\n\n- ADB turns on when the cable is plugged in and off when it is unplugged\n\n- MIUIX-style WebUI with light/dark themes\n\n## Support\n\n| Item | Requirement |\n|---|---|\n| Manager | Magisk / KernelSU / APatch |\n| Android | 8.0 (API 26) and above |\n| Architecture | Any — pure shell + front-end |\n\n## Install\n\n1. Download from [Releases](../../releases)\n2. Flash it in your manager\n3. Reboot\n4. Open the WebUI and pick a mode\n\n## Command reference\n\n```sh\nsu -c autousbctl status\nsu -c autousbctl lock on ptp\nsu -c autousbctl lock off\nsu -c autousbctl log 60\n```\n\n\n----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\n\n# Auto USB v1.1.1\n\n## 本次更新日志如下\n\n- WebUI 多语言面板，支持 10 种语言\n  （简体中文 / 繁體中文 / English / 日本語 / 한국어 / Русский / Español / Deutsch / Français / Português）\n- 语言面板采用紧凑弹层样式，滚动到底部时渐隐遮罩自动消失\n\n## 功能\n\n- 五种模式一键锁定\n\n- 插线自动开启 adb，拔线关闭\n\n- MIUIX 风格 WebUI，支持深浅色切换\n\n## 支持\n\n| 项目 | 要求 |\n|---|---|\n| 管理器 | Magisk / KernelSU / APatch |\n| Android | 8.0 (API 26) 及以上 |\n| 架构 | 不限，纯 shell + 前端 |\n\n## 安装\n\n1. 从[Releases](../../releases)下载\n2. 在管理器里刷入\n3. 重启\n4. 打开 WebUI 选模式\n\n## 命令速查\n\n```sh\nsu -c autousbctl status\nsu -c autousbctl lock on ptp\nsu -c autousbctl lock off\nsu -c autousbctl log 60\n```\n",
-        "htmlUrl": "https://github.com/Shuos118/Auto-USB/releases/tag/1.1.1",
+        "body": "# Auto USB v1.1.2\n\n## Changelog\n\n- Diagnostics now shows the USB debugging state and the number of authorized ADB hosts\n- The log sheet refreshes automatically every 2 seconds while it is open\n- Added shell regression tests and a GitHub Actions CI workflow\n\n## Features\n\n- Five modes with one-tap locking\n\n- ADB turns on when the cable is plugged in and off when it is unplugged\n\n- MIUIX-style WebUI with light/dark themes\n\n## Support\n\n| Item | Requirement |\n|---|---|\n| Manager | Magisk / KernelSU / APatch |\n| Android | 8.0 (API 26) and above |\n| Architecture | Any — pure shell + front-end |\n\n## Install\n\n1. Download from [Releases](../../releases)\n2. Flash it in your manager\n3. Reboot\n4. Open the WebUI and pick a mode\n\n## Command reference\n\n```sh\nsu -c autousbctl status\nsu -c autousbctl lock on ptp\nsu -c autousbctl lock off\nsu -c autousbctl log 60\n```\n\n\n----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\n\n# Auto USB v1.1.2\n\n## 本次更新日志如下\n\n- 诊断信息新增 USB 调试状态与已授权主机数量\n- 日志面板打开时每 2 秒自动刷新\n- 新增脚本回归测试与 GitHub Actions CI\n\n## 功能\n\n- 五种模式一键锁定\n\n- 插线自动开启 adb，拔线关闭\n\n- MIUIX 风格 WebUI，支持深浅色切换\n\n## 支持\n\n| 项目 | 要求 |\n|---|---|\n| 管理器 | Magisk / KernelSU / APatch |\n| Android | 8.0 (API 26) 及以上 |\n| 架构 | 不限，纯 shell + 前端 |\n\n## 安装\n\n1. 从[Releases](../../releases)下载\n2. 在管理器里刷入\n3. 重启\n4. 打开 WebUI 选模式\n\n## 命令速查\n\n```sh\nsu -c autousbctl status\nsu -c autousbctl lock on ptp\nsu -c autousbctl lock off\nsu -c autousbctl log 60\n```\n",
+        "htmlUrl": "https://github.com/Shuos118/Auto-USB/releases/tag/1.1.2",
         "immutable": true,
-        "name": "Auto USB v1.1.1",
+        "name": "Auto USB v1.1.2",
         "prerelease": false,
         "prop": {
           "actionIcon": "icon.png",
@@ -8202,17 +8239,18 @@
           "description": "Plug in to automatically turn on USB Automatically turns off when unplugged",
           "id": "autousb",
           "name": "Auto USB",
-          "version": "1.1.1",
-          "versionCode": "10101",
+          "updateJson": "https://cdn.jsdelivr.net/gh/Shuos118/Auto-USB@main/update.json",
+          "version": "1.1.2",
+          "versionCode": "10102",
           "webui": "1",
           "webuiIcon": "icon.png"
         },
-        "publishedAt": "2026-12-05T05:15:25Z",
-        "releaseId": 470043612,
-        "tag": "1.1.1",
-        "tagCommit": "bee78143e71c20777e3622c759c99f253e0f4f2b",
-        "version": "1.1.1",
-        "versionCode": 10101
+        "publishedAt": "2026-12-12T04:16:05Z",
+        "releaseId": 479150751,
+        "tag": "1.1.2",
+        "tagCommit": "bd58b018d13862dcd04411a94e703de4b1591052",
+        "version": "1.1.2",
+        "versionCode": 10102
       },
       "stars": {
         "count": 5,
@@ -8228,20 +8266,20 @@
           "README.md": "57541578a2cf397d43f4534efe2547383dce4e83",
           "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "87ce04a00a87cc5b80949f6af82d4cf713050c1b",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/1_overview.png": "452f14300ed5ec81e1c20a009251c9c6b0a535f0",
-          "fastlane/metadata/android/en-US/images/phoneScreenshots/2_app_detail.png": "71b0aef649992ba51ca1a67fd91fe822cb02a8a9",
-          "fastlane/metadata/android/en-US/images/phoneScreenshots/3_timeline.png": "6050065ca7df6857875a5136eb74a58e7b2e2b8e",
-          "fastlane/metadata/android/en-US/images/tenInchScreenshots/1_list_detail.png": "2685c824813664a4b9d9a21fdf093166f84427fe",
+          "fastlane/metadata/android/en-US/images/phoneScreenshots/2_app_detail.png": "59a5309c2df1b582091209cf293bb20dabb183af",
+          "fastlane/metadata/android/en-US/images/phoneScreenshots/3_timeline.png": "7949130f1c3fa503a8492317ec6299c832764b5f",
+          "fastlane/metadata/android/en-US/images/tenInchScreenshots/1_list_detail.png": "807e978c7d922bd80edd94f8ff18530ef2d190d4",
           "module.yaml": "877cf8927db7a56970e14ea52ff13eca48d3f78b"
         },
-        "commit": "d5002b37252f1e0832d42c40f03ccc803d672fcd",
-        "fetchedAt": "2026-12-12T02:49:09.214Z",
+        "commit": "7d0a980ba68ff83e1c44cf076b8dfc6750d3d97a",
+        "fetchedAt": "2026-12-12T04:16:27.113Z",
         "files": {
           "README.md": "3f3b6f26f1fc2bf1afe804c363be0e7a934a7a06d93ff1d355072edd5a948724",
           "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "9f1e456a2096e6a688863c829cea7a2fb2ad802fa2682b6348dffc5cd75e5792",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/1_overview.png": "02087b6cfcc4825654863cc1d0e34669d3a6ae1929a066b27d2d73bf8425a22f",
-          "fastlane/metadata/android/en-US/images/phoneScreenshots/2_app_detail.png": "385338d6a2f743b5af07b024aace8a1c019b9eae5830af6d3abfc0b569c3caf1",
-          "fastlane/metadata/android/en-US/images/phoneScreenshots/3_timeline.png": "c77014e316057aecde57b740a35075f98bf0e39f6b114829603d4f42468970d5",
-          "fastlane/metadata/android/en-US/images/tenInchScreenshots/1_list_detail.png": "5be36b1c3d79f917fe7f79545b70aaa54372c9c872ac1e8de83da4e6a8b13822",
+          "fastlane/metadata/android/en-US/images/phoneScreenshots/2_app_detail.png": "5770b54887bb42e3ebaaddc1f8c2b1f4a8d240cdd9c325a48eb51ccadd6c699e",
+          "fastlane/metadata/android/en-US/images/phoneScreenshots/3_timeline.png": "cd061c1ba8f755d635e3b57312477e778da24f6ed1dc847aeeeabcd05b4cc945",
+          "fastlane/metadata/android/en-US/images/tenInchScreenshots/1_list_detail.png": "06b7b5b2970c410e3ac3f6cb60a306dffcb047d0b6f3c1e7b73476e3ab51077f",
           "module.yaml": "bafc4d2974356b1e29be5d305d133c7d25fa53564f1fa490e71d5b6ffcfc4ee8"
         },
         "manifestPath": "module.yaml",
@@ -8250,8 +8288,8 @@
       "fullName": "lihenggui/bigbrother",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-12T02:49:09.214Z",
-        "lastSuccessAt": "2026-12-12T02:49:09.214Z",
+        "lastAttemptAt": "2026-12-12T04:16:27.113Z",
+        "lastSuccessAt": "2026-12-12T04:16:27.113Z",
         "message": null,
         "status": "ok"
       },
