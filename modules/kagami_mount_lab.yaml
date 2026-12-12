@@ -1,0 +1,30 @@
+id: kagami_mount_lab
+status: pending
+request:
+  submissionId: ue8jm772gm
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1491373620
+    ownerId: 68547405
+    fullName: tr1ckyv2/Kagami-mount-lab
+    manifestPath: module.yaml
+  submittedBy: 68547405
+  submittedByLogin: tr1ckyv2
+  submittedAt: 2026-12-12T15:54:28.630Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65503
+  note: |-
+    Kagami Mount Lab is an independently maintained fork of Kagami by Anatdx, designed for ARM64 GKI devices.
+
+    It supports OverlayFS, Magic Mount and Kasumi kernel-level VFS mounting through compatible LKMs. Kasumi also provides optional mount visibility controls on supported kernels.
+
+    The fork introduces improved native module compatibility, external mount observation, systemless hosts support, advanced runtime diagnostics, configuration checkpoints, rollback, release integrity validation and an enhanced offline WebUI.
+
+    Original developer credits and license notices are preserved. The fork uses a distinct module ID, kagami_mount_lab, to avoid identity conflicts with upstream Kagami.
+
+    Maintainer: tr1ckyv2
+    License: Apache-2.0
+createdAt: 2026-12-12T15:54:28.630Z
+updatedAt: 2026-12-12T15:54:28.630Z
