@@ -3830,8 +3830,8 @@
         "versionCode": 66
       },
       "stars": {
-        "count": 29,
-        "fetchedAt": "2026-12-11T19:41:44.843Z",
+        "count": 32,
+        "fetchedAt": "2026-12-12T20:47:54.074Z",
         "fullName": "starlifezzz/Logd_Disabler_ColorOS16",
         "repositoryId": 1214139400,
         "verified": "self"
@@ -6291,8 +6291,8 @@
         "versionCode": 10700
       },
       "stars": {
-        "count": 17,
-        "fetchedAt": "2026-12-06T16:06:38.907Z",
+        "count": 18,
+        "fetchedAt": "2026-12-12T20:47:54.074Z",
         "fullName": "Infiniti151/acc-with-webui",
         "repositoryId": 1296470014,
         "verified": "self"
@@ -8292,17 +8292,47 @@
       "fullName": "lihenggui/bigbrother",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-12T04:49:46.041Z",
-        "lastSuccessAt": "2026-12-12T04:49:46.041Z",
+        "lastAttemptAt": "2026-12-12T20:47:54.074Z",
+        "lastSuccessAt": "2026-12-12T20:47:54.074Z",
         "message": null,
         "status": "ok"
       },
       "id": "big_brother",
       "installationId": 183938023,
-      "maxStableVersionCode": 16,
-      "maxVersionCode": 16,
+      "maxStableVersionCode": 17,
+      "maxVersionCode": 17,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:c9ce26a3d5ec3a29b0a146379ffa4d6d589cbf5aa2f4340d4842f591c5f4018f",
+            "id": 871731645,
+            "name": "big_brother-v0.6.3.apk.zip",
+            "sha256": "c9ce26a3d5ec3a29b0a146379ffa4d6d589cbf5aa2f4340d4842f591c5f4018f",
+            "size": 10250861,
+            "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.3/big_brother-v0.6.3.apk.zip"
+          },
+          "body": "## What's Changed\n* Let the guard flex on the splash screen by @lihenggui in https://github.com/lihenggui/bigbrother/pull/264\n* Tighten list summaries, search results and record wording by @lihenggui in https://github.com/lihenggui/bigbrother/pull/265\n* Name media collections in search and complete wording across languages by @lihenggui in https://github.com/lihenggui/bigbrother/pull/267\n* Show system apps by default by @lihenggui in https://github.com/lihenggui/bigbrother/pull/268\n* Make the network row a Block network switch and simplify item overrides by @lihenggui in https://github.com/lihenggui/bigbrother/pull/269\n* Group repeated accesses and name system properties in records by @lihenggui in https://github.com/lihenggui/bigbrother/pull/266\n* Count only accesses inside the selected time range by @lihenggui in https://github.com/lihenggui/bigbrother/pull/270\n* Prepare timeline pages and visibility filters off the main thread by @lihenggui in https://github.com/lihenggui/bigbrother/pull/275\n* Match syscall results to their original calls by @lihenggui in https://github.com/lihenggui/bigbrother/pull/271\n* Keep connections recorded after a network history clear by @lihenggui in https://github.com/lihenggui/bigbrother/pull/272\n* Separate sandbox request handling and enforcement reporting by @lihenggui in https://github.com/lihenggui/bigbrother/pull/274\n* Keep app and isolated process histories separate by @lihenggui in https://github.com/lihenggui/bigbrother/pull/273\n* Group repeated accesses once and search interned paths by @lihenggui in https://github.com/lihenggui/bigbrother/pull/276\n* Avoid scanning access history for recorder status by @lihenggui in https://github.com/lihenggui/bigbrother/pull/277\n* Use one time range chip and show isolation on the app page by @lihenggui in https://github.com/lihenggui/bigbrother/pull/278\n* Speed up global search over the full recording history by @lihenggui in https://github.com/lihenggui/bigbrother/pull/279\n* Record less noise and say how often apps act by @lihenggui in https://github.com/lihenggui/bigbrother/pull/280\n* Rank apps by the kinds of data they obtained by @lihenggui in https://github.com/lihenggui/bigbrother/pull/281\n* Maintain a bounded incremental summary for all-time app reports by @lihenggui in https://github.com/lihenggui/bigbrother/pull/282\n* Flush access bursts before the recording buffer fills by @lihenggui in https://github.com/lihenggui/bigbrother/pull/283\n* Rank large timestamp ties before reading file history by @lihenggui in https://github.com/lihenggui/bigbrother/pull/284\n* Keep per-second counts with each buffered hourly record by @lihenggui in https://github.com/lihenggui/bigbrother/pull/285\n* Release v0.6.3 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/286\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.6.2...v0.6.3",
+          "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.6.3",
+          "immutable": true,
+          "name": "v0.6.3",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon.png",
+            "author": "Mercury Li",
+            "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
+            "id": "big_brother",
+            "name": "Big Brother",
+            "version": "v0.6.3",
+            "versionCode": "17"
+          },
+          "publishedAt": "2026-12-12T20:47:26Z",
+          "releaseId": 479824579,
+          "tag": "v0.6.3",
+          "tagCommit": "b4e069faf3ce1b1edf82e060349892b96c96eb9d",
+          "version": "v0.6.3",
+          "versionCode": 17
+        },
         {
           "asset": {
             "digest": "sha256:7399e2cdc7692e088d0de9e3c55d223ae38775207bffac1be958bca2b76b72c0",
@@ -8440,40 +8470,45 @@
         "477493237": {
           "checkedAt": "2026-12-11T00:14:41.095Z",
           "ok": true
+        },
+        "479824579": {
+          "checkedAt": "2026-12-12T20:47:54.074Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:7399e2cdc7692e088d0de9e3c55d223ae38775207bffac1be958bca2b76b72c0",
-          "id": 862950653,
-          "name": "big_brother-v0.6.2.apk.zip",
-          "sha256": "7399e2cdc7692e088d0de9e3c55d223ae38775207bffac1be958bca2b76b72c0",
-          "size": 10071271,
-          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.2/big_brother-v0.6.2.apk.zip"
+          "digest": "sha256:c9ce26a3d5ec3a29b0a146379ffa4d6d589cbf5aa2f4340d4842f591c5f4018f",
+          "id": 871731645,
+          "name": "big_brother-v0.6.3.apk.zip",
+          "sha256": "c9ce26a3d5ec3a29b0a146379ffa4d6d589cbf5aa2f4340d4842f591c5f4018f",
+          "size": 10250861,
+          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.3/big_brother-v0.6.3.apk.zip"
         },
-        "body": "## What's Changed\n* Run screenshot tests in CI, trim Chinese shots, and smooth preset toggles by @lihenggui in https://github.com/lihenggui/bigbrother/pull/231\n* Update dependencies to their latest stable versions by @lihenggui in https://github.com/lihenggui/bigbrother/pull/240\n* Regenerate the baseline and startup profiles by @github-actions[bot] in https://github.com/lihenggui/bigbrother/pull/232\n* Clear the app's lint warnings by @lihenggui in https://github.com/lihenggui/bigbrother/pull/241\n* Ask about apps every device has or none has in the canary by @lihenggui in https://github.com/lihenggui/bigbrother/pull/243\n* Record what apps do with the screen by @lihenggui in https://github.com/lihenggui/bigbrother/pull/242\n* Record SIM details, cell tower listening and network usage by app by @lihenggui in https://github.com/lihenggui/bigbrother/pull/244\n* Withhold the privileged permissions that pass over a jailed app's app ops by @lihenggui in https://github.com/lihenggui/bigbrother/pull/245\n* Report the permission hook as missing only for apps granted what it withholds by @lihenggui in https://github.com/lihenggui/bigbrother/pull/247\n* Withhold the privileged permissions that capture the screen and audio by @lihenggui in https://github.com/lihenggui/bigbrother/pull/248\n* Ask the user each time an app with screen content on captures the screen by @lihenggui in https://github.com/lihenggui/bigbrother/pull/249\n* Find the module processes by their command when a pid file is empty by @lihenggui in https://github.com/lihenggui/bigbrother/pull/250\n* Tighten the recovery from unreadable module pid files by @lihenggui in https://github.com/lihenggui/bigbrother/pull/251\n* Export the module's state with the logs by @lihenggui in https://github.com/lihenggui/bigbrother/pull/252\n* Sync the boot marker to the disk by @lihenggui in https://github.com/lihenggui/bigbrother/pull/253\n* Withhold the device's MAC addresses with device identifiers by @lihenggui in https://github.com/lihenggui/bigbrother/pull/254\n* Withhold the system services' dumps with the items they hold by @lihenggui in https://github.com/lihenggui/bigbrother/pull/255\n* Read a binder call's arguments only as far as its parcel goes by @lihenggui in https://github.com/lihenggui/bigbrother/pull/259\n* Withhold the system logs with the items they hold most by @lihenggui in https://github.com/lihenggui/bigbrother/pull/256\n* Report the items a native service keeps an earlier answer for by @lihenggui in https://github.com/lihenggui/bigbrother/pull/257\n* Refuse the identifiers and phone number by their other grants too by @lihenggui in https://github.com/lihenggui/bigbrother/pull/258\n* Make CI fail only on real problems and run fewer permission shards by @lihenggui in https://github.com/lihenggui/bigbrother/pull/260\n* Watch the screen again after a failure early in boot by @lihenggui in https://github.com/lihenggui/bigbrother/pull/261\n* Harden Jail hook status, audio sync, and process group filtering by @lihenggui in https://github.com/lihenggui/bigbrother/pull/262\n* Release v0.6.2 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/263\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.6.1...v0.6.2",
-        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.6.2",
+        "body": "## What's Changed\n* Let the guard flex on the splash screen by @lihenggui in https://github.com/lihenggui/bigbrother/pull/264\n* Tighten list summaries, search results and record wording by @lihenggui in https://github.com/lihenggui/bigbrother/pull/265\n* Name media collections in search and complete wording across languages by @lihenggui in https://github.com/lihenggui/bigbrother/pull/267\n* Show system apps by default by @lihenggui in https://github.com/lihenggui/bigbrother/pull/268\n* Make the network row a Block network switch and simplify item overrides by @lihenggui in https://github.com/lihenggui/bigbrother/pull/269\n* Group repeated accesses and name system properties in records by @lihenggui in https://github.com/lihenggui/bigbrother/pull/266\n* Count only accesses inside the selected time range by @lihenggui in https://github.com/lihenggui/bigbrother/pull/270\n* Prepare timeline pages and visibility filters off the main thread by @lihenggui in https://github.com/lihenggui/bigbrother/pull/275\n* Match syscall results to their original calls by @lihenggui in https://github.com/lihenggui/bigbrother/pull/271\n* Keep connections recorded after a network history clear by @lihenggui in https://github.com/lihenggui/bigbrother/pull/272\n* Separate sandbox request handling and enforcement reporting by @lihenggui in https://github.com/lihenggui/bigbrother/pull/274\n* Keep app and isolated process histories separate by @lihenggui in https://github.com/lihenggui/bigbrother/pull/273\n* Group repeated accesses once and search interned paths by @lihenggui in https://github.com/lihenggui/bigbrother/pull/276\n* Avoid scanning access history for recorder status by @lihenggui in https://github.com/lihenggui/bigbrother/pull/277\n* Use one time range chip and show isolation on the app page by @lihenggui in https://github.com/lihenggui/bigbrother/pull/278\n* Speed up global search over the full recording history by @lihenggui in https://github.com/lihenggui/bigbrother/pull/279\n* Record less noise and say how often apps act by @lihenggui in https://github.com/lihenggui/bigbrother/pull/280\n* Rank apps by the kinds of data they obtained by @lihenggui in https://github.com/lihenggui/bigbrother/pull/281\n* Maintain a bounded incremental summary for all-time app reports by @lihenggui in https://github.com/lihenggui/bigbrother/pull/282\n* Flush access bursts before the recording buffer fills by @lihenggui in https://github.com/lihenggui/bigbrother/pull/283\n* Rank large timestamp ties before reading file history by @lihenggui in https://github.com/lihenggui/bigbrother/pull/284\n* Keep per-second counts with each buffered hourly record by @lihenggui in https://github.com/lihenggui/bigbrother/pull/285\n* Release v0.6.3 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/286\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.6.2...v0.6.3",
+        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.6.3",
         "immutable": true,
-        "name": "v0.6.2",
+        "name": "v0.6.3",
         "prerelease": false,
         "prop": {
+          "actionIcon": "icon.png",
           "author": "Mercury Li",
           "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
           "id": "big_brother",
           "name": "Big Brother",
-          "version": "v0.6.2",
-          "versionCode": "16"
+          "version": "v0.6.3",
+          "versionCode": "17"
         },
-        "publishedAt": "2026-12-11T00:14:23Z",
-        "releaseId": 477493237,
-        "tag": "v0.6.2",
-        "tagCommit": "8dba40c360c9ba31c5189db3e5036647b88719f5",
-        "version": "v0.6.2",
-        "versionCode": 16
+        "publishedAt": "2026-12-12T20:47:26Z",
+        "releaseId": 479824579,
+        "tag": "v0.6.3",
+        "tagCommit": "b4e069faf3ce1b1edf82e060349892b96c96eb9d",
+        "version": "v0.6.3",
+        "versionCode": 17
       },
       "stars": {
-        "count": 13,
-        "fetchedAt": "2026-12-10T16:42:37.859Z",
+        "count": 14,
+        "fetchedAt": "2026-12-12T20:47:54.074Z",
         "fullName": "lihenggui/bigbrother",
         "repositoryId": 1459530172,
         "verified": "self"
@@ -11838,9 +11873,9 @@
         "blobs": {
           "README.md": "7c7daa10e95b6ebb6e57ce777e1400dfb07d1b38",
           "docs/badges/android.svg": "8d00e779e4cb8df999628edb7b6f3403eb0ca81b",
-          "docs/badges/downloads.svg": "83499a9638d51c671ff7eb3283b7cab7093f3907",
+          "docs/badges/downloads.svg": "68e24086675a5581b4fcdb9c10b09d64c4f32697",
           "docs/badges/release.svg": "5497fcdfd0e23d41ab3ee222645e7d010e8b92b2",
-          "docs/badges/stars.svg": "f858dadae68d956ede5a54965c78652d737f6c9b",
+          "docs/badges/stars.svg": "1471555a07e97ffe79dc38c3038d3d07abd519a1",
           "docs/badges/telegram.svg": "58c2a13cc9f7496000903ed488b0d041b04ebb5c",
           "docs/hypercool-poster.jpg": "2e934867704ccb500e5cbcaef8f8621b85e23c29",
           "docs/hypercool-showcase.gif": "af806679c655484120e8d2b22db37b05ddc0565c",
@@ -11855,14 +11890,14 @@
           "icon.png": "ef54eccb2e57b4a3f6a4000205c2d1a2f88e9803",
           "module.yaml": "463e61ec7a937a827698f1e8ad7e0ce14475ecec"
         },
-        "commit": "4f622ddeef4de9fa5c7c53db384ccef4ce3c3783",
-        "fetchedAt": "2026-12-11T21:18:06.643Z",
+        "commit": "bad60b0bb5db2a5a9c1a0b699d9b2d8d31ed632c",
+        "fetchedAt": "2026-12-12T20:47:54.074Z",
         "files": {
           "README.md": "c171ad334de395b999dad142394234b5d60dd7880cc48ac9238c5984d9b47b08",
           "docs/badges/android.svg": "62165f0be274f220066fb6cd66ce591e767341853a3158cf0074be578c5277b1",
-          "docs/badges/downloads.svg": "5ded85279304262d47ff1181939c61b1bafc94e84bfd514594cfd4daf20ef668",
+          "docs/badges/downloads.svg": "aceaabb7ae7dacbd27f39013fde5a09e8eafb65a72c83ca5025dfce5a667cd37",
           "docs/badges/release.svg": "4858c2c5f841c671881b21368a8e7da17adfda1431f49a693ca567f04ab0f356",
-          "docs/badges/stars.svg": "f4ec76ddbd77ab1fc3d3535ad2b6e3e91809ea886fc358562631a6a465adbd0c",
+          "docs/badges/stars.svg": "93088f083ddbd2f361acc23fc84a6655a28a35c5bff192aeef7f59a9fbe7d0a8",
           "docs/badges/telegram.svg": "ea8191048dafffa0c11f5b11eb6437420734a9ab1f7bd4161f89f1d2c9ef83ff",
           "docs/hypercool-poster.jpg": "caa5cf73722d27988d3ff400e6bae2877c2c0d4d4adc12b9888aefe5f2679b6a",
           "docs/screenshots/v2.5.0/app-cache.jpg": "a1cf2240a0685c819a413b5e13b7b999e6681c19dff316211dfe4d61be662771",
@@ -11882,8 +11917,8 @@
       "fullName": "yudharn/HyperCool",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-11T21:18:06.643Z",
-        "lastSuccessAt": "2026-12-11T21:18:06.643Z",
+        "lastAttemptAt": "2026-12-12T20:47:54.074Z",
+        "lastSuccessAt": "2026-12-12T20:47:54.074Z",
         "message": null,
         "status": "ok"
       },
@@ -22797,8 +22832,8 @@
         "versionCode": 10215
       },
       "stars": {
-        "count": 200,
-        "fetchedAt": "2026-12-11T19:52:17.077Z",
+        "count": 202,
+        "fetchedAt": "2026-12-12T20:47:54.074Z",
         "fullName": "Rouyashiki/YukiZygisk",
         "repositoryId": 1297024368,
         "verified": "self"
