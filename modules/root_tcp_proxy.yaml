@@ -1,0 +1,28 @@
+id: root_tcp_proxy
+status: pending
+request:
+  submissionId: tbzvuswafh
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1493504914
+    ownerId: 18736886
+    fullName: webzhouyan/RootTransparentProxy_Module
+    manifestPath: module.yaml
+  submittedBy: 18736886
+  submittedByLogin: webzhouyan
+  submittedAt: 2026-12-12T04:50:37.692Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65500
+  note: |-
+    TCP Transparent Proxy (root_tcp_proxy) is a root TCP transparent capture module with an offline WebUI and action.sh toggle (no VpnService, no extra APK).
+
+    Notes for review:
+    1. Rules: iptables (nat/OUTPUT chain ROOT_PROXY_TCP) & optional ip6tables (ROOT_PROXY_TCP6) for selected-app or global TCP traffic (UDP/QUIC untouched).
+    2. Binary (bin/<abi>/nat2http): ~12 KB C bridge (source in src/nat2http.c, built with NDK 27 for arm64-v8a/armeabi-v7a/x86_64/x86). Uses SO_ORIGINAL_DST + TLS SNI to convert redirected TCP into HTTP CONNECT for Whistle/ProxyPin.
+    3. Persistence: Saves presets to /data/adb/root_tcp_proxy/config.json; service.sh cleans on boot; uninstall.sh removes rules, daemon, and config.
+
+    基于 iptables 与内置 nat2http 桥接（源码 src/nat2http.c）的 TCP 透明代理抓包模块，自带离线 WebUI 与 action.sh 开关，无需 VpnService 或额外 APK。
+createdAt: 2026-12-12T04:50:37.692Z
+updatedAt: 2026-12-12T04:50:37.692Z
