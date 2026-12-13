@@ -23029,17 +23029,47 @@
       "fullName": "XiaoTong6666/zygisk-sui",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-13T16:40:21.418Z",
-        "lastSuccessAt": "2026-12-13T16:40:21.418Z",
+        "lastAttemptAt": "2026-12-13T17:27:53.495Z",
+        "lastSuccessAt": "2026-12-13T17:27:53.495Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisk-sui",
       "installationId": 170178853,
-      "maxStableVersionCode": 605,
-      "maxVersionCode": 605,
+      "maxStableVersionCode": 606,
+      "maxVersionCode": 606,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:536083476b773d2a533e598e68d78b4c70ac127c40c4c9da11465c0ded399b3e",
+            "id": 875611214,
+            "name": "Sui-v13.5.4.3_606-d6fb8b5-release.zip",
+            "sha256": "536083476b773d2a533e598e68d78b4c70ac127c40c4c9da11465c0ded399b3e",
+            "size": 1607468,
+            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v606-d6fb8b5/Sui-v13.5.4.3_606-d6fb8b5-release.zip"
+          },
+          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (606-d6fb8b5-release)`\n- **VersionCode:** `606`\n- **Commit:** [`d6fb8b5`](https://github.com/XiaoTong6666/Sui/commit/d6fb8b57bebaae74428bb814e388c69b4af35d6c)\n- **Build time:** `2m 36s`\n- **SHA256:** `536083476b773d2a533e598e68d78b4c70ac127c40c4c9da11465c0ded399b3e`\n\n## Message\n\n```text\nfix(server): upgrade HiddenApi and retain package service fallback, Meow\n\n升级 HiddenApi compat/stub 到 JitPack 1b018df，适配 Android 17 的 PackageManager 和 UserManager 接口。\n\n将 compileSdk 提升到 37.2，满足新依赖的 AAR 元数据要求，保持 targetSdk 与最低系统版本不变。\n\n保留通过 ServiceManager 重新获取 PackageManager Binder 的回退逻辑，避免失效 Binder 被误判为应用列表为空。\n\n```\n",
+          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v606-d6fb8b5",
+          "immutable": true,
+          "name": "v13.5.4.3 (606-d6fb8b5-release)",
+          "prerelease": false,
+          "prop": {
+            "author": "Sui Contributors",
+            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
+            "id": "zygisk-sui",
+            "name": "Zygisk - Sui",
+            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
+            "version": "v13.5.4.3 (606-d6fb8b5-release)",
+            "versionCode": "606"
+          },
+          "publishedAt": "2026-12-13T17:27:32Z",
+          "releaseId": 480640208,
+          "tag": "v606-d6fb8b5",
+          "tagCommit": "3a471b01f5d9731a78ed7f981fdd27c3f897ca05",
+          "version": "v13.5.4.3 (606-d6fb8b5-release)",
+          "versionCode": 606
+        },
         {
           "asset": {
             "digest": "sha256:63edbeb7c8b9fc74c14dab6254a25788941916639f57c20debcee76cf5c207ad",
@@ -23309,36 +23339,6 @@
           "tagCommit": "a48105c21b05142e779b89e6da8ac0414d199614",
           "version": "v13.5.4.3 (595-9857c07-release)",
           "versionCode": 595
-        },
-        {
-          "asset": {
-            "digest": "sha256:fc7363c6815b3f76ac7b55c0fc0b4687a858cea72269e9193f44af6ae3741c25",
-            "id": 796569512,
-            "name": "Sui-v13.5.4.3_590-6844d95-release.zip",
-            "sha256": "fc7363c6815b3f76ac7b55c0fc0b4687a858cea72269e9193f44af6ae3741c25",
-            "size": 1505877,
-            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v590-6844d95/Sui-v13.5.4.3_590-6844d95-release.zip"
-          },
-          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (590-6844d95-release)`\n- **VersionCode:** `590`\n- **Commit:** [`6844d95`](https://github.com/XiaoTong6666/Sui/commit/6844d95bd44deb17c4bd0119c816908c421c3562)\n- **Build time:** `2m 38s`\n- **SHA256:** `fc7363c6815b3f76ac7b55c0fc0b4687a858cea72269e9193f44af6ae3741c25`\n\n## Message\n\n```text\nbuild(deps): bump agp from 9.5.2 to 9.5.3 (#157)\n\nBumps `agp` from 9.5.2 to 9.5.3.\n\nUpdates `com.android.application` from 9.5.2 to 9.5.3\n\nUpdates `com.android.library` from 9.5.2 to 9.5.3\n\n---\nupdated-dependencies:\n- dependency-name: com.android.application\n  dependency-version: 9.5.3\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n- dependency-name: com.android.library\n  dependency-version: 9.5.3\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
-          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v590-6844d95",
-          "immutable": true,
-          "name": "v13.5.4.3 (590-6844d95-release)",
-          "prerelease": false,
-          "prop": {
-            "author": "Sui Contributors",
-            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
-            "id": "zygisk-sui",
-            "name": "Zygisk - Sui",
-            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-            "version": "v13.5.4.3 (590-6844d95-release)",
-            "versionCode": "590"
-          },
-          "publishedAt": "2026-11-26T15:42:52Z",
-          "releaseId": 459610117,
-          "tag": "v590-6844d95",
-          "tagCommit": "5923da5b90b9252d249339f91ce0c0589cfbca8e",
-          "version": "v13.5.4.3 (590-6844d95-release)",
-          "versionCode": 590
         }
       ],
       "repositoryId": 1415623276,
@@ -23490,21 +23490,25 @@
         "480601300": {
           "checkedAt": "2026-12-13T16:40:21.418Z",
           "ok": true
+        },
+        "480640208": {
+          "checkedAt": "2026-12-13T17:27:53.495Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:63edbeb7c8b9fc74c14dab6254a25788941916639f57c20debcee76cf5c207ad",
-          "id": 875430444,
-          "name": "Sui-v13.5.4.3_605-9e74267-release.zip",
-          "sha256": "63edbeb7c8b9fc74c14dab6254a25788941916639f57c20debcee76cf5c207ad",
-          "size": 1608779,
-          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v605-9e74267/Sui-v13.5.4.3_605-9e74267-release.zip"
+          "digest": "sha256:536083476b773d2a533e598e68d78b4c70ac127c40c4c9da11465c0ded399b3e",
+          "id": 875611214,
+          "name": "Sui-v13.5.4.3_606-d6fb8b5-release.zip",
+          "sha256": "536083476b773d2a533e598e68d78b4c70ac127c40c4c9da11465c0ded399b3e",
+          "size": 1607468,
+          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v606-d6fb8b5/Sui-v13.5.4.3_606-d6fb8b5-release.zip"
         },
-        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (605-9e74267-release)`\n- **VersionCode:** `605`\n- **Commit:** [`9e74267`](https://github.com/XiaoTong6666/Sui/commit/9e74267e5581c80250ab484d376a7b76bfddfe13)\n- **Build time:** `2m 52s`\n- **SHA256:** `63edbeb7c8b9fc74c14dab6254a25788941916639f57c20debcee76cf5c207ad`\n\n## Message\n\n```text\nfix(server): handle PackageManager queries across Android versions, Meow\n\n修复软重启后 Sui 应用列表查询可能复用失效 PackageManager Binder 的问题，回退查询直接从 ServiceManager 获取当前服务\n\n```\n",
-        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v605-9e74267",
+        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (606-d6fb8b5-release)`\n- **VersionCode:** `606`\n- **Commit:** [`d6fb8b5`](https://github.com/XiaoTong6666/Sui/commit/d6fb8b57bebaae74428bb814e388c69b4af35d6c)\n- **Build time:** `2m 36s`\n- **SHA256:** `536083476b773d2a533e598e68d78b4c70ac127c40c4c9da11465c0ded399b3e`\n\n## Message\n\n```text\nfix(server): upgrade HiddenApi and retain package service fallback, Meow\n\n升级 HiddenApi compat/stub 到 JitPack 1b018df，适配 Android 17 的 PackageManager 和 UserManager 接口。\n\n将 compileSdk 提升到 37.2，满足新依赖的 AAR 元数据要求，保持 targetSdk 与最低系统版本不变。\n\n保留通过 ServiceManager 重新获取 PackageManager Binder 的回退逻辑，避免失效 Binder 被误判为应用列表为空。\n\n```\n",
+        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v606-d6fb8b5",
         "immutable": true,
-        "name": "v13.5.4.3 (605-9e74267-release)",
+        "name": "v13.5.4.3 (606-d6fb8b5-release)",
         "prerelease": false,
         "prop": {
           "author": "Sui Contributors",
@@ -23512,15 +23516,15 @@
           "id": "zygisk-sui",
           "name": "Zygisk - Sui",
           "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-          "version": "v13.5.4.3 (605-9e74267-release)",
-          "versionCode": "605"
+          "version": "v13.5.4.3 (606-d6fb8b5-release)",
+          "versionCode": "606"
         },
-        "publishedAt": "2026-12-13T16:39:53Z",
-        "releaseId": 480601300,
-        "tag": "v605-9e74267",
-        "tagCommit": "f44b1717fa70305f4f1477a82077aa5214851bf5",
-        "version": "v13.5.4.3 (605-9e74267-release)",
-        "versionCode": 605
+        "publishedAt": "2026-12-13T17:27:32Z",
+        "releaseId": 480640208,
+        "tag": "v606-d6fb8b5",
+        "tagCommit": "3a471b01f5d9731a78ed7f981fdd27c3f897ca05",
+        "version": "v13.5.4.3 (606-d6fb8b5-release)",
+        "versionCode": 606
       },
       "stars": {
         "count": 27,
