@@ -3138,17 +3138,47 @@
       "fullName": "ylh440104/KernelSU-Tuner",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-08T12:55:44.114Z",
-        "lastSuccessAt": "2026-12-08T12:55:44.114Z",
+        "lastAttemptAt": "2026-12-13T04:46:25.771Z",
+        "lastSuccessAt": "2026-12-13T04:46:25.771Z",
         "message": null,
         "status": "ok"
       },
       "id": "KernelSU-Tuner",
       "installationId": 170195272,
-      "maxStableVersionCode": 30061,
-      "maxVersionCode": 30061,
+      "maxStableVersionCode": 30062,
+      "maxVersionCode": 30062,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:ab1418d3deb03a2000ed832d5ea17bdb85360510c7bca22b44ad4cc98ee3bdc7",
+            "id": 873082948,
+            "name": "KernelSU-Tuner-30062-v3.6.2.zip",
+            "sha256": "ab1418d3deb03a2000ed832d5ea17bdb85360510c7bca22b44ad4cc98ee3bdc7",
+            "size": 108380,
+            "url": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.2/KernelSU-Tuner-30062-v3.6.2.zip"
+          },
+          "body": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nThe `tr` you saw comes from `wipeshield.sh`. It converts the NUL separators in `/proc/<pid>/cmdline` to spaces so the command line can be matched. PPID 5779 is the shield loop.\n\nThe problem: if the target process is exiting while we read its `cmdline`, the read can end without returning EOF. `tr` then sits there waiting forever, and it is never reaped.\n\nFixed by putting the call behind `timeout 2`. If the read does not finish in two seconds it is killed, so nothing accumulates. On kernels without `timeout` it falls back to the previous behaviour.\n\nAlso worth knowing: `wipeshield` only reads a process command line after matching its name against the list of shells and destructive tools. It does not walk every process.\n\nversionCode 30062.",
+          "htmlUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/tag/v3.6.2",
+          "immutable": true,
+          "name": "v3.6.2",
+          "prerelease": false,
+          "prop": {
+            "author": "ylh440104",
+            "description": "内核调优全家桶：四档预设、CPU/GPU/devfreq 频率控制、IO/VM/LMK/ZRAM/网络/DNS/显示调优、KSM/THP/schedtune/TCP/boost/fs 扩展调优、温控分区解锁、智能驾驶(省电+电量+定时联动)、电池守护、应用待机管理、per-app 策略与参数、自定义参数与预设、配置导入导出、变更预览、守护看门狗、防砖回滚、防格机三模式，全部可逆",
+            "id": "KernelSU-Tuner",
+            "name": "KernelSU Tuner",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/KernelSU-Tuner/update.json",
+            "version": "v3.6.2",
+            "versionCode": "30062"
+          },
+          "publishedAt": "2026-12-13T04:46:05Z",
+          "releaseId": 480097452,
+          "tag": "v3.6.2",
+          "tagCommit": "d4d7f85581558ecde52602ff8e15f72a96e5bd2f",
+          "version": "v3.6.2",
+          "versionCode": 30062
+        },
         {
           "asset": {
             "digest": "sha256:a1a22f1126dd818dfef322dda892871cfb99f23927a36f0e594687fde45a3580",
@@ -3418,36 +3448,6 @@
           "tagCommit": "ef0daa4055ca0bf458256e84b631f5e58b7e4aea",
           "version": "v3.5.3",
           "versionCode": 30053
-        },
-        {
-          "asset": {
-            "digest": "sha256:707a5a116bd14977ec62830a08fe59ad7ea505a30d24f8fa6fd9dafe1f5f0bb2",
-            "id": 720046124,
-            "name": "KernelSU-Tuner-30052-v3.5.2.zip",
-            "sha256": "707a5a116bd14977ec62830a08fe59ad7ea505a30d24f8fa6fd9dafe1f5f0bb2",
-            "size": 104021,
-            "url": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.5.2/KernelSU-Tuner-30052-v3.5.2.zip"
-          },
-          "body": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nConfig writes are atomic now. Four scripts still used `sed -i` followed by an append, which leaves a half-written `config.conf` if the write is interrupted. They all go through a temp file and a rename now.\n\nUser input reaching the shell is escaped. The custom parameter, backup import, preset name and per-app fields used to be wrapped in bare single quotes, so a value containing a quote broke the command. Input is escaped properly now.\n\n`tuner.sh` and `cfg.sh` shared the same lock directory, so running both could stall one for up to 150 seconds. `cfg.sh` uses its own lock now.\n\nversionCode 30052.",
-          "htmlUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/tag/v3.5.2",
-          "immutable": true,
-          "name": "v3.5.2",
-          "prerelease": false,
-          "prop": {
-            "author": "ylh440104",
-            "description": "内核调优全家桶：四档预设、CPU/GPU/devfreq 频率控制、IO/VM/LMK/ZRAM/网络/DNS/显示调优、KSM/THP/schedtune/TCP/boost/fs 扩展调优、温控分区解锁、智能驾驶(省电+电量+定时联动)、电池守护、应用待机管理、per-app 策略与参数、自定义参数与预设、配置导入导出、变更预览、守护看门狗、防砖回滚、防格机三模式，全部可逆",
-            "id": "KernelSU-Tuner",
-            "name": "KernelSU Tuner",
-            "updateJson": "https://modules.kernelsu.org/api/v1/modules/KernelSU-Tuner/update.json",
-            "version": "v3.5.2",
-            "versionCode": "30052"
-          },
-          "publishedAt": "2026-11-07T08:01:52Z",
-          "releaseId": 437428310,
-          "tag": "v3.5.2",
-          "tagCommit": "5da016a35a1501ef5f8000d99440e497d586dd4d",
-          "version": "v3.5.2",
-          "versionCode": 30052
         }
       ],
       "repositoryId": 1414095668,
@@ -3539,21 +3539,25 @@
         "473735069": {
           "checkedAt": "2026-12-08T12:55:44.114Z",
           "ok": true
+        },
+        "480097452": {
+          "checkedAt": "2026-12-13T04:46:25.771Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:a1a22f1126dd818dfef322dda892871cfb99f23927a36f0e594687fde45a3580",
-          "id": 850461915,
-          "name": "KernelSU-Tuner-30061-v3.6.1.zip",
-          "sha256": "a1a22f1126dd818dfef322dda892871cfb99f23927a36f0e594687fde45a3580",
-          "size": 108142,
-          "url": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.1/KernelSU-Tuner-30061-v3.6.1.zip"
+          "digest": "sha256:ab1418d3deb03a2000ed832d5ea17bdb85360510c7bca22b44ad4cc98ee3bdc7",
+          "id": 873082948,
+          "name": "KernelSU-Tuner-30062-v3.6.2.zip",
+          "sha256": "ab1418d3deb03a2000ed832d5ea17bdb85360510c7bca22b44ad4cc98ee3bdc7",
+          "size": 108380,
+          "url": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.2/KernelSU-Tuner-30062-v3.6.2.zip"
         },
-        "body": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nReading kernel nodes no longer spawns processes.\n\n`read1()`, `bk_save()`, `restore_pattern()` and the two spots in `display.sh` all used `head -n 1 | tr -d`. Each call forked two processes. They now use the shell builtin `read`, which forks nothing.\n\nWhy it matters: if a node blocks on read, `head` hangs and the `tr` on the other end of the pipe becomes an orphan, sitting in the background. With a profile apply touching dozens of nodes, and `restore_pattern` walking the whole backup list on every apply, those add up.\n\n`wipeshield` also got cheaper. It reads `/proc/<pid>/comm` first with the builtin and only looks at the full command line for shells and the commands it actually cares about. Measured at 816 processes, the number of command lines read per pass dropped from 816 to 7. Its interval is 30 seconds now.\n\nIf you already have orphaned processes, a reboot is needed to clear them.\n\nversionCode 30061.",
-        "htmlUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/tag/v3.6.1",
+        "body": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nThe `tr` you saw comes from `wipeshield.sh`. It converts the NUL separators in `/proc/<pid>/cmdline` to spaces so the command line can be matched. PPID 5779 is the shield loop.\n\nThe problem: if the target process is exiting while we read its `cmdline`, the read can end without returning EOF. `tr` then sits there waiting forever, and it is never reaped.\n\nFixed by putting the call behind `timeout 2`. If the read does not finish in two seconds it is killed, so nothing accumulates. On kernels without `timeout` it falls back to the previous behaviour.\n\nAlso worth knowing: `wipeshield` only reads a process command line after matching its name against the list of shells and destructive tools. It does not walk every process.\n\nversionCode 30062.",
+        "htmlUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/tag/v3.6.2",
         "immutable": true,
-        "name": "v3.6.1",
+        "name": "v3.6.2",
         "prerelease": false,
         "prop": {
           "author": "ylh440104",
@@ -3561,15 +3565,15 @@
           "id": "KernelSU-Tuner",
           "name": "KernelSU Tuner",
           "updateJson": "https://modules.kernelsu.org/api/v1/modules/KernelSU-Tuner/update.json",
-          "version": "v3.6.1",
-          "versionCode": "30061"
+          "version": "v3.6.2",
+          "versionCode": "30062"
         },
-        "publishedAt": "2026-12-08T12:55:29Z",
-        "releaseId": 473735069,
-        "tag": "v3.6.1",
-        "tagCommit": "da02da2893c49384a08ed8ca1051c835c5da48aa",
-        "version": "v3.6.1",
-        "versionCode": 30061
+        "publishedAt": "2026-12-13T04:46:05Z",
+        "releaseId": 480097452,
+        "tag": "v3.6.2",
+        "tagCommit": "d4d7f85581558ecde52602ff8e15f72a96e5bd2f",
+        "version": "v3.6.2",
+        "versionCode": 30062
       },
       "stars": {
         "count": 33,
