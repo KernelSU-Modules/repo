@@ -3623,17 +3623,48 @@
       "fullName": "starlifezzz/Logd_Disabler_ColorOS16",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-11T07:36:55.787Z",
-        "lastSuccessAt": "2026-12-11T07:36:55.787Z",
+        "lastAttemptAt": "2026-12-13T11:51:20.291Z",
+        "lastSuccessAt": "2026-12-13T11:51:20.291Z",
         "message": null,
         "status": "ok"
       },
       "id": "Logd_Disabler_ColorOS16",
       "installationId": 177777871,
-      "maxStableVersionCode": 66,
-      "maxVersionCode": 66,
+      "maxStableVersionCode": 67,
+      "maxVersionCode": 67,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:629c10ed82bf59db06cdd2b03a14055e347b357afef9c78a5a94d147da6eda77",
+            "id": 874395056,
+            "name": "Logd_Disabler_ColorOS16-67-v2.3.36.zip",
+            "sha256": "629c10ed82bf59db06cdd2b03a14055e347b357afef9c78a5a94d147da6eda77",
+            "size": 668508,
+            "url": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/download/v2.3.36/Logd_Disabler_ColorOS16-67-v2.3.36.zip"
+          },
+          "body": "**Full Changelog**: https://github.com/starlifezzz/Logd_Disabler_ColorOS16/compare/v2.3.33...v2.3.36",
+          "htmlUrl": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/tag/v2.3.36",
+          "immutable": true,
+          "name": "v2.3.36",
+          "prerelease": false,
+          "prop": {
+            "author": "zhangchongjie",
+            "description": "基于Web UI的ColorOS系统优化模块（v2.3.36：去温控改为中和 Oplus 档位表，温度门槛放宽到 gear9）",
+            "id": "Logd_Disabler_ColorOS16",
+            "name": "ColorOS 优化",
+            "updateJson": "https://raw.githubusercontent.com/starlifezzz/Logd_Disabler_ColorOS16/main/update.json",
+            "version": "v2.3.36",
+            "versionCode": "67",
+            "webui": "true"
+          },
+          "publishedAt": "2026-12-13T11:50:46Z",
+          "releaseId": 480356440,
+          "tag": "v2.3.36",
+          "tagCommit": "d00c02a69e17e9b983db0dd5144c9045815e5953",
+          "version": "v2.3.36",
+          "versionCode": 67
+        },
         {
           "asset": {
             "digest": "sha256:fcb05a1bda0543950a22a30d6db3fc3dcc66a71bcb96123b01f58714380bec90",
@@ -3814,42 +3845,46 @@
         "477801914": {
           "checkedAt": "2026-12-11T07:21:31.625Z",
           "ok": true
+        },
+        "480356440": {
+          "checkedAt": "2026-12-13T11:51:20.291Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:fcb05a1bda0543950a22a30d6db3fc3dcc66a71bcb96123b01f58714380bec90",
-          "id": 864224838,
-          "name": "Logd_Disabler_ColorOS16-66-v2.3.33.zip",
-          "sha256": "fcb05a1bda0543950a22a30d6db3fc3dcc66a71bcb96123b01f58714380bec90",
-          "size": 654054,
-          "url": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/download/v2.3.33/Logd_Disabler_ColorOS16-66-v2.3.33.zip"
+          "digest": "sha256:629c10ed82bf59db06cdd2b03a14055e347b357afef9c78a5a94d147da6eda77",
+          "id": 874395056,
+          "name": "Logd_Disabler_ColorOS16-67-v2.3.36.zip",
+          "sha256": "629c10ed82bf59db06cdd2b03a14055e347b357afef9c78a5a94d147da6eda77",
+          "size": 668508,
+          "url": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/download/v2.3.36/Logd_Disabler_ColorOS16-67-v2.3.36.zip"
         },
-        "body": "**Full Changelog**: https://github.com/starlifezzz/Logd_Disabler_ColorOS16/compare/v2.3.32...v2.3.33",
-        "htmlUrl": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/tag/v2.3.33",
+        "body": "**Full Changelog**: https://github.com/starlifezzz/Logd_Disabler_ColorOS16/compare/v2.3.33...v2.3.36",
+        "htmlUrl": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/tag/v2.3.36",
         "immutable": true,
-        "name": "v2.3.33",
+        "name": "v2.3.36",
         "prerelease": false,
         "prop": {
           "author": "zhangchongjie",
-          "description": "基于Web UI的ColorOS系统优化模块（v2.3.33：COS17 适配 + metamodule 补偿 + 进程取证优化）",
+          "description": "基于Web UI的ColorOS系统优化模块（v2.3.36：去温控改为中和 Oplus 档位表，温度门槛放宽到 gear9）",
           "id": "Logd_Disabler_ColorOS16",
           "name": "ColorOS 优化",
           "updateJson": "https://raw.githubusercontent.com/starlifezzz/Logd_Disabler_ColorOS16/main/update.json",
-          "version": "v2.3.33",
-          "versionCode": "66",
+          "version": "v2.3.36",
+          "versionCode": "67",
           "webui": "true"
         },
-        "publishedAt": "2026-12-11T07:21:06Z",
-        "releaseId": 477801914,
-        "tag": "v2.3.33",
-        "tagCommit": "27ca500d7ff3e503e4e0e6ce0ba979b78957676e",
-        "version": "v2.3.33",
-        "versionCode": 66
+        "publishedAt": "2026-12-13T11:50:46Z",
+        "releaseId": 480356440,
+        "tag": "v2.3.36",
+        "tagCommit": "d00c02a69e17e9b983db0dd5144c9045815e5953",
+        "version": "v2.3.36",
+        "versionCode": 67
       },
       "stars": {
-        "count": 32,
-        "fetchedAt": "2026-12-12T20:47:54.074Z",
+        "count": 34,
+        "fetchedAt": "2026-12-13T11:51:20.291Z",
         "fullName": "starlifezzz/Logd_Disabler_ColorOS16",
         "repositoryId": 1214139400,
         "verified": "self"
