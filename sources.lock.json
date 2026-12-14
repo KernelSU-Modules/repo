@@ -3919,8 +3919,8 @@
         "versionCode": 67
       },
       "stars": {
-        "count": 34,
-        "fetchedAt": "2026-12-13T11:51:20.291Z",
+        "count": 35,
+        "fetchedAt": "2026-12-14T14:27:11.850Z",
         "fullName": "starlifezzz/Logd_Disabler_ColorOS16",
         "repositoryId": 1214139400,
         "verified": "self"
@@ -12934,17 +12934,47 @@
       "fullName": "WayneShao/KernelSU-Tailscaled",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-10-28T06:35:45.116Z",
-        "lastSuccessAt": "2026-10-28T06:35:45.116Z",
+        "lastAttemptAt": "2026-12-14T14:27:11.850Z",
+        "lastSuccessAt": "2026-12-14T14:27:11.850Z",
         "message": null,
         "status": "ok"
       },
       "id": "kernelsu-tailscaled",
       "installationId": 174416889,
-      "maxStableVersionCode": 20000017,
-      "maxVersionCode": 20000017,
+      "maxStableVersionCode": 20000019,
+      "maxVersionCode": 20000019,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:3413c723ebb195117670716fe2fe9a5b720572c181c67ec55822f90410fbd890",
+            "id": 880070238,
+            "name": "KernelSU-Tailscaled-v2.0.6.zip",
+            "sha256": "3413c723ebb195117670716fe2fe9a5b720572c181c67ec55822f90410fbd890",
+            "size": 37767298,
+            "url": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.6/KernelSU-Tailscaled-v2.0.6.zip"
+          },
+          "body": "# KernelSU-Tailscaled v2.0.6\n\n**Recommended download:** `KernelSU-Tailscaled-v2.0.6.zip` (ARM + ARM64).\nModule ID `kernelsu-tailscaled`, versionCode `20000019`.\n\n- Updates the bundled ARM and ARM64 engine to **1.106.5-kst1**. This is a\n  [project build](https://github.com/WayneShao/KernelSU-Tailscaled/tree/v2.0.6/engine/compat)\n  based on upstream 1.106.5 with Android DNS and older-kernel routing fixes.\n  **Change from v2.0.5:** the WebUI checks upstream versions but no longer\n  downloads or applies stock engines. Upgrade via module ZIP to keep the fixes.\n- Guards status updates against incomplete `module.prop` data. The module can\n  restore its name, author and version from the selected release instead of\n  leaving the name blank and showing `Unknown` for the version and author.\n  Unchanged metadata is no longer rewritten on every refresh.\n\nInstall the universal ZIP over the existing `kernelsu-tailscaled` module in\nKernelSU Manager. Do not uninstall first. The installer restarts the module\nservice, so a remote connection through that service may briefly drop.\n\n**Validation limits:** automated tests cover metadata loss and interrupted\nupgrades. Both engines reached `Running` and brought up a TUN interface under\nQEMU with a private test control server. No physical Android device was available\nto verify the manager display, boot behavior or long-term connectivity.\n",
+          "htmlUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/tag/v2.0.6",
+          "immutable": true,
+          "name": "KernelSU-Tailscaled v2.0.6",
+          "prerelease": false,
+          "prop": {
+            "author": "WayneShao; based on ryukora and ANASFANANI",
+            "description": "Independent Tailscale module with KernelSU WebUI, isolated state, and explicit migration.",
+            "id": "kernelsu-tailscaled",
+            "name": "KernelSU-Tailscaled",
+            "updateJson": "https://raw.githubusercontent.com/WayneShao/KernelSU-Tailscaled/main/update-kernelsu.json",
+            "version": "2.0.6",
+            "versionCode": "20000019"
+          },
+          "publishedAt": "2026-12-14T14:26:49Z",
+          "releaseId": 481771929,
+          "tag": "v2.0.6",
+          "tagCommit": "7555426f10b713c7d760b287c0edd3771152623f",
+          "version": "2.0.6",
+          "versionCode": 20000019
+        },
         {
           "asset": {
             "digest": "sha256:6f7d98def59f8ce7bd275bd33a36ba2c4ed5d3e69ccd8c8bb154efde82bf001e",
@@ -13023,21 +13053,25 @@
           "message": "Not examined: published before the newest eligible release when the module was bound.",
           "ok": false,
           "skipped": true
+        },
+        "481771929": {
+          "checkedAt": "2026-12-14T14:27:11.850Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:6f7d98def59f8ce7bd275bd33a36ba2c4ed5d3e69ccd8c8bb154efde82bf001e",
-          "id": 665250815,
-          "name": "KernelSU-Tailscaled-v2.0.5.zip",
-          "sha256": "6f7d98def59f8ce7bd275bd33a36ba2c4ed5d3e69ccd8c8bb154efde82bf001e",
-          "size": 73059236,
-          "url": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.5/KernelSU-Tailscaled-v2.0.5.zip"
+          "digest": "sha256:3413c723ebb195117670716fe2fe9a5b720572c181c67ec55822f90410fbd890",
+          "id": 880070238,
+          "name": "KernelSU-Tailscaled-v2.0.6.zip",
+          "sha256": "3413c723ebb195117670716fe2fe9a5b720572c181c67ec55822f90410fbd890",
+          "size": 37767298,
+          "url": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.6/KernelSU-Tailscaled-v2.0.6.zip"
         },
-        "body": "# KernelSU-Tailscaled v2.0.5\n\nFix standalone Android control-plane connectivity and update the official\nTailscale engine directly from the module WebUI.\n\n## Android connectivity\n\n- Bundle official Tailscale 1.104.2, including upstream standalone Android DNS,\n  network monitoring, and CA support.\n- Native Android mode selects the official interface-binding implementation\n  (`TS_FORCE_LINUX_BIND_TO_DEVICE=true`). Control and UDP sockets no longer\n  depend on an absent main-table default route for marked traffic. No copied\n  default routes, hard-coded control hosts, or patched engine binaries.\n- Restrict login DNS diagnostics to actual login states; ordinary startup is\n  no longer treated as evidence of a fresh-login DNS failure.\n\n## Update the engine from WebUI\n\nOpen **Tailscale engine update** in the module dashboard, check for an official\nstable release, download and verify it, then explicitly apply it. Downloading\nalone leaves the running service untouched. Applying briefly restarts the\nmodule's service; it does not reboot Android or require signing in again.\n\n- ARM and ARM64 downloads use the official HTTPS stable server and published\n  SHA-256 checksum, with bounded downloads and restricted archive extraction.\n- Activation preserves identity and configuration, validates service recovery,\n  and restores the previous engine/state if activation fails.\n- Interrupted transactions recover on the next lifecycle operation. A later\n  stop or disable is respected; recovery does not silently override it.\n- Separately updated engines survive module updates and boot; a newer bundled\n  engine takes precedence. Downgrades are rejected by the normal updater.\n\n## Validation\n\n- Real Xiaomi test: temporarily ran 1.102.3, then checked, downloaded, verified,\n  and applied 1.104.2 using the same controller actions as WebUI. The running\n  executable changed to the downloaded engine; identity/configuration stayed\n  unchanged, and public peer connectivity recovered. Normal runtime restored.\n- OnePlus: updated engine retained across a module reinstall and authorized\n  reboot, with automatic service activation.\n- Automated coverage includes checksum/archive rejection, rollback, interrupted\n  activation, disabled/stopped intent, and browser check/download/apply flow.\n- See `docs/verification/2026-10-22-release-2.0.5.md` for evidence and limits.\n\nThe reporter's exact ROM and complete fresh-account browser authorization are\nnot yet verified. ARM32 packages are checked, but phone runtime testing is ARM64.\n\n## Install\n\nInstall the universal or architecture-specific ZIP through KernelSU Manager.\nExisting v2 identity and configuration are retained. Reopen Details after an\nupdate to load the new WebUI. The withdrawn beta.1 is not a supported release.\n",
-        "htmlUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/tag/v2.0.5",
+        "body": "# KernelSU-Tailscaled v2.0.6\n\n**Recommended download:** `KernelSU-Tailscaled-v2.0.6.zip` (ARM + ARM64).\nModule ID `kernelsu-tailscaled`, versionCode `20000019`.\n\n- Updates the bundled ARM and ARM64 engine to **1.106.5-kst1**. This is a\n  [project build](https://github.com/WayneShao/KernelSU-Tailscaled/tree/v2.0.6/engine/compat)\n  based on upstream 1.106.5 with Android DNS and older-kernel routing fixes.\n  **Change from v2.0.5:** the WebUI checks upstream versions but no longer\n  downloads or applies stock engines. Upgrade via module ZIP to keep the fixes.\n- Guards status updates against incomplete `module.prop` data. The module can\n  restore its name, author and version from the selected release instead of\n  leaving the name blank and showing `Unknown` for the version and author.\n  Unchanged metadata is no longer rewritten on every refresh.\n\nInstall the universal ZIP over the existing `kernelsu-tailscaled` module in\nKernelSU Manager. Do not uninstall first. The installer restarts the module\nservice, so a remote connection through that service may briefly drop.\n\n**Validation limits:** automated tests cover metadata loss and interrupted\nupgrades. Both engines reached `Running` and brought up a TUN interface under\nQEMU with a private test control server. No physical Android device was available\nto verify the manager display, boot behavior or long-term connectivity.\n",
+        "htmlUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/tag/v2.0.6",
         "immutable": true,
-        "name": "KernelSU-Tailscaled v2.0.5",
+        "name": "KernelSU-Tailscaled v2.0.6",
         "prerelease": false,
         "prop": {
           "author": "WayneShao; based on ryukora and ANASFANANI",
@@ -13045,15 +13079,15 @@
           "id": "kernelsu-tailscaled",
           "name": "KernelSU-Tailscaled",
           "updateJson": "https://raw.githubusercontent.com/WayneShao/KernelSU-Tailscaled/main/update-kernelsu.json",
-          "version": "2.0.5",
-          "versionCode": "20000017"
+          "version": "2.0.6",
+          "versionCode": "20000019"
         },
-        "publishedAt": "2026-10-22T08:54:48Z",
-        "releaseId": 420496928,
-        "tag": "v2.0.5",
-        "tagCommit": "39c19cbd706498259e1ba9664531315ada777f4e",
-        "version": "2.0.5",
-        "versionCode": 20000017
+        "publishedAt": "2026-12-14T14:26:49Z",
+        "releaseId": 481771929,
+        "tag": "v2.0.6",
+        "tagCommit": "7555426f10b713c7d760b287c0edd3771152623f",
+        "version": "2.0.6",
+        "versionCode": 20000019
       },
       "stars": {
         "count": 20,
