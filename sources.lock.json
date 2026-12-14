@@ -2744,14 +2744,14 @@
     "Clear_Rubbish": {
       "content": {
         "blobs": {
-          "MODULE_DESCRIPTION.md": "6e229ad097bec8d78ffccd561f4dc05d0c1bf3ba",
-          "module.yaml": "2038a50ac7fb0e38ff5b1eb49f85dd09d4ec94d5"
+          "MODULE_DESCRIPTION.md": "3b2973afec778509765239f535ae5b0fad61ec1a",
+          "module.yaml": "bd3fd7645b357b8200a465c141f7817d9aff4586"
         },
-        "commit": "b1c7b605f662dfd0e4438f19697be1330414ef86",
-        "fetchedAt": "2026-12-03T11:06:42.954Z",
+        "commit": "26b874ab864cbe951718b7e49f79e67e497f3233",
+        "fetchedAt": "2026-12-14T09:45:09.314Z",
         "files": {
-          "MODULE_DESCRIPTION.md": "31bbc25e22a8aeae15547d3702d8e4ad382d719c100d68c2752411c9ed78549a",
-          "module.yaml": "6fbdf413628b51c3f9dfa60fef845bf4a20b9d8231846e1e2a586045eda9234c"
+          "MODULE_DESCRIPTION.md": "571da829fd49504d3ba4f8cb71662e7d855fcb5d6433cfb9960ef5038db49a4f",
+          "module.yaml": "909e4fbc09e332c32d6b74a761002825ce3f42a5c2ecfea3577f8beb86e6df34"
         },
         "manifestPath": "module.yaml",
         "ref": "main"
@@ -2759,8 +2759,8 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-03T20:06:02.070Z",
-        "lastSuccessAt": "2026-12-03T20:06:02.070Z",
+        "lastAttemptAt": "2026-12-14T09:45:09.314Z",
+        "lastSuccessAt": "2026-12-14T09:45:09.314Z",
         "message": null,
         "status": "ok"
       },
@@ -21502,7 +21502,7 @@
     "vdgoogle": {
       "content": {
         "blobs": {
-          "README.md": "c2b711ddec4e39eec5c07bdeb50062e326f1fff3",
+          "README.md": "d5d0bb39f0efd4db8c461b61888c64b2995b2d5e",
           "VDGoogle/webui/webroot/icon.png": "38575203ef7405150016a10c4de231e5adea0cfb",
           "docs/screenshots/en/about.png": "a4bca8f58c81ea2586be8e2319eb35bf5a06c903",
           "docs/screenshots/en/attestations.png": "837d583361932bfd60adf5738b526e32f80aa406",
@@ -21512,10 +21512,10 @@
           "images/logo-wordmark.png": "93b4938e726526692f94effe222f8c481daa9d7d",
           "module.yaml": "d4647e8e6f938dd2afb6093fa624c6a13b4ffa39"
         },
-        "commit": "e3a0ed452fa91fad074f4665f9071658dfb4e0ee",
-        "fetchedAt": "2026-12-10T08:40:05.797Z",
+        "commit": "88e2f2eb16ebd13155ad0944a9676f3e29d6a711",
+        "fetchedAt": "2026-12-14T09:45:09.314Z",
         "files": {
-          "README.md": "bf747b15386b9f680d62c57c90bfc68d4f0a5ec9f904d5afa348e6f97f5b3af7",
+          "README.md": "ef2e264c647453123ebd97712cd1a98c571ff25bd3bada0afdbef2e9f3a07dd5",
           "VDGoogle/webui/webroot/icon.png": "289c4e44347ccc104ee82ee992a2cf51351253b7eb8fa0a31a64d37ab6a952f2",
           "docs/screenshots/en/about.png": "306810362128b7fa6f61cd632eed12a23c10659b87388de7364ce765b04915f2",
           "docs/screenshots/en/attestations.png": "9f6953aee912c6fb1e7a26f3cffb96759af333b6eaee24c4c5a48d72a49ffcfc",
@@ -21531,17 +21531,48 @@
       "fullName": "VD171/VD-Google",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-11T21:42:49.016Z",
-        "lastSuccessAt": "2026-12-11T21:42:49.016Z",
+        "lastAttemptAt": "2026-12-14T09:45:09.314Z",
+        "lastSuccessAt": "2026-12-14T09:45:09.314Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdgoogle",
       "installationId": 186637840,
-      "maxStableVersionCode": 101700,
-      "maxVersionCode": 101700,
+      "maxStableVersionCode": 101800,
+      "maxVersionCode": 101800,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:5d6df1009f13c8716396dca453ed69cb52d08efd02d7471a0c51f8238591448e",
+            "id": 878915815,
+            "name": "VDGoogle-WebUI-v1.18.zip",
+            "sha256": "5d6df1009f13c8716396dca453ed69cb52d08efd02d7471a0c51f8238591448e",
+            "size": 4973242,
+            "url": "https://github.com/VD171/VD-Google/releases/download/v1.18/VDGoogle-WebUI-v1.18.zip"
+          },
+          "body": "\n- The WebUI module now updates itself. A new Updates tab checks a signed feed and applies incremental, flashless updates in place, no reflash needed; each update is verified against a bundled key and a downgrade is refused.\n- With this, VD Google is no longer fully offline: the module reaches the network to fetch its own signed updates. Your readings and the exported report still never leave the device, the app still declares no permissions at all, and there is still no telemetry.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.18",
+          "immutable": true,
+          "name": "VD Google v1.18",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. Open the WebUI from your root manager.",
+            "id": "vdgoogle",
+            "minMagisk": "20400",
+            "name": "VD Google",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
+            "version": "v1.18",
+            "versionCode": "101800"
+          },
+          "publishedAt": "2026-12-14T09:44:40Z",
+          "releaseId": 481403012,
+          "tag": "v1.18",
+          "tagCommit": "88e2f2eb16ebd13155ad0944a9676f3e29d6a711",
+          "version": "v1.18",
+          "versionCode": 101800
+        },
         {
           "asset": {
             "digest": "sha256:41a722f57d6caef89e1389677131c672196a11dc768e824c068e9c88d01a1a07",
@@ -21756,38 +21787,42 @@
         "478870422": {
           "checkedAt": "2026-12-11T21:42:49.016Z",
           "ok": true
+        },
+        "481403012": {
+          "checkedAt": "2026-12-14T09:45:09.314Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:41a722f57d6caef89e1389677131c672196a11dc768e824c068e9c88d01a1a07",
-          "id": 867380066,
-          "name": "VDGoogle-WebUI-v1.17.zip",
-          "sha256": "41a722f57d6caef89e1389677131c672196a11dc768e824c068e9c88d01a1a07",
-          "size": 4832338,
-          "url": "https://github.com/VD171/VD-Google/releases/download/v1.17/VDGoogle-WebUI-v1.17.zip"
+          "digest": "sha256:5d6df1009f13c8716396dca453ed69cb52d08efd02d7471a0c51f8238591448e",
+          "id": 878915815,
+          "name": "VDGoogle-WebUI-v1.18.zip",
+          "sha256": "5d6df1009f13c8716396dca453ed69cb52d08efd02d7471a0c51f8238591448e",
+          "size": 4973242,
+          "url": "https://github.com/VD171/VD-Google/releases/download/v1.18/VDGoogle-WebUI-v1.18.zip"
         },
-        "body": "\n- The About screen's \"See also\" now lists every sibling project with a short description of each, in the app and the WebUI.\n- Exporting the report now asks you to confirm first and records the action in the local on-device log, the same as the WebUI.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.17",
+        "body": "\n- The WebUI module now updates itself. A new Updates tab checks a signed feed and applies incremental, flashless updates in place, no reflash needed; each update is verified against a bundled key and a downgrade is refused.\n- With this, VD Google is no longer fully offline: the module reaches the network to fetch its own signed updates. Your readings and the exported report still never leave the device, the app still declares no permissions at all, and there is still no telemetry.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.18",
         "immutable": true,
-        "name": "VD Google v1.17",
+        "name": "VD Google v1.18",
         "prerelease": false,
         "prop": {
           "author": "VD171",
-          "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. No internet. Open the WebUI from your root manager.",
+          "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. Open the WebUI from your root manager.",
           "id": "vdgoogle",
           "minMagisk": "20400",
           "name": "VD Google",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
-          "version": "v1.17",
-          "versionCode": "101700"
+          "version": "v1.18",
+          "versionCode": "101800"
         },
-        "publishedAt": "2026-12-11T21:42:26Z",
-        "releaseId": 478870422,
-        "tag": "v1.17",
-        "tagCommit": "35fcc5adff28a38bbdcd77c6f7e68bf730e00217",
-        "version": "v1.17",
-        "versionCode": 101700
+        "publishedAt": "2026-12-14T09:44:40Z",
+        "releaseId": 481403012,
+        "tag": "v1.18",
+        "tagCommit": "88e2f2eb16ebd13155ad0944a9676f3e29d6a711",
+        "version": "v1.18",
+        "versionCode": 101800
       },
       "stars": {
         "count": 169,
