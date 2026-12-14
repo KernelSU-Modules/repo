@@ -1562,17 +1562,49 @@
       "fullName": "VD171/COPG-VD",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-11T22:13:05.052Z",
-        "lastSuccessAt": "2026-12-11T22:13:05.052Z",
+        "lastAttemptAt": "2026-12-14T12:51:19.619Z",
+        "lastSuccessAt": "2026-12-14T12:51:19.619Z",
         "message": null,
         "status": "ok"
       },
       "id": "COPG-VD",
       "installationId": 186637840,
-      "maxStableVersionCode": 602200,
-      "maxVersionCode": 602200,
+      "maxStableVersionCode": 602300,
+      "maxVersionCode": 602300,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:078990d4647681a8ae5df6880d1a0c335d08c16b2af6fac7f3d1683b842a5dcf",
+            "id": 879666337,
+            "name": "COPG-VD-v6.23-vd.zip",
+            "sha256": "078990d4647681a8ae5df6880d1a0c335d08c16b2af6fac7f3d1683b842a5dcf",
+            "size": 909454,
+            "url": "https://github.com/VD171/COPG-VD/releases/download/v6.23-vd/COPG-VD-v6.23-vd.zip"
+          },
+          "body": "\n- The WebUI now follows a language switch everywhere. The Updates panel and the live progress toast re-render in the language you pick, instead of staying on the one that was active when the panel opened.\n- New interface-scale control in the System tab, so you can size the WebUI to your screen.\n- The fingerprint auto-update is sturdier at boot. A process wedged elsewhere on the device can no longer stall the once-per-boot profile refresh, and the environment read it depends on is hardened against unusual values.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.23-vd",
+          "immutable": true,
+          "name": "v6.23-vd",
+          "prerelease": false,
+          "prop": {
+            "author": "fork by VD171",
+            "description": "Spoof your device.",
+            "id": "COPG-VD",
+            "minMagisk": "20.4",
+            "name": "COPG-VD",
+            "support": "https://t.me/Priv8_VD",
+            "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
+            "version": "v6.23-vd",
+            "versionCode": "602300"
+          },
+          "publishedAt": "2026-12-14T12:50:58Z",
+          "releaseId": 481637545,
+          "tag": "v6.23-vd",
+          "tagCommit": "e331a3fefa6fceb10ca5688154155855dce06e04",
+          "version": "v6.23-vd",
+          "versionCode": 602300
+        },
         {
           "asset": {
             "digest": "sha256:415d7e11cbdc459fb425899efba84a7998576c46de29c5ab2bedd986c60b3009",
@@ -1845,21 +1877,25 @@
         "478904755": {
           "checkedAt": "2026-12-11T22:13:05.052Z",
           "ok": true
+        },
+        "481637545": {
+          "checkedAt": "2026-12-14T12:51:19.619Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:415d7e11cbdc459fb425899efba84a7998576c46de29c5ab2bedd986c60b3009",
-          "id": 867477861,
-          "name": "COPG-VD-v6.22-vd.zip",
-          "sha256": "415d7e11cbdc459fb425899efba84a7998576c46de29c5ab2bedd986c60b3009",
-          "size": 906970,
-          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.22-vd/COPG-VD-v6.22-vd.zip"
+          "digest": "sha256:078990d4647681a8ae5df6880d1a0c335d08c16b2af6fac7f3d1683b842a5dcf",
+          "id": 879666337,
+          "name": "COPG-VD-v6.23-vd.zip",
+          "sha256": "078990d4647681a8ae5df6880d1a0c335d08c16b2af6fac7f3d1683b842a5dcf",
+          "size": 909454,
+          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.23-vd/COPG-VD-v6.23-vd.zip"
         },
-        "body": "\n- The fingerprint auto-update is now signed end to end. The feed publishes a detached signature for every resource, and the module verifies it before applying anything, refusing an unsigned or tampered profile (fail-closed). The feed has its own signing key, separate from the module-release key, so a compromise of one never forges the other.\n- The WebUI moves to the shared look used across the modules: a three-way theme (automatic, dark or light) that can follow your system, self-hosted fonts, and a cleaner, consistent interface.\n- The \"restart Play Services\" action now also restarts the Play Store, matching what saving your configuration already did, so a fresh integrity check sees the current profile everywhere.\n- Coherence: the verified-boot state and API-level properties are adjusted only when your device already exposes them, mirroring a stock device instead of adding values stock would not have.\n- The self-updater is sturdier: it no longer resumes an outdated or downgrade update after you reflash a newer build, even before the next reboot.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.22-vd",
+        "body": "\n- The WebUI now follows a language switch everywhere. The Updates panel and the live progress toast re-render in the language you pick, instead of staying on the one that was active when the panel opened.\n- New interface-scale control in the System tab, so you can size the WebUI to your screen.\n- The fingerprint auto-update is sturdier at boot. A process wedged elsewhere on the device can no longer stall the once-per-boot profile refresh, and the environment read it depends on is hardened against unusual values.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.23-vd",
         "immutable": true,
-        "name": "v6.22-vd",
+        "name": "v6.23-vd",
         "prerelease": false,
         "prop": {
           "author": "fork by VD171",
@@ -1869,19 +1905,19 @@
           "name": "COPG-VD",
           "support": "https://t.me/Priv8_VD",
           "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
-          "version": "v6.22-vd",
-          "versionCode": "602200"
+          "version": "v6.23-vd",
+          "versionCode": "602300"
         },
-        "publishedAt": "2026-12-11T22:12:37Z",
-        "releaseId": 478904755,
-        "tag": "v6.22-vd",
-        "tagCommit": "7ab62a762df7db9dc1c6c347b44c8f77f3583d4a",
-        "version": "v6.22-vd",
-        "versionCode": 602200
+        "publishedAt": "2026-12-14T12:50:58Z",
+        "releaseId": 481637545,
+        "tag": "v6.23-vd",
+        "tagCommit": "e331a3fefa6fceb10ca5688154155855dce06e04",
+        "version": "v6.23-vd",
+        "versionCode": 602300
       },
       "stars": {
-        "count": 197,
-        "fetchedAt": "2026-12-13T16:07:09.300Z",
+        "count": 198,
+        "fetchedAt": "2026-12-14T12:51:19.619Z",
         "fullName": "VD171/COPG-VD",
         "repositoryId": 1120312669,
         "verified": "self"
@@ -19212,8 +19248,8 @@
         "versionCode": 38
       },
       "stars": {
-        "count": 49,
-        "fetchedAt": "2026-12-02T17:45:58.927Z",
+        "count": 50,
+        "fetchedAt": "2026-12-14T12:51:19.619Z",
         "fullName": "mzggr0914/sidewire",
         "repositoryId": 1354975640,
         "verified": "self"
