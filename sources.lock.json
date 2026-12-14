@@ -2780,14 +2780,14 @@
     "Clear_Rubbish": {
       "content": {
         "blobs": {
-          "MODULE_DESCRIPTION.md": "3b2973afec778509765239f535ae5b0fad61ec1a",
-          "module.yaml": "bd3fd7645b357b8200a465c141f7817d9aff4586"
+          "MODULE_DESCRIPTION.md": "696c2662ad1ff10c568bdb8ee89fdfec7e10b584",
+          "module.yaml": "bb0b6de4ed9014d037796727dadf299a97d0d6ba"
         },
-        "commit": "26b874ab864cbe951718b7e49f79e67e497f3233",
-        "fetchedAt": "2026-12-14T09:45:09.314Z",
+        "commit": "a68f1a2945021e923bf6ad217aab9cb483ff9045",
+        "fetchedAt": "2026-12-14T19:57:27.973Z",
         "files": {
-          "MODULE_DESCRIPTION.md": "571da829fd49504d3ba4f8cb71662e7d855fcb5d6433cfb9960ef5038db49a4f",
-          "module.yaml": "909e4fbc09e332c32d6b74a761002825ce3f42a5c2ecfea3577f8beb86e6df34"
+          "MODULE_DESCRIPTION.md": "64da5d8edae68f55c942c659fb3d36b46f78b8db71dc88dad496889fe111c544",
+          "module.yaml": "0c2eeaf80405a53d0875d4fb07c63280316d0b9faf1d561aac3e4afdd461e079"
         },
         "manifestPath": "module.yaml",
         "ref": "main"
@@ -2795,17 +2795,47 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-14T09:45:09.314Z",
-        "lastSuccessAt": "2026-12-14T09:45:09.314Z",
+        "lastAttemptAt": "2026-12-14T19:57:27.973Z",
+        "lastSuccessAt": "2026-12-14T19:57:27.973Z",
         "message": null,
         "status": "ok"
       },
       "id": "Clear_Rubbish",
       "installationId": 179494625,
-      "maxStableVersionCode": 454,
-      "maxVersionCode": 454,
+      "maxStableVersionCode": 5001,
+      "maxVersionCode": 5001,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:04ff8a51e43fbbd765caf1c8572a23d5eee3435e760dec98930aff567453aef8",
+            "id": 881469215,
+            "name": "Clear_Rubbish-5001-v5.0.1-dev.zip",
+            "sha256": "04ff8a51e43fbbd765caf1c8572a23d5eee3435e760dec98930aff567453aef8",
+            "size": 3530709,
+            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.1-dev/Clear_Rubbish-5001-v5.0.1-dev.zip"
+          },
+          "body": "# AutoPurge Pro 更新记录\n\n当前发布基线：**v5.0.1-dev · VersionCode 5001 · 模块 ID `Clear_Rubbish`**。\n\n本文件同时作为 KernelSU Release 的更新说明来源。实际安装版本以 ZIP 根目录中的 `module.prop` 为准。\n\n## v5.0.1-dev\n\n### 本版基线\n\n- 完成 v5 系列安全清理架构：Shell 控制层、C 原生扫描/清理引擎与 WebUI 协作。\n- 应用缓存扫描支持多 Android 用户，并将应用私有目录清理限制在精确 cache 路径。\n- 系统垃圾候选使用风险级别与精确路径 allowlist 控制清理资格。\n- 卸载残留扫描遇到不完整结果、权限错误或安全条件不满足时，不开放删除。\n- 清理执行端使用目录文件描述符相对操作并拒绝跟随符号链接；执行前重新校验路径与文件类型。\n- 文件页提供存储分析、大文件发现、重复文件只读识别及 APK / XAPK / APKS / APKM 扫描。\n- 保留可配置的定时 APK 清理开关、安装向导设置与后台执行流程；自动清理范围限定为用户配置的共享存储下载目录，最多两层。\n- 安装包扫描同时保留安全范围内的手动删除；ZIP 文件头检查不代表 APK 签名验证。\n- CI 对 Shell、JavaScript、C 扫描器、清理边界、符号链接保护、APK 清理范围、调度和模块 ZIP 结构执行静态与模拟测试。\n- ARM64 原生扫描器由固定版本 Android NDK 从 C 源码重新构建。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n",
+          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.0.1-dev",
+          "immutable": true,
+          "name": "v5.0.1-dev",
+          "prerelease": false,
+          "prop": {
+            "author": "liancan",
+            "description": "KernelSU Root cleanup module with WebUI, safe cache scanning and storage analysis",
+            "id": "Clear_Rubbish",
+            "name": "AutoPurge Pro",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
+            "version": "v5.0.1-dev",
+            "versionCode": "5001"
+          },
+          "publishedAt": "2026-12-14T19:56:58Z",
+          "releaseId": 482215684,
+          "tag": "v5.0.1-dev",
+          "tagCommit": "a68f1a2945021e923bf6ad217aab9cb483ff9045",
+          "version": "v5.0.1-dev",
+          "versionCode": 5001
+        },
         {
           "asset": {
             "digest": "sha256:f7c490e69dbab8937d1affd1eb56cd01338684615eaf3df2b339137240fc1d38",
@@ -3021,36 +3051,41 @@
         "468281062": {
           "checkedAt": "2026-12-03T20:06:02.070Z",
           "ok": true
+        },
+        "482215684": {
+          "checkedAt": "2026-12-14T19:57:27.973Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:f7c490e69dbab8937d1affd1eb56cd01338684615eaf3df2b339137240fc1d38",
-          "id": 828821893,
-          "name": "Clear_Rubbish-454-4.5.4.zip",
-          "sha256": "f7c490e69dbab8937d1affd1eb56cd01338684615eaf3df2b339137240fc1d38",
-          "size": 3798068,
-          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v4.5.4/Clear_Rubbish-454-4.5.4.zip"
+          "digest": "sha256:04ff8a51e43fbbd765caf1c8572a23d5eee3435e760dec98930aff567453aef8",
+          "id": 881469215,
+          "name": "Clear_Rubbish-5001-v5.0.1-dev.zip",
+          "sha256": "04ff8a51e43fbbd765caf1c8572a23d5eee3435e760dec98930aff567453aef8",
+          "size": 3530709,
+          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.1-dev/Clear_Rubbish-5001-v5.0.1-dev.zip"
         },
-        "body": "# AutoPurge Pro v4.5.4\n\n统一版本标识。\n\n扫描引擎内部的版本字符串还停在 4.5.0，排查问题时容易误判成旧版。现在引擎、模块、界面三处版本号统一为 4.5.4，功能与 v4.5.3 完全一致。\n\n## 功能修复（继承自 v4.5.3）\n\n- 概览统计不再全零：`status` 的统计改读 `stats` 层级\n- 界面不再卡顿：去掉命令串行队列、清理后台化、搜索防抖、概览节流\n- 下次执行时间正常计算，支持每天两个时间点（`0 0` 与 `0 12` 各一条）\n\n## 安装\n\n下载 `Clear_Rubbish-454-4.5.4.zip`，在 KernelSU / APatch / Magisk 里本地安装。\n",
-        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v4.5.4",
+        "body": "# AutoPurge Pro 更新记录\n\n当前发布基线：**v5.0.1-dev · VersionCode 5001 · 模块 ID `Clear_Rubbish`**。\n\n本文件同时作为 KernelSU Release 的更新说明来源。实际安装版本以 ZIP 根目录中的 `module.prop` 为准。\n\n## v5.0.1-dev\n\n### 本版基线\n\n- 完成 v5 系列安全清理架构：Shell 控制层、C 原生扫描/清理引擎与 WebUI 协作。\n- 应用缓存扫描支持多 Android 用户，并将应用私有目录清理限制在精确 cache 路径。\n- 系统垃圾候选使用风险级别与精确路径 allowlist 控制清理资格。\n- 卸载残留扫描遇到不完整结果、权限错误或安全条件不满足时，不开放删除。\n- 清理执行端使用目录文件描述符相对操作并拒绝跟随符号链接；执行前重新校验路径与文件类型。\n- 文件页提供存储分析、大文件发现、重复文件只读识别及 APK / XAPK / APKS / APKM 扫描。\n- 保留可配置的定时 APK 清理开关、安装向导设置与后台执行流程；自动清理范围限定为用户配置的共享存储下载目录，最多两层。\n- 安装包扫描同时保留安全范围内的手动删除；ZIP 文件头检查不代表 APK 签名验证。\n- CI 对 Shell、JavaScript、C 扫描器、清理边界、符号链接保护、APK 清理范围、调度和模块 ZIP 结构执行静态与模拟测试。\n- ARM64 原生扫描器由固定版本 Android NDK 从 C 源码重新构建。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n",
+        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.0.1-dev",
         "immutable": true,
-        "name": "AutoPurge Pro v4.5.4 · 版本标识统一",
+        "name": "v5.0.1-dev",
         "prerelease": false,
         "prop": {
           "author": "liancan",
-          "description": "Android Root cleanup, file organization and scheduled maintenance with WebUI",
+          "description": "KernelSU Root cleanup module with WebUI, safe cache scanning and storage analysis",
           "id": "Clear_Rubbish",
           "name": "AutoPurge Pro",
-          "version": "v4.5.4",
-          "versionCode": "454"
+          "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
+          "version": "v5.0.1-dev",
+          "versionCode": "5001"
         },
-        "publishedAt": "2026-12-03T20:05:02Z",
-        "releaseId": 468281062,
-        "tag": "v4.5.4",
-        "tagCommit": "028fb483be91e639f2e1620b3f9c97fa3daaedfe",
-        "version": "v4.5.4",
-        "versionCode": 454
+        "publishedAt": "2026-12-14T19:56:58Z",
+        "releaseId": 482215684,
+        "tag": "v5.0.1-dev",
+        "tagCommit": "a68f1a2945021e923bf6ad217aab9cb483ff9045",
+        "version": "v5.0.1-dev",
+        "versionCode": 5001
       },
       "stars": {
         "count": 31,
@@ -5605,8 +5640,8 @@
         "versionCode": 22
       },
       "stars": {
-        "count": 204,
-        "fetchedAt": "2026-12-13T18:17:07.045Z",
+        "count": 206,
+        "fetchedAt": "2026-12-14T19:57:27.973Z",
         "fullName": "ahmed-alnassif/ReSuSFS",
         "repositoryId": 1352101411,
         "verified": "self"
@@ -7781,8 +7816,8 @@
         "versionCode": 82
       },
       "stars": {
-        "count": 9,
-        "fetchedAt": "2026-12-10T17:44:08.870Z",
+        "count": 10,
+        "fetchedAt": "2026-12-14T19:57:27.973Z",
         "fullName": "AHLLX/AnCLI",
         "repositoryId": 1285638838,
         "verified": "self"
@@ -16464,8 +16499,8 @@
         "versionCode": 1144
       },
       "stars": {
-        "count": 1540,
-        "fetchedAt": "2026-12-13T16:07:09.300Z",
+        "count": 1547,
+        "fetchedAt": "2026-12-14T19:57:27.973Z",
         "fullName": "Fanju6/NetProxy-Magisk",
         "repositoryId": 981411467,
         "requested": "Fanju6/NetProxy-Magisk",
@@ -21572,7 +21607,7 @@
     "vdgoogle": {
       "content": {
         "blobs": {
-          "README.md": "d5d0bb39f0efd4db8c461b61888c64b2995b2d5e",
+          "README.md": "8647aa39cf443f3fc53a9047a0c1756bd55fc071",
           "VDGoogle/webui/webroot/icon.png": "38575203ef7405150016a10c4de231e5adea0cfb",
           "docs/screenshots/en/about.png": "a4bca8f58c81ea2586be8e2319eb35bf5a06c903",
           "docs/screenshots/en/attestations.png": "837d583361932bfd60adf5738b526e32f80aa406",
@@ -21582,10 +21617,10 @@
           "images/logo-wordmark.png": "93b4938e726526692f94effe222f8c481daa9d7d",
           "module.yaml": "d4647e8e6f938dd2afb6093fa624c6a13b4ffa39"
         },
-        "commit": "88e2f2eb16ebd13155ad0944a9676f3e29d6a711",
-        "fetchedAt": "2026-12-14T09:45:09.314Z",
+        "commit": "9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6",
+        "fetchedAt": "2026-12-14T19:57:27.973Z",
         "files": {
-          "README.md": "ef2e264c647453123ebd97712cd1a98c571ff25bd3bada0afdbef2e9f3a07dd5",
+          "README.md": "6db6bb25002095dfcd5dec23a899520ecaf388a42b1bdb4c7efa17af56203e81",
           "VDGoogle/webui/webroot/icon.png": "289c4e44347ccc104ee82ee992a2cf51351253b7eb8fa0a31a64d37ab6a952f2",
           "docs/screenshots/en/about.png": "306810362128b7fa6f61cd632eed12a23c10659b87388de7364ce765b04915f2",
           "docs/screenshots/en/attestations.png": "9f6953aee912c6fb1e7a26f3cffb96759af333b6eaee24c4c5a48d72a49ffcfc",
@@ -21601,8 +21636,8 @@
       "fullName": "VD171/VD-Google",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-14T10:35:03.387Z",
-        "lastSuccessAt": "2026-12-14T10:35:03.387Z",
+        "lastAttemptAt": "2026-12-14T19:57:27.973Z",
+        "lastSuccessAt": "2026-12-14T19:57:27.973Z",
         "message": null,
         "status": "ok"
       },
@@ -21899,8 +21934,8 @@
         "versionCode": 101801
       },
       "stars": {
-        "count": 170,
-        "fetchedAt": "2026-12-14T13:16:23.634Z",
+        "count": 172,
+        "fetchedAt": "2026-12-14T19:57:27.973Z",
         "fullName": "VD171/VD-Google",
         "repositoryId": 1404566213,
         "verified": "self"
