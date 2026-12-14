@@ -20704,26 +20704,26 @@
       "content": {
         "blobs": {
           "README.md": "6bc1bbe9df242ea314d9209b53e85ae07e2685c1",
-          "docs/screenshots/en/activitylog-dark.png": "c68fe54961d8f9e696e8f5699fa53644058ce23d",
-          "docs/screenshots/en/apps-dark.png": "634781f424dd3126436e014c6286a71ed7bf3f7d",
-          "docs/screenshots/en/destinations-dark.png": "ba28c99475d7aebe4f98ff1df9a6f214f7ddd96f",
-          "docs/screenshots/en/home-dark.png": "4a69fae72f916d43f90b13a31bc2af97ef5e5f13",
-          "docs/screenshots/en/schedule-dark.png": "4b72a64ff49625eb06c8840f84ac057447f51fb9",
-          "docs/screenshots/en/settings-dark.png": "b01a58a300a910a116ad0c176237b0c4a1a1f3df",
+          "docs/screenshots/en/activitylog-dark.png": "9cfaa34a439edfd2924397582f35b85c558325d7",
+          "docs/screenshots/en/apps-dark.png": "9eba4fdf3e4eecc9fa832e89a96658a349148bc5",
+          "docs/screenshots/en/destinations-dark.png": "36fdf35e659f397ac3fc4879977017dbc073f632",
+          "docs/screenshots/en/home-dark.png": "0cc0785b52ed31e8ab84936ec310e00bfb4803e9",
+          "docs/screenshots/en/schedule-dark.png": "a72b92b35999f9e700a114eea2ab59e9bbe81885",
+          "docs/screenshots/en/settings-dark.png": "c3fcb2ecf3c7d50221fb46ae342004740c96e317",
           "module.yaml": "b13a953b33764a34cd9a5e56d2e4a951d089470c",
           "module/webroot/assets/logo-wordmark.png": "a93405b143f74b61c2b9977aabf041b8a094b721",
           "module/webroot/icon.png": "fb47a13f7dc9280ce34e2847b9f730bd759d6daf"
         },
-        "commit": "affc3a4896e3ee7fd753fefd10053d35e5c68419",
-        "fetchedAt": "2026-12-14T00:44:09.364Z",
+        "commit": "d20819f55eea41448315a0b53a20006231d47483",
+        "fetchedAt": "2026-12-14T01:00:07.659Z",
         "files": {
           "README.md": "0132f4b68dbcbaffba82c433f0fce7291475aa579917e4f34fd8290e7a33cb45",
-          "docs/screenshots/en/activitylog-dark.png": "3d29014afa0db6c6cf16020d37233d9debf1610da4780f06947bdba230ed1088",
-          "docs/screenshots/en/apps-dark.png": "d1f498d798535252e549aa8c01ee4cfd90039e49ecbac1e5ba8394fc2f0f7e3c",
-          "docs/screenshots/en/destinations-dark.png": "f5bebb866268ecd1c12794c910cf6b4f306aadbe8371f8c85da81cc170effe3f",
-          "docs/screenshots/en/home-dark.png": "ea53e2edb4707e681c856739785dfa0ccf525c2676f5cc86401ad38afbc325df",
-          "docs/screenshots/en/schedule-dark.png": "63b59371ae754057c55a1d584378fde830881ccdf6f117756f3c40da13a852ba",
-          "docs/screenshots/en/settings-dark.png": "e9b65937537e959decd4f55b2eaeb9b42506afccfa5b1acf136dc900b2e58947",
+          "docs/screenshots/en/activitylog-dark.png": "e589de6e9d08f1bf978f211009b9e3ba86013f6eb2fcc85bb821024a1349131c",
+          "docs/screenshots/en/apps-dark.png": "6f582764e4d85aa0559c2fd1abf7f67870da4ac23a56dc477aad19e8d39053a2",
+          "docs/screenshots/en/destinations-dark.png": "0774dde98a0c287b4af99de79b5201fab2842312ceeac09bca458b4c3163d2aa",
+          "docs/screenshots/en/home-dark.png": "b21046e5e8a6471aa89d5934f3070afd604347dcd89409aaf513ee257e96709a",
+          "docs/screenshots/en/schedule-dark.png": "e7e7f5bd94aae76644eb415cc9a875b4db73ec458ed0e5ceae1f07b19b64c2c4",
+          "docs/screenshots/en/settings-dark.png": "e555ef49962b2120b17854c2d8cfe60335857e5bd7411582dc0d99d5e8729138",
           "module.yaml": "fb01943a24482b461d3633887b556310771cde5b7cec8022266ace06140ea9e9",
           "module/webroot/assets/logo-wordmark.png": "76fb192988a24bc51a852ade1e30419622362813e35c085d83993d0dbefb4afc",
           "module/webroot/icon.png": "e6e869bd4388e380cea8ea8b2419549fc8d6bca71697f8494d2b79bd0e1666a8"
@@ -20734,17 +20734,47 @@
       "fullName": "VD171/VD-Backup",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-14T00:44:09.364Z",
-        "lastSuccessAt": "2026-12-14T00:44:09.364Z",
+        "lastAttemptAt": "2026-12-14T01:00:07.659Z",
+        "lastSuccessAt": "2026-12-14T01:00:07.659Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdbackup",
       "installationId": 186637840,
-      "maxStableVersionCode": 102500,
-      "maxVersionCode": 102500,
+      "maxStableVersionCode": 102600,
+      "maxVersionCode": 102600,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:5a7619f56d4d003a657f21dee235c772f9c14b80bca00190aff176963cbd2ca5",
+            "id": 877157764,
+            "name": "VD-Backup-v1.26-universal-lite.zip",
+            "sha256": "5a7619f56d4d003a657f21dee235c772f9c14b80bca00190aff176963cbd2ca5",
+            "size": 74471827,
+            "url": "https://github.com/VD171/VD-Backup/releases/download/v1.26/VD-Backup-v1.26-universal-lite.zip"
+          },
+          "body": "Improved:\n\n- Backing up a very large app to a Telegram destination no longer needs a second full copy of the backup on the device. The archive is streamed straight into the upload, one chunk at a time, so a backup of any size goes through.\n\nFixed:\n\n- The scheduled-job app picker showed empty tiles with the app name pushed off to the side. App names now render in place.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.26",
+          "immutable": true,
+          "name": "VDBackup v1.26",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Full app and data backup & restore.",
+            "id": "vdbackup",
+            "name": "VDBackup",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Backup/main/module/update-universal-lite.json",
+            "version": "v1.26",
+            "versionCode": "102600"
+          },
+          "publishedAt": "2026-12-14T00:59:52Z",
+          "releaseId": 480967230,
+          "tag": "v1.26",
+          "tagCommit": "d20819f55eea41448315a0b53a20006231d47483",
+          "version": "v1.26",
+          "versionCode": 102600
+        },
         {
           "asset": {
             "digest": "sha256:41b5a9c4cce3d47479160dc97dc13a31ccaf67ced9d9430a58bc72c12a9eb936",
@@ -21077,21 +21107,25 @@
         "478916642": {
           "checkedAt": "2026-12-11T22:23:16.670Z",
           "ok": true
+        },
+        "480967230": {
+          "checkedAt": "2026-12-14T01:00:07.659Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:41b5a9c4cce3d47479160dc97dc13a31ccaf67ced9d9430a58bc72c12a9eb936",
-          "id": 867514162,
-          "name": "VD-Backup-v1.25-universal-lite.zip",
-          "sha256": "41b5a9c4cce3d47479160dc97dc13a31ccaf67ced9d9430a58bc72c12a9eb936",
-          "size": 66301790,
-          "url": "https://github.com/VD171/VD-Backup/releases/download/v1.25/VD-Backup-v1.25-universal-lite.zip"
+          "digest": "sha256:5a7619f56d4d003a657f21dee235c772f9c14b80bca00190aff176963cbd2ca5",
+          "id": 877157764,
+          "name": "VD-Backup-v1.26-universal-lite.zip",
+          "sha256": "5a7619f56d4d003a657f21dee235c772f9c14b80bca00190aff176963cbd2ca5",
+          "size": 74471827,
+          "url": "https://github.com/VD171/VD-Backup/releases/download/v1.26/VD-Backup-v1.26-universal-lite.zip"
         },
-        "body": "New:\n\n- Restore directly from a restic snapshot. restic destinations now appear in the \"Restore from cloud remote\" browser, so a snapshot can be restored in place.\n\nImproved:\n\n- The WebUI now ships its own fonts and a single shared theme, interface-scale and accent system, for a consistent look across the app.\n\n- A backup to a Telegram destination that cannot be packed for lack of free space now fails with a clear \"not enough space\" message instead of a generic transfer error. The Telegram object store itself still splits a file of any size on upload.\n\nFixed:\n\n- restic repositories no longer fail to configure, test, back up or restore with a read-only /.cache error on the device.\n\nHardened:\n\n- The WebUI content security policy now also restricts form submissions and the document base address.\n\n- The self-update engine detects and clears a stale downgrade plan before resuming, so an interrupted update never rolls the module back.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.25",
+        "body": "Improved:\n\n- Backing up a very large app to a Telegram destination no longer needs a second full copy of the backup on the device. The archive is streamed straight into the upload, one chunk at a time, so a backup of any size goes through.\n\nFixed:\n\n- The scheduled-job app picker showed empty tiles with the app name pushed off to the side. App names now render in place.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.26",
         "immutable": true,
-        "name": "VDBackup v1.25",
+        "name": "VDBackup v1.26",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -21099,15 +21133,15 @@
           "id": "vdbackup",
           "name": "VDBackup",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Backup/main/module/update-universal-lite.json",
-          "version": "v1.25",
-          "versionCode": "102500"
+          "version": "v1.26",
+          "versionCode": "102600"
         },
-        "publishedAt": "2026-12-11T22:23:09Z",
-        "releaseId": 478916642,
-        "tag": "v1.25",
-        "tagCommit": "7eee0065ff16c22eca28c016b91e3ed018fbde44",
-        "version": "v1.25",
-        "versionCode": 102500
+        "publishedAt": "2026-12-14T00:59:52Z",
+        "releaseId": 480967230,
+        "tag": "v1.26",
+        "tagCommit": "d20819f55eea41448315a0b53a20006231d47483",
+        "version": "v1.26",
+        "versionCode": 102600
       },
       "stars": {
         "count": 130,
