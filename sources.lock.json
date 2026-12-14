@@ -15669,8 +15669,8 @@
         "versionCode": 1400
       },
       "stars": {
-        "count": 16,
-        "fetchedAt": "2026-12-12T23:40:02.256Z",
+        "count": 17,
+        "fetchedAt": "2026-12-14T00:07:50.354Z",
         "fullName": "jjh138792/MirageForge",
         "repositoryId": 1445526027,
         "verified": "self"
@@ -15958,17 +15958,48 @@
       "fullName": "Fanju6/NetProxy-Releases",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-27T00:16:18.751Z",
-        "lastSuccessAt": "2026-11-27T00:16:18.751Z",
+        "lastAttemptAt": "2026-12-14T00:07:50.354Z",
+        "lastSuccessAt": "2026-12-14T00:07:50.354Z",
         "message": null,
         "status": "ok"
       },
       "id": "netproxy",
       "installationId": 170175059,
-      "maxStableVersionCode": 1134,
-      "maxVersionCode": 1134,
+      "maxStableVersionCode": 1144,
+      "maxVersionCode": 1144,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:3b796e56a405c8cd54228356149e183657221b74518e4ed00a4b28fcd708869a",
+            "id": 877003510,
+            "name": "netproxy-1144-v8.7.5.zip",
+            "sha256": "3b796e56a405c8cd54228356149e183657221b74518e4ed00a4b28fcd708869a",
+            "size": 28815930,
+            "url": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.7.5/netproxy-1144-v8.7.5.zip"
+          },
+          "body": "## 版本 8.7.5（2026-12-14）\n\n### 路由规则\n\n- 自定义路由选择「指定策略组」时，可按当前规则顺序选择插入位置，不必因规则顺序无法自动判断而退回原生 JSON。不会重排已有规则；若保存时规则已变化，保留已填写内容并重新确认位置。\n- 匹配方式中的「应用」改为「安卓应用」，移至列表底部。\n\n### 安装与依赖\n\n- 修复部分 KernelSU 环境安装模块时提示解压失败的问题。模块包的 XZ 字典限制在 64 MiB，避免内核体积增长后生成安装器无法解压的包。\n- 内核更新至 sing-box `v1.15.0-beta.1-reF1nd`，同步管理器配置编辑器的字段定义，以及内置广告拦截、AI、中国 IP、非中国地域和 Google 规则资源。\n- 管理器更新至 Miuix `0.9.5-rc06`，继续使用 OS4 Glass，并更新 Kotlin、Compose Multiplatform 与 Gradle 构建工具链。\n\n### 升级说明\n\n- 从 8.7.x 升级可选「保留现有数据」，建议一并更新模块内附的管理器。\n- 从 8.6.2 或更早版本直升，请先备份并遵循 [8.7.0 的升级说明](https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.7.0)。\n\n* * *\n\n\n[源码提交](https://github.com/Fanju6/NetProxy-Magisk/commit/a5a65e777a3d85aeb6fc30b516f167054bc5c0c0)\n\nSHA-256: `3b796e56a405c8cd54228356149e183657221b74518e4ed00a4b28fcd708869a`\n",
+          "htmlUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/tag/v8.7.5",
+          "immutable": true,
+          "name": "v8.7.5",
+          "prerelease": false,
+          "prop": {
+            "author": "Fanju",
+            "description": "基于 sing-box 内核的透明代理工具",
+            "id": "netproxy",
+            "name": "NetProxy",
+            "updateJson": "https://github.com/Fanju6/NetProxy-Magisk/releases/latest/download/update.json",
+            "version": "v8.7.5",
+            "versionCode": "1144",
+            "webuiIcon": "webroot/netproxy/favicon.svg"
+          },
+          "publishedAt": "2026-12-14T00:07:31Z",
+          "releaseId": 480934370,
+          "tag": "v8.7.5",
+          "tagCommit": "91b9bff82167ea1c0e90c67411c590203ca8e89d",
+          "version": "v8.7.5",
+          "versionCode": 1144
+        },
         {
           "asset": {
             "digest": "sha256:72dde971fd9ab6b3f4692953251f386e5fb6845cbf28d6abcc4631a4f64608a0",
@@ -16247,37 +16278,6 @@
           "tagCommit": "91b9bff82167ea1c0e90c67411c590203ca8e89d",
           "version": "v8.5.3",
           "versionCode": 1082
-        },
-        {
-          "asset": {
-            "digest": "sha256:672575e66282aa7ac1d143c5a8da5191dcca8caca3bf376e9ab9ea470bf084f3",
-            "id": 630952831,
-            "name": "netproxy-1080-v8.5.2.zip",
-            "sha256": "672575e66282aa7ac1d143c5a8da5191dcca8caca3bf376e9ab9ea470bf084f3",
-            "size": 26919219,
-            "url": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.5.2/netproxy-1080-v8.5.2.zip"
-          },
-          "body": "## 版本 8.5.2（2026-10-11）\n\n### 应用代理\n\n- 代理模式关闭时保留搜索框；切换模式不再清空关键词或退出搜索，重新启用后可继续筛选应用。\n\n### 模块分发\n\n- 适配新版 KernelSU Modules 仓库，正式模块包通过独立仓库的不可变 Release 分发；主仓库继续提供 nightly 开发包。\n\n* * *\n\n\n[源码提交](https://github.com/Fanju6/NetProxy-Magisk/commit/2ad1d67bd57a142fd58d565b6d128d2b45e54c7a)\n\nSHA-256: `672575e66282aa7ac1d143c5a8da5191dcca8caca3bf376e9ab9ea470bf084f3`\n",
-          "htmlUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/tag/v8.5.2",
-          "immutable": true,
-          "name": "v8.5.2",
-          "prerelease": false,
-          "prop": {
-            "author": "Fanju",
-            "description": "基于 sing-box 内核的透明代理工具",
-            "id": "netproxy",
-            "name": "NetProxy",
-            "updateJson": "https://github.com/Fanju6/NetProxy-Magisk/releases/latest/download/update.json",
-            "version": "v8.5.2",
-            "versionCode": "1080",
-            "webuiIcon": "webroot/netproxy/favicon.svg"
-          },
-          "publishedAt": "2026-10-11T14:28:06Z",
-          "releaseId": 409717805,
-          "tag": "v8.5.2",
-          "tagCommit": "91b9bff82167ea1c0e90c67411c590203ca8e89d",
-          "version": "v8.5.2",
-          "versionCode": 1080
         }
       ],
       "repositoryId": 1414363922,
@@ -16321,21 +16321,25 @@
         "460022238": {
           "checkedAt": "2026-11-27T00:16:18.751Z",
           "ok": true
+        },
+        "480934370": {
+          "checkedAt": "2026-12-14T00:07:50.354Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:72dde971fd9ab6b3f4692953251f386e5fb6845cbf28d6abcc4631a4f64608a0",
-          "id": 798254866,
-          "name": "netproxy-1134-v8.7.4.zip",
-          "sha256": "72dde971fd9ab6b3f4692953251f386e5fb6845cbf28d6abcc4631a4f64608a0",
-          "size": 28085826,
-          "url": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.7.4/netproxy-1134-v8.7.4.zip"
+          "digest": "sha256:3b796e56a405c8cd54228356149e183657221b74518e4ed00a4b28fcd708869a",
+          "id": 877003510,
+          "name": "netproxy-1144-v8.7.5.zip",
+          "sha256": "3b796e56a405c8cd54228356149e183657221b74518e4ed00a4b28fcd708869a",
+          "size": 28815930,
+          "url": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.7.5/netproxy-1144-v8.7.5.zip"
         },
-        "body": "## 版本 8.7.4（2026-11-27）\n\n### 路由规则\n\n- 路由规则按「应用」「域名、IP 与端口」「高级规则」分组显示，每条规则直接展示匹配对象和流量去向。分组只影响列表展示，不改变内核的匹配顺序。\n- 新增或编辑规则改用底部 Glass 弹窗。可搜索并多选已安装应用，也可手动填写包名；删除入口移到编辑弹窗右上角，需二次确认。复杂原生规则仍可用 JSON 编辑。\n\n### 日志与稳定性\n\n- 服务启动失败时，日志会尽可能指出内核配置错误、进程退出或最后一次就绪检查的具体原因，不再一律显示「等待服务就绪失败」。\n- 统一服务日志与内核日志的卡片样式；清空日志后仍可滚动收起标题栏。\n- 修复三键导航模式下，资源页面的底部弹窗可能被系统导航栏遮挡的问题。\n- 更新内置广告拦截、AI、中国 IP 和非中国地域规则集，以及 AndroidX 依赖。\n\n### 升级说明\n\n- 从 8.7.x 升级可选「保留现有数据」。建议一并更新模块内附的管理器，已有节点、策略组和路由无需重新配置。\n- 从 8.6.2 或更早版本直升，请先备份并遵循 [8.7.0 的升级说明](https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.7.0)。\n\n* * *\n\n\n[源码提交](https://github.com/Fanju6/NetProxy-Magisk/commit/9b5a94d6858f92775958994bdc4fc988205c3c4c)\n\nSHA-256: `72dde971fd9ab6b3f4692953251f386e5fb6845cbf28d6abcc4631a4f64608a0`\n",
-        "htmlUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/tag/v8.7.4",
+        "body": "## 版本 8.7.5（2026-12-14）\n\n### 路由规则\n\n- 自定义路由选择「指定策略组」时，可按当前规则顺序选择插入位置，不必因规则顺序无法自动判断而退回原生 JSON。不会重排已有规则；若保存时规则已变化，保留已填写内容并重新确认位置。\n- 匹配方式中的「应用」改为「安卓应用」，移至列表底部。\n\n### 安装与依赖\n\n- 修复部分 KernelSU 环境安装模块时提示解压失败的问题。模块包的 XZ 字典限制在 64 MiB，避免内核体积增长后生成安装器无法解压的包。\n- 内核更新至 sing-box `v1.15.0-beta.1-reF1nd`，同步管理器配置编辑器的字段定义，以及内置广告拦截、AI、中国 IP、非中国地域和 Google 规则资源。\n- 管理器更新至 Miuix `0.9.5-rc06`，继续使用 OS4 Glass，并更新 Kotlin、Compose Multiplatform 与 Gradle 构建工具链。\n\n### 升级说明\n\n- 从 8.7.x 升级可选「保留现有数据」，建议一并更新模块内附的管理器。\n- 从 8.6.2 或更早版本直升，请先备份并遵循 [8.7.0 的升级说明](https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.7.0)。\n\n* * *\n\n\n[源码提交](https://github.com/Fanju6/NetProxy-Magisk/commit/a5a65e777a3d85aeb6fc30b516f167054bc5c0c0)\n\nSHA-256: `3b796e56a405c8cd54228356149e183657221b74518e4ed00a4b28fcd708869a`\n",
+        "htmlUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/tag/v8.7.5",
         "immutable": true,
-        "name": "v8.7.4",
+        "name": "v8.7.5",
         "prerelease": false,
         "prop": {
           "author": "Fanju",
@@ -16343,16 +16347,16 @@
           "id": "netproxy",
           "name": "NetProxy",
           "updateJson": "https://github.com/Fanju6/NetProxy-Magisk/releases/latest/download/update.json",
-          "version": "v8.7.4",
-          "versionCode": "1134",
+          "version": "v8.7.5",
+          "versionCode": "1144",
           "webuiIcon": "webroot/netproxy/favicon.svg"
         },
-        "publishedAt": "2026-11-27T00:15:54Z",
-        "releaseId": 460022238,
-        "tag": "v8.7.4",
+        "publishedAt": "2026-12-14T00:07:31Z",
+        "releaseId": 480934370,
+        "tag": "v8.7.5",
         "tagCommit": "91b9bff82167ea1c0e90c67411c590203ca8e89d",
-        "version": "v8.7.4",
-        "versionCode": 1134
+        "version": "v8.7.5",
+        "versionCode": 1144
       },
       "stars": {
         "count": 1540,
@@ -20199,8 +20203,8 @@
         "versionCode": 2700
       },
       "stars": {
-        "count": 17,
-        "fetchedAt": "2026-12-12T19:19:49.484Z",
+        "count": 18,
+        "fetchedAt": "2026-12-14T00:07:50.354Z",
         "fullName": "LIghtJUNction/ssmcp",
         "repositoryId": 1459020791,
         "verified": "self"
