@@ -7480,17 +7480,17 @@
         "blobs": {
           "Pad.jpg": "4bd9de306f6468a9c9cda5d8492f074b6fb7598b",
           "Phone.jpg": "0843dbc2a60a8fdeba37bad967b50c57d1af78bd",
-          "README.md": "f13c443bc98b202a1571b85ad3e9643360a133a5",
+          "README.md": "3096163ad3da7cb8626aa043df80ef43b1886afd",
           "assets/ancli-logo.png": "1c781c91c344260c8b9fbdb486eaa0fc9e88a55c",
           "module.yaml": "84f1f8cacb2e1dcccdf7c4a97ea877ab182bed13",
           "src/module/webroot/logo.png": "1c781c91c344260c8b9fbdb486eaa0fc9e88a55c"
         },
-        "commit": "7006ffdec6aeedbcd0e63e2a7c74a2e41950ffc6",
-        "fetchedAt": "2026-12-01T13:42:20.876Z",
+        "commit": "050a2c5e317d85d89b727f1ceda6a05921394924",
+        "fetchedAt": "2026-12-15T05:37:19.553Z",
         "files": {
           "Pad.jpg": "8b158a9a90f419db78d9ffb30863929ce456d6fbe8fc38b91aacd659a45ace90",
           "Phone.jpg": "2166296933bad1e54f9e1a09e3a5da072788dd6cf2f1989bc4dcaaf27d4da1dd",
-          "README.md": "4d63e6a91c1e9c523594cb1dfbbee6c50fc3ebdef3f9d418525eb34fb428f707",
+          "README.md": "97c8e35b31432e36895b84d89263af0a3a5c7166dd5c1f25dac5557919158567",
           "assets/ancli-logo.png": "a8204981e4610cd4b31b04605827c9c2c1bdca771b677c14135e954a1db55b43",
           "module.yaml": "55a083febb42b253f352d83b09dc26672a16dd0f27e2dbec1fbfc3b3c04c12d3",
           "src/module/webroot/logo.png": "a8204981e4610cd4b31b04605827c9c2c1bdca771b677c14135e954a1db55b43"
@@ -7501,46 +7501,47 @@
       "fullName": "AHLLX/AnCLI",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-04T08:34:55.542Z",
-        "lastSuccessAt": "2026-12-04T08:34:55.542Z",
+        "lastAttemptAt": "2026-12-15T05:37:19.553Z",
+        "lastSuccessAt": "2026-12-15T05:37:19.553Z",
         "message": null,
         "status": "ok"
       },
       "id": "ancli",
       "installationId": 181201921,
-      "maxStableVersionCode": 82,
-      "maxVersionCode": 87,
-      "prerelease": {
-        "asset": {
-          "digest": "sha256:23af06f8acb422ba783523b6ad500ff92a1b105c339df51e511f6d2b093d16f5",
-          "id": 831231201,
-          "name": "ancli-87-v1.2.676-beta.zip",
-          "sha256": "23af06f8acb422ba783523b6ad500ff92a1b105c339df51e511f6d2b093d16f5",
-          "size": 1215742,
-          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.676-beta/ancli-87-v1.2.676-beta.zip"
-        },
-        "body": "## v1.2.676-beta\n\n### 升级 PRoot 至 v5.5.0 修复 glibc 2.39 多线程堆损坏\n\n- 将 `scripts/build_proot_ci.sh` 构建的上游 PRoot 由 `v5.4.0` 升级至 `v5.5.0`（保留 ARM64/ARM `[ 439 ] = PR_faccessat2` 补丁及 `tls_align.c` 64 字节 `PT_TLS` 对齐守卫），补齐 `PR_clone3`（syscall 435）支持：解决 Ubuntu 24.04（`glibc 2.39`）在 Linux 5.15+ 内核下通过 `clone3()` 创建线程时，PRoot 未能识别 `CLONE_VM`/`CLONE_THREAD` 导致子线程复制过期 `Heap` 结构、跨线程 `brk()`/`mremap()` 状态分裂并触发 Node.js / `npm install -g @openai/codex` 崩溃（`malloc(): invalid size (unsorted)` / `double free or corruption (out)` / `SIGSEGV`）的问题。\n",
-        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.676-beta",
-        "immutable": true,
-        "name": "v1.2.676-beta",
-        "prerelease": true,
-        "prop": {
-          "author": "AHLLX",
-          "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
-          "id": "ancli",
-          "name": "AnCLI",
-          "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
-          "version": "v1.2.676-beta",
-          "versionCode": "87"
-        },
-        "publishedAt": "2026-12-04T08:34:37Z",
-        "releaseId": 468879853,
-        "tag": "v1.2.676-beta",
-        "tagCommit": "f5d9e81cdeb7dcb76a73b0e5c8096ae0fe3ad0a5",
-        "version": "v1.2.676-beta",
-        "versionCode": 87
-      },
+      "maxStableVersionCode": 90,
+      "maxVersionCode": 90,
+      "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:a9f6afb1e65d06bae8850ea108e4575a464a1b113a160f87cf26ed01288cf644",
+            "id": 883499995,
+            "name": "ancli-90-v1.2.678.zip",
+            "sha256": "a9f6afb1e65d06bae8850ea108e4575a464a1b113a160f87cf26ed01288cf644",
+            "size": 1235910,
+            "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.678/ancli-90-v1.2.678.zip"
+          },
+          "body": "## v1.2.678\n\n### Android 容器与 dsh 插件\n\n- 安装、更新 dsh 或执行 `ancli repair` 时自动检查并补齐 pnpm，修复插件安装报 `spawn pnpm ENOENT` 和 Git 连接报 `missing config key GIT_CONFIG_KEY_0` 的问题。已有 dsh 用户升级后请执行 `ancli repair`，再重启 dsh 后端。\n- dsh Web 启动、刷新和停止会核验会话，避免误用旧登录地址或误停新会话。浏览器认证地址与脱敏日志分开保存。\n- 升级 PRoot 至 5.5.0，修复 Android 上的 TLS 对齐和多线程内存错误，改善 npm 安装与 Agent 命令执行的兼容性。\n\n### 日志、网络与更新\n\n- 新增 `ancli logs` 和 `ancli logs --failed --json`，汇总 CLI、WebUI 和模块任务。WebUI 支持按来源筛选并批量关闭，归档失败的任务可重试。\n- 修复关闭系统代理后仍沿用旧地址、并发写入丢失日志及应用更新覆盖配置的问题。\n",
+          "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.678",
+          "immutable": true,
+          "name": "v1.2.678",
+          "prerelease": false,
+          "prop": {
+            "author": "AHLLX",
+            "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
+            "id": "ancli",
+            "name": "AnCLI",
+            "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
+            "version": "v1.2.678",
+            "versionCode": "90"
+          },
+          "publishedAt": "2026-12-15T05:36:46Z",
+          "releaseId": 482728400,
+          "tag": "v1.2.678",
+          "tagCommit": "050a2c5e317d85d89b727f1ceda6a05921394924",
+          "version": "v1.2.678",
+          "versionCode": 90
+        },
         {
           "asset": {
             "digest": "sha256:23af06f8acb422ba783523b6ad500ff92a1b105c339df51e511f6d2b093d16f5",
@@ -7783,21 +7784,25 @@
         "468879853": {
           "checkedAt": "2026-12-04T08:34:55.542Z",
           "ok": true
+        },
+        "482728400": {
+          "checkedAt": "2026-12-15T05:37:19.553Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:d6458addfcdde925e8ce1194c93f76a218317c4bcd433805a65be2cfa2c4a163",
-          "id": 795838205,
-          "name": "ancli-82-v1.2.671.zip",
-          "sha256": "d6458addfcdde925e8ce1194c93f76a218317c4bcd433805a65be2cfa2c4a163",
-          "size": 1209324,
-          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.671/ancli-82-v1.2.671.zip"
+          "digest": "sha256:a9f6afb1e65d06bae8850ea108e4575a464a1b113a160f87cf26ed01288cf644",
+          "id": 883499995,
+          "name": "ancli-90-v1.2.678.zip",
+          "sha256": "a9f6afb1e65d06bae8850ea108e4575a464a1b113a160f87cf26ed01288cf644",
+          "size": 1235910,
+          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.678/ancli-90-v1.2.678.zip"
         },
-        "body": "## v1.2.671\n\n### 修复网络代理 HTTPS 连通探测、VPN 检测与 WebUI 首启弹窗衔接\n\n- 修复 `install-network.sh` 中 `ancli_detect_vpn()` 因传递完整 `dumpsys connectivity` 文本给 `/bin/printf` 触发 `Argument list too long` 而固定返回 `ANCLI_VPN=unknown` 的问题，改为流式 `awk` 检测。\n- 将 `network-test` 的目标站（含 `google.com`、`cloudflare.com`、`baidu.com`、`qq.com`）连通探测由 ICMP `ping` 升级为经当前有效代理（或直连/VPN）的 HTTPS `curl` 探测，并调整 `container-bootstrap.sh` 先解析代理再探测站点，解决 HTTP 代理与 Fake-IP TUN 环境下 `google.com` 恒判不可达的问题。\n- 修复 WebUI 首次进入时若同时存在未配置的全局记忆状态，`closeWelcomeGuide()` 后不会接续弹出 Agent 全局记忆选择窗，以及首屏聚焦隐藏按钮的问题。\n",
-        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.671",
+        "body": "## v1.2.678\n\n### Android 容器与 dsh 插件\n\n- 安装、更新 dsh 或执行 `ancli repair` 时自动检查并补齐 pnpm，修复插件安装报 `spawn pnpm ENOENT` 和 Git 连接报 `missing config key GIT_CONFIG_KEY_0` 的问题。已有 dsh 用户升级后请执行 `ancli repair`，再重启 dsh 后端。\n- dsh Web 启动、刷新和停止会核验会话，避免误用旧登录地址或误停新会话。浏览器认证地址与脱敏日志分开保存。\n- 升级 PRoot 至 5.5.0，修复 Android 上的 TLS 对齐和多线程内存错误，改善 npm 安装与 Agent 命令执行的兼容性。\n\n### 日志、网络与更新\n\n- 新增 `ancli logs` 和 `ancli logs --failed --json`，汇总 CLI、WebUI 和模块任务。WebUI 支持按来源筛选并批量关闭，归档失败的任务可重试。\n- 修复关闭系统代理后仍沿用旧地址、并发写入丢失日志及应用更新覆盖配置的问题。\n",
+        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.678",
         "immutable": true,
-        "name": "v1.2.671",
+        "name": "v1.2.678",
         "prerelease": false,
         "prop": {
           "author": "AHLLX",
@@ -7805,15 +7810,15 @@
           "id": "ancli",
           "name": "AnCLI",
           "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
-          "version": "v1.2.671",
-          "versionCode": "82"
+          "version": "v1.2.678",
+          "versionCode": "90"
         },
-        "publishedAt": "2026-11-26T12:39:44Z",
-        "releaseId": 459396295,
-        "tag": "v1.2.671",
-        "tagCommit": "457320f6c4e9e14f3085dc065524b691852b4c7f",
-        "version": "v1.2.671",
-        "versionCode": 82
+        "publishedAt": "2026-12-15T05:36:46Z",
+        "releaseId": 482728400,
+        "tag": "v1.2.678",
+        "tagCommit": "050a2c5e317d85d89b727f1ceda6a05921394924",
+        "version": "v1.2.678",
+        "versionCode": 90
       },
       "stars": {
         "count": 10,
@@ -18955,8 +18960,8 @@
         "versionCode": 110600400
       },
       "stars": {
-        "count": 63,
-        "fetchedAt": "2026-12-13T10:17:57.334Z",
+        "count": 64,
+        "fetchedAt": "2026-12-15T05:37:19.553Z",
         "fullName": "KyuubiRan/Shellscaled",
         "repositoryId": 1435874117,
         "verified": "self"
