@@ -1562,17 +1562,49 @@
       "fullName": "VD171/COPG-VD",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-14T12:51:19.619Z",
-        "lastSuccessAt": "2026-12-14T12:51:19.619Z",
+        "lastAttemptAt": "2026-12-15T18:55:40.095Z",
+        "lastSuccessAt": "2026-12-15T18:55:40.095Z",
         "message": null,
         "status": "ok"
       },
       "id": "COPG-VD",
       "installationId": 186637840,
-      "maxStableVersionCode": 602300,
-      "maxVersionCode": 602300,
+      "maxStableVersionCode": 602400,
+      "maxVersionCode": 602400,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:932317744e4c05cfbadb5de2d6b1b0cb42950bf06d37141f4b8011f14ee67fe8",
+            "id": 886636749,
+            "name": "COPG-VD-v6.24-vd.zip",
+            "sha256": "932317744e4c05cfbadb5de2d6b1b0cb42950bf06d37141f4b8011f14ee67fe8",
+            "size": 916552,
+            "url": "https://github.com/VD171/COPG-VD/releases/download/v6.24-vd/COPG-VD-v6.24-vd.zip"
+          },
+          "body": "\n- Fetch Pixel profile now lets you choose a specific build, not only the newest. Pick device, channel and then a build from the recent history (the newest one is marked), and the module fetches exactly that profile. The channel list shows just the channel name (Release, Beta or Canary), with the dates moved into the build list.\n- The selection menus across the WebUI are now themed dropdowns that match the rest of the module, in place of the device's native picker.\n- A device fingerprint stored with escaped slashes is now read and written with clean slashes, so the spoofed fingerprint is always well-formed no matter how the profile was saved.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.24-vd",
+          "immutable": true,
+          "name": "v6.24-vd",
+          "prerelease": false,
+          "prop": {
+            "author": "fork by VD171",
+            "description": "Spoof your device.",
+            "id": "COPG-VD",
+            "minMagisk": "20.4",
+            "name": "COPG-VD",
+            "support": "https://t.me/Priv8_VD",
+            "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
+            "version": "v6.24-vd",
+            "versionCode": "602400"
+          },
+          "publishedAt": "2026-12-15T18:55:12Z",
+          "releaseId": 483727760,
+          "tag": "v6.24-vd",
+          "tagCommit": "5f429a413529ed708b3dd45e139f5b55e7d39850",
+          "version": "v6.24-vd",
+          "versionCode": 602400
+        },
         {
           "asset": {
             "digest": "sha256:078990d4647681a8ae5df6880d1a0c335d08c16b2af6fac7f3d1683b842a5dcf",
@@ -1881,21 +1913,25 @@
         "481637545": {
           "checkedAt": "2026-12-14T12:51:19.619Z",
           "ok": true
+        },
+        "483727760": {
+          "checkedAt": "2026-12-15T18:55:40.095Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:078990d4647681a8ae5df6880d1a0c335d08c16b2af6fac7f3d1683b842a5dcf",
-          "id": 879666337,
-          "name": "COPG-VD-v6.23-vd.zip",
-          "sha256": "078990d4647681a8ae5df6880d1a0c335d08c16b2af6fac7f3d1683b842a5dcf",
-          "size": 909454,
-          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.23-vd/COPG-VD-v6.23-vd.zip"
+          "digest": "sha256:932317744e4c05cfbadb5de2d6b1b0cb42950bf06d37141f4b8011f14ee67fe8",
+          "id": 886636749,
+          "name": "COPG-VD-v6.24-vd.zip",
+          "sha256": "932317744e4c05cfbadb5de2d6b1b0cb42950bf06d37141f4b8011f14ee67fe8",
+          "size": 916552,
+          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.24-vd/COPG-VD-v6.24-vd.zip"
         },
-        "body": "\n- The WebUI now follows a language switch everywhere. The Updates panel and the live progress toast re-render in the language you pick, instead of staying on the one that was active when the panel opened.\n- New interface-scale control in the System tab, so you can size the WebUI to your screen.\n- The fingerprint auto-update is sturdier at boot. A process wedged elsewhere on the device can no longer stall the once-per-boot profile refresh, and the environment read it depends on is hardened against unusual values.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.23-vd",
+        "body": "\n- Fetch Pixel profile now lets you choose a specific build, not only the newest. Pick device, channel and then a build from the recent history (the newest one is marked), and the module fetches exactly that profile. The channel list shows just the channel name (Release, Beta or Canary), with the dates moved into the build list.\n- The selection menus across the WebUI are now themed dropdowns that match the rest of the module, in place of the device's native picker.\n- A device fingerprint stored with escaped slashes is now read and written with clean slashes, so the spoofed fingerprint is always well-formed no matter how the profile was saved.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.24-vd",
         "immutable": true,
-        "name": "v6.23-vd",
+        "name": "v6.24-vd",
         "prerelease": false,
         "prop": {
           "author": "fork by VD171",
@@ -1905,15 +1941,15 @@
           "name": "COPG-VD",
           "support": "https://t.me/Priv8_VD",
           "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
-          "version": "v6.23-vd",
-          "versionCode": "602300"
+          "version": "v6.24-vd",
+          "versionCode": "602400"
         },
-        "publishedAt": "2026-12-14T12:50:58Z",
-        "releaseId": 481637545,
-        "tag": "v6.23-vd",
-        "tagCommit": "e331a3fefa6fceb10ca5688154155855dce06e04",
-        "version": "v6.23-vd",
-        "versionCode": 602300
+        "publishedAt": "2026-12-15T18:55:12Z",
+        "releaseId": 483727760,
+        "tag": "v6.24-vd",
+        "tagCommit": "5f429a413529ed708b3dd45e139f5b55e7d39850",
+        "version": "v6.24-vd",
+        "versionCode": 602400
       },
       "stars": {
         "count": 203,
