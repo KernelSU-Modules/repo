@@ -1562,17 +1562,49 @@
       "fullName": "VD171/COPG-VD",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-15T18:55:40.095Z",
-        "lastSuccessAt": "2026-12-15T18:55:40.095Z",
+        "lastAttemptAt": "2026-12-15T19:37:59.035Z",
+        "lastSuccessAt": "2026-12-15T19:37:59.035Z",
         "message": null,
         "status": "ok"
       },
       "id": "COPG-VD",
       "installationId": 186637840,
-      "maxStableVersionCode": 602400,
-      "maxVersionCode": 602400,
+      "maxStableVersionCode": 602401,
+      "maxVersionCode": 602401,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:c005649ba46653f88d19f717f1693d7ffe3a29da5e4bb3e1517fd561ee0d190f",
+            "id": 886803849,
+            "name": "COPG-VD-v6.24.1-vd.zip",
+            "sha256": "c005649ba46653f88d19f717f1693d7ffe3a29da5e4bb3e1517fd561ee0d190f",
+            "size": 916568,
+            "url": "https://github.com/VD171/COPG-VD/releases/download/v6.24.1-vd/COPG-VD-v6.24.1-vd.zip"
+          },
+          "body": "\n- Fix the Fetch Pixel profile selectors: the device and build dropdowns could close themselves the moment the list scrolled, so a long list such as the device picker would not stay open. They now open and scroll normally.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.24.1-vd",
+          "immutable": true,
+          "name": "v6.24.1-vd",
+          "prerelease": false,
+          "prop": {
+            "author": "fork by VD171",
+            "description": "Spoof your device.",
+            "id": "COPG-VD",
+            "minMagisk": "20.4",
+            "name": "COPG-VD",
+            "support": "https://t.me/Priv8_VD",
+            "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
+            "version": "v6.24.1-vd",
+            "versionCode": "602401"
+          },
+          "publishedAt": "2026-12-15T19:37:35Z",
+          "releaseId": 483779315,
+          "tag": "v6.24.1-vd",
+          "tagCommit": "8fb4dcd5139be0a4e4a67e920aa097408c8c2a84",
+          "version": "v6.24.1-vd",
+          "versionCode": 602401
+        },
         {
           "asset": {
             "digest": "sha256:932317744e4c05cfbadb5de2d6b1b0cb42950bf06d37141f4b8011f14ee67fe8",
@@ -1917,21 +1949,25 @@
         "483727760": {
           "checkedAt": "2026-12-15T18:55:40.095Z",
           "ok": true
+        },
+        "483779315": {
+          "checkedAt": "2026-12-15T19:37:59.035Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:932317744e4c05cfbadb5de2d6b1b0cb42950bf06d37141f4b8011f14ee67fe8",
-          "id": 886636749,
-          "name": "COPG-VD-v6.24-vd.zip",
-          "sha256": "932317744e4c05cfbadb5de2d6b1b0cb42950bf06d37141f4b8011f14ee67fe8",
-          "size": 916552,
-          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.24-vd/COPG-VD-v6.24-vd.zip"
+          "digest": "sha256:c005649ba46653f88d19f717f1693d7ffe3a29da5e4bb3e1517fd561ee0d190f",
+          "id": 886803849,
+          "name": "COPG-VD-v6.24.1-vd.zip",
+          "sha256": "c005649ba46653f88d19f717f1693d7ffe3a29da5e4bb3e1517fd561ee0d190f",
+          "size": 916568,
+          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.24.1-vd/COPG-VD-v6.24.1-vd.zip"
         },
-        "body": "\n- Fetch Pixel profile now lets you choose a specific build, not only the newest. Pick device, channel and then a build from the recent history (the newest one is marked), and the module fetches exactly that profile. The channel list shows just the channel name (Release, Beta or Canary), with the dates moved into the build list.\n- The selection menus across the WebUI are now themed dropdowns that match the rest of the module, in place of the device's native picker.\n- A device fingerprint stored with escaped slashes is now read and written with clean slashes, so the spoofed fingerprint is always well-formed no matter how the profile was saved.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.24-vd",
+        "body": "\n- Fix the Fetch Pixel profile selectors: the device and build dropdowns could close themselves the moment the list scrolled, so a long list such as the device picker would not stay open. They now open and scroll normally.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.24.1-vd",
         "immutable": true,
-        "name": "v6.24-vd",
+        "name": "v6.24.1-vd",
         "prerelease": false,
         "prop": {
           "author": "fork by VD171",
@@ -1941,15 +1977,15 @@
           "name": "COPG-VD",
           "support": "https://t.me/Priv8_VD",
           "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
-          "version": "v6.24-vd",
-          "versionCode": "602400"
+          "version": "v6.24.1-vd",
+          "versionCode": "602401"
         },
-        "publishedAt": "2026-12-15T18:55:12Z",
-        "releaseId": 483727760,
-        "tag": "v6.24-vd",
-        "tagCommit": "5f429a413529ed708b3dd45e139f5b55e7d39850",
-        "version": "v6.24-vd",
-        "versionCode": 602400
+        "publishedAt": "2026-12-15T19:37:35Z",
+        "releaseId": 483779315,
+        "tag": "v6.24.1-vd",
+        "tagCommit": "8fb4dcd5139be0a4e4a67e920aa097408c8c2a84",
+        "version": "v6.24.1-vd",
+        "versionCode": 602401
       },
       "stars": {
         "count": 203,
