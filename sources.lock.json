@@ -1525,8 +1525,8 @@
         "versionCode": 783
       },
       "stars": {
-        "count": 451,
-        "fetchedAt": "2026-12-14T09:18:57.041Z",
+        "count": 452,
+        "fetchedAt": "2026-12-15T10:00:37.166Z",
         "fullName": "AlirezaParsi/COPG",
         "repositoryId": 950100740,
         "verified": "self"
@@ -2795,17 +2795,47 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-14T21:02:54.054Z",
-        "lastSuccessAt": "2026-12-14T21:02:54.054Z",
+        "lastAttemptAt": "2026-12-15T10:00:37.166Z",
+        "lastSuccessAt": "2026-12-15T10:00:37.166Z",
         "message": null,
         "status": "ok"
       },
       "id": "Clear_Rubbish",
       "installationId": 179494625,
-      "maxStableVersionCode": 5001,
-      "maxVersionCode": 5001,
+      "maxStableVersionCode": 5002,
+      "maxVersionCode": 5002,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:bad62bf11957af7adb6c3178dedb24005b595a73aef3f0ed5f4cc81fe2b04994",
+            "id": 884455803,
+            "name": "Clear_Rubbish-5002-v5.0.2.zip",
+            "sha256": "bad62bf11957af7adb6c3178dedb24005b595a73aef3f0ed5f4cc81fe2b04994",
+            "size": 3531732,
+            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.2/Clear_Rubbish-5002-v5.0.2.zip"
+          },
+          "body": "# AutoPurge Pro 更新记录\n\n当前发布基线：**v5.0.2 · VersionCode 5002 · 模块 ID `Clear_Rubbish`**。\n\n本文件同时作为 KernelSU Release 的更新说明来源。实际安装版本以 ZIP 根目录中的 `module.prop` 为准。\n\n## v5.0.2\n\n### 修复与安全加固\n\n- MT 清理规则不再包含共享存储根级通配符 `/data/media/0/.*`，避免删除 Android 11+ MediaProvider 依赖的 `.transforms` 目录，修复 Photo Picker 等媒体功能报 `ENOENT` 的问题。\n- 默认 MT 规则同步移除 `/data/media/0/Download/.*` 与 `/data/media/0/Pictures/.*` 等过宽隐藏通配符，避免误删媒体回收站文件（`.trashed-*`）等隐藏数据。\n- 安装/升级时执行规则迁移：旧 `MT.conf` 中命中共享存储根目录、`.transforms` 或上述过宽通配符的规则会被忽略并移除，其余规则保持不变。\n- MT 清理执行前再次过滤高风险规则；WebUI 保存 MT 名单时拦截受保护路径，并明确提示旧版黑名单 / MT 名单组件不读取白名单。\n- 发布工作流不再硬编码 versionCode，改为与 `source/module.prop` 比对，避免后续发版遗漏。\n- 版本标识统一为正式版 **v5.0.2**，安装器、扫描引擎与 WebUI 版本显示保持一致。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查、MT 规则迁移测试和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n\n## v5.0.1-dev\n\n### 本版基线\n\n- 完成 v5 系列安全清理架构：Shell 控制层、C 原生扫描/清理引擎与 WebUI 协作。\n- 应用缓存扫描支持多 Android 用户，并将应用私有目录清理限制在精确 cache 路径。\n- 系统垃圾候选使用风险级别与精确路径 allowlist 控制清理资格。\n- 卸载残留扫描遇到不完整结果、权限错误或安全条件不满足时，不开放删除。\n- 清理执行端使用目录文件描述符相对操作并拒绝跟随符号链接；执行前重新校验路径与文件类型。\n- 文件页提供存储分析、大文件发现、重复文件只读识别及 APK / XAPK / APKS / APKM 扫描。\n- 保留可配置的定时 APK 清理开关、安装向导设置与后台执行流程；自动清理范围限定为用户配置的共享存储下载目录，最多两层。\n- 安装包扫描同时保留安全范围内的手动删除；ZIP 文件头检查不代表 APK 签名验证。\n- CI 对 Shell、JavaScript、C 扫描器、清理边界、符号链接保护、APK 清理范围、调度和模块 ZIP 结构执行静态与模拟测试。\n- ARM64 原生扫描器由固定版本 Android NDK 从 C 源码重新构建。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n",
+          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.0.2",
+          "immutable": true,
+          "name": "v5.0.2",
+          "prerelease": false,
+          "prop": {
+            "author": "liancan",
+            "description": "KernelSU Root cleanup module with WebUI, safe cache scanning and storage analysis",
+            "id": "Clear_Rubbish",
+            "name": "AutoPurge Pro",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
+            "version": "v5.0.2",
+            "versionCode": "5002"
+          },
+          "publishedAt": "2026-12-15T10:00:14Z",
+          "releaseId": 482998179,
+          "tag": "v5.0.2",
+          "tagCommit": "86f785a7646cf174763a6fbccc0d58a0c46de5ad",
+          "version": "v5.0.2",
+          "versionCode": 5002
+        },
         {
           "asset": {
             "digest": "sha256:04ff8a51e43fbbd765caf1c8572a23d5eee3435e760dec98930aff567453aef8",
@@ -3055,21 +3085,25 @@
         "482215684": {
           "checkedAt": "2026-12-14T19:57:27.973Z",
           "ok": true
+        },
+        "482998179": {
+          "checkedAt": "2026-12-15T10:00:37.166Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:04ff8a51e43fbbd765caf1c8572a23d5eee3435e760dec98930aff567453aef8",
-          "id": 881469215,
-          "name": "Clear_Rubbish-5001-v5.0.1-dev.zip",
-          "sha256": "04ff8a51e43fbbd765caf1c8572a23d5eee3435e760dec98930aff567453aef8",
-          "size": 3530709,
-          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.1-dev/Clear_Rubbish-5001-v5.0.1-dev.zip"
+          "digest": "sha256:bad62bf11957af7adb6c3178dedb24005b595a73aef3f0ed5f4cc81fe2b04994",
+          "id": 884455803,
+          "name": "Clear_Rubbish-5002-v5.0.2.zip",
+          "sha256": "bad62bf11957af7adb6c3178dedb24005b595a73aef3f0ed5f4cc81fe2b04994",
+          "size": 3531732,
+          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.2/Clear_Rubbish-5002-v5.0.2.zip"
         },
-        "body": "# AutoPurge Pro 更新记录\n\n当前发布基线：**v5.0.1-dev · VersionCode 5001 · 模块 ID `Clear_Rubbish`**。\n\n本文件同时作为 KernelSU Release 的更新说明来源。实际安装版本以 ZIP 根目录中的 `module.prop` 为准。\n\n## v5.0.1-dev\n\n### 本版基线\n\n- 完成 v5 系列安全清理架构：Shell 控制层、C 原生扫描/清理引擎与 WebUI 协作。\n- 应用缓存扫描支持多 Android 用户，并将应用私有目录清理限制在精确 cache 路径。\n- 系统垃圾候选使用风险级别与精确路径 allowlist 控制清理资格。\n- 卸载残留扫描遇到不完整结果、权限错误或安全条件不满足时，不开放删除。\n- 清理执行端使用目录文件描述符相对操作并拒绝跟随符号链接；执行前重新校验路径与文件类型。\n- 文件页提供存储分析、大文件发现、重复文件只读识别及 APK / XAPK / APKS / APKM 扫描。\n- 保留可配置的定时 APK 清理开关、安装向导设置与后台执行流程；自动清理范围限定为用户配置的共享存储下载目录，最多两层。\n- 安装包扫描同时保留安全范围内的手动删除；ZIP 文件头检查不代表 APK 签名验证。\n- CI 对 Shell、JavaScript、C 扫描器、清理边界、符号链接保护、APK 清理范围、调度和模块 ZIP 结构执行静态与模拟测试。\n- ARM64 原生扫描器由固定版本 Android NDK 从 C 源码重新构建。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n",
-        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.0.1-dev",
+        "body": "# AutoPurge Pro 更新记录\n\n当前发布基线：**v5.0.2 · VersionCode 5002 · 模块 ID `Clear_Rubbish`**。\n\n本文件同时作为 KernelSU Release 的更新说明来源。实际安装版本以 ZIP 根目录中的 `module.prop` 为准。\n\n## v5.0.2\n\n### 修复与安全加固\n\n- MT 清理规则不再包含共享存储根级通配符 `/data/media/0/.*`，避免删除 Android 11+ MediaProvider 依赖的 `.transforms` 目录，修复 Photo Picker 等媒体功能报 `ENOENT` 的问题。\n- 默认 MT 规则同步移除 `/data/media/0/Download/.*` 与 `/data/media/0/Pictures/.*` 等过宽隐藏通配符，避免误删媒体回收站文件（`.trashed-*`）等隐藏数据。\n- 安装/升级时执行规则迁移：旧 `MT.conf` 中命中共享存储根目录、`.transforms` 或上述过宽通配符的规则会被忽略并移除，其余规则保持不变。\n- MT 清理执行前再次过滤高风险规则；WebUI 保存 MT 名单时拦截受保护路径，并明确提示旧版黑名单 / MT 名单组件不读取白名单。\n- 发布工作流不再硬编码 versionCode，改为与 `source/module.prop` 比对，避免后续发版遗漏。\n- 版本标识统一为正式版 **v5.0.2**，安装器、扫描引擎与 WebUI 版本显示保持一致。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查、MT 规则迁移测试和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n\n## v5.0.1-dev\n\n### 本版基线\n\n- 完成 v5 系列安全清理架构：Shell 控制层、C 原生扫描/清理引擎与 WebUI 协作。\n- 应用缓存扫描支持多 Android 用户，并将应用私有目录清理限制在精确 cache 路径。\n- 系统垃圾候选使用风险级别与精确路径 allowlist 控制清理资格。\n- 卸载残留扫描遇到不完整结果、权限错误或安全条件不满足时，不开放删除。\n- 清理执行端使用目录文件描述符相对操作并拒绝跟随符号链接；执行前重新校验路径与文件类型。\n- 文件页提供存储分析、大文件发现、重复文件只读识别及 APK / XAPK / APKS / APKM 扫描。\n- 保留可配置的定时 APK 清理开关、安装向导设置与后台执行流程；自动清理范围限定为用户配置的共享存储下载目录，最多两层。\n- 安装包扫描同时保留安全范围内的手动删除；ZIP 文件头检查不代表 APK 签名验证。\n- CI 对 Shell、JavaScript、C 扫描器、清理边界、符号链接保护、APK 清理范围、调度和模块 ZIP 结构执行静态与模拟测试。\n- ARM64 原生扫描器由固定版本 Android NDK 从 C 源码重新构建。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n",
+        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.0.2",
         "immutable": true,
-        "name": "v5.0.1-dev",
+        "name": "v5.0.2",
         "prerelease": false,
         "prop": {
           "author": "liancan",
@@ -3077,19 +3111,19 @@
           "id": "Clear_Rubbish",
           "name": "AutoPurge Pro",
           "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
-          "version": "v5.0.1-dev",
-          "versionCode": "5001"
+          "version": "v5.0.2",
+          "versionCode": "5002"
         },
-        "publishedAt": "2026-12-14T19:56:58Z",
-        "releaseId": 482215684,
-        "tag": "v5.0.1-dev",
-        "tagCommit": "a68f1a2945021e923bf6ad217aab9cb483ff9045",
-        "version": "v5.0.1-dev",
-        "versionCode": 5001
+        "publishedAt": "2026-12-15T10:00:14Z",
+        "releaseId": 482998179,
+        "tag": "v5.0.2",
+        "tagCommit": "86f785a7646cf174763a6fbccc0d58a0c46de5ad",
+        "version": "v5.0.2",
+        "versionCode": 5002
       },
       "stars": {
-        "count": 32,
-        "fetchedAt": "2026-12-15T01:42:25.379Z",
+        "count": 33,
+        "fetchedAt": "2026-12-15T10:00:37.166Z",
         "fullName": "yunyu614/AutoPurge-Pro",
         "repositoryId": 1442603685,
         "verified": "self"
@@ -5411,8 +5445,8 @@
         "versionCode": 2026120901
       },
       "stars": {
-        "count": 91,
-        "fetchedAt": "2026-12-13T14:57:14.048Z",
+        "count": 92,
+        "fetchedAt": "2026-12-15T10:00:37.166Z",
         "fullName": "Eikeitsu/QSC-Battery",
         "repositoryId": 1302628725,
         "verified": "self"
@@ -6052,8 +6086,8 @@
         "versionCode": 14
       },
       "stars": {
-        "count": 42,
-        "fetchedAt": "2026-12-08T07:06:36.565Z",
+        "count": 43,
+        "fetchedAt": "2026-12-15T10:00:37.166Z",
         "fullName": "LimpidMo/SvcHub",
         "repositoryId": 1353509468,
         "verified": "self"
@@ -14721,8 +14755,8 @@
         "versionCode": 239
       },
       "stars": {
-        "count": 98,
-        "fetchedAt": "2026-12-14T07:08:57.108Z",
+        "count": 99,
+        "fetchedAt": "2026-12-15T10:00:37.166Z",
         "fullName": "vincentng295/Magic_V2Ray",
         "repositoryId": 1256102852,
         "verified": "self"
