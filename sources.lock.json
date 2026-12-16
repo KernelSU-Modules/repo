@@ -7099,17 +7099,46 @@
       "fullName": "lihenggui/ADBlocker",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-16T15:10:01.199Z",
-        "lastSuccessAt": "2026-12-16T15:10:01.199Z",
+        "lastAttemptAt": "2026-12-16T16:18:59.767Z",
+        "lastSuccessAt": "2026-12-16T16:18:59.767Z",
         "message": null,
         "status": "ok"
       },
       "id": "adblocker",
       "installationId": 183938023,
-      "maxStableVersionCode": 22,
-      "maxVersionCode": 22,
+      "maxStableVersionCode": 23,
+      "maxVersionCode": 23,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:31301b8fca799ead0f8570de3c24948bba1cf0a931a3c5fdec0ce42f8d588b8a",
+            "id": 891320358,
+            "name": "adblocker-v0.1.22.apk.zip",
+            "sha256": "31301b8fca799ead0f8570de3c24948bba1cf0a931a3c5fdec0ce42f8d588b8a",
+            "size": 23880126,
+            "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.22/adblocker-v0.1.22.apk.zip"
+          },
+          "body": "## What's Changed\n* Fix root mode startup when a thread reuses a saved PID by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/176\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/177\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.21...v0.1.22",
+          "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.22",
+          "immutable": true,
+          "name": "v0.1.22",
+          "prerelease": false,
+          "prop": {
+            "author": "Mercury Li",
+            "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
+            "id": "adblocker",
+            "name": "ADBlocker",
+            "version": "v0.1.22",
+            "versionCode": "23"
+          },
+          "publishedAt": "2026-12-16T16:19:03Z",
+          "releaseId": 485097380,
+          "tag": "v0.1.22",
+          "tagCommit": "214683d5314c5e76918f1b47d27f9544a4a70039",
+          "version": "v0.1.22",
+          "versionCode": 23
+        },
         {
           "asset": {
             "digest": "sha256:05fbc35a1cfbad4688ffc0050beb9737f60e035ce320459a850969635e272612",
@@ -7400,36 +7429,40 @@
         "484176198": {
           "checkedAt": "2026-12-16T02:33:34.789Z",
           "ok": true
+        },
+        "485097380": {
+          "checkedAt": "2026-12-16T16:18:59.767Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:05fbc35a1cfbad4688ffc0050beb9737f60e035ce320459a850969635e272612",
-          "id": 888272604,
-          "name": "adblocker-v0.1.21.apk.zip",
-          "sha256": "05fbc35a1cfbad4688ffc0050beb9737f60e035ce320459a850969635e272612",
-          "size": 23873938,
-          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.21/adblocker-v0.1.21.apk.zip"
+          "digest": "sha256:31301b8fca799ead0f8570de3c24948bba1cf0a931a3c5fdec0ce42f8d588b8a",
+          "id": 891320358,
+          "name": "adblocker-v0.1.22.apk.zip",
+          "sha256": "31301b8fca799ead0f8570de3c24948bba1cf0a931a3c5fdec0ce42f8d588b8a",
+          "size": 23880126,
+          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.22/adblocker-v0.1.22.apk.zip"
         },
-        "body": "## What's Changed\n* Publish signed ADBlocker releases to the LSPosed catalog by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/166\n* Read APK signing certificates with Android Build Tools 37 by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/167\n* Fix root mode startup when the timeout link is missing by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/169\n* Update Rust dependencies, Coil and Gradle by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/170\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/174\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.20...v0.1.21",
-        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.21",
+        "body": "## What's Changed\n* Fix root mode startup when a thread reuses a saved PID by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/176\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/177\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.21...v0.1.22",
+        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.22",
         "immutable": true,
-        "name": "v0.1.21",
+        "name": "v0.1.22",
         "prerelease": false,
         "prop": {
           "author": "Mercury Li",
           "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
           "id": "adblocker",
           "name": "ADBlocker",
-          "version": "v0.1.21",
-          "versionCode": "22"
+          "version": "v0.1.22",
+          "versionCode": "23"
         },
-        "publishedAt": "2026-12-16T02:33:15Z",
-        "releaseId": 484176198,
-        "tag": "v0.1.21",
-        "tagCommit": "b22b2177c934c96b603bf6b3313b069996555137",
-        "version": "v0.1.21",
-        "versionCode": 22
+        "publishedAt": "2026-12-16T16:19:03Z",
+        "releaseId": 485097380,
+        "tag": "v0.1.22",
+        "tagCommit": "214683d5314c5e76918f1b47d27f9544a4a70039",
+        "version": "v0.1.22",
+        "versionCode": 23
       },
       "stars": {
         "count": 50,
