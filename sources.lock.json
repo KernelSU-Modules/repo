@@ -8069,8 +8069,8 @@
         "versionCode": 90
       },
       "stars": {
-        "count": 10,
-        "fetchedAt": "2026-12-14T19:57:27.973Z",
+        "count": 11,
+        "fetchedAt": "2026-12-16T05:28:17.573Z",
         "fullName": "AHLLX/AnCLI",
         "repositoryId": 1285638838,
         "verified": "self"
@@ -21060,8 +21060,8 @@
         "versionCode": 1
       },
       "stars": {
-        "count": 10,
-        "fetchedAt": "2026-12-12T13:36:11.760Z",
+        "count": 11,
+        "fetchedAt": "2026-12-16T05:28:17.573Z",
         "fullName": "PEMessage/tailscale-bindhosts",
         "repositoryId": 1445398567,
         "verified": "self"
@@ -22052,17 +22052,48 @@
       "fullName": "VD171/VD-Google",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-16T04:43:10.524Z",
-        "lastSuccessAt": "2026-12-16T04:43:10.524Z",
+        "lastAttemptAt": "2026-12-16T05:28:17.573Z",
+        "lastSuccessAt": "2026-12-16T05:28:17.573Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdgoogle",
       "installationId": 186637840,
-      "maxStableVersionCode": 101900,
-      "maxVersionCode": 101900,
+      "maxStableVersionCode": 101901,
+      "maxVersionCode": 101901,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:7bfbff17a005f27caeed0c0faf16ab79c926cd96e9f3f7a0a6a6d835b2dc8898",
+            "id": 888836111,
+            "name": "VDGoogle-WebUI-v1.19.1.zip",
+            "sha256": "7bfbff17a005f27caeed0c0faf16ab79c926cd96e9f3f7a0a6a6d835b2dc8898",
+            "size": 4983043,
+            "url": "https://github.com/VD171/VD-Google/releases/download/v1.19.1/VDGoogle-WebUI-v1.19.1.zip"
+          },
+          "body": "\n- The Updates check now works right after a fresh install, without needing a reboot first. The update settings are now prepared when the module installs, instead of only on the next boot.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.19.1",
+          "immutable": true,
+          "name": "VD Google v1.19.1",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. Open the WebUI from your root manager.",
+            "id": "vdgoogle",
+            "minMagisk": "20400",
+            "name": "VD Google",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
+            "version": "v1.19.1",
+            "versionCode": "101901"
+          },
+          "publishedAt": "2026-12-16T05:27:46Z",
+          "releaseId": 484309012,
+          "tag": "v1.19.1",
+          "tagCommit": "b6fbb5d2140a6a0d3128b2dcaaa455b090a167d3",
+          "version": "v1.19.1",
+          "versionCode": 101901
+        },
         {
           "asset": {
             "digest": "sha256:5640403385f522847e2164d203c57a24ad36488221640847ac9589be6ffdb8b4",
@@ -22351,21 +22382,25 @@
         "484274935": {
           "checkedAt": "2026-12-16T04:43:10.524Z",
           "ok": true
+        },
+        "484309012": {
+          "checkedAt": "2026-12-16T05:28:17.573Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:5640403385f522847e2164d203c57a24ad36488221640847ac9589be6ffdb8b4",
-          "id": 888688772,
-          "name": "VDGoogle-WebUI-v1.19.zip",
-          "sha256": "5640403385f522847e2164d203c57a24ad36488221640847ac9589be6ffdb8b4",
-          "size": 4982972,
-          "url": "https://github.com/VD171/VD-Google/releases/download/v1.19/VDGoogle-WebUI-v1.19.zip"
+          "digest": "sha256:7bfbff17a005f27caeed0c0faf16ab79c926cd96e9f3f7a0a6a6d835b2dc8898",
+          "id": 888836111,
+          "name": "VDGoogle-WebUI-v1.19.1.zip",
+          "sha256": "7bfbff17a005f27caeed0c0faf16ab79c926cd96e9f3f7a0a6a6d835b2dc8898",
+          "size": 4983043,
+          "url": "https://github.com/VD171/VD-Google/releases/download/v1.19.1/VDGoogle-WebUI-v1.19.1.zip"
         },
-        "body": "\n- The attestations list in the WebUI now shows each app's real icon and name, matching the native app.\n- The exported report now carries a one-line verdict (rcsConnected, walletAttested), a schema version, and the surface it came from (app or WebUI), so a tool reads the answer without re-deriving it.\n- More robust reads: concurrent refreshes no longer race the database copy into an empty result, large system files are no longer cut off by a transfer size limit, a stuck root call now times out instead of spinning forever, and on a dual-SIM device the RCS provisioning reads the active data SIM.\n- The Wallet attestation reset writes its result more safely (content validated, written in place, ownership and security context preserved), and the local action log now survives a corrupt entry.\n- Privacy wording reconciled with the self-update. The WebUI and the catalog summary now match the app: reads happen on-device, there is zero telemetry, your readings and the export never leave the device, and the module only fetches its own signed updates.\n- The Updates \"trusted\" profile is no longer a one-tap choice in the WebUI, because it disables update signature verification. It stays available only for a configuration that is already trusted.\n- Interface polish: themed dropdowns, no stale version string without root, the RCS number re-hides when you leave the tab, and the Updates tab is reachable by swipe.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.19",
+        "body": "\n- The Updates check now works right after a fresh install, without needing a reboot first. The update settings are now prepared when the module installs, instead of only on the next boot.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.19.1",
         "immutable": true,
-        "name": "VD Google v1.19",
+        "name": "VD Google v1.19.1",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -22374,15 +22409,15 @@
           "minMagisk": "20400",
           "name": "VD Google",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
-          "version": "v1.19",
-          "versionCode": "101900"
+          "version": "v1.19.1",
+          "versionCode": "101901"
         },
-        "publishedAt": "2026-12-16T04:42:47Z",
-        "releaseId": 484274935,
-        "tag": "v1.19",
-        "tagCommit": "f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e",
-        "version": "v1.19",
-        "versionCode": 101900
+        "publishedAt": "2026-12-16T05:27:46Z",
+        "releaseId": 484309012,
+        "tag": "v1.19.1",
+        "tagCommit": "b6fbb5d2140a6a0d3128b2dcaaa455b090a167d3",
+        "version": "v1.19.1",
+        "versionCode": 101901
       },
       "stars": {
         "count": 172,
