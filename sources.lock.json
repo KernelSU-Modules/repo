@@ -2029,8 +2029,8 @@
       "fullName": "f1owkang/CRecordEvolution",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-13T05:39:15.079Z",
-        "lastSuccessAt": "2026-12-13T05:39:15.079Z",
+        "lastAttemptAt": "2026-12-16T04:20:05.558Z",
+        "lastSuccessAt": "2026-12-16T04:20:05.558Z",
         "message": null,
         "status": "ok"
       },
@@ -2440,6 +2440,13 @@
         },
         "480124758": {
           "checkedAt": "2026-12-13T05:39:15.079Z",
+          "code": "version-not-newer",
+          "ignored": true,
+          "message": "versionCode 43 is already used by the release v1.4.3. Publish a new release with a versionCode above 43.",
+          "ok": false
+        },
+        "484258108": {
+          "checkedAt": "2026-12-16T04:20:05.558Z",
           "code": "version-not-newer",
           "ignored": true,
           "message": "versionCode 43 is already used by the release v1.4.3. Publish a new release with a versionCode above 43.",
