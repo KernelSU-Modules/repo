@@ -1998,27 +1998,27 @@
     "CRecordEvolution": {
       "content": {
         "blobs": {
-          ".github/images/health-en.png": "a7f1e46f644b54c322489ce588083b56166f0022",
-          ".github/images/history-en.png": "a836da1827bbe7ad87aaf5a399cc006c38e21303",
+          ".github/images/health-en.png": "1dab8ba13c40ebaec755199738483e0364250d6f",
+          ".github/images/history-en.png": "f3304635f4c2bc117a8443a3673a0cd03d75d60c",
           ".github/images/how-it-works-en-dark.png": "7e5c9412e71507cfce511fb8242a41d305e30414",
           ".github/images/how-it-works-en.png": "f91878e19e75d66f8f0c536e6cc02b2089759599",
-          ".github/images/overview-en.png": "7301ec1a3fb84fbaf8e9fb29c6353ad99aa60a22",
-          ".github/images/settings-en.png": "5d1252f11ea574894342a2d451ac651947668569",
-          ".github/images/trends-en.png": "504d539f7f0d6ad838bcf58586fa19f9384a223c",
+          ".github/images/overview-en.png": "75d6eac6bac56a58a0c1b6d38b7a31946f420666",
+          ".github/images/settings-en.png": "fd1614f3abb530875e3f52ba26d3e4d166b6a266",
+          ".github/images/trends-en.png": "d946c796b054975a37cbf8a5e4a1b3a9257cf083",
           "README.md": "42fa776ea57f2e76d05f32f2c7353a9c61e0a25d",
           "assets/icon.png": "5dc474bb718300203dce63f6f647c0d98cc4a3b6",
           "module.yaml": "af46db6ce9b3521a63f54a2523a3de272490b8a6"
         },
-        "commit": "f27391855912883394838dfb973f957948cf500e",
-        "fetchedAt": "2026-12-16T04:43:10.524Z",
+        "commit": "f410ce97fa75e556bcf552fb7e41d846f76b3a1b",
+        "fetchedAt": "2026-12-16T05:07:23.227Z",
         "files": {
-          ".github/images/health-en.png": "4d3a263f3c50c223c91d516a49cdfe55921a40988267a1a607a01b0378413df2",
-          ".github/images/history-en.png": "035a32f757ec955b67c19be32f7481a7f71dd66236b97f20964da64a044e1629",
+          ".github/images/health-en.png": "f683640d3fe7f5edc26fe21ca539048cb4297b955ad689d2f63150c7b361fe40",
+          ".github/images/history-en.png": "b3da7f80b4f5b7173f9b4841049e2a24a213d4c2da36ae693a74dbc17ac2de2d",
           ".github/images/how-it-works-en-dark.png": "39c90ed4f3604a2fb0de8341ee656c1ede0b561a7eb8f3fbaff6fb53709d2846",
           ".github/images/how-it-works-en.png": "16654f82c0b7f62be93bcb2adc367feceb004ae794babe1c940fdda85e603440",
-          ".github/images/overview-en.png": "3b54b5bd2a7bcd93379860881da16655b0d73d55656d49aed09d77e21151d860",
-          ".github/images/settings-en.png": "678c50be3a49fbbce7b63ff63265eb7e93daff60fc0da7d2bca2fcc4d05756f8",
-          ".github/images/trends-en.png": "aac787aee84b55b6a163d086cd14254d5327377a280f4b6a6c384ae5dc2c9b48",
+          ".github/images/overview-en.png": "ccc73b204db6262497190173d30559ed9448b6188fb3047663af10eb3164e621",
+          ".github/images/settings-en.png": "bed5866e90b954d70a2cd45c62d37754fb2c8efca779ca83d9b5974c0b694121",
+          ".github/images/trends-en.png": "d1df2f32f01cf7fece556bb1eab934b48d2e49ac60e2250092fb1ef1952be065",
           "README.md": "53fd0a7b3127c1508e207850d215e6cba32b29bccb07bbb2069b8c95e46580de",
           "assets/icon.png": "ef5a7662da7b1a2debee42ebe7f5b3e2ad28e362adc958828c986c0026128f91",
           "module.yaml": "ebfe31d302a3ceb7f02de8208dc4945730987a2dfff4ca8c586e4b1fa02cf1ea"
@@ -2029,17 +2029,47 @@
       "fullName": "f1owkang/CRecordEvolution",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-16T04:43:10.524Z",
-        "lastSuccessAt": "2026-12-16T04:43:10.524Z",
+        "lastAttemptAt": "2026-12-16T05:07:23.227Z",
+        "lastSuccessAt": "2026-12-16T05:07:23.227Z",
         "message": null,
         "status": "ok"
       },
       "id": "CRecordEvolution",
       "installationId": 170323968,
-      "maxStableVersionCode": 43,
-      "maxVersionCode": 43,
+      "maxStableVersionCode": 44,
+      "maxVersionCode": 44,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:6c3a9ea7ebe7fbf50d650184d6c32ed81a5340c78c58cdbe9048a138b7289fe9",
+            "id": 888770219,
+            "name": "CRecordEvolution-44-1.4.4.zip",
+            "sha256": "6c3a9ea7ebe7fbf50d650184d6c32ed81a5340c78c58cdbe9048a138b7289fe9",
+            "size": 3455977,
+            "url": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.4/CRecordEvolution-44-1.4.4.zip"
+          },
+          "body": "- chore(release): 升级至 1.4.4，HyperOS 风格仍在迭代中\n- fix(battery): 补全真我 GT7 Pro 物理双电芯识别并修正容量分歧误报\n- docs(webui): 补充贡献者与关于页第三方组件\n- feat(webui): 为澎湃悬浮底栏加入玻璃背景与跟手指示器\n- fix(webui): 为窄屏健康档案图注预留两行空间\n- test(battery): 回归单芯电压下的双电芯手动设置\n- fix(webui): 改用悬浮式澎湃底栏并验证手势区\n- feat(webui): 按需加载双风格界面并统一读数表格\n- fix(webui): 恢复四页触摸横滑切换\n- fix(tooling): 更新选择器解析依赖修复安全告警\n- fix(webui): 修正窄屏筛选与会话曲线布局\n- fix(webui): 按记录标识加载详情并缩小历史查询\n- fix(battery): 统一会话结算事务与查询快照\n- fix(battery): 兼容 battery_cycle 循环次数节点 (#19)\n- fix(webui): 窄屏趋势读数行按固定行高兜住英文换行\n- refactor(webui): 清理未引用的样式变量与文案键\n- fix(battery): 电池技术按内核 ABI 归一并修正字体生效\n- fix(webui): 按 Material 3 规范校正排版、颜色与图表\n- docs: 写入 Material 3 界面规范与卡片表面层级\n- fix(webui): 关闭底栏 elevation 消除手势条区域的阴影分层\n- fix(webui): 修正底栏滑动、展开卡圆角与采样曲线弹层\n- docs: 同步 Material 3 界面与设计约定\n- feat(webui): 落地 Material 3 设计改造\n- add(webui): 抽出 Material 组件封装与共享页面模型\n- fix(webui): 同步会话按钮英文冒烟断言\n- fix(webui): 稳定窄屏会话入口旁的读数布局\n- fix(webui): 补齐查看对应会话的按钮样式\n- feat(webui): 支持输入自定义强调色色号\n- fix(webui): 用虚线连接短间隔的放电采样缺口\n- fix(battery): 记录放电样本的逐点温度\n- perf(installer): 加快升级前的旧采集器检查\n- fix(webui): 修复移动视口与底栏错位\n- fix(webui): 改善跨平台首读占位尺寸\n- docs(webui): 同步诊断与历史读数说明\n- perf(webui): 减少首次取数时的布局跳动\n- feat(battery): 支持按需观测电源轨能耗\n- fix(webui): 显示健康档案最新实测估算\n- fix(webui): 区分会话缺测与实测零值\n- fix(installer): 确认旧采集器停止后再迁移\n- fix(battery): 将暂停息屏状态归入 AOD\n- fix(battery): 在诊断中列出各字段读取节点\n- ci(webui): 将离线产物体积上限调至 64 KiB\n- docs(webui): 同步四页功能与维护说明\n- feat(webui): 区分健康走势与概览实时状态\n- feat(webui): 展开历史记录时预览五项采样\n- feat(webui): 联动横滑导航并扩展外观设置\n- feat(battery): 输出设备与电池型号信息\n- fix(battery): 换入前关闭 SQLite 独占连接\n- docs(battery): 同步数据验收与宿主行为约定\n- chore(stats): 增加设备隔离的容量估算回放\n- fix(webui): 防止导出重发并标记未确认回执\n- fix(stats): 修正趋势自相关并暂停寿命预测\n- fix(webui): 隔离换电池后的健康证据\n- fix(webui): 按原始样本汇总屏幕能量和缺口\n- fix(calib): 限定中段校准的档案与样本范围\n- fix(battery): 原子结算放电并隔离旧档案写入\n- fix(installer): 升级备份失败时恢复旧采集器\n- fix(battery): 保护数据库快照与恢复回滚\n- docs(webui): 更新双语界面展示图\n\n`CRecordEvolution_ML-44-1.4.4.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
+          "htmlUrl": "https://github.com/f1owkang/CRecordEvolution/releases/tag/v1.4.4",
+          "immutable": true,
+          "name": "CRecord Evolution v1.4.4",
+          "prerelease": false,
+          "prop": {
+            "author": "f1owkang、hcnk3HrzQe",
+            "description": "电池健康与容量实时写入模块描述｜Battery health & capacity live in the module description",
+            "id": "CRecordEvolution",
+            "name": "CRecord Evolution",
+            "updateJson": "https://raw.githubusercontent.com/f1owkang/CRecordEvolution/main/update.json",
+            "version": "1.4.4",
+            "versionCode": "44"
+          },
+          "publishedAt": "2026-12-16T05:07:03Z",
+          "releaseId": 484293234,
+          "tag": "v1.4.4",
+          "tagCommit": "5423e53e9dc5050020c857c443f6779073f88270",
+          "version": "1.4.4",
+          "versionCode": 44
+        },
         {
           "asset": {
             "digest": "sha256:6e0d68d7c5552581b3f4ca90b11ac829c6cd5f1f0822af3cac3e0caa030edfa0",
@@ -2451,21 +2481,25 @@
           "ignored": true,
           "message": "versionCode 43 is already used by the release v1.4.3. Publish a new release with a versionCode above 43.",
           "ok": false
+        },
+        "484293234": {
+          "checkedAt": "2026-12-16T05:07:23.227Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:6e0d68d7c5552581b3f4ca90b11ac829c6cd5f1f0822af3cac3e0caa030edfa0",
-          "id": 827003399,
-          "name": "CRecordEvolution-43-1.4.3.zip",
-          "sha256": "6e0d68d7c5552581b3f4ca90b11ac829c6cd5f1f0822af3cac3e0caa030edfa0",
-          "size": 3273621,
-          "url": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.3/CRecordEvolution-43-1.4.3.zip"
+          "digest": "sha256:6c3a9ea7ebe7fbf50d650184d6c32ed81a5340c78c58cdbe9048a138b7289fe9",
+          "id": 888770219,
+          "name": "CRecordEvolution-44-1.4.4.zip",
+          "sha256": "6c3a9ea7ebe7fbf50d650184d6c32ed81a5340c78c58cdbe9048a138b7289fe9",
+          "size": 3455977,
+          "url": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.4/CRecordEvolution-44-1.4.4.zip"
         },
-        "body": "- fix(webui): 修正窄屏证据链与选点回归\n- docs(webui): 精简双语主页并归档设计原则\n- chore(release): 升级版本至 1.4.3\n- docs(webui): 同步使用说明、截图与论文索引\n- ci(release): 固定构建动作并生成校验和\n- chore(release): 升级版本至 1.4.2\n- feat(webui): 增加健康档案与会话曲线\n- chore(tooling): 将离线前端体积上限调至 60 KB\n- chore(release): 升级版本至 1.4.1\n- fix(installer): 保全升级数据并恢复异常采样\n- feat(battery): 完善会话结算与健康证据\n- feat(webui): 图表选中后可横向拖动切换数据点\n- docs: 记录 ICA 基准重基准与档案修复约定\n- fix(battery): 迁移旧 ICA 基准并修复历史档案空洞\n- fix(calib): 离群自愈并入历史并设最小带宽\n- docs: 同步本轮修复与复用约定\n- fix(tooling): 加固离线扫描与脚本根路径\n- fix(installer): 恢复模式防护与语言兜底\n- fix(webui): 底栏 snap 恢复与诊断提示语言\n- fix(webui): 历史分页竞态与错误展示\n- feat(webui): 会话柱选中态与图表健壮性\n- fix(webui): 修复取数传输与轮询并发并复用偏好读写\n- add(battery): 补充本轮修复的回归用例\n- fix(battery): 单实例回收排除同二进制子命令\n- fix(battery): 统一管理器探测与多进程安全写入\n- fix(battery): 结算即时刷新描述并同步配置重检\n- refactor(battery): 复用存储扫描与 JSON 转换\n- fix(battery): 估算离群自愈与特征采集守卫\n- fix(battery): 放电回修跳变与电量计差分方向\n- fix(battery): 修正会话状态机与静置观测\n- fix(battery): 存储事务、回填幂等与迁移错误\n- chore(tooling): 升级 vitest 至 4.1.12 清除依赖告警\n- docs: 补齐 GitHub 社区健康文件与贡献入口\n\n`CRecordEvolution_ML-43-1.4.3.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
-        "htmlUrl": "https://github.com/f1owkang/CRecordEvolution/releases/tag/v1.4.3",
+        "body": "- chore(release): 升级至 1.4.4，HyperOS 风格仍在迭代中\n- fix(battery): 补全真我 GT7 Pro 物理双电芯识别并修正容量分歧误报\n- docs(webui): 补充贡献者与关于页第三方组件\n- feat(webui): 为澎湃悬浮底栏加入玻璃背景与跟手指示器\n- fix(webui): 为窄屏健康档案图注预留两行空间\n- test(battery): 回归单芯电压下的双电芯手动设置\n- fix(webui): 改用悬浮式澎湃底栏并验证手势区\n- feat(webui): 按需加载双风格界面并统一读数表格\n- fix(webui): 恢复四页触摸横滑切换\n- fix(tooling): 更新选择器解析依赖修复安全告警\n- fix(webui): 修正窄屏筛选与会话曲线布局\n- fix(webui): 按记录标识加载详情并缩小历史查询\n- fix(battery): 统一会话结算事务与查询快照\n- fix(battery): 兼容 battery_cycle 循环次数节点 (#19)\n- fix(webui): 窄屏趋势读数行按固定行高兜住英文换行\n- refactor(webui): 清理未引用的样式变量与文案键\n- fix(battery): 电池技术按内核 ABI 归一并修正字体生效\n- fix(webui): 按 Material 3 规范校正排版、颜色与图表\n- docs: 写入 Material 3 界面规范与卡片表面层级\n- fix(webui): 关闭底栏 elevation 消除手势条区域的阴影分层\n- fix(webui): 修正底栏滑动、展开卡圆角与采样曲线弹层\n- docs: 同步 Material 3 界面与设计约定\n- feat(webui): 落地 Material 3 设计改造\n- add(webui): 抽出 Material 组件封装与共享页面模型\n- fix(webui): 同步会话按钮英文冒烟断言\n- fix(webui): 稳定窄屏会话入口旁的读数布局\n- fix(webui): 补齐查看对应会话的按钮样式\n- feat(webui): 支持输入自定义强调色色号\n- fix(webui): 用虚线连接短间隔的放电采样缺口\n- fix(battery): 记录放电样本的逐点温度\n- perf(installer): 加快升级前的旧采集器检查\n- fix(webui): 修复移动视口与底栏错位\n- fix(webui): 改善跨平台首读占位尺寸\n- docs(webui): 同步诊断与历史读数说明\n- perf(webui): 减少首次取数时的布局跳动\n- feat(battery): 支持按需观测电源轨能耗\n- fix(webui): 显示健康档案最新实测估算\n- fix(webui): 区分会话缺测与实测零值\n- fix(installer): 确认旧采集器停止后再迁移\n- fix(battery): 将暂停息屏状态归入 AOD\n- fix(battery): 在诊断中列出各字段读取节点\n- ci(webui): 将离线产物体积上限调至 64 KiB\n- docs(webui): 同步四页功能与维护说明\n- feat(webui): 区分健康走势与概览实时状态\n- feat(webui): 展开历史记录时预览五项采样\n- feat(webui): 联动横滑导航并扩展外观设置\n- feat(battery): 输出设备与电池型号信息\n- fix(battery): 换入前关闭 SQLite 独占连接\n- docs(battery): 同步数据验收与宿主行为约定\n- chore(stats): 增加设备隔离的容量估算回放\n- fix(webui): 防止导出重发并标记未确认回执\n- fix(stats): 修正趋势自相关并暂停寿命预测\n- fix(webui): 隔离换电池后的健康证据\n- fix(webui): 按原始样本汇总屏幕能量和缺口\n- fix(calib): 限定中段校准的档案与样本范围\n- fix(battery): 原子结算放电并隔离旧档案写入\n- fix(installer): 升级备份失败时恢复旧采集器\n- fix(battery): 保护数据库快照与恢复回滚\n- docs(webui): 更新双语界面展示图\n\n`CRecordEvolution_ML-44-1.4.4.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
+        "htmlUrl": "https://github.com/f1owkang/CRecordEvolution/releases/tag/v1.4.4",
         "immutable": true,
-        "name": "CRecord Evolution v1.4.3",
+        "name": "CRecord Evolution v1.4.4",
         "prerelease": false,
         "prop": {
           "author": "f1owkang、hcnk3HrzQe",
@@ -2473,15 +2507,15 @@
           "id": "CRecordEvolution",
           "name": "CRecord Evolution",
           "updateJson": "https://raw.githubusercontent.com/f1owkang/CRecordEvolution/main/update.json",
-          "version": "1.4.3",
-          "versionCode": "43"
+          "version": "1.4.4",
+          "versionCode": "44"
         },
-        "publishedAt": "2026-12-03T12:02:50Z",
-        "releaseId": 467682081,
-        "tag": "v1.4.3",
-        "tagCommit": "3293a9c47176ffa1cd3c5977f07815ce42120020",
-        "version": "1.4.3",
-        "versionCode": 43
+        "publishedAt": "2026-12-16T05:07:03Z",
+        "releaseId": 484293234,
+        "tag": "v1.4.4",
+        "tagCommit": "5423e53e9dc5050020c857c443f6779073f88270",
+        "version": "1.4.4",
+        "versionCode": 44
       },
       "stars": {
         "count": 45,
