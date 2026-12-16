@@ -16412,14 +16412,14 @@
     "netproxy": {
       "content": {
         "blobs": {
-          ".github/kernelsu/README.md": "d813729794b1cdc461c6a02654c3691a30de058a",
+          ".github/kernelsu/README.md": "6a243a22e4ffed92cb3b72eca9fca61d008c1196",
           ".github/kernelsu/icon.png": "254e22882aebd2be8cc7fb43add4c500edaf8bf9",
           "module.yaml": "7670ea2e39a237018388ee7ce823bb776c0c7388"
         },
-        "commit": "91b9bff82167ea1c0e90c67411c590203ca8e89d",
-        "fetchedAt": "2026-10-11T14:43:04.897Z",
+        "commit": "ab0041ab48e5d362df617c3e75618d5e631d773e",
+        "fetchedAt": "2026-12-16T11:34:58.169Z",
         "files": {
-          ".github/kernelsu/README.md": "c92e6213e1d680ddc4a5f6b8646a37cbd10e13c6bb4fcc3096646b2eb7b356fd",
+          ".github/kernelsu/README.md": "08f287e36295879904b5174d4b37c7d7ec12aab957cc09bde198b7c32afdb427",
           ".github/kernelsu/icon.png": "4bef947f9024d913659019df00d0345166417ee42c06e16877adc7899f4874c0",
           "module.yaml": "9090e878cbe913033affd74f99761bce0769e0f1014c8210975072bc1c6de7fc"
         },
@@ -16429,17 +16429,47 @@
       "fullName": "Fanju6/NetProxy-Releases",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-15T07:00:24.803Z",
-        "lastSuccessAt": "2026-12-15T07:00:24.803Z",
+        "lastAttemptAt": "2026-12-16T11:34:58.169Z",
+        "lastSuccessAt": "2026-12-16T11:34:58.169Z",
         "message": null,
         "status": "ok"
       },
       "id": "netproxy",
       "installationId": 170175059,
-      "maxStableVersionCode": 1166,
-      "maxVersionCode": 1166,
+      "maxStableVersionCode": 1175,
+      "maxVersionCode": 1175,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:00c8cccecae26c7a7bc3ad6a74ca0755242c0c61731c67b90d8cbf0631baf495",
+            "id": 890167503,
+            "name": "netproxy-1175-v8.8.0.zip",
+            "sha256": "00c8cccecae26c7a7bc3ad6a74ca0755242c0c61731c67b90d8cbf0631baf495",
+            "size": 18554531,
+            "url": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.8.0/netproxy-1175-v8.8.0.zip"
+          },
+          "body": "## 版本 8.8.0（2026-12-16）\n\n### 升级前必读\n\n- **从 8.7.7 升级，请先备份自定义配置和规则，再选择「仅保留节点与订阅（配置恢复默认）」。** 入站配置已移至 `config/singbox/inbound.json`，安装器不迁移旧路径。等待超时会默认选择「保留现有数据」，缺少新文件时安装会中止。\n- 请同步更新随包提供的 Android 管理器。从 8.7.7 升级时，旧模块使用 `netproxyctl`，安装器无法热切换到 `netproxyd`，需重启设备一次。已使用 `netproxyd` 的版本可按安装提示热更新。升级后按需重新设置入站和分流规则。\n- 内置内核面向 Android 11（API 30）及以上的 arm64 设备构建，已移除 Tailscale 支持。恢复自定义配置前，请移除相关配置及引用。\n\n### 分流与内核\n\n- 管理器直接读写主配置中的原生 `dns.rules` 和 `route.rules`，取消专用的 proxy、direct、block 本地规则集，保留 sing-box 原生规则集支持。\n- 默认配置对齐 DNS 与路由的匹配顺序。国内域名、Apple 中国服务和哔哩哔哩等直接使用国内 DNS，减少代理 DNS 预查询。移除「规则允许广告」出站模式。\n- 使用 Go 1.27.5 和 NDK r30 重编 sing-box，启用 CGO，内核体积减少约 29%。\n\n### 模块与开发者接口\n\n- 由 `netproxyd` 统一负责开机初始化、后台任务与服务管理，移除旧版 `netproxyctl` 业务命令。\n- 管理器使用统一的 REST API 和 SSE。新增 OpenAPI 3.1 说明，覆盖 43 个公开操作和 4 类实时事件。\n- 管理接口改用 HTTP 和 Bearer Token，默认仅监听 `127.0.0.1:9091`。旧 HTTPS 凭据不再使用，第三方客户端需更新接口和密钥。可配置局域网访问和 CORS，HTTP 明文传输密钥和数据，请仅在可信网络中开放。\n\n* * *\n\n\n[源码提交](https://github.com/Fanju6/NetProxy-Magisk/commit/7e8fdf979504976b21c4c2298b50fc3ccf58761f)\n\nSHA-256: `00c8cccecae26c7a7bc3ad6a74ca0755242c0c61731c67b90d8cbf0631baf495`\n",
+          "htmlUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/tag/v8.8.0",
+          "immutable": true,
+          "name": "v8.8.0",
+          "prerelease": false,
+          "prop": {
+            "author": "Fanju",
+            "description": "基于 sing-box 内核的透明代理工具",
+            "id": "netproxy",
+            "name": "NetProxy",
+            "updateJson": "https://github.com/Fanju6/NetProxy-Magisk/releases/latest/download/update.json",
+            "version": "v8.8.0",
+            "versionCode": "1175"
+          },
+          "publishedAt": "2026-12-16T11:34:38Z",
+          "releaseId": 484699224,
+          "tag": "v8.8.0",
+          "tagCommit": "ab0041ab48e5d362df617c3e75618d5e631d773e",
+          "version": "v8.8.0",
+          "versionCode": 1175
+        },
         {
           "asset": {
             "digest": "sha256:c40f5b39f651a55b419e2b289165f6dcad169e0b0e02da8c63123347909136ac",
@@ -16718,37 +16748,6 @@
           "tagCommit": "91b9bff82167ea1c0e90c67411c590203ca8e89d",
           "version": "v8.6.2",
           "versionCode": 1090
-        },
-        {
-          "asset": {
-            "digest": "sha256:a07bb10b587a74146d3771aeac6360fa9e7eb884993bc8280e12d46ad75d2c9d",
-            "id": 643996746,
-            "name": "netproxy-1088-v8.6.1.zip",
-            "sha256": "a07bb10b587a74146d3771aeac6360fa9e7eb884993bc8280e12d46ad75d2c9d",
-            "size": 27469893,
-            "url": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.6.1/netproxy-1088-v8.6.1.zip"
-          },
-          "body": "## 版本 8.6.1（2026-10-15）\n\n- 修复部分设备因应用图标或字体初始化异常，导致应用代理列表无法加载、提示“无法读取 Android 平台信息”的问题。\n- 默认配置启用 Root 进程接管；保留现有数据升级时沿用已有设置。\n\n* * *\n\n\n[源码提交](https://github.com/Fanju6/NetProxy-Magisk/commit/3fd2a1cb9710b59f2723d3c0bb2a01c7090e0998)\n\nSHA-256: `a07bb10b587a74146d3771aeac6360fa9e7eb884993bc8280e12d46ad75d2c9d`\n",
-          "htmlUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/tag/v8.6.1",
-          "immutable": true,
-          "name": "v8.6.1",
-          "prerelease": false,
-          "prop": {
-            "author": "Fanju",
-            "description": "基于 sing-box 内核的透明代理工具",
-            "id": "netproxy",
-            "name": "NetProxy",
-            "updateJson": "https://github.com/Fanju6/NetProxy-Magisk/releases/latest/download/update.json",
-            "version": "v8.6.1",
-            "versionCode": "1088",
-            "webuiIcon": "webroot/netproxy/favicon.svg"
-          },
-          "publishedAt": "2026-10-15T13:43:21Z",
-          "releaseId": 413861145,
-          "tag": "v8.6.1",
-          "tagCommit": "91b9bff82167ea1c0e90c67411c590203ca8e89d",
-          "version": "v8.6.1",
-          "versionCode": 1088
         }
       ],
       "repositoryId": 1414363922,
@@ -16804,21 +16803,25 @@
         "482799304": {
           "checkedAt": "2026-12-15T07:00:24.803Z",
           "ok": true
+        },
+        "484699224": {
+          "checkedAt": "2026-12-16T11:34:58.169Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:c40f5b39f651a55b419e2b289165f6dcad169e0b0e02da8c63123347909136ac",
-          "id": 883781820,
-          "name": "netproxy-1166-v8.7.7.zip",
-          "sha256": "c40f5b39f651a55b419e2b289165f6dcad169e0b0e02da8c63123347909136ac",
-          "size": 28829121,
-          "url": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.7.7/netproxy-1166-v8.7.7.zip"
+          "digest": "sha256:00c8cccecae26c7a7bc3ad6a74ca0755242c0c61731c67b90d8cbf0631baf495",
+          "id": 890167503,
+          "name": "netproxy-1175-v8.8.0.zip",
+          "sha256": "00c8cccecae26c7a7bc3ad6a74ca0755242c0c61731c67b90d8cbf0631baf495",
+          "size": 18554531,
+          "url": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.8.0/netproxy-1175-v8.8.0.zip"
         },
-        "body": "## 版本 8.7.7（2026-12-15）\n\n### 管理器\n\n- 修复 JSON 编辑器双指放大时，正文已滑入顶栏下方但顶栏和按钮未切换为玻璃效果的问题。开启自动换行时，缩放松手后首行不再突然吸附到屏幕顶部。底部工具栏按钮间距调整为 8 dp。\n- 代理页显示操作提示或切换忙碌状态时，不再重复生成节点列表。打开策略组编辑器时并行读取候选项，减少等待。\n- 修复订阅更新历史读取失败时，已加载的订阅详情和节点无法显示的问题。历史读取失败仍会提示。\n\n### 模块\n\n- 停服切换节点时复用本次读取的主配置，减少重复文件读取。统一节点增删改的校验与保存流程，保留订阅编辑和更新各自的冲突检查。\n- 更新内置 `geosite/geolocation-!cn` 规则和 sing-box Dashboard。\n\n### 升级说明\n\n- 从 8.7.6 升级可选「保留现有数据」，请一并更新模块内附的管理器。本版无需额外迁移配置。\n- 仍沿用旧版默认远程规则的用户，请参照 [8.7.6 的升级说明](https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.7.6) 检查 `initial_path`。从 8.6.2 或更早版本直升，请先备份并遵循 [8.7.0 的升级说明](https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.7.0)。\n\n* * *\n\n\n[源码提交](https://github.com/Fanju6/NetProxy-Magisk/commit/ea9fd41192713b80d55ef361849d4b9a653648a3)\n\nSHA-256: `c40f5b39f651a55b419e2b289165f6dcad169e0b0e02da8c63123347909136ac`\n",
-        "htmlUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/tag/v8.7.7",
+        "body": "## 版本 8.8.0（2026-12-16）\n\n### 升级前必读\n\n- **从 8.7.7 升级，请先备份自定义配置和规则，再选择「仅保留节点与订阅（配置恢复默认）」。** 入站配置已移至 `config/singbox/inbound.json`，安装器不迁移旧路径。等待超时会默认选择「保留现有数据」，缺少新文件时安装会中止。\n- 请同步更新随包提供的 Android 管理器。从 8.7.7 升级时，旧模块使用 `netproxyctl`，安装器无法热切换到 `netproxyd`，需重启设备一次。已使用 `netproxyd` 的版本可按安装提示热更新。升级后按需重新设置入站和分流规则。\n- 内置内核面向 Android 11（API 30）及以上的 arm64 设备构建，已移除 Tailscale 支持。恢复自定义配置前，请移除相关配置及引用。\n\n### 分流与内核\n\n- 管理器直接读写主配置中的原生 `dns.rules` 和 `route.rules`，取消专用的 proxy、direct、block 本地规则集，保留 sing-box 原生规则集支持。\n- 默认配置对齐 DNS 与路由的匹配顺序。国内域名、Apple 中国服务和哔哩哔哩等直接使用国内 DNS，减少代理 DNS 预查询。移除「规则允许广告」出站模式。\n- 使用 Go 1.27.5 和 NDK r30 重编 sing-box，启用 CGO，内核体积减少约 29%。\n\n### 模块与开发者接口\n\n- 由 `netproxyd` 统一负责开机初始化、后台任务与服务管理，移除旧版 `netproxyctl` 业务命令。\n- 管理器使用统一的 REST API 和 SSE。新增 OpenAPI 3.1 说明，覆盖 43 个公开操作和 4 类实时事件。\n- 管理接口改用 HTTP 和 Bearer Token，默认仅监听 `127.0.0.1:9091`。旧 HTTPS 凭据不再使用，第三方客户端需更新接口和密钥。可配置局域网访问和 CORS，HTTP 明文传输密钥和数据，请仅在可信网络中开放。\n\n* * *\n\n\n[源码提交](https://github.com/Fanju6/NetProxy-Magisk/commit/7e8fdf979504976b21c4c2298b50fc3ccf58761f)\n\nSHA-256: `00c8cccecae26c7a7bc3ad6a74ca0755242c0c61731c67b90d8cbf0631baf495`\n",
+        "htmlUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/tag/v8.8.0",
         "immutable": true,
-        "name": "v8.7.7",
+        "name": "v8.8.0",
         "prerelease": false,
         "prop": {
           "author": "Fanju",
@@ -16826,16 +16829,15 @@
           "id": "netproxy",
           "name": "NetProxy",
           "updateJson": "https://github.com/Fanju6/NetProxy-Magisk/releases/latest/download/update.json",
-          "version": "v8.7.7",
-          "versionCode": "1166",
-          "webuiIcon": "webroot/netproxy/favicon.svg"
+          "version": "v8.8.0",
+          "versionCode": "1175"
         },
-        "publishedAt": "2026-12-15T07:00:00Z",
-        "releaseId": 482799304,
-        "tag": "v8.7.7",
-        "tagCommit": "91b9bff82167ea1c0e90c67411c590203ca8e89d",
-        "version": "v8.7.7",
-        "versionCode": 1166
+        "publishedAt": "2026-12-16T11:34:38Z",
+        "releaseId": 484699224,
+        "tag": "v8.8.0",
+        "tagCommit": "ab0041ab48e5d362df617c3e75618d5e631d773e",
+        "version": "v8.8.0",
+        "versionCode": 1175
       },
       "stars": {
         "count": 1553,
