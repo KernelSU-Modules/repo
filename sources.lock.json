@@ -4135,8 +4135,8 @@
         "versionCode": 67
       },
       "stars": {
-        "count": 35,
-        "fetchedAt": "2026-12-14T14:27:11.850Z",
+        "count": 36,
+        "fetchedAt": "2026-12-16T17:12:05.252Z",
         "fullName": "starlifezzz/Logd_Disabler_ColorOS16",
         "repositoryId": 1214139400,
         "verified": "self"
@@ -6423,8 +6423,8 @@
       "seen": {},
       "stable": null,
       "stars": {
-        "count": 94,
-        "fetchedAt": "2026-12-15T07:00:24.803Z",
+        "count": 95,
+        "fetchedAt": "2026-12-16T17:12:05.252Z",
         "fullName": "LxyaoX/VexZygisk",
         "repositoryId": 1305247883,
         "verified": "self"
@@ -17600,8 +17600,8 @@
         "versionCode": 188
       },
       "stars": {
-        "count": 12,
-        "fetchedAt": "2026-12-10T08:40:05.797Z",
+        "count": 13,
+        "fetchedAt": "2026-12-16T17:12:05.252Z",
         "fullName": "706412584/ColorOS-thermal",
         "repositoryId": 1445900163,
         "verified": "self"
@@ -23858,17 +23858,47 @@
       "fullName": "XiaoTong6666/zygisk-sui",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-14T00:44:09.364Z",
-        "lastSuccessAt": "2026-12-14T00:44:09.364Z",
+        "lastAttemptAt": "2026-12-16T17:12:05.252Z",
+        "lastSuccessAt": "2026-12-16T17:12:05.252Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisk-sui",
       "installationId": 170178853,
-      "maxStableVersionCode": 607,
-      "maxVersionCode": 607,
+      "maxStableVersionCode": 608,
+      "maxVersionCode": 608,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:b798c5efff3cee3844e0b8b0ed07ab3346202ad3ccb6722c777c047707eaaf3f",
+            "id": 891541952,
+            "name": "Sui-v13.5.4.3_608-17b6f49-release.zip",
+            "sha256": "b798c5efff3cee3844e0b8b0ed07ab3346202ad3ccb6722c777c047707eaaf3f",
+            "size": 1632531,
+            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v608-17b6f49/Sui-v13.5.4.3_608-17b6f49-release.zip"
+          },
+          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (608-17b6f49-release)`\n- **VersionCode:** `608`\n- **Commit:** [`17b6f49`](https://github.com/XiaoTong6666/Sui/commit/17b6f49901130d6d8a750f6cc3eb40a901f9e125)\n- **Build time:** `5m 14s`\n- **SHA256:** `b798c5efff3cee3844e0b8b0ed07ab3346202ad3ccb6722c777c047707eaaf3f`\n\n## Message\n\n```text\nbuild(deps): bump gradle-wrapper from 9.9.3 to 9.9.4 (#166)\n\nBumps [gradle-wrapper](https://github.com/gradle/gradle) from 9.9.3 to 9.9.4.\n- [Release notes](https://github.com/gradle/gradle/releases)\n- [Commits](https://github.com/gradle/gradle/compare/v9.9.3...v9.9.4)\n\n---\nupdated-dependencies:\n- dependency-name: gradle-wrapper\n  dependency-version: 9.9.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
+          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v608-17b6f49",
+          "immutable": true,
+          "name": "v13.5.4.3 (608-17b6f49-release)",
+          "prerelease": false,
+          "prop": {
+            "author": "Sui Contributors",
+            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
+            "id": "zygisk-sui",
+            "name": "Zygisk - Sui",
+            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
+            "version": "v13.5.4.3 (608-17b6f49-release)",
+            "versionCode": "608"
+          },
+          "publishedAt": "2026-12-16T17:11:43Z",
+          "releaseId": 485170339,
+          "tag": "v608-17b6f49",
+          "tagCommit": "968122a80f7c00d33bda03aa3cdfb75e0871fc80",
+          "version": "v13.5.4.3 (608-17b6f49-release)",
+          "versionCode": 608
+        },
         {
           "asset": {
             "digest": "sha256:a18ebb1f9b42ae504e559cca252aff4a028e45102db02fa4a0871f4d407fe998",
@@ -24138,36 +24168,6 @@
           "tagCommit": "1a1e558134751cbb06c757c86c32df16c948e1e4",
           "version": "v13.5.4.3 (597-0a9f053-release)",
           "versionCode": 597
-        },
-        {
-          "asset": {
-            "digest": "sha256:2afccf08c6a46afcbfc6a527d9f6b07a0ae06fe32c2436b7d15da2ace824d2fd",
-            "id": 808259008,
-            "name": "Sui-v13.5.4.3_596-dfbb97c-release.zip",
-            "sha256": "2afccf08c6a46afcbfc6a527d9f6b07a0ae06fe32c2436b7d15da2ace824d2fd",
-            "size": 1608430,
-            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v596-dfbb97c/Sui-v13.5.4.3_596-dfbb97c-release.zip"
-          },
-          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (596-dfbb97c-release)`\n- **VersionCode:** `596`\n- **Commit:** [`dfbb97c`](https://github.com/XiaoTong6666/Sui/commit/dfbb97c31edf29a63b67623f0f26aa86699fc6be)\n- **Build time:** `3m 11s`\n- **SHA256:** `2afccf08c6a46afcbfc6a527d9f6b07a0ae06fe32c2436b7d15da2ace824d2fd`\n\n## Message\n\n```text\nfix(server): back off bridge registration retries, Meow\n\n```\n",
-          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v596-dfbb97c",
-          "immutable": true,
-          "name": "v13.5.4.3 (596-dfbb97c-release)",
-          "prerelease": false,
-          "prop": {
-            "author": "Sui Contributors",
-            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
-            "id": "zygisk-sui",
-            "name": "Zygisk - Sui",
-            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-            "version": "v13.5.4.3 (596-dfbb97c-release)",
-            "versionCode": "596"
-          },
-          "publishedAt": "2026-11-29T12:08:44Z",
-          "releaseId": 462321754,
-          "tag": "v596-dfbb97c",
-          "tagCommit": "a2c434830f7a9c260c0a8285c86b0109f85268ac",
-          "version": "v13.5.4.3 (596-dfbb97c-release)",
-          "versionCode": 596
         }
       ],
       "repositoryId": 1415623276,
@@ -24327,21 +24327,25 @@
         "480957151": {
           "checkedAt": "2026-12-14T00:44:09.364Z",
           "ok": true
+        },
+        "485170339": {
+          "checkedAt": "2026-12-16T17:12:05.252Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:a18ebb1f9b42ae504e559cca252aff4a028e45102db02fa4a0871f4d407fe998",
-          "id": 877107907,
-          "name": "Sui-v13.5.4.3_607-d550a7b-release.zip",
-          "sha256": "a18ebb1f9b42ae504e559cca252aff4a028e45102db02fa4a0871f4d407fe998",
-          "size": 1632526,
-          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v607-d550a7b/Sui-v13.5.4.3_607-d550a7b-release.zip"
+          "digest": "sha256:b798c5efff3cee3844e0b8b0ed07ab3346202ad3ccb6722c777c047707eaaf3f",
+          "id": 891541952,
+          "name": "Sui-v13.5.4.3_608-17b6f49-release.zip",
+          "sha256": "b798c5efff3cee3844e0b8b0ed07ab3346202ad3ccb6722c777c047707eaaf3f",
+          "size": 1632531,
+          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v608-17b6f49/Sui-v13.5.4.3_608-17b6f49-release.zip"
         },
-        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (607-d550a7b-release)`\n- **VersionCode:** `607`\n- **Commit:** [`d550a7b`](https://github.com/XiaoTong6666/Sui/commit/d550a7b7e0e3fc72cd7e53652112c8cfeeb399f3)\n- **Build time:** `2m 14s`\n- **SHA256:** `a18ebb1f9b42ae504e559cca252aff4a028e45102db02fa4a0871f4d407fe998`\n\n## Message\n\n```text\nfix(supervisor): Handle module lifecycle and Zygisk readiness, Meow\n\n模块禁用或标记卸载时，Supervisor 保持存活并停止 Root/Shell，方便重新启用或重新刷入后恢复管理喵（轻轻摇尾巴）\n\n通过 disable 和 remove 标记控制暂停状态，并比较运行中与已安装 Supervisor 的可执行文件身份，让新版实例在旧进程退出并释放锁后接管喵\n\n模块重新启用不代表当前 system_server 已经历 Sui 的 Zygisk 注入流程，因此复用 Companion 的 DEX 交接通道记录 boot ID、PID 和进程启动时间，在启动 Root/Shell 前核对当前进程身份喵\n\n将安装阶段同步查询系统包信息改为 Supervisor 运行期异步刷新，在暂停、注入状态失效或退出时终止并回收 Java Installer，清理对应的临时元数据文件喵\n\n统一复用文件读取与进程启动时间解析逻辑，并精简 Supervisor 接管时的重复身份检查，避免维护多套相同实现喵\n\n```\n",
-        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v607-d550a7b",
+        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (608-17b6f49-release)`\n- **VersionCode:** `608`\n- **Commit:** [`17b6f49`](https://github.com/XiaoTong6666/Sui/commit/17b6f49901130d6d8a750f6cc3eb40a901f9e125)\n- **Build time:** `5m 14s`\n- **SHA256:** `b798c5efff3cee3844e0b8b0ed07ab3346202ad3ccb6722c777c047707eaaf3f`\n\n## Message\n\n```text\nbuild(deps): bump gradle-wrapper from 9.9.3 to 9.9.4 (#166)\n\nBumps [gradle-wrapper](https://github.com/gradle/gradle) from 9.9.3 to 9.9.4.\n- [Release notes](https://github.com/gradle/gradle/releases)\n- [Commits](https://github.com/gradle/gradle/compare/v9.9.3...v9.9.4)\n\n---\nupdated-dependencies:\n- dependency-name: gradle-wrapper\n  dependency-version: 9.9.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
+        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v608-17b6f49",
         "immutable": true,
-        "name": "v13.5.4.3 (607-d550a7b-release)",
+        "name": "v13.5.4.3 (608-17b6f49-release)",
         "prerelease": false,
         "prop": {
           "author": "Sui Contributors",
@@ -24349,15 +24353,15 @@
           "id": "zygisk-sui",
           "name": "Zygisk - Sui",
           "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-          "version": "v13.5.4.3 (607-d550a7b-release)",
-          "versionCode": "607"
+          "version": "v13.5.4.3 (608-17b6f49-release)",
+          "versionCode": "608"
         },
-        "publishedAt": "2026-12-14T00:43:49Z",
-        "releaseId": 480957151,
-        "tag": "v607-d550a7b",
-        "tagCommit": "b2e3f30d29a69c3772e583dc0f6e7959e483946e",
-        "version": "v13.5.4.3 (607-d550a7b-release)",
-        "versionCode": 607
+        "publishedAt": "2026-12-16T17:11:43Z",
+        "releaseId": 485170339,
+        "tag": "v608-17b6f49",
+        "tagCommit": "968122a80f7c00d33bda03aa3cdfb75e0871fc80",
+        "version": "v13.5.4.3 (608-17b6f49-release)",
+        "versionCode": 608
       },
       "stars": {
         "count": 27,
