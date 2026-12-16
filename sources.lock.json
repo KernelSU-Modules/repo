@@ -7058,17 +7058,46 @@
       "fullName": "lihenggui/ADBlocker",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-12T21:06:30.822Z",
-        "lastSuccessAt": "2026-12-12T21:06:30.822Z",
+        "lastAttemptAt": "2026-12-16T02:33:34.789Z",
+        "lastSuccessAt": "2026-12-16T02:33:34.789Z",
         "message": null,
         "status": "ok"
       },
       "id": "adblocker",
       "installationId": 183938023,
-      "maxStableVersionCode": 21,
-      "maxVersionCode": 21,
+      "maxStableVersionCode": 22,
+      "maxVersionCode": 22,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:05fbc35a1cfbad4688ffc0050beb9737f60e035ce320459a850969635e272612",
+            "id": 888272604,
+            "name": "adblocker-v0.1.21.apk.zip",
+            "sha256": "05fbc35a1cfbad4688ffc0050beb9737f60e035ce320459a850969635e272612",
+            "size": 23873938,
+            "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.21/adblocker-v0.1.21.apk.zip"
+          },
+          "body": "## What's Changed\n* Publish signed ADBlocker releases to the LSPosed catalog by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/166\n* Read APK signing certificates with Android Build Tools 37 by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/167\n* Fix root mode startup when the timeout link is missing by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/169\n* Update Rust dependencies, Coil and Gradle by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/170\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/174\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.20...v0.1.21",
+          "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.21",
+          "immutable": true,
+          "name": "v0.1.21",
+          "prerelease": false,
+          "prop": {
+            "author": "Mercury Li",
+            "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
+            "id": "adblocker",
+            "name": "ADBlocker",
+            "version": "v0.1.21",
+            "versionCode": "22"
+          },
+          "publishedAt": "2026-12-16T02:33:15Z",
+          "releaseId": 484176198,
+          "tag": "v0.1.21",
+          "tagCommit": "b22b2177c934c96b603bf6b3313b069996555137",
+          "version": "v0.1.21",
+          "versionCode": 22
+        },
         {
           "asset": {
             "digest": "sha256:969c69f041e22d5ad18288fc27c33c891563f05f44fcc01129a9992250839d7f",
@@ -7326,36 +7355,40 @@
         "479837229": {
           "checkedAt": "2026-12-12T21:06:30.822Z",
           "ok": true
+        },
+        "484176198": {
+          "checkedAt": "2026-12-16T02:33:34.789Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:969c69f041e22d5ad18288fc27c33c891563f05f44fcc01129a9992250839d7f",
-          "id": 871791157,
-          "name": "adblocker-v0.1.20.apk.zip",
-          "sha256": "969c69f041e22d5ad18288fc27c33c891563f05f44fcc01129a9992250839d7f",
-          "size": 23869630,
-          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.20/adblocker-v0.1.20.apk.zip"
+          "digest": "sha256:05fbc35a1cfbad4688ffc0050beb9737f60e035ce320459a850969635e272612",
+          "id": 888272604,
+          "name": "adblocker-v0.1.21.apk.zip",
+          "sha256": "05fbc35a1cfbad4688ffc0050beb9737f60e035ce320459a850969635e272612",
+          "size": 23873938,
+          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.21/adblocker-v0.1.21.apk.zip"
         },
-        "body": "## What's Changed\n* Copy the current Activity screenshots to the store listings by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/139\n* Update serde past its yanked release by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/141\n* Add a workflow that regenerates the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/140\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/142\n* Keep a test's fork from reordering other tests' close events by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/143\n* Preserve VPN forwarding decisions under load and reduce TCP scans by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/145\n* Keep active rules in sync with list changes by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/144\n* Bound encrypted DNS failover and reuse verified connections per route by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/146\n* Load larger filter subscriptions and confirm each active copy by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/147\n* Separate recorded filtering decisions from current rule tests by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/148\n* Build and test scoped rules from recorded requests by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/149\n* Allow temporary filtering exceptions for the recorded app by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/150\n* Show how each app’s traffic was filtered over seven days by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/151\n* Filter app-directed DNS in the VPN and show lookup results in Activity by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/152\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/153\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.19...v0.1.20",
-        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.20",
+        "body": "## What's Changed\n* Publish signed ADBlocker releases to the LSPosed catalog by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/166\n* Read APK signing certificates with Android Build Tools 37 by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/167\n* Fix root mode startup when the timeout link is missing by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/169\n* Update Rust dependencies, Coil and Gradle by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/170\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/174\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.20...v0.1.21",
+        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.21",
         "immutable": true,
-        "name": "v0.1.20",
+        "name": "v0.1.21",
         "prerelease": false,
         "prop": {
           "author": "Mercury Li",
           "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
           "id": "adblocker",
           "name": "ADBlocker",
-          "version": "v0.1.20",
-          "versionCode": "21"
+          "version": "v0.1.21",
+          "versionCode": "22"
         },
-        "publishedAt": "2026-12-12T21:06:14Z",
-        "releaseId": 479837229,
-        "tag": "v0.1.20",
-        "tagCommit": "8ea583581b0ac05c9239ff9421d93f175a22f538",
-        "version": "v0.1.20",
-        "versionCode": 21
+        "publishedAt": "2026-12-16T02:33:15Z",
+        "releaseId": 484176198,
+        "tag": "v0.1.21",
+        "tagCommit": "b22b2177c934c96b603bf6b3313b069996555137",
+        "version": "v0.1.21",
+        "versionCode": 22
       },
       "stars": {
         "count": 46,
