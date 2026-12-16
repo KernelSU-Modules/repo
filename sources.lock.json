@@ -4162,17 +4162,47 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-16T18:57:43.025Z",
-        "lastSuccessAt": "2026-12-16T18:57:43.025Z",
+        "lastAttemptAt": "2026-12-16T19:02:41.842Z",
+        "lastSuccessAt": "2026-12-16T19:02:41.842Z",
         "message": null,
         "status": "ok"
       },
       "id": "MagicNet",
       "installationId": 172483675,
-      "maxStableVersionCode": 10632,
-      "maxVersionCode": 10632,
+      "maxStableVersionCode": 10633,
+      "maxVersionCode": 10633,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d09c00fe6e44397a3b05c6a6cb32cd5b71aebd8936a3aef3fa9e168381b32ff8",
+            "id": 891977718,
+            "name": "MagicNet-full.zip",
+            "sha256": "d09c00fe6e44397a3b05c6a6cb32cd5b71aebd8936a3aef3fa9e168381b32ff8",
+            "size": 52943227,
+            "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.15/MagicNet-full.zip"
+          },
+          "body": "# MagicNet v1.9.15\n\n## 卸载反馈\n\n- 在告别页选一个原因，或写几句使用体验，即可打开 GitHub 草稿。直接跳过也不影响卸载。空白内容无法打开草稿，示例和未填写的段落不会出现在正文里。[#470](https://github.com/LIghtJUNction/MagicNet/issues/470)\n- 打开草稿时，GitHub 会收到版本和填写的内容。页面会提示移除常见链接、IP 和凭据。可以返回修改，最后由你在 GitHub 确认公开提交。\n\n## Play 商店加载失败\n\n- 路由反馈优先列出能对应到 Play 商店的连接，单独统计 Google 服务。只有普通 Google 域名时，商店样本数为零。快捷填写不会覆盖已经写好的说明。[#467](https://github.com/LIghtJUNction/MagicNet/issues/467)\n- 从「工具 → Play 商店联网修复 → 检查联网限制」查看结果。若系统不提供可验证的接口，请检查 Play 商店和 Google Play 服务的移动数据、Wi-Fi 和后台联网权限。系统策略检查无法代替商店搜索和下载测试。\n\n## 其他改进\n\n- 重置配置复写需要确认，保存后启用失败可以直接重试。修正切换订阅基础配置后的复写状态、输入法选词时的快速跳转和运行日志切页后的进度显示。\n- [停服状态](https://github.com/LIghtJUNction/MagicNet/issues/460)沿用新版回读确认，过期的运行中响应不会覆盖已停止状态。[订阅自带策略组](https://github.com/LIghtJUNction/MagicNet/issues/463)可在单个 Clash/Mihomo 来源的订阅设置中开启，支持 select 和 url-test。\n\n[Android 源码](https://github.com/LIghtJUNction/magicnet-android/commit/447d6247fc4dc9817f05b6cc2d26c195fdcc3999)\n\n\nRecipe snapshot: 94da5e6b40c8b369bd93864edf92c09b65893d04\nSource commit: 447d6247fc4dc9817f05b6cc2d26c195fdcc3999\n\n<!-- magicnet-release run=49874330377 artifact=17037900168 snapshot=94da5e6b40c8b369bd93864edf92c09b65893d04 -->\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.15",
+          "immutable": true,
+          "name": "MagicNet-10633-v1.9.15",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
+            "id": "MagicNet",
+            "name": "MagicNet",
+            "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
+            "version": "v1.9.15",
+            "versionCode": "10633"
+          },
+          "publishedAt": "2026-12-16T19:02:43Z",
+          "releaseId": 485308731,
+          "tag": "v1.9.15",
+          "tagCommit": "94da5e6b40c8b369bd93864edf92c09b65893d04",
+          "version": "v1.9.15",
+          "versionCode": 10633
+        },
         {
           "asset": {
             "digest": "sha256:d3149b284cddb8ddd072ac0627851bdf1412679aa323a32e739a5353ed17a128",
@@ -4442,36 +4472,6 @@
           "tagCommit": "da561727eef7bbde705e85daadd92a7e3f9c3334",
           "version": "v1.9.6",
           "versionCode": 10624
-        },
-        {
-          "asset": {
-            "digest": "sha256:c92d4e8430b70812f40e03a3797925eb8dedd79e8180db94196dcbf4308def9d",
-            "id": 821677805,
-            "name": "MagicNet-full.zip",
-            "sha256": "c92d4e8430b70812f40e03a3797925eb8dedd79e8180db94196dcbf4308def9d",
-            "size": 61599725,
-            "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.5/MagicNet-full.zip"
-          },
-          "body": "# MagicNet v1.9.5\n\n- 节点页只默认展开首组。点一下节点即可切换，核心确认后更新选中项。其他组、测速和诊断按需展开。\n- 订阅设置可保留单个 Clash/Mihomo 来源中的 `select` 和 `url-test` 策略组。切换设置时，已有订阅会自动刷新。无效策略组会让本次更新失败，之前的配置继续使用。\n- 概览连接状态会显示 TUN 路由告警，即使代理探测仍然成功。\n\n\nRecipe snapshot: 444bf510e165d8e5881246bfa9df87549ecc2856\nSource commit: 84e675410cbbcd8dc4dc280af506af3e419de0f0\n\n<!-- magicnet-release run=46850101546 artifact=15591393231 snapshot=444bf510e165d8e5881246bfa9df87549ecc2856 -->\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.5",
-          "immutable": true,
-          "name": "MagicNet-10623-v1.9.5",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
-            "id": "MagicNet",
-            "name": "MagicNet",
-            "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
-            "version": "v1.9.5",
-            "versionCode": "10623"
-          },
-          "publishedAt": "2026-12-02T10:12:04Z",
-          "releaseId": 466119013,
-          "tag": "v1.9.5",
-          "tagCommit": "444bf510e165d8e5881246bfa9df87549ecc2856",
-          "version": "v1.9.5",
-          "versionCode": 10623
         }
       ],
       "repositoryId": 998453022,
@@ -4793,21 +4793,25 @@
         "479760224": {
           "checkedAt": "2026-12-12T19:19:49.484Z",
           "ok": true
+        },
+        "485308731": {
+          "checkedAt": "2026-12-16T19:02:41.842Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:d3149b284cddb8ddd072ac0627851bdf1412679aa323a32e739a5353ed17a128",
-          "id": 871446617,
+          "digest": "sha256:d09c00fe6e44397a3b05c6a6cb32cd5b71aebd8936a3aef3fa9e168381b32ff8",
+          "id": 891977718,
           "name": "MagicNet-full.zip",
-          "sha256": "d3149b284cddb8ddd072ac0627851bdf1412679aa323a32e739a5353ed17a128",
-          "size": 52940264,
-          "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.14/MagicNet-full.zip"
+          "sha256": "d09c00fe6e44397a3b05c6a6cb32cd5b71aebd8936a3aef3fa9e168381b32ff8",
+          "size": 52943227,
+          "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.15/MagicNet-full.zip"
         },
-        "body": "# MagicNet v1.9.14\n\nSource: [820fbdaf3b124b16172dc0f8b01b37ae1ecf003e](https://github.com/LIghtJUNction/magicnet-android/commit/820fbdaf3b124b16172dc0f8b01b37ae1ecf003e)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 286f22cf264db76eb80e6fc16d8580e90785836d\nSource commit: 820fbdaf3b124b16172dc0f8b01b37ae1ecf003e\n\n<!-- magicnet-release run=49012765028 artifact=16634141357 snapshot=286f22cf264db76eb80e6fc16d8580e90785836d -->\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.14",
+        "body": "# MagicNet v1.9.15\n\n## 卸载反馈\n\n- 在告别页选一个原因，或写几句使用体验，即可打开 GitHub 草稿。直接跳过也不影响卸载。空白内容无法打开草稿，示例和未填写的段落不会出现在正文里。[#470](https://github.com/LIghtJUNction/MagicNet/issues/470)\n- 打开草稿时，GitHub 会收到版本和填写的内容。页面会提示移除常见链接、IP 和凭据。可以返回修改，最后由你在 GitHub 确认公开提交。\n\n## Play 商店加载失败\n\n- 路由反馈优先列出能对应到 Play 商店的连接，单独统计 Google 服务。只有普通 Google 域名时，商店样本数为零。快捷填写不会覆盖已经写好的说明。[#467](https://github.com/LIghtJUNction/MagicNet/issues/467)\n- 从「工具 → Play 商店联网修复 → 检查联网限制」查看结果。若系统不提供可验证的接口，请检查 Play 商店和 Google Play 服务的移动数据、Wi-Fi 和后台联网权限。系统策略检查无法代替商店搜索和下载测试。\n\n## 其他改进\n\n- 重置配置复写需要确认，保存后启用失败可以直接重试。修正切换订阅基础配置后的复写状态、输入法选词时的快速跳转和运行日志切页后的进度显示。\n- [停服状态](https://github.com/LIghtJUNction/MagicNet/issues/460)沿用新版回读确认，过期的运行中响应不会覆盖已停止状态。[订阅自带策略组](https://github.com/LIghtJUNction/MagicNet/issues/463)可在单个 Clash/Mihomo 来源的订阅设置中开启，支持 select 和 url-test。\n\n[Android 源码](https://github.com/LIghtJUNction/magicnet-android/commit/447d6247fc4dc9817f05b6cc2d26c195fdcc3999)\n\n\nRecipe snapshot: 94da5e6b40c8b369bd93864edf92c09b65893d04\nSource commit: 447d6247fc4dc9817f05b6cc2d26c195fdcc3999\n\n<!-- magicnet-release run=49874330377 artifact=17037900168 snapshot=94da5e6b40c8b369bd93864edf92c09b65893d04 -->\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.15",
         "immutable": true,
-        "name": "MagicNet-10632-v1.9.14",
+        "name": "MagicNet-10633-v1.9.15",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -4815,15 +4819,15 @@
           "id": "MagicNet",
           "name": "MagicNet",
           "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
-          "version": "v1.9.14",
-          "versionCode": "10632"
+          "version": "v1.9.15",
+          "versionCode": "10633"
         },
-        "publishedAt": "2026-12-12T19:19:45Z",
-        "releaseId": 479760224,
-        "tag": "v1.9.14",
-        "tagCommit": "286f22cf264db76eb80e6fc16d8580e90785836d",
-        "version": "v1.9.14",
-        "versionCode": 10632
+        "publishedAt": "2026-12-16T19:02:43Z",
+        "releaseId": 485308731,
+        "tag": "v1.9.15",
+        "tagCommit": "94da5e6b40c8b369bd93864edf92c09b65893d04",
+        "version": "v1.9.15",
+        "versionCode": 10633
       },
       "stars": {
         "count": 251,
