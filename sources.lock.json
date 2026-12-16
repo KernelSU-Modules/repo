@@ -7103,17 +7103,46 @@
       "fullName": "lihenggui/ADBlocker",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-16T16:18:59.767Z",
-        "lastSuccessAt": "2026-12-16T16:18:59.767Z",
+        "lastAttemptAt": "2026-12-16T20:29:56.862Z",
+        "lastSuccessAt": "2026-12-16T20:29:56.862Z",
         "message": null,
         "status": "ok"
       },
       "id": "adblocker",
       "installationId": 183938023,
-      "maxStableVersionCode": 23,
-      "maxVersionCode": 23,
+      "maxStableVersionCode": 24,
+      "maxVersionCode": 24,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:8eb404c9a55d847cfbb6d51ad34be7be753207d2003e394bdcda0c479488c5be",
+            "id": 892325486,
+            "name": "adblocker-v0.1.23.apk.zip",
+            "sha256": "8eb404c9a55d847cfbb6d51ad34be7be753207d2003e394bdcda0c479488c5be",
+            "size": 24071518,
+            "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.23/adblocker-v0.1.23.apk.zip"
+          },
+          "body": "## What's Changed\n* Report why the module could not stop a process by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/178\n* Tighten R8 keep rules and verify obfuscated Xposed entry points by @My-Responsitories in https://github.com/lihenggui/ADBlocker/pull/172\n* Coordinate certificate store mounts across all cgroup roots by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/179\n\n## New Contributors\n* @My-Responsitories made their first contribution in https://github.com/lihenggui/ADBlocker/pull/172\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.22...v0.1.23",
+          "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.23",
+          "immutable": true,
+          "name": "v0.1.23",
+          "prerelease": false,
+          "prop": {
+            "author": "Mercury Li",
+            "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
+            "id": "adblocker",
+            "name": "ADBlocker",
+            "version": "v0.1.23",
+            "versionCode": "24"
+          },
+          "publishedAt": "2026-12-16T20:29:30Z",
+          "releaseId": 485420765,
+          "tag": "v0.1.23",
+          "tagCommit": "a2c078a3a1b520c31e8454a1e99e359fbe0113c1",
+          "version": "v0.1.23",
+          "versionCode": 24
+        },
         {
           "asset": {
             "digest": "sha256:31301b8fca799ead0f8570de3c24948bba1cf0a931a3c5fdec0ce42f8d588b8a",
@@ -7437,40 +7466,44 @@
         "485097380": {
           "checkedAt": "2026-12-16T16:18:59.767Z",
           "ok": true
+        },
+        "485420765": {
+          "checkedAt": "2026-12-16T20:29:56.862Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:31301b8fca799ead0f8570de3c24948bba1cf0a931a3c5fdec0ce42f8d588b8a",
-          "id": 891320358,
-          "name": "adblocker-v0.1.22.apk.zip",
-          "sha256": "31301b8fca799ead0f8570de3c24948bba1cf0a931a3c5fdec0ce42f8d588b8a",
-          "size": 23880126,
-          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.22/adblocker-v0.1.22.apk.zip"
+          "digest": "sha256:8eb404c9a55d847cfbb6d51ad34be7be753207d2003e394bdcda0c479488c5be",
+          "id": 892325486,
+          "name": "adblocker-v0.1.23.apk.zip",
+          "sha256": "8eb404c9a55d847cfbb6d51ad34be7be753207d2003e394bdcda0c479488c5be",
+          "size": 24071518,
+          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.23/adblocker-v0.1.23.apk.zip"
         },
-        "body": "## What's Changed\n* Fix root mode startup when a thread reuses a saved PID by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/176\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/177\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.21...v0.1.22",
-        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.22",
+        "body": "## What's Changed\n* Report why the module could not stop a process by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/178\n* Tighten R8 keep rules and verify obfuscated Xposed entry points by @My-Responsitories in https://github.com/lihenggui/ADBlocker/pull/172\n* Coordinate certificate store mounts across all cgroup roots by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/179\n\n## New Contributors\n* @My-Responsitories made their first contribution in https://github.com/lihenggui/ADBlocker/pull/172\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.22...v0.1.23",
+        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.23",
         "immutable": true,
-        "name": "v0.1.22",
+        "name": "v0.1.23",
         "prerelease": false,
         "prop": {
           "author": "Mercury Li",
           "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
           "id": "adblocker",
           "name": "ADBlocker",
-          "version": "v0.1.22",
-          "versionCode": "23"
+          "version": "v0.1.23",
+          "versionCode": "24"
         },
-        "publishedAt": "2026-12-16T16:19:03Z",
-        "releaseId": 485097380,
-        "tag": "v0.1.22",
-        "tagCommit": "214683d5314c5e76918f1b47d27f9544a4a70039",
-        "version": "v0.1.22",
-        "versionCode": 23
+        "publishedAt": "2026-12-16T20:29:30Z",
+        "releaseId": 485420765,
+        "tag": "v0.1.23",
+        "tagCommit": "a2c078a3a1b520c31e8454a1e99e359fbe0113c1",
+        "version": "v0.1.23",
+        "versionCode": 24
       },
       "stars": {
-        "count": 50,
-        "fetchedAt": "2026-12-16T15:10:01.199Z",
+        "count": 51,
+        "fetchedAt": "2026-12-16T20:29:56.862Z",
         "fullName": "lihenggui/ADBlocker",
         "repositoryId": 1468163221,
         "verified": "self"
