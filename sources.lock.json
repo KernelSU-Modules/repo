@@ -14972,16 +14972,16 @@
     "magisk-netbird": {
       "content": {
         "blobs": {
-          "README.md": "5609ef96cf476f25618aae0872984f0757b3a65b",
+          "README.md": "2f0d3228078438721a93ed5242fab20d8d0e197b",
           "assets/icon.png": "4b5299236cdfdf9e533636d5a53e4b2f196c27f7",
           "docs/kernelsu-webui.jpg": "9825995bd7adb3e3a178f1df4984799f3693c182",
           "docs/netbird-logo.png": "1b2405c07e06ec4e2599fc6f205ba962c6697316",
           "module.yaml": "741634b1072058f3b3a3c426bebed63218d4559b"
         },
-        "commit": "83e41ee3e0443ecbdcbc1f252c9835ab1ff439f6",
-        "fetchedAt": "2026-12-10T08:40:05.797Z",
+        "commit": "7854fbdc37c333aea21510b040b041a58bd2b388",
+        "fetchedAt": "2026-12-16T03:54:17.190Z",
         "files": {
-          "README.md": "88d436189f90203108fc779c3bf27640569e2adf21f137d3aad9d6354c4e1ad9",
+          "README.md": "ff21712c86c45c4b8bbeed552767d78ae2abb65d7958783af3cddf094ec1b62b",
           "assets/icon.png": "f02f1e5d4edd4fbef8420d768a555b23a179bf24a86413714d03e409598e136e",
           "docs/kernelsu-webui.jpg": "b069466f6ded92b6db727f80aa54f1aff33418b9a2d0ec59c7d56f4f25b4ce6f",
           "docs/netbird-logo.png": "33d92428742e9c48b58cbb7b62cdd00987c73e37211ab890a0f721c8b35a1dec",
@@ -14993,17 +14993,48 @@
       "fullName": "ahsaboy/magisk-netbird",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-10T08:40:05.797Z",
-        "lastSuccessAt": "2026-12-10T08:40:05.797Z",
+        "lastAttemptAt": "2026-12-16T03:54:17.190Z",
+        "lastSuccessAt": "2026-12-16T03:54:17.190Z",
         "message": null,
         "status": "ok"
       },
       "id": "magisk-netbird",
       "installationId": 171209105,
-      "maxStableVersionCode": 10502,
-      "maxVersionCode": 10502,
+      "maxStableVersionCode": 10503,
+      "maxVersionCode": 10503,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:1339c92ed0ead969994410d6f42897deb4fb9e836ddc37732ccae8d6e45f34b2",
+            "id": 888535313,
+            "name": "magisk-netbird-10503-v1.5.3-0.85.1.zip",
+            "sha256": "1339c92ed0ead969994410d6f42897deb4fb9e836ddc37732ccae8d6e45f34b2",
+            "size": 50540457,
+            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.3/magisk-netbird-10503-v1.5.3-0.85.1.zip"
+          },
+          "body": "## v1.5.3 — NetBird v0.85.1\n- Updated the bundled official NetBird client to v0.85.1 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- Includes upstream client fixes for PTY request bounds and preserving configured preshared keys for idle peers with the kernel backend.\n- Added per-rule Android system notifications for automation success, skipped, failed, and conflict outcomes. Legacy rules default to notifications off, and notification failures do not affect network actions.\n- Reduced redundant WebUI work in status loading, automation log statistics, and peer sorting; defer network prefetch to idle time and improve long-list rendering.\n- 更新随包官方 NetBird 客户端至 v0.85.1，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。\n- 包含上游客户端对 PTY 请求长度的检查，以及内核后端保留空闲 Peer 预共享密钥的修复。\n- 自动化规则新增独立的 Android 系统通知开关，支持成功、跳过、失败和冲突结果；旧规则默认关闭通知，通知失败不影响网络动作。\n- 优化状态加载、自动化日志统计和 Peer 排序中的重复工作；将网络预取延后至空闲时执行，并改善长列表渲染。\n",
+          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.3",
+          "immutable": true,
+          "name": "v1.5.3",
+          "prerelease": false,
+          "prop": {
+            "author": "ahsaboy",
+            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
+            "id": "magisk-netbird",
+            "minMagisk": "20400",
+            "name": "Magisk NetBird",
+            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
+            "version": "v1.5.3-0.85.1",
+            "versionCode": "10503"
+          },
+          "publishedAt": "2026-12-16T03:53:58Z",
+          "releaseId": 484238734,
+          "tag": "v1.5.3",
+          "tagCommit": "4f40230085721d9e5d58a91939174dcc260eb3f9",
+          "version": "v1.5.3-0.85.1",
+          "versionCode": 10503
+        },
         {
           "asset": {
             "digest": "sha256:3a4a48e02f1749d5274a9da786b1a6d863697fbd97da2a4d7451bcff3b7f0805",
@@ -15378,21 +15409,25 @@
         "476376703": {
           "checkedAt": "2026-12-10T08:40:05.797Z",
           "ok": true
+        },
+        "484238734": {
+          "checkedAt": "2026-12-16T03:54:17.190Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:3a4a48e02f1749d5274a9da786b1a6d863697fbd97da2a4d7451bcff3b7f0805",
-          "id": 859443552,
-          "name": "magisk-netbird-10502-v1.5.2-0.85.0.zip",
-          "sha256": "3a4a48e02f1749d5274a9da786b1a6d863697fbd97da2a4d7451bcff3b7f0805",
-          "size": 50535358,
-          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.2/magisk-netbird-10502-v1.5.2-0.85.0.zip"
+          "digest": "sha256:1339c92ed0ead969994410d6f42897deb4fb9e836ddc37732ccae8d6e45f34b2",
+          "id": 888535313,
+          "name": "magisk-netbird-10503-v1.5.3-0.85.1.zip",
+          "sha256": "1339c92ed0ead969994410d6f42897deb4fb9e836ddc37732ccae8d6e45f34b2",
+          "size": 50540457,
+          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.3/magisk-netbird-10503-v1.5.3-0.85.1.zip"
         },
-        "body": "## v1.5.2 — NetBird v0.85.0\n- Updated the bundled official NetBird client to v0.85.0 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- Carries the upstream client security fixes: a userspace WireGuard buffer could seal a packet for the wrong peer, a malformed STUN response could stop a kernel-mode daemon, and routed IP fragments could bypass the userspace firewall ACLs.\n- DNS interception benefits from the upstream resolver changes: staggered upstream failover, demoted bad upstreams, EDE 18 failover, and host resolvers refreshed after a network change.\n- Removed the unused `NB_CONFIG` export; NetBird v0.84+ no longer reads it and the daemon still receives `--config` explicitly. Upstream v0.84/v0.85 features such as the embedded VNC server and post-quantum ML-KEM stay opt-in and are not exposed by the module.\n- 更新随包官方 NetBird 客户端至 v0.85.0，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。\n- 包含上游客户端安全修复：用户态 WireGuard 缓冲区可能把封包发给错误的 peer、畸形 STUN 响应可终止内核态守护进程、转发的 IP 分片可绕过用户态防火墙 ACL。\n- DNS 接管受益于上游解析器改动：上游错峰故障切换、坏上游降级、EDE 18 故障切换，以及换网后刷新宿主解析器。\n- 移除未使用的 `NB_CONFIG` 导出；NetBird v0.84+ 不再读取该变量，守护进程仍通过 `--config` 显式传入。上游 v0.84/v0.85 的内置 VNC 与后量子 ML-KEM 等能力保持可选，模块不对外暴露。\n",
-        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.2",
+        "body": "## v1.5.3 — NetBird v0.85.1\n- Updated the bundled official NetBird client to v0.85.1 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- Includes upstream client fixes for PTY request bounds and preserving configured preshared keys for idle peers with the kernel backend.\n- Added per-rule Android system notifications for automation success, skipped, failed, and conflict outcomes. Legacy rules default to notifications off, and notification failures do not affect network actions.\n- Reduced redundant WebUI work in status loading, automation log statistics, and peer sorting; defer network prefetch to idle time and improve long-list rendering.\n- 更新随包官方 NetBird 客户端至 v0.85.1，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。\n- 包含上游客户端对 PTY 请求长度的检查，以及内核后端保留空闲 Peer 预共享密钥的修复。\n- 自动化规则新增独立的 Android 系统通知开关，支持成功、跳过、失败和冲突结果；旧规则默认关闭通知，通知失败不影响网络动作。\n- 优化状态加载、自动化日志统计和 Peer 排序中的重复工作；将网络预取延后至空闲时执行，并改善长列表渲染。\n",
+        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.3",
         "immutable": true,
-        "name": "v1.5.2",
+        "name": "v1.5.3",
         "prerelease": false,
         "prop": {
           "author": "ahsaboy",
@@ -15401,15 +15436,15 @@
           "minMagisk": "20400",
           "name": "Magisk NetBird",
           "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-          "version": "v1.5.2-0.85.0",
-          "versionCode": "10502"
+          "version": "v1.5.3-0.85.1",
+          "versionCode": "10503"
         },
-        "publishedAt": "2026-12-10T08:39:45Z",
-        "releaseId": 476376703,
-        "tag": "v1.5.2",
-        "tagCommit": "43cf7aba221a136bb10d18cfb78a82cd85b21efc",
-        "version": "v1.5.2-0.85.0",
-        "versionCode": 10502
+        "publishedAt": "2026-12-16T03:53:58Z",
+        "releaseId": 484238734,
+        "tag": "v1.5.3",
+        "tagCommit": "4f40230085721d9e5d58a91939174dcc260eb3f9",
+        "version": "v1.5.3-0.85.1",
+        "versionCode": 10503
       },
       "stars": {
         "count": 13,
