@@ -1,0 +1,22 @@
+id: hyperos_wallkit
+status: pending
+request:
+  submissionId: 0q87jt2o5m
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1482368780
+    ownerId: 249853861
+    fullName: LiuLiu-QAQ/HyperOS_WallKit
+    manifestPath: module.yaml
+  submittedBy: 249853861
+  submittedByLogin: LiuLiu-QAQ
+  submittedAt: 2026-12-16T07:58:53.938Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65541
+  note: |-
+    HyperOS WallKit（ID：hyperos_wallkit）是面向 HyperOS 4 手机与平板的动态壁纸集管理器。模块只读展示系统壁纸组，将用户创建的壁纸集保存在 /data/adb/hyperos_wallkit/wallpapers，并通过 NoMount、Hybrid Mount 或 Magic Mount-rs 映射到系统壁纸组视图；未检测到元模块时安装会中止。
+    WebUI 离线运行，无遥测、广告或远程命令。用户主动操作可创建、增删、导入导出壁纸集及重新应用映射。“刷新选择器”会在确认后重载映射并强制停止 ThemeManager、MiWallpaper 和 Settings，当前动态壁纸可能短暂中断。日志位于 /data/local/tmp，卸载时仅清理本模块规则、数据和日志，不删除 /sdcard/Download 中的导出文件。
+createdAt: 2026-12-16T07:58:53.938Z
+updatedAt: 2026-12-16T07:58:53.938Z
