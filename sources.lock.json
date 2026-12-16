@@ -20005,17 +20005,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-16T18:57:43.025Z",
-        "lastSuccessAt": "2026-12-16T18:57:43.025Z",
+        "lastAttemptAt": "2026-12-16T19:15:42.297Z",
+        "lastSuccessAt": "2026-12-16T19:15:42.297Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 2800,
-      "maxVersionCode": 2800,
+      "maxStableVersionCode": 2801,
+      "maxVersionCode": 2801,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:f67a9c71dc010b647dd7ffb600dd7b3de9f5aed0221571b72a881c89594b02d3",
+            "id": 892028468,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "f67a9c71dc010b647dd7ffb600dd7b3de9f5aed0221571b72a881c89594b02d3",
+            "size": 6310853,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.28.1/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP v0.28.1\n\n本次修复了启用 Meter 权限检查的中继未返回本机提示的问题。解析设备别名与当前目录后按实际目标匹配，其他账号的同名设备不会触发提示。\n\nThis patch enables local device notices on Meter-backed relays after device and working directory resolution. Devices belonging to other accounts are excluded.\n本地 Agent 首次通过中继操作自己声明的设备时，会在命令结果后收到「你当前所处环境就是这台主机。」同一活跃身份只提示一次，并发请求也不会重复。命令执行和权限保持不变。\n\n首次调用 shell 时，用 `agent_host` 或 `params._meta[\"ssmcp/agentHost\"]` 提供本机在 `/_hosts` 下的准确名称。来源未知时请省略。无状态客户端需提供稳定的私有 `agent_id` 或会话标识。升级中继即可启用。\n\nThe relay now appends a one-time notice when a shell request targets the agent’s own declared device. Execution, structured results and permissions stay unchanged. Concurrent calls share the notice for the active agent identity.\n\nPass the exact local device name once via `agent_host` or `params._meta[\"ssmcp/agentHost\"]`. Omit it if unknown. Stateless clients need a stable private agent or conversation ID.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.28.1",
+          "immutable": true,
+          "name": "SSMCP v0.28.1 · 本机操作首次提示 / One-time local device notice",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.28.1",
+            "versionCode": "2801"
+          },
+          "publishedAt": "2026-12-16T19:15:21Z",
+          "releaseId": 485327918,
+          "tag": "v0.28.1",
+          "tagCommit": "8c63d33b99369578b3f529dd48b5e63cab28a59d",
+          "version": "v0.28.1",
+          "versionCode": 2801
+        },
         {
           "asset": {
             "digest": "sha256:ff096bbe145ca38114e2253b4e3d997827404952003d8b25508bba9bc2d948d9",
@@ -20294,37 +20325,6 @@
           "tagCommit": "13b9b0ad1c86126c19d7cf40d55909f3c5503ccd",
           "version": "v0.22.0",
           "versionCode": 2200
-        },
-        {
-          "asset": {
-            "digest": "sha256:ecf248321da08028858ef89c87df4a5e1d761be95f0153f28cafc90151819826",
-            "id": 863421542,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "ecf248321da08028858ef89c87df4a5e1d761be95f0153f28cafc90151819826",
-            "size": 2493669,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.21.1/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.21.1\n\nAndroid 0.2.1 的 MCP 终端现在可以直接从 ssmcpd 获取精简文本。输入 `ls` 时每行显示一个名称，目录以 `/` 结尾。用 `stat 路径` 查看权限和大小。命令成功时省去退出码，出错时保留错误输出和非零退出码。文件内容与程序输出中的 JSON 保持原样。\n\n文件浏览、管道和旧客户端继续使用结构化结果。中继在完成权限检查、路径处理和虚拟目录合并后再生成终端文本。按量中继根据发给客户端的响应计量。\n\n本版还包含自 v0.21.0 以来的 MCP 协议协商更新与资源共享改动。Android 用户可选择普通模块、附带管理应用的模块，或单独安装 [管理应用 0.2.1](https://github.com/LIghtJUNction/ssmcp/releases/download/android-v0.2.1/ssmcp-android.apk)。\n\n## Compact terminal output\n\nInteractive clients can request plain lines by setting `\"ssmcp.dev/terminal\": \"text\"` in `params._meta` on a `shell` tool call. Listings show one name per line. The relay keeps the original file contents and process streams, including JSON printed by programs. Calls without this preference retain their structured results.\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.21.1",
-          "immutable": true,
-          "name": "SSMCP v0.21.1 · Compact MCP terminal output",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ Stopped",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.21.1",
-            "versionCode": "2101"
-          },
-          "publishedAt": "2026-12-11T02:54:09Z",
-          "releaseId": 477606329,
-          "tag": "v0.21.1",
-          "tagCommit": "78036e2fa76b3c559bd90b06690d29c49188be50",
-          "version": "v0.21.1",
-          "versionCode": 2101
         }
       ],
       "repositoryId": 1459020791,
@@ -20744,21 +20744,25 @@
         "485302753": {
           "checkedAt": "2026-12-16T18:57:43.025Z",
           "ok": true
+        },
+        "485327918": {
+          "checkedAt": "2026-12-16T19:15:42.297Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:ff096bbe145ca38114e2253b4e3d997827404952003d8b25508bba9bc2d948d9",
-          "id": 891957516,
+          "digest": "sha256:f67a9c71dc010b647dd7ffb600dd7b3de9f5aed0221571b72a881c89594b02d3",
+          "id": 892028468,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "ff096bbe145ca38114e2253b4e3d997827404952003d8b25508bba9bc2d948d9",
-          "size": 6310878,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.28.0/ssmcp-magisk-arm64.zip"
+          "sha256": "f67a9c71dc010b647dd7ffb600dd7b3de9f5aed0221571b72a881c89594b02d3",
+          "size": 6310853,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.28.1/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.28.0\n\n本地 Agent 首次通过中继操作自己声明的设备时，会在命令结果后收到「你当前所处环境就是这台主机。」同一活跃身份只提示一次，并发请求也不会重复。命令执行和权限保持不变。\n\n首次调用 shell 时，用 `agent_host` 或 `params._meta[\"ssmcp/agentHost\"]` 提供本机在 `/_hosts` 下的准确名称。来源未知时请省略。无状态客户端需提供稳定的私有 `agent_id` 或会话标识。升级中继即可启用。\n\nThe relay now appends a one-time notice when a shell request targets the agent’s own declared device. Execution, structured results and permissions stay unchanged. Concurrent calls share the notice for the active agent identity.\n\nPass the exact local device name once via `agent_host` or `params._meta[\"ssmcp/agentHost\"]`. Omit it if unknown. Stateless clients need a stable private agent or conversation ID.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.28.0",
+        "body": "# SSMCP v0.28.1\n\n本次修复了启用 Meter 权限检查的中继未返回本机提示的问题。解析设备别名与当前目录后按实际目标匹配，其他账号的同名设备不会触发提示。\n\nThis patch enables local device notices on Meter-backed relays after device and working directory resolution. Devices belonging to other accounts are excluded.\n本地 Agent 首次通过中继操作自己声明的设备时，会在命令结果后收到「你当前所处环境就是这台主机。」同一活跃身份只提示一次，并发请求也不会重复。命令执行和权限保持不变。\n\n首次调用 shell 时，用 `agent_host` 或 `params._meta[\"ssmcp/agentHost\"]` 提供本机在 `/_hosts` 下的准确名称。来源未知时请省略。无状态客户端需提供稳定的私有 `agent_id` 或会话标识。升级中继即可启用。\n\nThe relay now appends a one-time notice when a shell request targets the agent’s own declared device. Execution, structured results and permissions stay unchanged. Concurrent calls share the notice for the active agent identity.\n\nPass the exact local device name once via `agent_host` or `params._meta[\"ssmcp/agentHost\"]`. Omit it if unknown. Stateless clients need a stable private agent or conversation ID.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.28.1",
         "immutable": true,
-        "name": "SSMCP v0.28.0 · 本机操作首次提示 / One-time local device notice",
+        "name": "SSMCP v0.28.1 · 本机操作首次提示 / One-time local device notice",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -20767,15 +20771,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.28.0",
-          "versionCode": "2800"
+          "version": "v0.28.1",
+          "versionCode": "2801"
         },
-        "publishedAt": "2026-12-16T18:57:25Z",
-        "releaseId": 485302753,
-        "tag": "v0.28.0",
-        "tagCommit": "16f4c86a097f84c693a5dc9304df7a56dab5d113",
-        "version": "v0.28.0",
-        "versionCode": 2800
+        "publishedAt": "2026-12-16T19:15:21Z",
+        "releaseId": 485327918,
+        "tag": "v0.28.1",
+        "tagCommit": "8c63d33b99369578b3f529dd48b5e63cab28a59d",
+        "version": "v0.28.1",
+        "versionCode": 2801
       },
       "stars": {
         "count": 18,
