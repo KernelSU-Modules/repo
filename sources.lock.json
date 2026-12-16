@@ -4145,14 +4145,14 @@
     "MagicNet": {
       "content": {
         "blobs": {
-          "README.md": "efcf9fb82156e78c3b2a859c4c889dad2f079264",
+          "README.md": "df607f3cd65af158f550c568490c8d54db9872ed",
           "icon.png": "926257fcbd9316dcfe7844695071347395680fdb",
           "module.yaml": "f465bff455fc03751f2fff8d8f00b082127c0d5d"
         },
-        "commit": "5d23b356d561d10d34788f46b6fdf79b860fb067",
-        "fetchedAt": "2026-12-13T21:48:04.678Z",
+        "commit": "cd2667483a301fd045ebb54ce06fda5d0a29e4cf",
+        "fetchedAt": "2026-12-16T18:57:43.025Z",
         "files": {
-          "README.md": "eabc3b3c4aad31d27393e06ca6dad67be7e0208932e61d658c810e13a3f24ad6",
+          "README.md": "4b250c6da22ffc04b30b9913e2025e7263bc5c8f4e75498387dddac66fd667a5",
           "icon.png": "3c34d4d23d484c3b39b56cec30a58911cb3cb01c090fb054883aa3b0dea6bf1e",
           "module.yaml": "5f9e544c585e35d408fc6484cbe95e0d74faaf923f1cb8cb2fa322da48177a48"
         },
@@ -4162,8 +4162,8 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-13T21:48:04.678Z",
-        "lastSuccessAt": "2026-12-13T21:48:04.678Z",
+        "lastAttemptAt": "2026-12-16T18:57:43.025Z",
+        "lastSuccessAt": "2026-12-16T18:57:43.025Z",
         "message": null,
         "status": "ok"
       },
@@ -20001,17 +20001,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-16T14:53:38.512Z",
-        "lastSuccessAt": "2026-12-16T14:53:38.512Z",
+        "lastAttemptAt": "2026-12-16T18:57:43.025Z",
+        "lastSuccessAt": "2026-12-16T18:57:43.025Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 2702,
-      "maxVersionCode": 2702,
+      "maxStableVersionCode": 2800,
+      "maxVersionCode": 2800,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:ff096bbe145ca38114e2253b4e3d997827404952003d8b25508bba9bc2d948d9",
+            "id": 891957516,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "ff096bbe145ca38114e2253b4e3d997827404952003d8b25508bba9bc2d948d9",
+            "size": 6310878,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.28.0/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP v0.28.0\n\n本地 Agent 首次通过中继操作自己声明的设备时，会在命令结果后收到「你当前所处环境就是这台主机。」同一活跃身份只提示一次，并发请求也不会重复。命令执行和权限保持不变。\n\n首次调用 shell 时，用 `agent_host` 或 `params._meta[\"ssmcp/agentHost\"]` 提供本机在 `/_hosts` 下的准确名称。来源未知时请省略。无状态客户端需提供稳定的私有 `agent_id` 或会话标识。升级中继即可启用。\n\nThe relay now appends a one-time notice when a shell request targets the agent’s own declared device. Execution, structured results and permissions stay unchanged. Concurrent calls share the notice for the active agent identity.\n\nPass the exact local device name once via `agent_host` or `params._meta[\"ssmcp/agentHost\"]`. Omit it if unknown. Stateless clients need a stable private agent or conversation ID.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.28.0",
+          "immutable": true,
+          "name": "SSMCP v0.28.0 · 本机操作首次提示 / One-time local device notice",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.28.0",
+            "versionCode": "2800"
+          },
+          "publishedAt": "2026-12-16T18:57:25Z",
+          "releaseId": 485302753,
+          "tag": "v0.28.0",
+          "tagCommit": "16f4c86a097f84c693a5dc9304df7a56dab5d113",
+          "version": "v0.28.0",
+          "versionCode": 2800
+        },
         {
           "asset": {
             "digest": "sha256:d4bbf3d0a497cf9a650f14ac2a9cd01329fb986f8ffe05a4b69cdbdcd53acb9e",
@@ -20290,37 +20321,6 @@
           "tagCommit": "78036e2fa76b3c559bd90b06690d29c49188be50",
           "version": "v0.21.1",
           "versionCode": 2101
-        },
-        {
-          "asset": {
-            "digest": "sha256:7e7d888cf7c983914a7a109b7708207d684dd6c902e66613f962b1693f28b008",
-            "id": 862964499,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "7e7d888cf7c983914a7a109b7708207d684dd6c902e66613f962b1693f28b008",
-            "size": 2458744,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.21.0/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.21.0\n\n## 账号中继上的协作\n\n- 登录后运行 `ls /_users/@demo` 查看练习文件。申请读取 `hello.txt` 或运行内置的 `bin/echo`，经本人确认后生效。测试用户没有登录凭据。练习权限最长 30 分钟，Meter 重启时清空。\n- 用 `request` 申请指定资源，也可以交给所有者选择。用 `invite` 邀请对方访问自己的资源。测试用户只对已确认的路径做检查，默认检查文件信息。可在授权页随时撤销，后续访问会重新检查权限。\n- 用 `ls /_teams` 查看已加入的团队。读者可以浏览和读取，写入者可以建目录、写文件、向 `chat.log` 追加消息。团队目录禁止执行程序。\n- 可创建可撤销的公开只读链接，或通过 `/_shared` 访问受信中继授予指定账号的只读资源。可按服务器、用户和设备查看各自的 `AGENTS.md`。\n\n这些账号功能需要同时更新 ssmcpd 和配套的 Meter。已有设备无需向测试用户开放权限。\n\n## Collaboration on account relays\n\n- Run `ls /_users/@demo` after sign-in. Approve a practice request to read `hello.txt` or run the built-in echo. The two demo identities have no login credentials. Practice grants expire within 30 minutes and clear on Meter restart.\n- Request a path or let the owner select resources. Invite a peer to use your resources and revoke access at any time. A demo invite checks only the approved path and defaults to metadata.\n- Browse team folders under `/_teams`. Writers can create folders, write files and append messages to `chat.log`. Team files cannot be executed.\n- Share a revocable read-only link or mount an identity-bound share from a trusted relay under `/_shared`. Read server, account and device instructions in their respective `AGENTS.md` files.\n\nUpgrade both ssmcpd and Meter for account features. No existing device grant is needed to browse the demo.\n\n[权限与示例 · Access and examples](https://github.com/LIghtJUNction/ssmcp/blob/v0.21.0/docs/access.md)\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.21.0",
-          "immutable": true,
-          "name": "SSMCP v0.21.0 · Resource sharing and team folders / 资源共享与团队目录",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ Stopped",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.21.0",
-            "versionCode": "2100"
-          },
-          "publishedAt": "2026-12-11T00:19:06Z",
-          "releaseId": 477496602,
-          "tag": "v0.21.0",
-          "tagCommit": "283c4f7cb5ff40edec28c4841e1a0e481b4f7b01",
-          "version": "v0.21.0",
-          "versionCode": 2100
         }
       ],
       "repositoryId": 1459020791,
@@ -20736,21 +20736,25 @@
           "code": "asset-none",
           "message": "Release paper-v1.0 has no asset matching \"ssmcp-magisk-arm64.zip\".",
           "ok": false
+        },
+        "485302753": {
+          "checkedAt": "2026-12-16T18:57:43.025Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:d4bbf3d0a497cf9a650f14ac2a9cd01329fb986f8ffe05a4b69cdbdcd53acb9e",
-          "id": 878330132,
+          "digest": "sha256:ff096bbe145ca38114e2253b4e3d997827404952003d8b25508bba9bc2d948d9",
+          "id": 891957516,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "d4bbf3d0a497cf9a650f14ac2a9cd01329fb986f8ffe05a4b69cdbdcd53acb9e",
-          "size": 6310672,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.2/ssmcp-magisk-arm64.zip"
+          "sha256": "ff096bbe145ca38114e2253b4e3d997827404952003d8b25508bba9bc2d948d9",
+          "size": 6310878,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.28.0/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP 0.27.2\n\n## 中文\n\nAndroid 模块现在为每条 sudo 命令分配独立的临时目录。请在提权后的命令中使用 `$TMPDIR`。命令结束后目录自动清理。服务意外中断时，下一次 sudo 会回收已失去锁的临时目录。\n\n跨服务重启的手动更新可以使用 [单个更新目录](https://github.com/LIghtJUNction/ssmcp/blob/v0.27.2/packaging/magisk/README.md#maintenance-files)。确认新版本正常运行或回滚成功后，再释放目录。未完成的更新会保留恢复文件，并阻止重复创建。安装程序不会扫描删除 `/data/adb` 下来源不明的旧备份。\n\nWindows 安装器会在下次成功安装时，重试清理此前被占用且内容未变的已替换程序。未标记的备份和失败回滚文件会保留。\n\nAndroid 管理应用仍为 0.2.9。刷入新模块并重启后，新的临时目录规则生效。\n\n## English\n\nAndroid sudo requests now get separate temporary directories. Use `$TMPDIR` inside the privileged command. SSMCP removes the directory on exit and reclaims abandoned directories on the next sudo request.\n\n[Manual updates](https://github.com/LIghtJUNction/ssmcp/blob/v0.27.2/packaging/magisk/README.md#maintenance-files) that span a publisher restart have one staging slot. Release it after checking the new installation or completing recovery. Unfinished updates keep their rollback files. Older unrecognized backups are left alone.\n\nThe Windows installer retries cleanup of retired, unchanged binaries after a successful installation. Unmarked backups and failed rollback files are preserved.\n\nThe Android manager remains at 0.2.9. Install the updated module and reboot to activate the changes.\n\n[Checksums](https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.2/SHA256SUMS) · [Build manifest](https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.2/RELEASE-MANIFEST.json)\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.27.2",
+        "body": "# SSMCP v0.28.0\n\n本地 Agent 首次通过中继操作自己声明的设备时，会在命令结果后收到「你当前所处环境就是这台主机。」同一活跃身份只提示一次，并发请求也不会重复。命令执行和权限保持不变。\n\n首次调用 shell 时，用 `agent_host` 或 `params._meta[\"ssmcp/agentHost\"]` 提供本机在 `/_hosts` 下的准确名称。来源未知时请省略。无状态客户端需提供稳定的私有 `agent_id` 或会话标识。升级中继即可启用。\n\nThe relay now appends a one-time notice when a shell request targets the agent’s own declared device. Execution, structured results and permissions stay unchanged. Concurrent calls share the notice for the active agent identity.\n\nPass the exact local device name once via `agent_host` or `params._meta[\"ssmcp/agentHost\"]`. Omit it if unknown. Stateless clients need a stable private agent or conversation ID.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.28.0",
         "immutable": true,
-        "name": "SSMCP v0.27.2 · Update cleanup / 更新残留清理",
+        "name": "SSMCP v0.28.0 · 本机操作首次提示 / One-time local device notice",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -20759,15 +20763,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.27.2",
-          "versionCode": "2702"
+          "version": "v0.28.0",
+          "versionCode": "2800"
         },
-        "publishedAt": "2026-12-14T07:08:34Z",
-        "releaseId": 481229337,
-        "tag": "v0.27.2",
-        "tagCommit": "5f62c6e7e365cceba89f8727cbb5118e399748dd",
-        "version": "v0.27.2",
-        "versionCode": 2702
+        "publishedAt": "2026-12-16T18:57:25Z",
+        "releaseId": 485302753,
+        "tag": "v0.28.0",
+        "tagCommit": "16f4c86a097f84c693a5dc9304df7a56dab5d113",
+        "version": "v0.28.0",
+        "versionCode": 2800
       },
       "stars": {
         "count": 18,
