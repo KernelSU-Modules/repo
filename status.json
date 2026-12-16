@@ -576,11 +576,11 @@
       }
     },
     "big_brother": {
-      "contentCommit": "bc065778bc2b3e9c444d390d7ad9de402db1de52",
+      "contentCommit": "0def64a68f22a759e5c8b79e919842fdaf08bfcd",
       "fullName": "lihenggui/bigbrother",
       "health": "ok",
       "installation": "present",
-      "lastSuccessAt": "2026-12-16T04:43:10.524Z",
+      "lastSuccessAt": "2026-12-16T17:40:13.172Z",
       "maxVersionCode": 17,
       "message": null,
       "repositoryId": 1459530172,
@@ -1933,6 +1933,33 @@
         "version": "1.242 (242-16365fb-release)",
         "versionCode": 242
       }
+    },
+    "zygisk_lsposed": {
+      "contentCommit": "c295db553393fffccbde884e92d1d483008cde5d",
+      "fullName": "LSPosed/LSPosed",
+      "health": "error",
+      "installation": "present",
+      "lastSuccessAt": null,
+      "maxVersionCode": null,
+      "message": "zip-unsupported-method: module.prop uses compression method 95; KernelSU Modules can only read a stored (0) or deflated (8) module.prop.",
+      "repositoryId": 320785435,
+      "request": {
+        "checkedAt": "2026-12-16T17:40:13.172Z",
+        "commit": "c295db553393fffccbde884e92d1d483008cde5d",
+        "issues": [
+          {
+            "code": "zip-unsupported-method",
+            "message": "module.prop uses compression method 95; KernelSU Modules can only read a stored (0) or deflated (8) module.prop.",
+            "severity": "error"
+          }
+        ],
+        "latestTag": "v2.2.2",
+        "ok": false,
+        "releaseId": 485153559,
+        "repositoryId": 320785435,
+        "submissionId": "im9pcmk6fg"
+      },
+      "stable": null
     },
     "zygisknextsu": {
       "contentCommit": "65fbc2950fd01d87a7cd3eb3b512e509ba3001f2",
