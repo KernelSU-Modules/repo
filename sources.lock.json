@@ -21520,26 +21520,26 @@
       "content": {
         "blobs": {
           "README.md": "6bc1bbe9df242ea314d9209b53e85ae07e2685c1",
-          "docs/screenshots/en/activitylog-dark.png": "c68fe54961d8f9e696e8f5699fa53644058ce23d",
-          "docs/screenshots/en/apps-dark.png": "634781f424dd3126436e014c6286a71ed7bf3f7d",
-          "docs/screenshots/en/destinations-dark.png": "ba28c99475d7aebe4f98ff1df9a6f214f7ddd96f",
-          "docs/screenshots/en/home-dark.png": "4a69fae72f916d43f90b13a31bc2af97ef5e5f13",
-          "docs/screenshots/en/schedule-dark.png": "4b72a64ff49625eb06c8840f84ac057447f51fb9",
-          "docs/screenshots/en/settings-dark.png": "b01a58a300a910a116ad0c176237b0c4a1a1f3df",
+          "docs/screenshots/en/activitylog-dark.png": "e40499a62d56270a668790b462992cac0cd4147f",
+          "docs/screenshots/en/apps-dark.png": "a2b3debbe8d1529dd041f14af61060bd7ed7a191",
+          "docs/screenshots/en/destinations-dark.png": "c279bbf13cbd6d825acabe900b21fc6e9f5cc166",
+          "docs/screenshots/en/home-dark.png": "36a99bd7d85ffb6cff877fee3867e056905a7599",
+          "docs/screenshots/en/schedule-dark.png": "268cda3dcb07779743bfaabc9882cd78330f0843",
+          "docs/screenshots/en/settings-dark.png": "49370f3014ba41141a9720b31e49e421b7e17c21",
           "module.yaml": "b13a953b33764a34cd9a5e56d2e4a951d089470c",
           "module/webroot/assets/logo-wordmark.png": "a93405b143f74b61c2b9977aabf041b8a094b721",
           "module/webroot/icon.png": "fb47a13f7dc9280ce34e2847b9f730bd759d6daf"
         },
-        "commit": "3987810bf46d0e5d74df2b9b2094f8d3e34300e9",
-        "fetchedAt": "2026-12-17T15:55:36.747Z",
+        "commit": "fd40e5fac3dacec00d712356c2c7c6bf907f10af",
+        "fetchedAt": "2026-12-17T16:42:59.697Z",
         "files": {
           "README.md": "0132f4b68dbcbaffba82c433f0fce7291475aa579917e4f34fd8290e7a33cb45",
-          "docs/screenshots/en/activitylog-dark.png": "3d29014afa0db6c6cf16020d37233d9debf1610da4780f06947bdba230ed1088",
-          "docs/screenshots/en/apps-dark.png": "d1f498d798535252e549aa8c01ee4cfd90039e49ecbac1e5ba8394fc2f0f7e3c",
-          "docs/screenshots/en/destinations-dark.png": "f5bebb866268ecd1c12794c910cf6b4f306aadbe8371f8c85da81cc170effe3f",
-          "docs/screenshots/en/home-dark.png": "ea53e2edb4707e681c856739785dfa0ccf525c2676f5cc86401ad38afbc325df",
-          "docs/screenshots/en/schedule-dark.png": "63b59371ae754057c55a1d584378fde830881ccdf6f117756f3c40da13a852ba",
-          "docs/screenshots/en/settings-dark.png": "e9b65937537e959decd4f55b2eaeb9b42506afccfa5b1acf136dc900b2e58947",
+          "docs/screenshots/en/activitylog-dark.png": "c988a4349e5e15f105a855629fd009b9c89ef179cf357b55f8277538de2d1321",
+          "docs/screenshots/en/apps-dark.png": "fee1f16520dc266a72bf21cae44a4562da3d3421bb9d7fa7ae3ea0f3f62202a8",
+          "docs/screenshots/en/destinations-dark.png": "a99d59dab0bc2a513019d7dda32009e4c4c3d7811893c7e2ad1888695345535f",
+          "docs/screenshots/en/home-dark.png": "ff42c6a3ac1398b149e59708844639eb364cd4c0d4be7002663f79f68efec131",
+          "docs/screenshots/en/schedule-dark.png": "6f0667bca508bcfa14bf78361b3b87a62c88469fd7950c047e76b154c03bfa4c",
+          "docs/screenshots/en/settings-dark.png": "ae9d641c3f5e7e032cb4a000300fe5981e46e6ca908e4fa11b47184b2c02fdb6",
           "module.yaml": "fb01943a24482b461d3633887b556310771cde5b7cec8022266ace06140ea9e9",
           "module/webroot/assets/logo-wordmark.png": "76fb192988a24bc51a852ade1e30419622362813e35c085d83993d0dbefb4afc",
           "module/webroot/icon.png": "e6e869bd4388e380cea8ea8b2419549fc8d6bca71697f8494d2b79bd0e1666a8"
@@ -21550,17 +21550,47 @@
       "fullName": "VD171/VD-Backup",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-17T15:55:36.747Z",
-        "lastSuccessAt": "2026-12-17T15:55:36.747Z",
+        "lastAttemptAt": "2026-12-17T16:42:59.697Z",
+        "lastSuccessAt": "2026-12-17T16:42:59.697Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdbackup",
       "installationId": 186637840,
-      "maxStableVersionCode": 102601,
-      "maxVersionCode": 102601,
+      "maxStableVersionCode": 102700,
+      "maxVersionCode": 102700,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:8ab37da4629f845f008f5eec15039ce44ff82e300fc527a497054f46f070d7b8",
+            "id": 896772021,
+            "name": "VD-Backup-v1.27-universal-lite.zip",
+            "sha256": "8ab37da4629f845f008f5eec15039ce44ff82e300fc527a497054f46f070d7b8",
+            "size": 66793718,
+            "url": "https://github.com/VD171/VD-Backup/releases/download/v1.27/VD-Backup-v1.27-universal-lite.zip"
+          },
+          "body": "New:\n\n- VDBackup now recognises apps that keep their logins behind an Android KeyStore key (AndroidX EncryptedSharedPreferences, flutter_secure_storage, or any app that owns a KeyStore key). Such a backup is marked with a \"KeyStore secrets\" badge, the backup dialog flags it up front, and restoring one tells you plainly that those logins may not come back because the key that unlocks them lives in the device and cannot be backed up. This is a limitation of Android's KeyStore, not a backup failure.\n- KeyStore vault (advanced): back up and restore the device KeyStore itself, the keys behind your app logins, together with the active KeyMint backend's crypto, so those logins can survive a wipe on a software backend (TEESimulator, OhMyKeymint or TrickyStore). The vault is always passphrase-encrypted; a restore refuses if the backend changed (the keys would not decrypt), snapshots the current keystore first so it can be undone, and applies on the next reboot without ever overwriting the live keystore underneath the system.\n- Automatic KeyStore safeguards: a known-good snapshot of the keystore is kept automatically at boot (deduplicated, keep the last few), so a mistake made outside VDBackup, such as switching the KeyMint backend, can be undone by restoring the one from before it. Turn it off in Settings if you prefer.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.27",
+          "immutable": true,
+          "name": "VDBackup v1.27",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Full app and data backup & restore.",
+            "id": "vdbackup",
+            "name": "VDBackup",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Backup/main/module/update-universal-lite.json",
+            "version": "v1.27",
+            "versionCode": "102700"
+          },
+          "publishedAt": "2026-12-17T16:42:58Z",
+          "releaseId": 486697294,
+          "tag": "v1.27",
+          "tagCommit": "3987810bf46d0e5d74df2b9b2094f8d3e34300e9",
+          "version": "v1.27",
+          "versionCode": 102700
+        },
         {
           "asset": {
             "digest": "sha256:92a71b76db966e465eacd2554ce4964fc7c05474562147f0a76d87bf5002df3e",
@@ -21961,21 +21991,25 @@
         "482293276": {
           "checkedAt": "2026-12-14T21:02:54.054Z",
           "ok": true
+        },
+        "486697294": {
+          "checkedAt": "2026-12-17T16:42:59.697Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:92a71b76db966e465eacd2554ce4964fc7c05474562147f0a76d87bf5002df3e",
-          "id": 881729664,
-          "name": "VD-Backup-v1.26.1-universal-lite.zip",
-          "sha256": "92a71b76db966e465eacd2554ce4964fc7c05474562147f0a76d87bf5002df3e",
-          "size": 66742925,
-          "url": "https://github.com/VD171/VD-Backup/releases/download/v1.26.1/VD-Backup-v1.26.1-universal-lite.zip"
+          "digest": "sha256:8ab37da4629f845f008f5eec15039ce44ff82e300fc527a497054f46f070d7b8",
+          "id": 896772021,
+          "name": "VD-Backup-v1.27-universal-lite.zip",
+          "sha256": "8ab37da4629f845f008f5eec15039ce44ff82e300fc527a497054f46f070d7b8",
+          "size": 66793718,
+          "url": "https://github.com/VD171/VD-Backup/releases/download/v1.27/VD-Backup-v1.27-universal-lite.zip"
         },
-        "body": "Automated refresh of the bundled, pre-compiled upstream tools (Termux + ABX) to their latest versions. Source and SHA-256 of every binary are in bin/<abi>/PROVENANCE.json; see docs/BINARIES.md.",
-        "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.26.1",
+        "body": "New:\n\n- VDBackup now recognises apps that keep their logins behind an Android KeyStore key (AndroidX EncryptedSharedPreferences, flutter_secure_storage, or any app that owns a KeyStore key). Such a backup is marked with a \"KeyStore secrets\" badge, the backup dialog flags it up front, and restoring one tells you plainly that those logins may not come back because the key that unlocks them lives in the device and cannot be backed up. This is a limitation of Android's KeyStore, not a backup failure.\n- KeyStore vault (advanced): back up and restore the device KeyStore itself, the keys behind your app logins, together with the active KeyMint backend's crypto, so those logins can survive a wipe on a software backend (TEESimulator, OhMyKeymint or TrickyStore). The vault is always passphrase-encrypted; a restore refuses if the backend changed (the keys would not decrypt), snapshots the current keystore first so it can be undone, and applies on the next reboot without ever overwriting the live keystore underneath the system.\n- Automatic KeyStore safeguards: a known-good snapshot of the keystore is kept automatically at boot (deduplicated, keep the last few), so a mistake made outside VDBackup, such as switching the KeyMint backend, can be undone by restoring the one from before it. Turn it off in Settings if you prefer.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.27",
         "immutable": true,
-        "name": "VDBackup v1.26.1 (binary refresh)",
+        "name": "VDBackup v1.27",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -21983,15 +22017,15 @@
           "id": "vdbackup",
           "name": "VDBackup",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Backup/main/module/update-universal-lite.json",
-          "version": "v1.26.1",
-          "versionCode": "102601"
+          "version": "v1.27",
+          "versionCode": "102700"
         },
-        "publishedAt": "2026-12-14T21:02:38Z",
-        "releaseId": 482293276,
-        "tag": "v1.26.1",
-        "tagCommit": "d20819f55eea41448315a0b53a20006231d47483",
-        "version": "v1.26.1",
-        "versionCode": 102601
+        "publishedAt": "2026-12-17T16:42:58Z",
+        "releaseId": 486697294,
+        "tag": "v1.27",
+        "tagCommit": "3987810bf46d0e5d74df2b9b2094f8d3e34300e9",
+        "version": "v1.27",
+        "versionCode": 102700
       },
       "stars": {
         "count": 137,
@@ -23459,8 +23493,8 @@
         "versionCode": 102
       },
       "stars": {
-        "count": 68,
-        "fetchedAt": "2026-12-15T15:10:55.409Z",
+        "count": 69,
+        "fetchedAt": "2026-12-17T16:42:59.697Z",
         "fullName": "FLYCOM-E/ClearBox",
         "repositoryId": 983784625,
         "verified": "self"
