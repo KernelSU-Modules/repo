@@ -22369,17 +22369,48 @@
       "fullName": "VD171/VD-Google",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-17T12:40:45.184Z",
-        "lastSuccessAt": "2026-12-17T12:40:45.184Z",
+        "lastAttemptAt": "2026-12-17T12:42:46.442Z",
+        "lastSuccessAt": "2026-12-17T12:42:46.442Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdgoogle",
       "installationId": 186637840,
-      "maxStableVersionCode": 101902,
-      "maxVersionCode": 101902,
+      "maxStableVersionCode": 102000,
+      "maxVersionCode": 102000,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:58773fe5fda3ade1cd40111f63b78d692929a4bf74f3bb28cc7e2e0e7e21404c",
+            "id": 895790509,
+            "name": "VDGoogle-WebUI-v1.20.zip",
+            "sha256": "58773fe5fda3ade1cd40111f63b78d692929a4bf74f3bb28cc7e2e0e7e21404c",
+            "size": 4991563,
+            "url": "https://github.com/VD171/VD-Google/releases/download/v1.20/VDGoogle-WebUI-v1.20.zip"
+          },
+          "body": "\n- VD Google now covers Google Pay, not just Google Wallet. Google splits payments between the two apps by country, so the Wallet tab shows which payment app is installed (Google Wallet, Google Pay, or both) and reads the per-app payment allowlist verdict Google cached on this device, summarised as whether the device is allowlisted for payments and how many apps were allowed.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.20",
+          "immutable": true,
+          "name": "VD Google v1.20",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. Open the WebUI from your root manager.",
+            "id": "vdgoogle",
+            "minMagisk": "20400",
+            "name": "VD Google",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
+            "version": "v1.20",
+            "versionCode": "102000"
+          },
+          "publishedAt": "2026-12-17T12:42:50Z",
+          "releaseId": 486353964,
+          "tag": "v1.20",
+          "tagCommit": "75bd51841bd53eab1685f4178b82224edbf70042",
+          "version": "v1.20",
+          "versionCode": 102000
+        },
         {
           "asset": {
             "digest": "sha256:d443d47cb4d4dd1306f705f537a46a2c337c021340428346afee84e33dc08575",
@@ -22738,21 +22769,25 @@
         "484939754": {
           "checkedAt": "2026-12-16T14:33:20.408Z",
           "ok": true
+        },
+        "486353964": {
+          "checkedAt": "2026-12-17T12:42:46.442Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:d443d47cb4d4dd1306f705f537a46a2c337c021340428346afee84e33dc08575",
-          "id": 890869886,
-          "name": "VDGoogle-WebUI-v1.19.2.zip",
-          "sha256": "d443d47cb4d4dd1306f705f537a46a2c337c021340428346afee84e33dc08575",
-          "size": 4983043,
-          "url": "https://github.com/VD171/VD-Google/releases/download/v1.19.2/VDGoogle-WebUI-v1.19.2.zip"
+          "digest": "sha256:58773fe5fda3ade1cd40111f63b78d692929a4bf74f3bb28cc7e2e0e7e21404c",
+          "id": 895790509,
+          "name": "VDGoogle-WebUI-v1.20.zip",
+          "sha256": "58773fe5fda3ade1cd40111f63b78d692929a4bf74f3bb28cc7e2e0e7e21404c",
+          "size": 4991563,
+          "url": "https://github.com/VD171/VD-Google/releases/download/v1.20/VDGoogle-WebUI-v1.20.zip"
         },
-        "body": "\n- Fixed: on some root setups the app could wrongly report Google Wallet (and the Gemini-in-Messages components) as not installed, even when they were. It now detects installed apps through the package service, which is reliable across root solutions and matches the WebUI.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.19.2",
+        "body": "\n- VD Google now covers Google Pay, not just Google Wallet. Google splits payments between the two apps by country, so the Wallet tab shows which payment app is installed (Google Wallet, Google Pay, or both) and reads the per-app payment allowlist verdict Google cached on this device, summarised as whether the device is allowlisted for payments and how many apps were allowed.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.20",
         "immutable": true,
-        "name": "VD Google v1.19.2",
+        "name": "VD Google v1.20",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -22761,15 +22796,15 @@
           "minMagisk": "20400",
           "name": "VD Google",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
-          "version": "v1.19.2",
-          "versionCode": "101902"
+          "version": "v1.20",
+          "versionCode": "102000"
         },
-        "publishedAt": "2026-12-16T14:32:53Z",
-        "releaseId": 484939754,
-        "tag": "v1.19.2",
-        "tagCommit": "45d53a696fc67f1a7a9d6362b5595317b6af9e77",
-        "version": "v1.19.2",
-        "versionCode": 101902
+        "publishedAt": "2026-12-17T12:42:50Z",
+        "releaseId": 486353964,
+        "tag": "v1.20",
+        "tagCommit": "75bd51841bd53eab1685f4178b82224edbf70042",
+        "version": "v1.20",
+        "versionCode": 102000
       },
       "stars": {
         "count": 177,
