@@ -1988,8 +1988,8 @@
         "versionCode": 602401
       },
       "stars": {
-        "count": 204,
-        "fetchedAt": "2026-12-16T03:14:44.729Z",
+        "count": 205,
+        "fetchedAt": "2026-12-17T03:42:29.687Z",
         "fullName": "VD171/COPG-VD",
         "repositoryId": 1120312669,
         "verified": "self"
@@ -18045,16 +18045,16 @@
     "rkp_mfr_auto": {
       "content": {
         "blobs": {
-          "README.md": "84ff9dafc778878965fbd7a84865f4712944f30a",
+          "README.md": "e8447be8d38cfd674b668398d504592892ab6bfe",
           "docs/images/apps.png": "17e042ec222843433ec25a34783e6f0d4c844386",
           "docs/images/home.png": "fce1cf0fc6fdcae47d46db1dc6d8f46665f09feb",
           "module.yaml": "feede863ce402683a1d4c4377c1ae913d41567e2",
           "module/webroot/logo.png": "583b9af7c1752ec17518b650725fd333e0f8d90e"
         },
-        "commit": "2a832af11b795c877bd7139b45ee361216787365",
-        "fetchedAt": "2026-12-17T02:50:22.866Z",
+        "commit": "b11aee8d3a6d46e91d48f4e8b9e082f3b002a56f",
+        "fetchedAt": "2026-12-17T03:42:29.687Z",
         "files": {
-          "README.md": "6c71f93fae143f9376f197b20611db838ef6bd5553577bd4cebfce2b98e2c44a",
+          "README.md": "90fa3fbc28bcc20524ebd515a3c17779137d97e9ea0a555e36b3abe7a243bcf4",
           "docs/images/apps.png": "58955fa8e9f755c275a63189af4998b4a92b90f2e39fb41d1980322f15274fa9",
           "docs/images/home.png": "55db73bf273287b00340a15035e0fbacc021d34c2025f4f9a3ca22118af6616d",
           "module.yaml": "47310fe6eb1e62b02d78d7bf2d4b8b5cf9d92fcffc9996569e1388545390118d",
@@ -18066,28 +18066,28 @@
       "fullName": "Najip/RKP-Mfr-Auto-Match",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-17T03:08:23.084Z",
-        "lastSuccessAt": "2026-12-17T03:08:23.084Z",
+        "lastAttemptAt": "2026-12-17T03:42:29.687Z",
+        "lastSuccessAt": "2026-12-17T03:42:29.687Z",
         "message": null,
         "status": "ok"
       },
       "id": "rkp_mfr_auto",
       "installationId": 186418307,
       "maxStableVersionCode": 1799954817,
-      "maxVersionCode": 1799957947,
+      "maxVersionCode": 1799957981,
       "prerelease": {
         "asset": {
-          "digest": "sha256:2ebc2fb4cd8663e20905413984aa2902e537c7911e16ab601621e22b64532d60",
-          "id": 893722398,
-          "name": "rkp-mfr-auto-canary-v0.4.8-08d7b8e.zip",
-          "sha256": "2ebc2fb4cd8663e20905413984aa2902e537c7911e16ab601621e22b64532d60",
-          "size": 555568,
-          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.8-canary-08d7b8e-b199/rkp-mfr-auto-canary-v0.4.8-08d7b8e.zip"
+          "digest": "sha256:ec014ee2e83cebfa680a06b2478faf40cd0ecb71e9fbb123d6c2076fcf28bc30",
+          "id": 893831446,
+          "name": "rkp-mfr-auto-canary-v0.4.8-b11aee8.zip",
+          "sha256": "ec014ee2e83cebfa680a06b2478faf40cd0ecb71e9fbb123d6c2076fcf28bc30",
+          "size": 556321,
+          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.8-canary-b11aee8-b200/rkp-mfr-auto-canary-v0.4.8-b11aee8.zip"
         },
-        "body": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.8-canary-08d7b8e\nversionCode: 1799957947\ncommit: 08d7b8e20f590f229476ddf86d4795bfedaf06be\n",
-        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.8-canary-08d7b8e-b199",
+        "body": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.8-canary-b11aee8\nversionCode: 1799957981\ncommit: b11aee8d3a6d46e91d48f4e8b9e082f3b002a56f\n",
+        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.8-canary-b11aee8-b200",
         "immutable": true,
-        "name": "RKP Manufacturer Auto-Match canary v0.4.8-canary-08d7b8e (build 199)",
+        "name": "RKP Manufacturer Auto-Match canary v0.4.8-canary-b11aee8 (build 200)",
         "prerelease": true,
         "prop": {
           "author": "Najip",
@@ -18095,31 +18095,31 @@
           "id": "rkp_mfr_auto",
           "name": "RKP Manufacturer Auto-Match",
           "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
-          "version": "v0.4.8-canary-08d7b8e",
-          "versionCode": "1799957947",
+          "version": "v0.4.8-canary-b11aee8",
+          "versionCode": "1799957981",
           "webuiIcon": "webroot/logo.png"
         },
-        "publishedAt": "2026-12-17T03:08:02Z",
-        "releaseId": 485774917,
-        "tag": "v0.4.8-canary-08d7b8e-b199",
-        "tagCommit": "08d7b8e20f590f229476ddf86d4795bfedaf06be",
-        "version": "v0.4.8-canary-08d7b8e",
-        "versionCode": 1799957947
+        "publishedAt": "2026-12-17T03:42:02Z",
+        "releaseId": 485801057,
+        "tag": "v0.4.8-canary-b11aee8-b200",
+        "tagCommit": "b11aee8d3a6d46e91d48f4e8b9e082f3b002a56f",
+        "version": "v0.4.8-canary-b11aee8",
+        "versionCode": 1799957981
       },
       "releases": [
         {
           "asset": {
-            "digest": "sha256:2ebc2fb4cd8663e20905413984aa2902e537c7911e16ab601621e22b64532d60",
-            "id": 893722398,
-            "name": "rkp-mfr-auto-canary-v0.4.8-08d7b8e.zip",
-            "sha256": "2ebc2fb4cd8663e20905413984aa2902e537c7911e16ab601621e22b64532d60",
-            "size": 555568,
-            "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.8-canary-08d7b8e-b199/rkp-mfr-auto-canary-v0.4.8-08d7b8e.zip"
+            "digest": "sha256:ec014ee2e83cebfa680a06b2478faf40cd0ecb71e9fbb123d6c2076fcf28bc30",
+            "id": 893831446,
+            "name": "rkp-mfr-auto-canary-v0.4.8-b11aee8.zip",
+            "sha256": "ec014ee2e83cebfa680a06b2478faf40cd0ecb71e9fbb123d6c2076fcf28bc30",
+            "size": 556321,
+            "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.8-canary-b11aee8-b200/rkp-mfr-auto-canary-v0.4.8-b11aee8.zip"
           },
-          "body": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.8-canary-08d7b8e\nversionCode: 1799957947\ncommit: 08d7b8e20f590f229476ddf86d4795bfedaf06be\n",
-          "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.8-canary-08d7b8e-b199",
+          "body": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.8-canary-b11aee8\nversionCode: 1799957981\ncommit: b11aee8d3a6d46e91d48f4e8b9e082f3b002a56f\n",
+          "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.4.8-canary-b11aee8-b200",
           "immutable": true,
-          "name": "RKP Manufacturer Auto-Match canary v0.4.8-canary-08d7b8e (build 199)",
+          "name": "RKP Manufacturer Auto-Match canary v0.4.8-canary-b11aee8 (build 200)",
           "prerelease": true,
           "prop": {
             "author": "Najip",
@@ -18127,16 +18127,16 @@
             "id": "rkp_mfr_auto",
             "name": "RKP Manufacturer Auto-Match",
             "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
-            "version": "v0.4.8-canary-08d7b8e",
-            "versionCode": "1799957947",
+            "version": "v0.4.8-canary-b11aee8",
+            "versionCode": "1799957981",
             "webuiIcon": "webroot/logo.png"
           },
-          "publishedAt": "2026-12-17T03:08:02Z",
-          "releaseId": 485774917,
-          "tag": "v0.4.8-canary-08d7b8e-b199",
-          "tagCommit": "08d7b8e20f590f229476ddf86d4795bfedaf06be",
-          "version": "v0.4.8-canary-08d7b8e",
-          "versionCode": 1799957947
+          "publishedAt": "2026-12-17T03:42:02Z",
+          "releaseId": 485801057,
+          "tag": "v0.4.8-canary-b11aee8-b200",
+          "tagCommit": "b11aee8d3a6d46e91d48f4e8b9e082f3b002a56f",
+          "version": "v0.4.8-canary-b11aee8",
+          "versionCode": 1799957981
         },
         {
           "asset": {
@@ -18985,6 +18985,10 @@
         },
         "485774917": {
           "checkedAt": "2026-12-17T03:08:23.084Z",
+          "ok": true
+        },
+        "485801057": {
+          "checkedAt": "2026-12-17T03:42:29.687Z",
           "ok": true
         }
       },
