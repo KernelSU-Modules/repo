@@ -1744,21 +1744,27 @@
       }
     },
     "tgproxy": {
-      "contentCommit": "082e6079fcf4579604659563c1b391ac67c5ac0f",
+      "contentCommit": "121b5c68c7aa28ad5c063553aeadab843650cca4",
       "fullName": "qiqi66013-spec/ClickFloat",
-      "health": "ok",
+      "health": "error",
       "installation": "present",
       "lastSuccessAt": null,
       "maxVersionCode": null,
-      "message": null,
+      "message": "prop-id-mismatch: module.prop id \"hot_install_helper\" does not equal the registered ID \"tgproxy\".",
       "repositoryId": 1455148573,
       "request": {
-        "checkedAt": "2026-12-17T17:01:49.879Z",
-        "commit": "082e6079fcf4579604659563c1b391ac67c5ac0f",
-        "issues": [],
-        "latestTag": "v3.6-ebpf",
-        "ok": true,
-        "releaseId": 486725977,
+        "checkedAt": "2026-12-17T17:23:35.327Z",
+        "commit": "121b5c68c7aa28ad5c063553aeadab843650cca4",
+        "issues": [
+          {
+            "code": "prop-id-mismatch",
+            "message": "module.prop id \"hot_install_helper\" does not equal the registered ID \"tgproxy\".",
+            "severity": "error"
+          }
+        ],
+        "latestTag": "hotinstall-v1.3",
+        "ok": false,
+        "releaseId": 486756035,
         "repositoryId": 1455148573,
         "submissionId": "zhiqxkfj0y"
       },
