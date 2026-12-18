@@ -12467,17 +12467,48 @@
       "fullName": "yudharn/HyperCool",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-18T11:27:37.805Z",
-        "lastSuccessAt": "2026-12-18T11:27:37.805Z",
+        "lastAttemptAt": "2026-12-18T12:19:11.805Z",
+        "lastSuccessAt": "2026-12-18T12:19:11.805Z",
         "message": null,
         "status": "ok"
       },
       "id": "hypercool",
       "installationId": 179696560,
-      "maxStableVersionCode": 260,
-      "maxVersionCode": 260,
+      "maxStableVersionCode": 261,
+      "maxVersionCode": 261,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:cb56d507d9fca220632ec85355fb9ca0b076e33863b6c957e6e1a1b54a201836",
+            "id": 900965907,
+            "name": "HyperCool_v2.6.1.zip",
+            "sha256": "cb56d507d9fca220632ec85355fb9ca0b076e33863b6c957e6e1a1b54a201836",
+            "size": 950499,
+            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.6.1/HyperCool_v2.6.1.zip"
+          },
+          "body": "\n- New: Optimize new and updated apps (dex2oat), off by default: after you turn it on, only apps installed or updated from then on are compiled, one at a time and without force, after 10 min of screen-off. It uses the Compile mode you pick, the same start limits as Auto optimize apps, and the same result notification. Failed apps are not retried, an app updated again is queued again, and turning it off clears its snapshot so the next start begins fresh.\n- New: Recent activity now shows the result of the new/updated apps optimization (App optimization (new/updated apps, auto)) separately from the weekly one, and Android's own optimizer (Optimize apps, Run now) logs its result too when it finishes, fails or is stopped.\n- New: Android's own optimizer in Optimize apps: Run now starts the dexopt job Android runs by itself while idle and charging (`pm art dexopt-packages -r bg-dexopt`, or `cmd package bg-dexopt-job` on older ROMs), and Clean old files runs `pm art cleanup` to remove compiled files Android no longer needs. They show only when the ROM supports them, stop at 48 °C, at 15% battery without a charger, under 1 GB free storage or after 3 hours, and do not run alongside Optimize apps.\n- New: Smart charge below 80%: on phones with the `smart_chg` switch (Xiaomi), Bypass Charging uses it again whenever the battery is under 80%, instead of staying on `mtbf_current`.\n- Changed: Faster WebUI start: slow readings (idle drain, refresh rates, Monet) run in the background so the page can be tapped right away, and the last idle drain shows at once from cache.\n\n",
+          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.6.1",
+          "immutable": true,
+          "name": "HyperCool v2.6.1",
+          "prerelease": false,
+          "prop": {
+            "author": "Yudharn",
+            "banner": "banner.jpg",
+            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
+            "id": "hypercool",
+            "name": "HyperCool - Heat & Battery Fix",
+            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
+            "version": "v2.6.1",
+            "versionCode": "261"
+          },
+          "publishedAt": "2026-12-18T12:18:22Z",
+          "releaseId": 487849415,
+          "tag": "v2.6.1",
+          "tagCommit": "80ca056584852783b7a5fac0471abc28ca7b6690",
+          "version": "v2.6.1",
+          "versionCode": 261
+        },
         {
           "asset": {
             "digest": "sha256:147757a1dca1fcc05b04fa2f39dadfc4034de4984c5d94655cbd479023804709",
@@ -12756,37 +12787,6 @@
           "tagCommit": "1ebf772227af7de221a134497145131e92341b86",
           "version": "v2.5.2",
           "versionCode": 252
-        },
-        {
-          "asset": {
-            "digest": "sha256:d7818984794ec37b2b6ba8c295e10f56216ded1a96b8a8dc56104c4082a660b1",
-            "id": 811196322,
-            "name": "HyperCool_v2.5.0.zip",
-            "sha256": "d7818984794ec37b2b6ba8c295e10f56216ded1a96b8a8dc56104c4082a660b1",
-            "size": 444000,
-            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.0/HyperCool_v2.5.0.zip"
-          },
-          "body": "\n- New: Wake lock hunter (`wl_hunt`, `wl_hunt_min`) — an app holding a wake lock too long with the screen off loses it until screen-on. Never music, navigation, calls or protected apps.\n- New: Alarm hunter (`alarm_hunt`, `alarm_hunt_rate`) — apps waking the phone too often go to the rare bucket until opened. Clock, calendar and protected apps never.\n- New: Low-battery mode (`low_bat`) — Battery Saver, Data Saver, idle apps to rare and background closed in 4 steps as the battery runs low; all put back on the charger.\n- New: Night Battery Saver (`night_saver`) — Battery Saver between the hours you pick, on battery.\n- New: Heat guard extras — hold busy background apps (`heat_guard_bg`), stop app optimizing on the charger (`heat_guard_dex`), Battery Saver when hot with the screen off (`heat_guard_saver`).\n- New: Fewer alarms in Doze (`alarm_quota`), background drain monitor (`drain_monitor`), clean the not-optimized list (`dozewl_clean`), hibernate never-used apps (`app_hib`), Fast Pair off (`fastpair_off`), slower screen-off Bluetooth scans (`ble_soff`), exact alarms off in Block background apps (`bg_block_exact`).\n- New: Battery history shows hours at 40/45 °C and capacity measured from charges; Battery health adds learned capacity and state of health; drain line shows asleep %.\n- Changed: Heat guard and Cooler charging are no longer experimental.\n- Changed: GPU starts at its lowest level after idle (`gpu_idle_low`), perfmgr off, huge pages off, smaller trace buffer, MTU probing.\n- Changed: Quick presets moved under Recent activity; Max battery adds the new switches; Cool gaming retuned for games (GPU throttling off, no GPU/bus cap, bypass charging).\n- Changed: WebUI grouped by purpose with jump buttons, New tags, shorter explanations, HyperCool colour from the logo.\n- Changed: Recent activity and the bug report include the new features.\n- Fixed: \"Applies after restart\" stuck on Lower refresh rate for chosen apps.\n- No new keeper: everything runs in the existing keepers or once at boot.\n\n",
-          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.0",
-          "immutable": true,
-          "name": "HyperCool v2.5.0",
-          "prerelease": false,
-          "prop": {
-            "author": "Yudharn",
-            "banner": "banner.jpg",
-            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
-            "id": "hypercool",
-            "name": "HyperCool - Heat & Battery Fix",
-            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-            "version": "v2.5.0",
-            "versionCode": "250"
-          },
-          "publishedAt": "2026-11-30T04:58:29Z",
-          "releaseId": 462933779,
-          "tag": "v2.5.0",
-          "tagCommit": "1e58080ba53c58028c00328516c4ed1eaa8643d8",
-          "version": "v2.5.0",
-          "versionCode": 250
         }
       ],
       "repositoryId": 1446403674,
@@ -12940,21 +12940,25 @@
         "477458171": {
           "checkedAt": "2026-12-10T23:28:46.282Z",
           "ok": true
+        },
+        "487849415": {
+          "checkedAt": "2026-12-18T12:19:11.805Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:147757a1dca1fcc05b04fa2f39dadfc4034de4984c5d94655cbd479023804709",
-          "id": 862808317,
-          "name": "HyperCool_v2.6.0.zip",
-          "sha256": "147757a1dca1fcc05b04fa2f39dadfc4034de4984c5d94655cbd479023804709",
-          "size": 919483,
-          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.6.0/HyperCool_v2.6.0.zip"
+          "digest": "sha256:cb56d507d9fca220632ec85355fb9ca0b076e33863b6c957e6e1a1b54a201836",
+          "id": 900965907,
+          "name": "HyperCool_v2.6.1.zip",
+          "sha256": "cb56d507d9fca220632ec85355fb9ca0b076e33863b6c957e6e1a1b54a201836",
+          "size": 950499,
+          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.6.1/HyperCool_v2.6.1.zip"
         },
-        "body": "\n- New: Apply now in the bottom bar applies the settings that can change live, without a reboot: CPU/GPU caps, refresh rate, Heat guard, Cooler charging and Bypass Charging, the screen-off and battery keepers, app lists and buckets, Doze and the other ROM settings. Turning a cap off puts the stock limits back first. Settings that only apply at boot still say \"Restart to apply\".\n- New: Extra logging props off clears more switches: MIUI/HyperOS log levels and debug toggles, vendor kernel/RIL/modem logging, traced perf, StrictMode and ANR reporting.\n- Changed: The Apply now texts are translated in every WebUI language.\n- Fixed: Adaptive refresh rate no longer drops to an auto 30 Hz idle rate, which blanked the screen on some panels.\n- Fixed: The unsaved-changes text in the bottom bar no longer collides with the Save button.\n\n",
-        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.6.0",
+        "body": "\n- New: Optimize new and updated apps (dex2oat), off by default: after you turn it on, only apps installed or updated from then on are compiled, one at a time and without force, after 10 min of screen-off. It uses the Compile mode you pick, the same start limits as Auto optimize apps, and the same result notification. Failed apps are not retried, an app updated again is queued again, and turning it off clears its snapshot so the next start begins fresh.\n- New: Recent activity now shows the result of the new/updated apps optimization (App optimization (new/updated apps, auto)) separately from the weekly one, and Android's own optimizer (Optimize apps, Run now) logs its result too when it finishes, fails or is stopped.\n- New: Android's own optimizer in Optimize apps: Run now starts the dexopt job Android runs by itself while idle and charging (`pm art dexopt-packages -r bg-dexopt`, or `cmd package bg-dexopt-job` on older ROMs), and Clean old files runs `pm art cleanup` to remove compiled files Android no longer needs. They show only when the ROM supports them, stop at 48 °C, at 15% battery without a charger, under 1 GB free storage or after 3 hours, and do not run alongside Optimize apps.\n- New: Smart charge below 80%: on phones with the `smart_chg` switch (Xiaomi), Bypass Charging uses it again whenever the battery is under 80%, instead of staying on `mtbf_current`.\n- Changed: Faster WebUI start: slow readings (idle drain, refresh rates, Monet) run in the background so the page can be tapped right away, and the last idle drain shows at once from cache.\n\n",
+        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.6.1",
         "immutable": true,
-        "name": "HyperCool v2.6.0",
+        "name": "HyperCool v2.6.1",
         "prerelease": false,
         "prop": {
           "author": "Yudharn",
@@ -12963,15 +12967,15 @@
           "id": "hypercool",
           "name": "HyperCool - Heat & Battery Fix",
           "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-          "version": "v2.6.0",
-          "versionCode": "260"
+          "version": "v2.6.1",
+          "versionCode": "261"
         },
-        "publishedAt": "2026-12-10T23:28:26Z",
-        "releaseId": 477458171,
-        "tag": "v2.6.0",
-        "tagCommit": "18c227ea7cdf520b556bb0d8ad1257c03f2dc858",
-        "version": "v2.6.0",
-        "versionCode": 260
+        "publishedAt": "2026-12-18T12:18:22Z",
+        "releaseId": 487849415,
+        "tag": "v2.6.1",
+        "tagCommit": "80ca056584852783b7a5fac0471abc28ca7b6690",
+        "version": "v2.6.1",
+        "versionCode": 261
       },
       "stars": {
         "count": 77,
