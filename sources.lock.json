@@ -25339,17 +25339,79 @@
       "fullName": "LSPosed/LSPosed",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-18T00:11:25.664Z",
-        "lastSuccessAt": "2026-12-18T00:11:25.664Z",
+        "lastAttemptAt": "2026-12-18T04:07:22.614Z",
+        "lastSuccessAt": "2026-12-18T04:07:22.614Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisk_lsposed",
       "installationId": 170198192,
       "maxStableVersionCode": null,
-      "maxVersionCode": null,
-      "prerelease": null,
-      "releases": [],
+      "maxVersionCode": 7980,
+      "prerelease": {
+        "asset": {
+          "digest": "sha256:17d59b59e331016c46082d892ef0879cab067e8c48beaf1644d8c377c4e1a777",
+          "id": 899263486,
+          "name": "LSPosed-v2.2.2-7980-release.zip",
+          "sha256": "17d59b59e331016c46082d892ef0879cab067e8c48beaf1644d8c377c4e1a777",
+          "size": 6153059,
+          "url": "https://github.com/LSPosed/LSPosed/releases/download/ci-7980/LSPosed-v2.2.2-7980-release.zip"
+        },
+        "body": "Rolling automated CI pre-release of LSPosed. Historical CI builds are archived on [@LSPosedArchives](https://t.me/LSPosedArchives).\n\n| Field | Value |\n| --- | --- |\n| **Version** | `v2.2.2` |\n| **Build Number** | `7980` |\n| **Published (UTC)** | 2026-12-18 04:06 UTC |\n\n## Packages & SHA-256 Checksums\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `LSPosed-v2.2.2-7980-release.zip` | 5.87 MiB | `17d59b59e331016c46082d892ef0879cab067e8c48beaf1644d8c377c4e1a777` |\n| `LSPosed-v2.2.2-7980-release-log.zip` | 6.11 MiB | `d9c304d720cab152c6efff8a2f725cbcb1c839bd84790506abe40368cce34e2c` |\n",
+        "htmlUrl": "https://github.com/LSPosed/LSPosed/releases/tag/ci-7980",
+        "immutable": true,
+        "name": "CI Pre-Release — v2.2.2 (7980)",
+        "prerelease": true,
+        "prop": {
+          "actionIcon": "launcher.png",
+          "author": "LSPosed Developers",
+          "description": "Another enhanced implementation of Xposed Framework. Supports Android 9 ~ 17. Requires Zygisk enabled.",
+          "id": "zygisk_lsposed",
+          "name": "LSPosed",
+          "updateJson": "https://lsposed.zip/update.json",
+          "version": "v2.2.2 (7980)",
+          "versionCode": "7980"
+        },
+        "publishedAt": "2026-12-18T04:06:45Z",
+        "releaseId": 487377674,
+        "tag": "ci-7980",
+        "tagCommit": "4813fc2ce9221214fdf0c4f94f717156abbde962",
+        "version": "v2.2.2 (7980)",
+        "versionCode": 7980
+      },
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:17d59b59e331016c46082d892ef0879cab067e8c48beaf1644d8c377c4e1a777",
+            "id": 899263486,
+            "name": "LSPosed-v2.2.2-7980-release.zip",
+            "sha256": "17d59b59e331016c46082d892ef0879cab067e8c48beaf1644d8c377c4e1a777",
+            "size": 6153059,
+            "url": "https://github.com/LSPosed/LSPosed/releases/download/ci-7980/LSPosed-v2.2.2-7980-release.zip"
+          },
+          "body": "Rolling automated CI pre-release of LSPosed. Historical CI builds are archived on [@LSPosedArchives](https://t.me/LSPosedArchives).\n\n| Field | Value |\n| --- | --- |\n| **Version** | `v2.2.2` |\n| **Build Number** | `7980` |\n| **Published (UTC)** | 2026-12-18 04:06 UTC |\n\n## Packages & SHA-256 Checksums\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `LSPosed-v2.2.2-7980-release.zip` | 5.87 MiB | `17d59b59e331016c46082d892ef0879cab067e8c48beaf1644d8c377c4e1a777` |\n| `LSPosed-v2.2.2-7980-release-log.zip` | 6.11 MiB | `d9c304d720cab152c6efff8a2f725cbcb1c839bd84790506abe40368cce34e2c` |\n",
+          "htmlUrl": "https://github.com/LSPosed/LSPosed/releases/tag/ci-7980",
+          "immutable": true,
+          "name": "CI Pre-Release — v2.2.2 (7980)",
+          "prerelease": true,
+          "prop": {
+            "actionIcon": "launcher.png",
+            "author": "LSPosed Developers",
+            "description": "Another enhanced implementation of Xposed Framework. Supports Android 9 ~ 17. Requires Zygisk enabled.",
+            "id": "zygisk_lsposed",
+            "name": "LSPosed",
+            "updateJson": "https://lsposed.zip/update.json",
+            "version": "v2.2.2 (7980)",
+            "versionCode": "7980"
+          },
+          "publishedAt": "2026-12-18T04:06:45Z",
+          "releaseId": 487377674,
+          "tag": "ci-7980",
+          "tagCommit": "4813fc2ce9221214fdf0c4f94f717156abbde962",
+          "version": "v2.2.2 (7980)",
+          "versionCode": 7980
+        }
+      ],
       "repositoryId": 320785435,
       "seen": {
         "43428990": {
@@ -25537,12 +25599,16 @@
           "code": "release-not-immutable",
           "message": "Release ci-7978 is not immutable. Enable release immutability and publish a new release.",
           "ok": false
+        },
+        "487377674": {
+          "checkedAt": "2026-12-18T04:07:22.614Z",
+          "ok": true
         }
       },
       "stable": null,
       "stars": {
-        "count": 26059,
-        "fetchedAt": "2026-12-18T00:11:25.664Z",
+        "count": 26067,
+        "fetchedAt": "2026-12-18T04:07:22.614Z",
         "fullName": "LSPosed/LSPosed",
         "repositoryId": 320785435,
         "verified": "self"
