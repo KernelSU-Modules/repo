@@ -25332,8 +25332,8 @@
       "fullName": "LSPosed/LSPosed",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-18T11:29:35.221Z",
-        "lastSuccessAt": "2026-12-18T11:29:35.221Z",
+        "lastAttemptAt": "2026-12-18T13:54:05.364Z",
+        "lastSuccessAt": "2026-12-18T13:54:05.364Z",
         "message": null,
         "status": "ok"
       },
@@ -25604,12 +25604,18 @@
         "487792349": {
           "checkedAt": "2026-12-18T11:29:35.221Z",
           "ok": true
+        },
+        "487816176": {
+          "checkedAt": "2026-12-18T13:54:05.364Z",
+          "code": "version-not-newer",
+          "message": "versionCode 7982 is already used by the prerelease ci-7982. To promote it, untick \"pre-release\" on that release; otherwise publish a new release with a versionCode above 7982.",
+          "ok": false
         }
       },
       "stable": null,
       "stars": {
-        "count": 26074,
-        "fetchedAt": "2026-12-18T11:29:35.221Z",
+        "count": 26075,
+        "fetchedAt": "2026-12-18T13:54:05.364Z",
         "fullName": "LSPosed/LSPosed",
         "repositoryId": 320785435,
         "verified": "self"
