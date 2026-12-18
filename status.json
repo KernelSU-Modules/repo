@@ -945,21 +945,27 @@
       }
     },
     "hot_install_helper": {
-      "contentCommit": "f23f78088f07dac5563e9b5cf3766f3571ce492d",
+      "contentCommit": "21a5c794283d2967195a55e3f231bd289c4f1d64",
       "fullName": "qiqi66013-spec/SSQ-HotInstall",
-      "health": "ok",
+      "health": "error",
       "installation": "present",
       "lastSuccessAt": null,
       "maxVersionCode": null,
-      "message": null,
+      "message": "release-none: The repository has no published release yet.",
       "repositoryId": 1501052752,
       "request": {
-        "checkedAt": "2026-12-18T14:29:22.156Z",
-        "commit": "f23f78088f07dac5563e9b5cf3766f3571ce492d",
-        "issues": [],
-        "latestTag": "hotinstall-v1.8",
-        "ok": true,
-        "releaseId": 488015234,
+        "checkedAt": "2026-12-18T14:31:08.829Z",
+        "commit": "21a5c794283d2967195a55e3f231bd289c4f1d64",
+        "issues": [
+          {
+            "code": "release-none",
+            "message": "The repository has no published release yet.",
+            "severity": "error"
+          }
+        ],
+        "latestTag": null,
+        "ok": false,
+        "releaseId": null,
         "repositoryId": 1501052752,
         "submissionId": "sk70pvlaa1"
       },
@@ -2079,12 +2085,17 @@
       "fullName": "Dr-TSNG/ZygiskNext",
       "health": "ok",
       "installation": "present",
-      "lastSuccessAt": "2026-12-18T14:29:22.156Z",
+      "lastSuccessAt": "2026-12-18T14:31:08.829Z",
       "maxVersionCode": 880,
-      "message": "stable-unavailable: after transfer, publish the identical stable ZIP (versionCode 880) or a higher stable versionCode.; v1.5.3 (version-not-newer): versionCode 880 was already accepted for this module (the release is gone); versionCodes cannot be reused. Use a versionCode above 880.",
+      "message": null,
       "repositoryId": 594330628,
       "request": null,
-      "stable": null
+      "stable": {
+        "publishedAt": "2026-11-07T16:32:11Z",
+        "tag": "v1.5.3",
+        "version": "1.5.3 (880-22a1bf5-release)",
+        "versionCode": 880
+      }
     }
   },
   "schemaVersion": 1
