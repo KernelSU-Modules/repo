@@ -945,7 +945,7 @@
       }
     },
     "hot_install_helper": {
-      "contentCommit": "ebe4d4676b15bdfa4be5711203cbcde94f0a16de",
+      "contentCommit": "f23f78088f07dac5563e9b5cf3766f3571ce492d",
       "fullName": "qiqi66013-spec/SSQ-HotInstall",
       "health": "ok",
       "installation": "present",
@@ -954,12 +954,12 @@
       "message": null,
       "repositoryId": 1501052752,
       "request": {
-        "checkedAt": "2026-12-18T06:26:01.520Z",
-        "commit": "ebe4d4676b15bdfa4be5711203cbcde94f0a16de",
+        "checkedAt": "2026-12-18T14:29:22.156Z",
+        "commit": "f23f78088f07dac5563e9b5cf3766f3571ce492d",
         "issues": [],
-        "latestTag": "hotinstall-v1.7",
+        "latestTag": "hotinstall-v1.8",
         "ok": true,
-        "releaseId": 487476403,
+        "releaseId": 488015234,
         "repositoryId": 1501052752,
         "submissionId": "sk70pvlaa1"
       },
@@ -1813,7 +1813,7 @@
       }
     },
     "tgproxy": {
-      "contentCommit": "6807897bfe0a56bb98946a2e71bb7ebfc306ac7e",
+      "contentCommit": "5d6d55df0fa4d1335ace6901a5965cf898df7a6d",
       "fullName": "qiqi66013-spec/ClickFloat",
       "health": "ok",
       "installation": "present",
@@ -1822,8 +1822,8 @@
       "message": null,
       "repositoryId": 1455148573,
       "request": {
-        "checkedAt": "2026-12-18T12:32:53.167Z",
-        "commit": "6807897bfe0a56bb98946a2e71bb7ebfc306ac7e",
+        "checkedAt": "2026-12-18T14:29:22.156Z",
+        "commit": "5d6d55df0fa4d1335ace6901a5965cf898df7a6d",
         "issues": [],
         "latestTag": "v3.8-ebpf",
         "ok": true,
@@ -2050,9 +2050,9 @@
       "fullName": "LSPosed/LSPosed",
       "health": "ok",
       "installation": "present",
-      "lastSuccessAt": "2026-12-18T13:54:05.364Z",
+      "lastSuccessAt": "2026-12-18T14:29:22.156Z",
       "maxVersionCode": 7982,
-      "message": null,
+      "message": "v2.2.3 (version-not-newer): versionCode 7982 is already used by the prerelease ci-7982. To promote it, untick \"pre-release\" on that release; otherwise publish a new release with a versionCode above 7982.",
       "repositoryId": 320785435,
       "request": null,
       "stable": null
@@ -2079,9 +2079,9 @@
       "fullName": "Dr-TSNG/ZygiskNext",
       "health": "ok",
       "installation": "present",
-      "lastSuccessAt": "2026-11-25T11:38:39.579Z",
+      "lastSuccessAt": "2026-12-18T14:29:22.156Z",
       "maxVersionCode": 880,
-      "message": "stable-unavailable: the stable release (versionCode 880) was deleted or marked as prerelease and no older release is left; the module is hidden until a release with a versionCode above 880 is published.",
+      "message": "stable-unavailable: after transfer, publish the identical stable ZIP (versionCode 880) or a higher stable versionCode.; v1.5.3 (version-not-newer): versionCode 880 was already accepted for this module (the release is gone); versionCodes cannot be reused. Use a versionCode above 880.",
       "repositoryId": 594330628,
       "request": null,
       "stable": null
