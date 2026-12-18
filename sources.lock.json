@@ -21592,26 +21592,26 @@
       "content": {
         "blobs": {
           "README.md": "fdc2a82a5e051b7aa348ee99c9ab2a78caf54fcd",
-          "docs/screenshots/en/activitylog-dark.png": "c68fe54961d8f9e696e8f5699fa53644058ce23d",
-          "docs/screenshots/en/apps-dark.png": "634781f424dd3126436e014c6286a71ed7bf3f7d",
-          "docs/screenshots/en/destinations-dark.png": "ba28c99475d7aebe4f98ff1df9a6f214f7ddd96f",
-          "docs/screenshots/en/home-dark.png": "4a69fae72f916d43f90b13a31bc2af97ef5e5f13",
-          "docs/screenshots/en/schedule-dark.png": "4b72a64ff49625eb06c8840f84ac057447f51fb9",
-          "docs/screenshots/en/settings-dark.png": "b01a58a300a910a116ad0c176237b0c4a1a1f3df",
+          "docs/screenshots/en/activitylog-dark.png": "65065fe5db64d3b4f8ed436a60e17df1e3244269",
+          "docs/screenshots/en/apps-dark.png": "c7726995decdb4608bde2b0d64aa52a0c1be7e50",
+          "docs/screenshots/en/destinations-dark.png": "252ff7a8b6eff7c5d7f16321cc74d7f0216cae30",
+          "docs/screenshots/en/home-dark.png": "8622d93667a83fd189793879cd94f378da5ad85a",
+          "docs/screenshots/en/schedule-dark.png": "113280808dfcdd94a580eb23f705d07346708c27",
+          "docs/screenshots/en/settings-dark.png": "4557c90d08f824d584efaf2b58ae29c94ee04325",
           "module.yaml": "b13a953b33764a34cd9a5e56d2e4a951d089470c",
           "module/webroot/assets/logo-wordmark.png": "a93405b143f74b61c2b9977aabf041b8a094b721",
           "module/webroot/icon.png": "fb47a13f7dc9280ce34e2847b9f730bd759d6daf"
         },
-        "commit": "9b870341684ad26aea53fbef60d821ec7bc67900",
-        "fetchedAt": "2026-12-18T18:12:45.376Z",
+        "commit": "6e4daba171a43cbf3b7859c90a436492f7743a1c",
+        "fetchedAt": "2026-12-18T18:28:27.575Z",
         "files": {
           "README.md": "8e9c310f8c72956a0ded1b4ac1a6384f95ddf92417779ef48e2a4f1aab102754",
-          "docs/screenshots/en/activitylog-dark.png": "3d29014afa0db6c6cf16020d37233d9debf1610da4780f06947bdba230ed1088",
-          "docs/screenshots/en/apps-dark.png": "d1f498d798535252e549aa8c01ee4cfd90039e49ecbac1e5ba8394fc2f0f7e3c",
-          "docs/screenshots/en/destinations-dark.png": "f5bebb866268ecd1c12794c910cf6b4f306aadbe8371f8c85da81cc170effe3f",
-          "docs/screenshots/en/home-dark.png": "ea53e2edb4707e681c856739785dfa0ccf525c2676f5cc86401ad38afbc325df",
-          "docs/screenshots/en/schedule-dark.png": "63b59371ae754057c55a1d584378fde830881ccdf6f117756f3c40da13a852ba",
-          "docs/screenshots/en/settings-dark.png": "e9b65937537e959decd4f55b2eaeb9b42506afccfa5b1acf136dc900b2e58947",
+          "docs/screenshots/en/activitylog-dark.png": "b4d779068c496cc5e998a3e73758caf6e7d4a924c977338f5f4ff298a7d84bb5",
+          "docs/screenshots/en/apps-dark.png": "8133c9be37bf2641bb3b1a8bbaff04d948d64d70900e9860be0721ed5e4dc48d",
+          "docs/screenshots/en/destinations-dark.png": "70c6d7f2e8ab418c63f7fe90c68894d0e8c90ad1ca26396f54deb2bc67e81b95",
+          "docs/screenshots/en/home-dark.png": "7b477282d1f163322a62c26e17c4e6fc719ea88dd15920e461217b282d88173c",
+          "docs/screenshots/en/schedule-dark.png": "c4ab0023a42f8208fa1d29dc92adabb746d23554335f100253c946c472551500",
+          "docs/screenshots/en/settings-dark.png": "5b7d2764c90e67042b433008899a6d7bec7c1a2daa414a2a20a26584d73b7ddd",
           "module.yaml": "fb01943a24482b461d3633887b556310771cde5b7cec8022266ace06140ea9e9",
           "module/webroot/assets/logo-wordmark.png": "76fb192988a24bc51a852ade1e30419622362813e35c085d83993d0dbefb4afc",
           "module/webroot/icon.png": "e6e869bd4388e380cea8ea8b2419549fc8d6bca71697f8494d2b79bd0e1666a8"
@@ -21622,17 +21622,47 @@
       "fullName": "VD171/VD-Backup",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-18T18:12:45.376Z",
-        "lastSuccessAt": "2026-12-18T18:12:45.376Z",
+        "lastAttemptAt": "2026-12-18T18:28:27.575Z",
+        "lastSuccessAt": "2026-12-18T18:28:27.575Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdbackup",
       "installationId": 186637840,
-      "maxStableVersionCode": 102700,
-      "maxVersionCode": 102700,
+      "maxStableVersionCode": 102800,
+      "maxVersionCode": 102800,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:6e5b17300f96e3b6d42aaf0b609117842ffea8f12e51bf3516c7735e65bf0582",
+            "id": 902446509,
+            "name": "VD-Backup-v1.28-universal-lite.zip",
+            "sha256": "6e5b17300f96e3b6d42aaf0b609117842ffea8f12e51bf3516c7735e65bf0582",
+            "size": 66797986,
+            "url": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-universal-lite.zip"
+          },
+          "body": "Improved:\n\n- The WebUI now uses themed dropdowns everywhere. Every menu matches the app's look in both light and dark themes instead of falling back to the plain system popup.\n\nFixed:\n\n- Language selection now falls back to device detection correctly when the saved language is \"auto\" or an unrecognised code, so the interface no longer risks sticking to the wrong language.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.28",
+          "immutable": true,
+          "name": "VDBackup v1.28",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Full app and data backup & restore.",
+            "id": "vdbackup",
+            "name": "VDBackup",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Backup/main/module/update-universal-lite.json",
+            "version": "v1.28",
+            "versionCode": "102800"
+          },
+          "publishedAt": "2026-12-18T18:28:06Z",
+          "releaseId": 488309826,
+          "tag": "v1.28",
+          "tagCommit": "9b870341684ad26aea53fbef60d821ec7bc67900",
+          "version": "v1.28",
+          "versionCode": 102800
+        },
         {
           "asset": {
             "digest": "sha256:8ab37da4629f845f008f5eec15039ce44ff82e300fc527a497054f46f070d7b8",
@@ -22067,21 +22097,25 @@
         "486697294": {
           "checkedAt": "2026-12-17T16:42:59.697Z",
           "ok": true
+        },
+        "488309826": {
+          "checkedAt": "2026-12-18T18:28:27.575Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:8ab37da4629f845f008f5eec15039ce44ff82e300fc527a497054f46f070d7b8",
-          "id": 896772021,
-          "name": "VD-Backup-v1.27-universal-lite.zip",
-          "sha256": "8ab37da4629f845f008f5eec15039ce44ff82e300fc527a497054f46f070d7b8",
-          "size": 66793718,
-          "url": "https://github.com/VD171/VD-Backup/releases/download/v1.27/VD-Backup-v1.27-universal-lite.zip"
+          "digest": "sha256:6e5b17300f96e3b6d42aaf0b609117842ffea8f12e51bf3516c7735e65bf0582",
+          "id": 902446509,
+          "name": "VD-Backup-v1.28-universal-lite.zip",
+          "sha256": "6e5b17300f96e3b6d42aaf0b609117842ffea8f12e51bf3516c7735e65bf0582",
+          "size": 66797986,
+          "url": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-universal-lite.zip"
         },
-        "body": "New:\n\n- VDBackup now recognises apps that keep their logins behind an Android KeyStore key (AndroidX EncryptedSharedPreferences, flutter_secure_storage, or any app that owns a KeyStore key). Such a backup is marked with a \"KeyStore secrets\" badge, the backup dialog flags it up front, and restoring one tells you plainly that those logins may not come back because the key that unlocks them lives in the device and cannot be backed up. This is a limitation of Android's KeyStore, not a backup failure.\n- KeyStore vault (advanced): back up and restore the device KeyStore itself, the keys behind your app logins, together with the active KeyMint backend's crypto, so those logins can survive a wipe on a software backend (TEESimulator, OhMyKeymint or TrickyStore). The vault is always passphrase-encrypted; a restore refuses if the backend changed (the keys would not decrypt), snapshots the current keystore first so it can be undone, and applies on the next reboot without ever overwriting the live keystore underneath the system.\n- Automatic KeyStore safeguards: a known-good snapshot of the keystore is kept automatically at boot (deduplicated, keep the last few), so a mistake made outside VDBackup, such as switching the KeyMint backend, can be undone by restoring the one from before it. Turn it off in Settings if you prefer.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.27",
+        "body": "Improved:\n\n- The WebUI now uses themed dropdowns everywhere. Every menu matches the app's look in both light and dark themes instead of falling back to the plain system popup.\n\nFixed:\n\n- Language selection now falls back to device detection correctly when the saved language is \"auto\" or an unrecognised code, so the interface no longer risks sticking to the wrong language.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.28",
         "immutable": true,
-        "name": "VDBackup v1.27",
+        "name": "VDBackup v1.28",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -22089,15 +22123,15 @@
           "id": "vdbackup",
           "name": "VDBackup",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Backup/main/module/update-universal-lite.json",
-          "version": "v1.27",
-          "versionCode": "102700"
+          "version": "v1.28",
+          "versionCode": "102800"
         },
-        "publishedAt": "2026-12-17T16:42:58Z",
-        "releaseId": 486697294,
-        "tag": "v1.27",
-        "tagCommit": "3987810bf46d0e5d74df2b9b2094f8d3e34300e9",
-        "version": "v1.27",
-        "versionCode": 102700
+        "publishedAt": "2026-12-18T18:28:06Z",
+        "releaseId": 488309826,
+        "tag": "v1.28",
+        "tagCommit": "9b870341684ad26aea53fbef60d821ec7bc67900",
+        "version": "v1.28",
+        "versionCode": 102800
       },
       "stars": {
         "count": 139,
