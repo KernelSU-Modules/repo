@@ -1535,7 +1535,7 @@
     "COPG-VD": {
       "content": {
         "blobs": {
-          "README.md": "50ff8508eacd004b41f7e945512e3a00dc6cce8f",
+          "README.md": "77b1658c1525d701e1083fbb142e18fa48f42916",
           "docs/screenshots/en/device.png": "4dba4f4f0e1e9650bf430ef43b7b95bdb98b4cbb",
           "docs/screenshots/en/spoofing.png": "ae704a96ae952c52f93c9e78430159530afab014",
           "docs/screenshots/en/system.png": "b51806b6f208e28ad7966211b7e9d4402022ad8a",
@@ -1544,10 +1544,10 @@
           "module.yaml": "aa3f5b98552f6d4d8afa48ee076988f3914db026",
           "module/webroot/icon.png": "49a308b480838015800e0953844c4430ef44b4e3"
         },
-        "commit": "796b07879b5d62d0fc97ce4f974c2c7cb57c0424",
-        "fetchedAt": "2026-12-16T03:14:44.729Z",
+        "commit": "6017abb56f5df045db19da0256ccac39f2756dca",
+        "fetchedAt": "2026-12-19T04:00:06.711Z",
         "files": {
-          "README.md": "a285efc97dc98a44110c34573ee73278e6ace1de2a453b5a33bdd409b53bdebf",
+          "README.md": "bb106ba27477941274ef9b2148c50cc36ef2674dde7df9c3186b2c8260419ce2",
           "docs/screenshots/en/device.png": "716ae004ae8fff0ab98853abd0423d0f1f2e37dfa57a4106aa463c17fa5227fb",
           "docs/screenshots/en/spoofing.png": "1d3918dca4ad59093a83df07e0306ff456c2516c0970ecf378e78637f240d05f",
           "docs/screenshots/en/system.png": "159d6a366bc9c266b3b64933e472c3d67f16727ee251b0cb52b896fdedff79ed",
@@ -1562,17 +1562,49 @@
       "fullName": "VD171/COPG-VD",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-16T03:14:44.729Z",
-        "lastSuccessAt": "2026-12-16T03:14:44.729Z",
+        "lastAttemptAt": "2026-12-19T04:00:06.711Z",
+        "lastSuccessAt": "2026-12-19T04:00:06.711Z",
         "message": null,
         "status": "ok"
       },
       "id": "COPG-VD",
       "installationId": 186637840,
-      "maxStableVersionCode": 602401,
-      "maxVersionCode": 602401,
+      "maxStableVersionCode": 602500,
+      "maxVersionCode": 602500,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:37b38c4502cd8c25d3cfbfb73e2d36d24fd323660708cbb4ee03b574f37c0f75",
+            "id": 904314049,
+            "name": "COPG-VD-v6.25-vd.zip",
+            "sha256": "37b38c4502cd8c25d3cfbfb73e2d36d24fd323660708cbb4ee03b574f37c0f75",
+            "size": 919533,
+            "url": "https://github.com/VD171/COPG-VD/releases/download/v6.25-vd/COPG-VD-v6.25-vd.zip"
+          },
+          "body": "\n- Fix the English label of the build selector, which showed the raw key instead of \"Build\".\n- Fix inconsistent German umlauts across the translations.\n- An unrecognized or \"auto\" language setting now auto-detects the device language instead of falling back to English.\n- The updater config selects (channel, profile, network) now use the same themed dropdown as the rest of the app.\n- The updater no longer offers the non-hardened signature profile, so manifest verification can no longer be weakened by a tap.\n- Internal consistency fixes to the version-spoofing logic.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.25-vd",
+          "immutable": true,
+          "name": "v6.25-vd",
+          "prerelease": false,
+          "prop": {
+            "author": "fork by VD171",
+            "description": "Spoof your device.",
+            "id": "COPG-VD",
+            "minMagisk": "20.4",
+            "name": "COPG-VD",
+            "support": "https://t.me/Priv8_VD",
+            "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
+            "version": "v6.25-vd",
+            "versionCode": "602500"
+          },
+          "publishedAt": "2026-12-19T03:59:40Z",
+          "releaseId": 488758144,
+          "tag": "v6.25-vd",
+          "tagCommit": "6017abb56f5df045db19da0256ccac39f2756dca",
+          "version": "v6.25-vd",
+          "versionCode": 602500
+        },
         {
           "asset": {
             "digest": "sha256:c005649ba46653f88d19f717f1693d7ffe3a29da5e4bb3e1517fd561ee0d190f",
@@ -1953,21 +1985,25 @@
         "483779315": {
           "checkedAt": "2026-12-15T19:37:59.035Z",
           "ok": true
+        },
+        "488758144": {
+          "checkedAt": "2026-12-19T04:00:06.711Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:c005649ba46653f88d19f717f1693d7ffe3a29da5e4bb3e1517fd561ee0d190f",
-          "id": 886803849,
-          "name": "COPG-VD-v6.24.1-vd.zip",
-          "sha256": "c005649ba46653f88d19f717f1693d7ffe3a29da5e4bb3e1517fd561ee0d190f",
-          "size": 916568,
-          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.24.1-vd/COPG-VD-v6.24.1-vd.zip"
+          "digest": "sha256:37b38c4502cd8c25d3cfbfb73e2d36d24fd323660708cbb4ee03b574f37c0f75",
+          "id": 904314049,
+          "name": "COPG-VD-v6.25-vd.zip",
+          "sha256": "37b38c4502cd8c25d3cfbfb73e2d36d24fd323660708cbb4ee03b574f37c0f75",
+          "size": 919533,
+          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.25-vd/COPG-VD-v6.25-vd.zip"
         },
-        "body": "\n- Fix the Fetch Pixel profile selectors: the device and build dropdowns could close themselves the moment the list scrolled, so a long list such as the device picker would not stay open. They now open and scroll normally.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.24.1-vd",
+        "body": "\n- Fix the English label of the build selector, which showed the raw key instead of \"Build\".\n- Fix inconsistent German umlauts across the translations.\n- An unrecognized or \"auto\" language setting now auto-detects the device language instead of falling back to English.\n- The updater config selects (channel, profile, network) now use the same themed dropdown as the rest of the app.\n- The updater no longer offers the non-hardened signature profile, so manifest verification can no longer be weakened by a tap.\n- Internal consistency fixes to the version-spoofing logic.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.25-vd",
         "immutable": true,
-        "name": "v6.24.1-vd",
+        "name": "v6.25-vd",
         "prerelease": false,
         "prop": {
           "author": "fork by VD171",
@@ -1977,15 +2013,15 @@
           "name": "COPG-VD",
           "support": "https://t.me/Priv8_VD",
           "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
-          "version": "v6.24.1-vd",
-          "versionCode": "602401"
+          "version": "v6.25-vd",
+          "versionCode": "602500"
         },
-        "publishedAt": "2026-12-15T19:37:35Z",
-        "releaseId": 483779315,
-        "tag": "v6.24.1-vd",
-        "tagCommit": "8fb4dcd5139be0a4e4a67e920aa097408c8c2a84",
-        "version": "v6.24.1-vd",
-        "versionCode": 602401
+        "publishedAt": "2026-12-19T03:59:40Z",
+        "releaseId": 488758144,
+        "tag": "v6.25-vd",
+        "tagCommit": "6017abb56f5df045db19da0256ccac39f2756dca",
+        "version": "v6.25-vd",
+        "versionCode": 602500
       },
       "stars": {
         "count": 209,
@@ -3269,8 +3305,8 @@
         "versionCode": 5003
       },
       "stars": {
-        "count": 37,
-        "fetchedAt": "2026-12-16T11:30:04.043Z",
+        "count": 38,
+        "fetchedAt": "2026-12-19T04:00:06.711Z",
         "fullName": "yunyu614/AutoPurge-Pro",
         "repositoryId": 1442603685,
         "verified": "self"
@@ -14573,8 +14609,8 @@
         "versionCode": 402001
       },
       "stars": {
-        "count": 678,
-        "fetchedAt": "2026-12-17T15:55:36.747Z",
+        "count": 679,
+        "fetchedAt": "2026-12-19T04:00:06.711Z",
         "fullName": "Tools-cx-app/meta-magic_mount-rs",
         "repositoryId": 1154057975,
         "requested": "Tools-cx-app/meta-magic_mount-rs",
