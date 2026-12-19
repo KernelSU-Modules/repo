@@ -6674,8 +6674,8 @@
         "versionCode": 10700
       },
       "stars": {
-        "count": 22,
-        "fetchedAt": "2026-12-17T00:07:11.083Z",
+        "count": 23,
+        "fetchedAt": "2026-12-19T14:50:46.880Z",
         "fullName": "Infiniti151/acc-with-webui",
         "repositoryId": 1296470014,
         "verified": "self"
@@ -25615,8 +25615,8 @@
         "versionCode": 243
       },
       "stars": {
-        "count": 52,
-        "fetchedAt": "2026-12-18T14:29:22.156Z",
+        "count": 53,
+        "fetchedAt": "2026-12-19T14:50:46.880Z",
         "fullName": "XiaoTong6666/zygisk_fusehide",
         "repositoryId": 1417162951,
         "verified": "self"
@@ -25642,17 +25642,78 @@
       "fullName": "LSPosed/LSPosed",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-19T03:16:08.674Z",
-        "lastSuccessAt": "2026-12-19T03:16:08.674Z",
+        "lastAttemptAt": "2026-12-19T14:50:46.880Z",
+        "lastSuccessAt": "2026-12-19T14:50:46.880Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisk_lsposed",
       "installationId": 170198192,
       "maxStableVersionCode": 7982,
-      "maxVersionCode": 7982,
-      "prerelease": null,
+      "maxVersionCode": 7983,
+      "prerelease": {
+        "asset": {
+          "digest": "sha256:8db506283158ddbf4bd21e80f79fc5f9eef8680955df0d23cff2850ae73a4b64",
+          "id": 906384646,
+          "name": "LSPosed-v2.2.3-7983-release.zip",
+          "sha256": "8db506283158ddbf4bd21e80f79fc5f9eef8680955df0d23cff2850ae73a4b64",
+          "size": 6155021,
+          "url": "https://github.com/LSPosed/LSPosed/releases/download/ci-7983/LSPosed-v2.2.3-7983-release.zip"
+        },
+        "body": "Rolling automated CI pre-release of LSPosed. Historical CI builds are archived on [@LSPosedArchives](https://t.me/LSPosedArchives).\n\n| Field | Value |\n| --- | --- |\n| **Version** | `v2.2.3` |\n| **Build Number** | `7983` |\n| **Published (UTC)** | 2026-12-19 14:50 UTC |\n\n## Packages & SHA-256 Checksums\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `LSPosed-v2.2.3-7983-release.zip` | 5.87 MiB | `8db506283158ddbf4bd21e80f79fc5f9eef8680955df0d23cff2850ae73a4b64` |\n| `LSPosed-v2.2.3-7983-release-log.zip` | 6.12 MiB | `53d1c19ad299bfb1c8f4ade820450bfb39274e43ff41a9fcb5ff5bf5518c353f` |\n",
+        "htmlUrl": "https://github.com/LSPosed/LSPosed/releases/tag/ci-7983",
+        "immutable": true,
+        "name": "CI Pre-Release — v2.2.3 (7983)",
+        "prerelease": true,
+        "prop": {
+          "actionIcon": "launcher.png",
+          "author": "LSPosed Developers",
+          "description": "Another enhanced implementation of Xposed Framework. Supports Android 9 ~ 17. Requires Zygisk enabled.",
+          "id": "zygisk_lsposed",
+          "name": "LSPosed",
+          "updateJson": "https://lsposed.zip/update.json",
+          "version": "v2.2.3 (7983)",
+          "versionCode": "7983"
+        },
+        "publishedAt": "2026-12-19T14:51:01Z",
+        "releaseId": 489171179,
+        "tag": "ci-7983",
+        "tagCommit": "10540a7ef0ab8ae102502b1c387d505163e67aac",
+        "version": "v2.2.3 (7983)",
+        "versionCode": 7983
+      },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:8db506283158ddbf4bd21e80f79fc5f9eef8680955df0d23cff2850ae73a4b64",
+            "id": 906384646,
+            "name": "LSPosed-v2.2.3-7983-release.zip",
+            "sha256": "8db506283158ddbf4bd21e80f79fc5f9eef8680955df0d23cff2850ae73a4b64",
+            "size": 6155021,
+            "url": "https://github.com/LSPosed/LSPosed/releases/download/ci-7983/LSPosed-v2.2.3-7983-release.zip"
+          },
+          "body": "Rolling automated CI pre-release of LSPosed. Historical CI builds are archived on [@LSPosedArchives](https://t.me/LSPosedArchives).\n\n| Field | Value |\n| --- | --- |\n| **Version** | `v2.2.3` |\n| **Build Number** | `7983` |\n| **Published (UTC)** | 2026-12-19 14:50 UTC |\n\n## Packages & SHA-256 Checksums\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `LSPosed-v2.2.3-7983-release.zip` | 5.87 MiB | `8db506283158ddbf4bd21e80f79fc5f9eef8680955df0d23cff2850ae73a4b64` |\n| `LSPosed-v2.2.3-7983-release-log.zip` | 6.12 MiB | `53d1c19ad299bfb1c8f4ade820450bfb39274e43ff41a9fcb5ff5bf5518c353f` |\n",
+          "htmlUrl": "https://github.com/LSPosed/LSPosed/releases/tag/ci-7983",
+          "immutable": true,
+          "name": "CI Pre-Release — v2.2.3 (7983)",
+          "prerelease": true,
+          "prop": {
+            "actionIcon": "launcher.png",
+            "author": "LSPosed Developers",
+            "description": "Another enhanced implementation of Xposed Framework. Supports Android 9 ~ 17. Requires Zygisk enabled.",
+            "id": "zygisk_lsposed",
+            "name": "LSPosed",
+            "updateJson": "https://lsposed.zip/update.json",
+            "version": "v2.2.3 (7983)",
+            "versionCode": "7983"
+          },
+          "publishedAt": "2026-12-19T14:51:01Z",
+          "releaseId": 489171179,
+          "tag": "ci-7983",
+          "tagCommit": "10540a7ef0ab8ae102502b1c387d505163e67aac",
+          "version": "v2.2.3 (7983)",
+          "versionCode": 7983
+        },
         {
           "asset": {
             "digest": "sha256:1851c6e7a7decdb08620ee51377c2afc7051facfcd9a31d385bc7f8097190d31",
@@ -25682,37 +25743,6 @@
           "tag": "v2.2.3",
           "tagCommit": "3ff12546c089a40803642cb826a056f4f75ae6b2",
           "version": "v2.2.3 (7982)",
-          "versionCode": 7982
-        },
-        {
-          "asset": {
-            "digest": "sha256:740e8b6644dfc119f85975410b84636a657e879220c680b8616273eaab06e39c",
-            "id": 900773623,
-            "name": "LSPosed-v2.2.2-7982-release.zip",
-            "sha256": "740e8b6644dfc119f85975410b84636a657e879220c680b8616273eaab06e39c",
-            "size": 6156331,
-            "url": "https://github.com/LSPosed/LSPosed/releases/download/ci-7982/LSPosed-v2.2.2-7982-release.zip"
-          },
-          "body": "Rolling automated CI pre-release of LSPosed. Historical CI builds are archived on [@LSPosedArchives](https://t.me/LSPosedArchives).\n\n| Field | Value |\n| --- | --- |\n| **Version** | `v2.2.2` |\n| **Build Number** | `7982` |\n| **Published (UTC)** | 2026-12-18 11:27 UTC |\n\n## Packages & SHA-256 Checksums\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `LSPosed-v2.2.2-7982-release.zip` | 5.87 MiB | `740e8b6644dfc119f85975410b84636a657e879220c680b8616273eaab06e39c` |\n| `LSPosed-v2.2.2-7982-release-log.zip` | 6.11 MiB | `151b5c02934840c2de0fb74d07e806383ca469d87e21e71ab3b970ed1e2e9e87` |\n",
-          "htmlUrl": "https://github.com/LSPosed/LSPosed/releases/tag/ci-7982",
-          "immutable": true,
-          "name": "CI Pre-Release — v2.2.2 (7982)",
-          "prerelease": true,
-          "prop": {
-            "actionIcon": "launcher.png",
-            "author": "LSPosed Developers",
-            "description": "Another enhanced implementation of Xposed Framework. Supports Android 9 ~ 17. Requires Zygisk enabled.",
-            "id": "zygisk_lsposed",
-            "name": "LSPosed",
-            "updateJson": "https://lsposed.zip/update.json",
-            "version": "v2.2.2 (7982)",
-            "versionCode": "7982"
-          },
-          "publishedAt": "2026-12-18T11:30:00Z",
-          "releaseId": 487792349,
-          "tag": "ci-7982",
-          "tagCommit": "3ff12546c089a40803642cb826a056f4f75ae6b2",
-          "version": "v2.2.2 (7982)",
           "versionCode": 7982
         }
       ],
@@ -25919,6 +25949,10 @@
         "487816176": {
           "checkedAt": "2026-12-18T14:38:03.794Z",
           "ok": true
+        },
+        "489171179": {
+          "checkedAt": "2026-12-19T14:50:46.880Z",
+          "ok": true
         }
       },
       "stable": {
@@ -25953,8 +25987,8 @@
         "versionCode": 7982
       },
       "stars": {
-        "count": 26110,
-        "fetchedAt": "2026-12-19T03:14:20.814Z",
+        "count": 26142,
+        "fetchedAt": "2026-12-19T14:50:46.880Z",
         "fullName": "LSPosed/LSPosed",
         "repositoryId": 320785435,
         "verified": "self"
@@ -26585,8 +26619,8 @@
         "versionCode": 880
       },
       "stars": {
-        "count": 11559,
-        "fetchedAt": "2026-12-18T14:29:22.156Z",
+        "count": 11581,
+        "fetchedAt": "2026-12-19T14:50:46.880Z",
         "fullName": "Dr-TSNG/ZygiskNext",
         "repositoryId": 594330628,
         "verified": "self"
