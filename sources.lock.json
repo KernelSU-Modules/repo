@@ -15346,16 +15346,16 @@
     "magisk-netbird": {
       "content": {
         "blobs": {
-          "README.md": "65a1f593cfc7afdf2273844569254f8b44888888",
+          "README.md": "c1ff62bbd7f960466792a661072ed56e6a61a18e",
           "assets/icon.png": "4b5299236cdfdf9e533636d5a53e4b2f196c27f7",
           "docs/kernelsu-webui.jpg": "9825995bd7adb3e3a178f1df4984799f3693c182",
           "docs/netbird-logo.png": "1b2405c07e06ec4e2599fc6f205ba962c6697316",
           "module.yaml": "e491f2a4b509f8247fac72d805d497c51b4ac59b"
         },
-        "commit": "0d2e2270d345462a0dd67a17ca5b39f23dcd0124",
-        "fetchedAt": "2026-12-19T18:58:16.661Z",
+        "commit": "22f19c86339d41d86443d82b33dfdfa3e3f72bbf",
+        "fetchedAt": "2026-12-19T19:15:59.245Z",
         "files": {
-          "README.md": "27eef0cdf84c7338123caf30b003a83902e4b31b41f8b76a64c6bbe9cfd695d1",
+          "README.md": "ae3a058c5db82d3e7758cd88b71915f8ef343ff966826c81a718677c220f778a",
           "assets/icon.png": "f02f1e5d4edd4fbef8420d768a555b23a179bf24a86413714d03e409598e136e",
           "docs/kernelsu-webui.jpg": "b069466f6ded92b6db727f80aa54f1aff33418b9a2d0ec59c7d56f4f25b4ce6f",
           "docs/netbird-logo.png": "33d92428742e9c48b58cbb7b62cdd00987c73e37211ab890a0f721c8b35a1dec",
@@ -15367,17 +15367,48 @@
       "fullName": "ahsaboy/magisk-netbird",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-19T19:00:00.859Z",
-        "lastSuccessAt": "2026-12-19T19:00:00.859Z",
+        "lastAttemptAt": "2026-12-19T19:15:59.245Z",
+        "lastSuccessAt": "2026-12-19T19:15:59.245Z",
         "message": null,
         "status": "ok"
       },
       "id": "magisk-netbird",
       "installationId": 171209105,
-      "maxStableVersionCode": 10505,
-      "maxVersionCode": 10505,
+      "maxStableVersionCode": 10506,
+      "maxVersionCode": 10506,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:60e966d9d4f5f76d0777e9ced15d0914622eb6440c669bd22bd1281f1cf307d3",
+            "id": 907352943,
+            "name": "magisk-netbird-10506-v1.5.6-0.85.2.zip",
+            "sha256": "60e966d9d4f5f76d0777e9ced15d0914622eb6440c669bd22bd1281f1cf307d3",
+            "size": 3792392,
+            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.6/magisk-netbird-10506-v1.5.6-0.85.2.zip"
+          },
+          "body": "## v1.5.6 — NetBird v0.85.2\n- Improved mirror fallback when the installer downloads the pinned NetBird binary: added more built-in public GitHub proxy mirrors and optional custom mirrors in `/data/adb/netbird/mirrors` (one prefix or `{url}` template per line; `#` comments). Every attempt is still verified against the SHA-256 checksums embedded in the module package.\n- 完善安装器下载固定版本 NetBird 二进制时的镜像回退：增加多个内置公共 GitHub 加速镜像，并支持在 `/data/adb/netbird/mirrors` 配置自定义镜像（每行一个前缀或包含 `{url}` 的模板，`#` 开头为注释）；所有下载源仍会使用包内 SHA-256 校验和验证。\n",
+          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.6",
+          "immutable": true,
+          "name": "v1.5.6",
+          "prerelease": false,
+          "prop": {
+            "author": "ahsaboy",
+            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
+            "id": "magisk-netbird",
+            "minMagisk": "20400",
+            "name": "Magisk NetBird",
+            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
+            "version": "v1.5.6-0.85.2",
+            "versionCode": "10506"
+          },
+          "publishedAt": "2026-12-19T19:15:33Z",
+          "releaseId": 489372556,
+          "tag": "v1.5.6",
+          "tagCommit": "770233cace6977ec85079b03763f70e78a42e001",
+          "version": "v1.5.6-0.85.2",
+          "versionCode": 10506
+        },
         {
           "asset": {
             "digest": "sha256:6d1e8a941df7498b6a637f0cd846e475df8007feb715ecb2b2ad7f4b75751abf",
@@ -15656,37 +15687,6 @@
           "tagCommit": "7d68b17b5fdc7357b838638fbfa10b86b8932301",
           "version": "v1.4.11-0.81.5",
           "versionCode": 10411
-        },
-        {
-          "asset": {
-            "digest": "sha256:37d92573e10d92c255c5cc45795a95d057db86787ff0ca08ea7051694a22f553",
-            "id": 670180301,
-            "name": "magisk-netbird-10410-v1.4.10-0.81.3.zip",
-            "sha256": "37d92573e10d92c255c5cc45795a95d057db86787ff0ca08ea7051694a22f553",
-            "size": 45073244,
-            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.10/magisk-netbird-10410-v1.4.10-0.81.3.zip"
-          },
-          "body": "## v1.4.10 — NetBird v0.81.3\n- Optimized the status watcher: one shared `status --json` call per cycle (was up to three netbird CLI spawns) with the module.prop description now parsed from JSON, and an idle mode while the client is disconnected — route re-checks and watchdog restarts are skipped and the cycle relaxes to `NB_IDLE_UPDATE_INTERVAL` (default 300s), so a downed client costs almost nothing. `webui up` starts a dead daemon on demand (detached, with auto-connect) and refreshes underlay routes immediately on reconnect.\n- Added confirmed connection controls to the WebUI overview: Reconnect/Disconnect (fast daemon-IPC `up`/`down` reusing persisted flags) and Start/Stop daemon. Daemon lifecycle runs detached (`nohup`) with the page polling status, so closing the WebUI cannot interrupt it; every control requires a confirmation dialog. New fixed `webui` service actions: `up`, `down`, `daemon-start`, `daemon-stop`.\n- Fixed the WebUI misreading a disconnected client as a stopped daemon: netbird's `daemonStatus` reports the connection state, so the page now tracks process state and connection state separately. After `webui down` the banner shows \"disconnected\" (with the stop/start controls intact) instead of switching to the start-daemon card; Connect/Disconnect buttons disable according to the current connection state and a needs-login state is surfaced.\n- Restyled WebUI notices as centered translucent-gray toasts with rounded corners.\n- Silenced the 5-second refresh cooldown on implicit loads (tab switches no longer pop an \"updated recently\" toast), deduplicated concurrent identical commands, and added a background Networks prefetch so the first Networks view renders instantly.\n- Tab switches now render the destination view with its loading placeholder first and defer the data read until the slide transition finishes (240ms), removing the animation stutter caused by firing the root-command bridge mid-transition; stale timers are ignored when switching again quickly.\n- Fixed the English \"Refresh system routes\"/\"Refresh runtime rules\" labels overflowing their two-column action buttons (shortened copy plus wrapping allowed in the action grid).\n- Implicit-load failures now surface in-page instead of as toasts: Networks shows an error placeholder with retry, diagnostics show the error in the output area, and status-bridge errors appear as a detail line inside the banner. Toasts are reserved for explicit switch/confirm actions.\n- When the daemon is stopped, views drop cached rows and show a \"daemon is stopped\" placeholder (Networks and Peers), and no doomed read commands are fired; the Networks cache is invalidated the moment status reports the daemon stopped, so stale rows never survive inside the 5-second cooldown.\n- A running-but-disconnected client no longer triggers the raw \"failed to list network: not connected\" error: Networks shows a friendly not-connected placeholder (or a connecting indicator), the route rows and bulk enable/disable actions are hidden outside the healthy state, and the doomed `networks list` call is skipped; remaining error messages drop the CLI's \"Error: \" prefix.\n- Fixed the watchdog restart path: `kill \"$pid\"2>/dev/null` was missing a space, so TERM/KILL targeted a nonexistent PID and a wedged daemon was never actually killed before the restart attempt.\n- Deduplicated the busybox-timeout wrappers in the status watcher (`nb_with_timeout`) and made `client_cmd` delegate to `webui_client`.\n- Removed the WebUI forwarding-rules view: NetBird dropped the `forwarding` CLI command in v0.81.0 together with management-side ingress ports, so the view always failed with `unknown command \"forwarding\"`.\n- The `webui forwarding` service action now returns an explicit \"no longer available in NetBird v0.81.0+\" error instead of passing the raw CLI failure through, so stale cached WebUI pages show a clear message.\n- The Networks view now shows a loading state while retrying after a failed load, matching the removed forwarding view's behavior.\n- Moved the WebUI bridge sources (`view-model.mjs`, `kernelsu.js`) out of `module/webroot/` into `ui/src/`, so the shipped webroot contains only build output; removed the duplicate `ui/src/lib/utils.ts` and two unused i18n strings.\n- Install-time extraction now skips the `update.json` / `updates/*.json` download manifests (managers fetch updates via the `updateJson` URL in `module.prop`, so the copies in `MODPATH` were dead weight).\n",
-          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.4.10",
-          "immutable": true,
-          "name": "v1.4.10",
-          "prerelease": false,
-          "prop": {
-            "author": "ahsaboy",
-            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
-            "id": "magisk-netbird",
-            "minMagisk": "20400",
-            "name": "Magisk NetBird",
-            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-            "version": "v1.4.10-0.81.3",
-            "versionCode": "10410"
-          },
-          "publishedAt": "2026-10-23T19:37:11Z",
-          "releaseId": 422240534,
-          "tag": "v1.4.10",
-          "tagCommit": "556716b9914710cb333bf4d6b851a7cd94866c2b",
-          "version": "v1.4.10-0.81.3",
-          "versionCode": 10410
         }
       ],
       "repositoryId": 1274372941,
@@ -15826,21 +15826,25 @@
         "489359671": {
           "checkedAt": "2026-12-19T19:00:00.859Z",
           "ok": true
+        },
+        "489372556": {
+          "checkedAt": "2026-12-19T19:15:59.245Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:6d1e8a941df7498b6a637f0cd846e475df8007feb715ecb2b2ad7f4b75751abf",
-          "id": 907295432,
-          "name": "magisk-netbird-10505-v1.5.5-0.85.2.zip",
-          "sha256": "6d1e8a941df7498b6a637f0cd846e475df8007feb715ecb2b2ad7f4b75751abf",
-          "size": 3791778,
-          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.5/magisk-netbird-10505-v1.5.5-0.85.2.zip"
+          "digest": "sha256:60e966d9d4f5f76d0777e9ced15d0914622eb6440c669bd22bd1281f1cf307d3",
+          "id": 907352943,
+          "name": "magisk-netbird-10506-v1.5.6-0.85.2.zip",
+          "sha256": "60e966d9d4f5f76d0777e9ced15d0914622eb6440c669bd22bd1281f1cf307d3",
+          "size": 3792392,
+          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.6/magisk-netbird-10506-v1.5.6-0.85.2.zip"
         },
-        "body": "## v1.5.5 — NetBird v0.85.2\n- Added per-architecture release packages and code-only (\"thin\") releases: when NetBird is unchanged, packages omit the NetBird binary and the installer reuses a matching installed binary or downloads the pinned version with SHA-256 verification (with mirror fallback). Releases that update NetBird still bundle the matching architecture binary, and a universal code-only ZIP remains available for KernelSU Modules.\n- Moved version numbers into the single-source `VERSIONS` file (`tools/version.sh sync`/`check`); the release workflow validates the tag and sync state, derives `versionCode`, and generates update manifests automatically.\n- Added installer and version-sync test coverage; fixed minute-boundary flakiness in the automation test.\n- 新增按架构发布包和仅代码（瘦身）发布包：NetBird 未更新时不再附带 NetBird 二进制，安装器会复用已安装且版本匹配的二进制，或按固定版本下载并校验 SHA-256（支持镜像回退）；更新 NetBird 的版本仍附带对应架构二进制，同时保留通用仅代码包供 KernelSU Modules 使用。\n- 版本号统一由 `VERSIONS` 单一来源管理（`tools/version.sh sync`/`check`）；发布 workflow 会校验 tag 与同步状态、自动推导 `versionCode` 并生成更新清单。\n- 新增安装器与版本同步测试覆盖，并修复自动化测试在分钟边界偶发失败的问题。\n",
-        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.5",
+        "body": "## v1.5.6 — NetBird v0.85.2\n- Improved mirror fallback when the installer downloads the pinned NetBird binary: added more built-in public GitHub proxy mirrors and optional custom mirrors in `/data/adb/netbird/mirrors` (one prefix or `{url}` template per line; `#` comments). Every attempt is still verified against the SHA-256 checksums embedded in the module package.\n- 完善安装器下载固定版本 NetBird 二进制时的镜像回退：增加多个内置公共 GitHub 加速镜像，并支持在 `/data/adb/netbird/mirrors` 配置自定义镜像（每行一个前缀或包含 `{url}` 的模板，`#` 开头为注释）；所有下载源仍会使用包内 SHA-256 校验和验证。\n",
+        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.6",
         "immutable": true,
-        "name": "v1.5.5",
+        "name": "v1.5.6",
         "prerelease": false,
         "prop": {
           "author": "ahsaboy",
@@ -15849,15 +15853,15 @@
           "minMagisk": "20400",
           "name": "Magisk NetBird",
           "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-          "version": "v1.5.5-0.85.2",
-          "versionCode": "10505"
+          "version": "v1.5.6-0.85.2",
+          "versionCode": "10506"
         },
-        "publishedAt": "2026-12-19T18:58:52Z",
-        "releaseId": 489359671,
-        "tag": "v1.5.5",
-        "tagCommit": "0d2e2270d345462a0dd67a17ca5b39f23dcd0124",
-        "version": "v1.5.5-0.85.2",
-        "versionCode": 10505
+        "publishedAt": "2026-12-19T19:15:33Z",
+        "releaseId": 489372556,
+        "tag": "v1.5.6",
+        "tagCommit": "770233cace6977ec85079b03763f70e78a42e001",
+        "version": "v1.5.6-0.85.2",
+        "versionCode": 10506
       },
       "stars": {
         "count": 13,
