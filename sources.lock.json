@@ -7143,17 +7143,46 @@
       "fullName": "lihenggui/ADBlocker",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-19T18:56:40.820Z",
-        "lastSuccessAt": "2026-12-19T18:56:40.820Z",
+        "lastAttemptAt": "2026-12-19T21:12:36.946Z",
+        "lastSuccessAt": "2026-12-19T21:12:36.946Z",
         "message": null,
         "status": "ok"
       },
       "id": "adblocker",
       "installationId": 183938023,
-      "maxStableVersionCode": 24,
-      "maxVersionCode": 24,
+      "maxStableVersionCode": 25,
+      "maxVersionCode": 25,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d735deca95c0a27ee5c6ed5cb0912433ea159b169ca93c47dda31ab59f960bb4",
+            "id": 907731824,
+            "name": "adblocker-v0.1.24.apk.zip",
+            "sha256": "d735deca95c0a27ee5c6ed5cb0912433ea159b169ca93c47dda31ab59f960bb4",
+            "size": 24416106,
+            "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.24/adblocker-v0.1.24.apk.zip"
+          },
+          "body": "## What's Changed\n* Rewrite DNS-over-HTTPS queries in place inside decrypted connections by @My-Responsitories in https://github.com/lihenggui/ADBlocker/pull/171\n* Use xt_bpf maps for root-mode packet and DNS capture by @My-Responsitories in https://github.com/lihenggui/ADBlocker/pull/173\n* Harden DoH filtering and xt_bpf fallback edge cases by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/181\n* Update Russian translation and add Russian README/SECURITY by @tommynok in https://github.com/lihenggui/ADBlocker/pull/184\n* Improve filters subscriptions, exclusions inspection, and activity app filtering by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/185\n* Make pause and resume respond immediately without redundant app reloads by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/186\n\n## New Contributors\n* @tommynok made their first contribution in https://github.com/lihenggui/ADBlocker/pull/184\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.23...v0.1.24",
+          "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.24",
+          "immutable": true,
+          "name": "v0.1.24",
+          "prerelease": false,
+          "prop": {
+            "author": "Mercury Li",
+            "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
+            "id": "adblocker",
+            "name": "ADBlocker",
+            "version": "v0.1.24",
+            "versionCode": "25"
+          },
+          "publishedAt": "2026-12-19T21:12:16Z",
+          "releaseId": 489453503,
+          "tag": "v0.1.24",
+          "tagCommit": "d27b2279b4222e8fd5d096a915471900705e07d3",
+          "version": "v0.1.24",
+          "versionCode": 25
+        },
         {
           "asset": {
             "digest": "sha256:8eb404c9a55d847cfbb6d51ad34be7be753207d2003e394bdcda0c479488c5be",
@@ -7510,36 +7539,40 @@
         "485420765": {
           "checkedAt": "2026-12-16T20:29:56.862Z",
           "ok": true
+        },
+        "489453503": {
+          "checkedAt": "2026-12-19T21:12:36.946Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:8eb404c9a55d847cfbb6d51ad34be7be753207d2003e394bdcda0c479488c5be",
-          "id": 892325486,
-          "name": "adblocker-v0.1.23.apk.zip",
-          "sha256": "8eb404c9a55d847cfbb6d51ad34be7be753207d2003e394bdcda0c479488c5be",
-          "size": 24071518,
-          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.23/adblocker-v0.1.23.apk.zip"
+          "digest": "sha256:d735deca95c0a27ee5c6ed5cb0912433ea159b169ca93c47dda31ab59f960bb4",
+          "id": 907731824,
+          "name": "adblocker-v0.1.24.apk.zip",
+          "sha256": "d735deca95c0a27ee5c6ed5cb0912433ea159b169ca93c47dda31ab59f960bb4",
+          "size": 24416106,
+          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.24/adblocker-v0.1.24.apk.zip"
         },
-        "body": "## What's Changed\n* Report why the module could not stop a process by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/178\n* Tighten R8 keep rules and verify obfuscated Xposed entry points by @My-Responsitories in https://github.com/lihenggui/ADBlocker/pull/172\n* Coordinate certificate store mounts across all cgroup roots by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/179\n\n## New Contributors\n* @My-Responsitories made their first contribution in https://github.com/lihenggui/ADBlocker/pull/172\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.22...v0.1.23",
-        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.23",
+        "body": "## What's Changed\n* Rewrite DNS-over-HTTPS queries in place inside decrypted connections by @My-Responsitories in https://github.com/lihenggui/ADBlocker/pull/171\n* Use xt_bpf maps for root-mode packet and DNS capture by @My-Responsitories in https://github.com/lihenggui/ADBlocker/pull/173\n* Harden DoH filtering and xt_bpf fallback edge cases by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/181\n* Update Russian translation and add Russian README/SECURITY by @tommynok in https://github.com/lihenggui/ADBlocker/pull/184\n* Improve filters subscriptions, exclusions inspection, and activity app filtering by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/185\n* Make pause and resume respond immediately without redundant app reloads by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/186\n\n## New Contributors\n* @tommynok made their first contribution in https://github.com/lihenggui/ADBlocker/pull/184\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.23...v0.1.24",
+        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.24",
         "immutable": true,
-        "name": "v0.1.23",
+        "name": "v0.1.24",
         "prerelease": false,
         "prop": {
           "author": "Mercury Li",
           "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
           "id": "adblocker",
           "name": "ADBlocker",
-          "version": "v0.1.23",
-          "versionCode": "24"
+          "version": "v0.1.24",
+          "versionCode": "25"
         },
-        "publishedAt": "2026-12-16T20:29:30Z",
-        "releaseId": 485420765,
-        "tag": "v0.1.23",
-        "tagCommit": "a2c078a3a1b520c31e8454a1e99e359fbe0113c1",
-        "version": "v0.1.23",
-        "versionCode": 24
+        "publishedAt": "2026-12-19T21:12:16Z",
+        "releaseId": 489453503,
+        "tag": "v0.1.24",
+        "tagCommit": "d27b2279b4222e8fd5d096a915471900705e07d3",
+        "version": "v0.1.24",
+        "versionCode": 25
       },
       "stars": {
         "count": 62,
