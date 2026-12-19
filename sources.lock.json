@@ -8911,17 +8911,47 @@
       "fullName": "lihenggui/bigbrother",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-18T21:48:58.381Z",
-        "lastSuccessAt": "2026-12-18T21:48:58.381Z",
+        "lastAttemptAt": "2026-12-19T20:34:02.537Z",
+        "lastSuccessAt": "2026-12-19T20:34:02.537Z",
         "message": null,
         "status": "ok"
       },
       "id": "big_brother",
       "installationId": 183938023,
-      "maxStableVersionCode": 20,
-      "maxVersionCode": 20,
+      "maxStableVersionCode": 21,
+      "maxVersionCode": 21,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:2f30c9ca79694ae132d0f72020fae2ef40fe78a34cdf99396e5b0907d1d5cc20",
+            "id": 907605529,
+            "name": "big_brother-v0.7.3.apk.zip",
+            "sha256": "2f30c9ca79694ae132d0f72020fae2ef40fe78a34cdf99396e5b0907d1d5cc20",
+            "size": 11381856,
+            "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.3/big_brother-v0.7.3.apk.zip"
+          },
+          "body": "## What's Changed\n* Allow photos and videos while isolating storage by @lihenggui in https://github.com/lihenggui/bigbrother/pull/331\n* Reconcile stale runtime-permission app op modes on Android 15+ by @lihenggui in https://github.com/lihenggui/bigbrother/pull/333\n* Release v0.7.3 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/334\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.2...v0.7.3",
+          "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.7.3",
+          "immutable": true,
+          "name": "v0.7.3",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon.png",
+            "author": "Mercury Li",
+            "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
+            "id": "big_brother",
+            "name": "Big Brother",
+            "version": "v0.7.3",
+            "versionCode": "21"
+          },
+          "publishedAt": "2026-12-19T20:33:20Z",
+          "releaseId": 489426760,
+          "tag": "v0.7.3",
+          "tagCommit": "17f64d5bc2926a73a34439fe94d890a74e3ed885",
+          "version": "v0.7.3",
+          "versionCode": 21
+        },
         {
           "asset": {
             "digest": "sha256:1c4949f665597845dab70c71ef5b618cf63894a20ade771a5191318293a5de85",
@@ -9195,21 +9225,25 @@
         "488514307": {
           "checkedAt": "2026-12-18T21:48:58.381Z",
           "ok": true
+        },
+        "489426760": {
+          "checkedAt": "2026-12-19T20:34:02.537Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:1c4949f665597845dab70c71ef5b618cf63894a20ade771a5191318293a5de85",
-          "id": 903166967,
-          "name": "big_brother-v0.7.2.apk.zip",
-          "sha256": "1c4949f665597845dab70c71ef5b618cf63894a20ade771a5191318293a5de85",
-          "size": 11372980,
-          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.2/big_brother-v0.7.2.apk.zip"
+          "digest": "sha256:2f30c9ca79694ae132d0f72020fae2ef40fe78a34cdf99396e5b0907d1d5cc20",
+          "id": 907605529,
+          "name": "big_brother-v0.7.3.apk.zip",
+          "sha256": "2f30c9ca79694ae132d0f72020fae2ef40fe78a34cdf99396e5b0907d1d5cc20",
+          "size": 11381856,
+          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.3/big_brother-v0.7.3.apk.zip"
         },
-        "body": "## What's Changed\n* Prepare reproducible builds and Fastlane metadata for F-Droid by @lihenggui in https://github.com/lihenggui/bigbrother/pull/327\n* Read app directories through PID 1 on removal and preserve net_names coverage by @lihenggui in https://github.com/lihenggui/bigbrother/pull/328\n* Release v0.7.2 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/329\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.1...v0.7.2",
-        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.7.2",
+        "body": "## What's Changed\n* Allow photos and videos while isolating storage by @lihenggui in https://github.com/lihenggui/bigbrother/pull/331\n* Reconcile stale runtime-permission app op modes on Android 15+ by @lihenggui in https://github.com/lihenggui/bigbrother/pull/333\n* Release v0.7.3 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/334\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.2...v0.7.3",
+        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.7.3",
         "immutable": true,
-        "name": "v0.7.2",
+        "name": "v0.7.3",
         "prerelease": false,
         "prop": {
           "actionIcon": "icon.png",
@@ -9217,19 +9251,19 @@
           "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
           "id": "big_brother",
           "name": "Big Brother",
-          "version": "v0.7.2",
-          "versionCode": "20"
+          "version": "v0.7.3",
+          "versionCode": "21"
         },
-        "publishedAt": "2026-12-18T21:48:38Z",
-        "releaseId": 488514307,
-        "tag": "v0.7.2",
-        "tagCommit": "72979eb757ac8fa7edcf75e9e5982bb30bac910f",
-        "version": "v0.7.2",
-        "versionCode": 20
+        "publishedAt": "2026-12-19T20:33:20Z",
+        "releaseId": 489426760,
+        "tag": "v0.7.3",
+        "tagCommit": "17f64d5bc2926a73a34439fe94d890a74e3ed885",
+        "version": "v0.7.3",
+        "versionCode": 21
       },
       "stars": {
-        "count": 27,
-        "fetchedAt": "2026-12-18T21:34:10.127Z",
+        "count": 30,
+        "fetchedAt": "2026-12-19T20:34:02.537Z",
         "fullName": "lihenggui/bigbrother",
         "repositoryId": 1459530172,
         "verified": "self"
@@ -15336,8 +15370,8 @@
         "versionCode": 249
       },
       "stars": {
-        "count": 100,
-        "fetchedAt": "2026-12-16T11:30:04.043Z",
+        "count": 101,
+        "fetchedAt": "2026-12-19T20:34:02.537Z",
         "fullName": "vincentng295/Magic_V2Ray",
         "repositoryId": 1256102852,
         "verified": "self"
