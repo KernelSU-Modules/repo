@@ -25863,17 +25863,47 @@
       "fullName": "VeryBaaad/ZNNext",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-14T13:16:23.634Z",
-        "lastSuccessAt": "2026-12-14T13:16:23.634Z",
+        "lastAttemptAt": "2026-12-19T09:26:53.982Z",
+        "lastSuccessAt": "2026-12-19T09:26:53.982Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisknextsu",
       "installationId": 191972712,
-      "maxStableVersionCode": 540,
-      "maxVersionCode": 540,
+      "maxStableVersionCode": 552,
+      "maxVersionCode": 552,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:f30f7c1d843d08f6c14fe98d4ea4e7021225386fed41191f0dde7864bbc6d675",
+            "id": 905280044,
+            "name": "ZNNext-v3.1.1-552-df7ef76-release.zip",
+            "sha256": "f30f7c1d843d08f6c14fe98d4ea4e7021225386fed41191f0dde7864bbc6d675",
+            "size": 7985606,
+            "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.1/ZNNext-v3.1.1-552-df7ef76-release.zip"
+          },
+          "body": "## What's Changed\n* chore(deps): bump the crates group in /daemon with 2 updates by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/286\n* chore(deps-dev): bump vue-tsc from 3.3.14 to 3.4.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/285\n* chore(deps-dev): bump @types/node from 26.6.11 to 26.6.12 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/284\n* chore(deps-dev): bump @vitejs/plugin-vue from 6.0.11 to 6.1.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/283\n* chore(deps): bump @m3e/icons from 2.13.9 to 2.14.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/282\n* chore(deps): bump motion-v from 2.13.0 to 2.14.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/281\n* refactor: support linux 3.4 or above by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/279\n* chore(deps-dev): bump vite from 8.4.2 to 8.4.3 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/295\n* chore(deps): bump loader/src/external/libarchive from `f647bd6` to `aeee79d` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/294\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.1.0...v3.1.1\n",
+          "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.1.1",
+          "immutable": true,
+          "name": "v3.1.1",
+          "prerelease": false,
+          "prop": {
+            "author": "VeryBaaad",
+            "description": "Standalone Zygisk Next module loader.",
+            "id": "zygisknextsu",
+            "name": "ZNNext",
+            "updateJson": "https://raw.githubusercontent.com/VeryBaaad/ZNNext/refs/heads/update/update.json",
+            "version": "v3.1.1 (552-df7ef76-release)",
+            "versionCode": "552"
+          },
+          "publishedAt": "2026-12-19T09:26:31Z",
+          "releaseId": 488947995,
+          "tag": "v3.1.1",
+          "tagCommit": "df7ef767b026e22272ab9c691a72340eab08b7dc",
+          "version": "v3.1.1 (552-df7ef76-release)",
+          "versionCode": 552
+        },
         {
           "asset": {
             "digest": "sha256:92a577b1476682e4cf5c67b44663f91598a49c6fcdd779694733ce2ec6a2a032",
@@ -26124,21 +26154,25 @@
         "480349607": {
           "checkedAt": "2026-12-13T11:41:18.596Z",
           "ok": true
+        },
+        "488947995": {
+          "checkedAt": "2026-12-19T09:26:53.982Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:92a577b1476682e4cf5c67b44663f91598a49c6fcdd779694733ce2ec6a2a032",
-          "id": 874363979,
-          "name": "ZNNext-v3.1.0-540-3f420d5-release.zip",
-          "sha256": "92a577b1476682e4cf5c67b44663f91598a49c6fcdd779694733ce2ec6a2a032",
-          "size": 7966612,
-          "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.0/ZNNext-v3.1.0-540-3f420d5-release.zip"
+          "digest": "sha256:f30f7c1d843d08f6c14fe98d4ea4e7021225386fed41191f0dde7864bbc6d675",
+          "id": 905280044,
+          "name": "ZNNext-v3.1.1-552-df7ef76-release.zip",
+          "sha256": "f30f7c1d843d08f6c14fe98d4ea4e7021225386fed41191f0dde7864bbc6d675",
+          "size": 7985606,
+          "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.1/ZNNext-v3.1.1-552-df7ef76-release.zip"
         },
-        "body": "## What's Changed\n* chore(deps): bump the crates group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/273\n* chore(deps): bump loader/src/external/libarchive from `0e45d68` to `f647bd6` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/271\n* chore(deps): bump @m3e/icons from 1.0.24 to 2.13.9 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/265\n* chore(deps): bump vue from 3.5.46 to 3.5.47 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/264\n* chore(deps): bump @material-symbols/font-400 from 0.49.0 to 0.50.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/263\n* chore(deps): bump actions/download-artifact from 7 to 8 by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/257\n* chore(deps): bump @m3e/web from 2.13.9 to 2.14.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/262\n* chore(deps-dev): bump vite from 8.4.0 to 8.4.2 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/261\n* feat: custom linker with CSOLoader and YukiLinker by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/278\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.0.0...v3.1.0\n",
-        "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.1.0",
+        "body": "## What's Changed\n* chore(deps): bump the crates group in /daemon with 2 updates by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/286\n* chore(deps-dev): bump vue-tsc from 3.3.14 to 3.4.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/285\n* chore(deps-dev): bump @types/node from 26.6.11 to 26.6.12 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/284\n* chore(deps-dev): bump @vitejs/plugin-vue from 6.0.11 to 6.1.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/283\n* chore(deps): bump @m3e/icons from 2.13.9 to 2.14.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/282\n* chore(deps): bump motion-v from 2.13.0 to 2.14.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/281\n* refactor: support linux 3.4 or above by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/279\n* chore(deps-dev): bump vite from 8.4.2 to 8.4.3 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/295\n* chore(deps): bump loader/src/external/libarchive from `f647bd6` to `aeee79d` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/294\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.1.0...v3.1.1\n",
+        "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.1.1",
         "immutable": true,
-        "name": "v3.1.0",
+        "name": "v3.1.1",
         "prerelease": false,
         "prop": {
           "author": "VeryBaaad",
@@ -26146,15 +26180,15 @@
           "id": "zygisknextsu",
           "name": "ZNNext",
           "updateJson": "https://raw.githubusercontent.com/VeryBaaad/ZNNext/refs/heads/update/update.json",
-          "version": "v3.1.0 (540-3f420d5-release)",
-          "versionCode": "540"
+          "version": "v3.1.1 (552-df7ef76-release)",
+          "versionCode": "552"
         },
-        "publishedAt": "2026-12-13T11:40:56Z",
-        "releaseId": 480349607,
-        "tag": "v3.1.0",
-        "tagCommit": "3f420d597ecd33711a92e57f352f6ed15ed3aa73",
-        "version": "v3.1.0 (540-3f420d5-release)",
-        "versionCode": 540
+        "publishedAt": "2026-12-19T09:26:31Z",
+        "releaseId": 488947995,
+        "tag": "v3.1.1",
+        "tagCommit": "df7ef767b026e22272ab9c691a72340eab08b7dc",
+        "version": "v3.1.1 (552-df7ef76-release)",
+        "versionCode": 552
       },
       "stars": {
         "count": 138,
