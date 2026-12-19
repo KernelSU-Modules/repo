@@ -7859,17 +7859,76 @@
       "fullName": "AHLLX/AnCLI",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-15T05:37:19.553Z",
-        "lastSuccessAt": "2026-12-15T05:37:19.553Z",
+        "lastAttemptAt": "2026-12-19T11:13:06.774Z",
+        "lastSuccessAt": "2026-12-19T11:13:06.774Z",
         "message": null,
         "status": "ok"
       },
       "id": "ancli",
       "installationId": 181201921,
       "maxStableVersionCode": 90,
-      "maxVersionCode": 90,
-      "prerelease": null,
+      "maxVersionCode": 91,
+      "prerelease": {
+        "asset": {
+          "digest": "sha256:6a4620d82f8f30ea987fa65483d86eae361e35cc7149c3d907340647d9913b04",
+          "id": 905637376,
+          "name": "ancli-91-v1.2.679-beta.zip",
+          "sha256": "6a4620d82f8f30ea987fa65483d86eae361e35cc7149c3d907340647d9913b04",
+          "size": 1237569,
+          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.679-beta/ancli-91-v1.2.679-beta.zip"
+        },
+        "body": "## v1.2.679-beta\n\n### WebUI 与网络下载\n\n- 统一模块更新器、容器下载和 PRoot 请求的代理环境，直接调用模块更新器时也会加载当前代理模式。\n- 开机保留一小时内的代理回退缓存，避免网络初始化期间错误退回直连。\n- 日志来源使用应用图标分类，应用卡片支持双列和单行布局，并显示后台下载进度。\n",
+        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.679-beta",
+        "immutable": true,
+        "name": "v1.2.679-beta",
+        "prerelease": true,
+        "prop": {
+          "author": "AHLLX",
+          "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
+          "id": "ancli",
+          "name": "AnCLI",
+          "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
+          "version": "v1.2.679-beta",
+          "versionCode": "91"
+        },
+        "publishedAt": "2026-12-19T11:12:46Z",
+        "releaseId": 489017430,
+        "tag": "v1.2.679-beta",
+        "tagCommit": "c832b5bf27a2164e9995c47ef1df5f58e840cd03",
+        "version": "v1.2.679-beta",
+        "versionCode": 91
+      },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:6a4620d82f8f30ea987fa65483d86eae361e35cc7149c3d907340647d9913b04",
+            "id": 905637376,
+            "name": "ancli-91-v1.2.679-beta.zip",
+            "sha256": "6a4620d82f8f30ea987fa65483d86eae361e35cc7149c3d907340647d9913b04",
+            "size": 1237569,
+            "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.679-beta/ancli-91-v1.2.679-beta.zip"
+          },
+          "body": "## v1.2.679-beta\n\n### WebUI 与网络下载\n\n- 统一模块更新器、容器下载和 PRoot 请求的代理环境，直接调用模块更新器时也会加载当前代理模式。\n- 开机保留一小时内的代理回退缓存，避免网络初始化期间错误退回直连。\n- 日志来源使用应用图标分类，应用卡片支持双列和单行布局，并显示后台下载进度。\n",
+          "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.679-beta",
+          "immutable": true,
+          "name": "v1.2.679-beta",
+          "prerelease": true,
+          "prop": {
+            "author": "AHLLX",
+            "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
+            "id": "ancli",
+            "name": "AnCLI",
+            "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
+            "version": "v1.2.679-beta",
+            "versionCode": "91"
+          },
+          "publishedAt": "2026-12-19T11:12:46Z",
+          "releaseId": 489017430,
+          "tag": "v1.2.679-beta",
+          "tagCommit": "c832b5bf27a2164e9995c47ef1df5f58e840cd03",
+          "version": "v1.2.679-beta",
+          "versionCode": 91
+        },
         {
           "asset": {
             "digest": "sha256:a9f6afb1e65d06bae8850ea108e4575a464a1b113a160f87cf26ed01288cf644",
@@ -8145,6 +8204,10 @@
         },
         "482728400": {
           "checkedAt": "2026-12-15T05:37:19.553Z",
+          "ok": true
+        },
+        "489017430": {
+          "checkedAt": "2026-12-19T11:13:06.774Z",
           "ok": true
         }
       },
