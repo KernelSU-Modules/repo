@@ -15367,17 +15367,48 @@
       "fullName": "ahsaboy/magisk-netbird",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-19T18:58:16.661Z",
-        "lastSuccessAt": "2026-12-19T18:58:16.661Z",
+        "lastAttemptAt": "2026-12-19T19:00:00.859Z",
+        "lastSuccessAt": "2026-12-19T19:00:00.859Z",
         "message": null,
         "status": "ok"
       },
       "id": "magisk-netbird",
       "installationId": 171209105,
-      "maxStableVersionCode": 10504,
-      "maxVersionCode": 10504,
+      "maxStableVersionCode": 10505,
+      "maxVersionCode": 10505,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:6d1e8a941df7498b6a637f0cd846e475df8007feb715ecb2b2ad7f4b75751abf",
+            "id": 907295432,
+            "name": "magisk-netbird-10505-v1.5.5-0.85.2.zip",
+            "sha256": "6d1e8a941df7498b6a637f0cd846e475df8007feb715ecb2b2ad7f4b75751abf",
+            "size": 3791778,
+            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.5/magisk-netbird-10505-v1.5.5-0.85.2.zip"
+          },
+          "body": "## v1.5.5 — NetBird v0.85.2\n- Added per-architecture release packages and code-only (\"thin\") releases: when NetBird is unchanged, packages omit the NetBird binary and the installer reuses a matching installed binary or downloads the pinned version with SHA-256 verification (with mirror fallback). Releases that update NetBird still bundle the matching architecture binary, and a universal code-only ZIP remains available for KernelSU Modules.\n- Moved version numbers into the single-source `VERSIONS` file (`tools/version.sh sync`/`check`); the release workflow validates the tag and sync state, derives `versionCode`, and generates update manifests automatically.\n- Added installer and version-sync test coverage; fixed minute-boundary flakiness in the automation test.\n- 新增按架构发布包和仅代码（瘦身）发布包：NetBird 未更新时不再附带 NetBird 二进制，安装器会复用已安装且版本匹配的二进制，或按固定版本下载并校验 SHA-256（支持镜像回退）；更新 NetBird 的版本仍附带对应架构二进制，同时保留通用仅代码包供 KernelSU Modules 使用。\n- 版本号统一由 `VERSIONS` 单一来源管理（`tools/version.sh sync`/`check`）；发布 workflow 会校验 tag 与同步状态、自动推导 `versionCode` 并生成更新清单。\n- 新增安装器与版本同步测试覆盖，并修复自动化测试在分钟边界偶发失败的问题。\n",
+          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.5",
+          "immutable": true,
+          "name": "v1.5.5",
+          "prerelease": false,
+          "prop": {
+            "author": "ahsaboy",
+            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
+            "id": "magisk-netbird",
+            "minMagisk": "20400",
+            "name": "Magisk NetBird",
+            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
+            "version": "v1.5.5-0.85.2",
+            "versionCode": "10505"
+          },
+          "publishedAt": "2026-12-19T18:58:52Z",
+          "releaseId": 489359671,
+          "tag": "v1.5.5",
+          "tagCommit": "0d2e2270d345462a0dd67a17ca5b39f23dcd0124",
+          "version": "v1.5.5-0.85.2",
+          "versionCode": 10505
+        },
         {
           "asset": {
             "digest": "sha256:544de39d611d8529a91317b0935e98555ca89a07e57d91b3dc3313718f1ac34d",
@@ -15656,37 +15687,6 @@
           "tagCommit": "556716b9914710cb333bf4d6b851a7cd94866c2b",
           "version": "v1.4.10-0.81.3",
           "versionCode": 10410
-        },
-        {
-          "asset": {
-            "digest": "sha256:02eabf37931324834e9306b0a653d767c3ec0c8fa86637c373adbe1e20ca7fd6",
-            "id": 669619735,
-            "name": "magisk-netbird-10409-v1.4.9-0.81.3.zip",
-            "sha256": "02eabf37931324834e9306b0a653d767c3ec0c8fa86637c373adbe1e20ca7fd6",
-            "size": 45072549,
-            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.9/magisk-netbird-10409-v1.4.9-0.81.3.zip"
-          },
-          "body": "## v1.4.9 — NetBird v0.81.3\n\n- Updated the bundled official NetBird client from `0.80.0` to `0.81.3` for `x86_64`, `arm64-v8a`, and `armv7` packages, each archive SHA-256 verified against the official release checksums before packaging.\n- Carries the upstream v0.81.x client changes: relayed connections in kernel mode no longer require eBPF (replaced by loopback endpoint addressing), one unreachable relay no longer churns the other relay connections, ICE session IDs survive remote restarts with fewer unnecessary reconnects, and the signal stream registration wait is bounded for faster failure detection.\n- Re-created the `/dev/netbird` and `/dev/netbird.service` entry-point symlinks on every boot, so the CLI stays reachable after reboot on KernelSU without a mount metamodule (and in late-load mode), where `/dev` is wiped and the module's `system/bin` overlay is not mounted.\n- On KernelSU, the dynamic module status is now also published through the `ksud module config` `override.description` key; Magisk and older managers keep reading the periodically refreshed `module.prop`.\n",
-          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.4.9",
-          "immutable": true,
-          "name": "v1.4.9",
-          "prerelease": false,
-          "prop": {
-            "author": "ahsaboy",
-            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
-            "id": "magisk-netbird",
-            "minMagisk": "20400",
-            "name": "Magisk NetBird",
-            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-            "version": "v1.4.9-0.81.3",
-            "versionCode": "10409"
-          },
-          "publishedAt": "2026-10-23T15:55:44Z",
-          "releaseId": 422033206,
-          "tag": "v1.4.9",
-          "tagCommit": "3844c01282805b3c8ed445254d136c718ea6e095",
-          "version": "v1.4.9-0.81.3",
-          "versionCode": 10409
         }
       ],
       "repositoryId": 1274372941,
@@ -15822,21 +15822,25 @@
         "489300880": {
           "checkedAt": "2026-12-19T17:39:15.297Z",
           "ok": true
+        },
+        "489359671": {
+          "checkedAt": "2026-12-19T19:00:00.859Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:544de39d611d8529a91317b0935e98555ca89a07e57d91b3dc3313718f1ac34d",
-          "id": 907000325,
-          "name": "magisk-netbird-10504-v1.5.4-0.85.2.zip",
-          "sha256": "544de39d611d8529a91317b0935e98555ca89a07e57d91b3dc3313718f1ac34d",
-          "size": 50542773,
-          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.4/magisk-netbird-10504-v1.5.4-0.85.2.zip"
+          "digest": "sha256:6d1e8a941df7498b6a637f0cd846e475df8007feb715ecb2b2ad7f4b75751abf",
+          "id": 907295432,
+          "name": "magisk-netbird-10505-v1.5.5-0.85.2.zip",
+          "sha256": "6d1e8a941df7498b6a637f0cd846e475df8007feb715ecb2b2ad7f4b75751abf",
+          "size": 3791778,
+          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.5/magisk-netbird-10505-v1.5.5-0.85.2.zip"
         },
-        "body": "## v1.5.4 — NetBird v0.85.2\n- Fixed automation notifications not appearing: post them as the shell uid (`busybox setuidgid 2000`) instead of root, and detach stdin during rule evaluation so `cmd notification post` succeeds.\n- Updated the bundled official NetBird client to v0.85.2 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- Includes the upstream `NB_DNS_KEEP_UPSTREAM_ORDER` option to keep the configured DNS upstream order, plus refreshed UBI base images.\n- 修复自动化通知不显示的问题：改为以 shell 用户（`busybox setuidgid 2000`）发送通知，避免 root 发送的通知在新版 Android/HyperOS 上被静默丢弃；规则执行时断开 stdin，避免 `cmd notification post` 调用失败。\n- 更新随包官方 NetBird 客户端至 v0.85.2，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。\n- 包含上游新增的 `NB_DNS_KEEP_UPSTREAM_ORDER` 选项（保持 DNS 上游顺序），以及 UBI 基础镜像刷新。\n",
-        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.4",
+        "body": "## v1.5.5 — NetBird v0.85.2\n- Added per-architecture release packages and code-only (\"thin\") releases: when NetBird is unchanged, packages omit the NetBird binary and the installer reuses a matching installed binary or downloads the pinned version with SHA-256 verification (with mirror fallback). Releases that update NetBird still bundle the matching architecture binary, and a universal code-only ZIP remains available for KernelSU Modules.\n- Moved version numbers into the single-source `VERSIONS` file (`tools/version.sh sync`/`check`); the release workflow validates the tag and sync state, derives `versionCode`, and generates update manifests automatically.\n- Added installer and version-sync test coverage; fixed minute-boundary flakiness in the automation test.\n- 新增按架构发布包和仅代码（瘦身）发布包：NetBird 未更新时不再附带 NetBird 二进制，安装器会复用已安装且版本匹配的二进制，或按固定版本下载并校验 SHA-256（支持镜像回退）；更新 NetBird 的版本仍附带对应架构二进制，同时保留通用仅代码包供 KernelSU Modules 使用。\n- 版本号统一由 `VERSIONS` 单一来源管理（`tools/version.sh sync`/`check`）；发布 workflow 会校验 tag 与同步状态、自动推导 `versionCode` 并生成更新清单。\n- 新增安装器与版本同步测试覆盖，并修复自动化测试在分钟边界偶发失败的问题。\n",
+        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.5",
         "immutable": true,
-        "name": "v1.5.4",
+        "name": "v1.5.5",
         "prerelease": false,
         "prop": {
           "author": "ahsaboy",
@@ -15845,15 +15849,15 @@
           "minMagisk": "20400",
           "name": "Magisk NetBird",
           "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-          "version": "v1.5.4-0.85.2",
-          "versionCode": "10504"
+          "version": "v1.5.5-0.85.2",
+          "versionCode": "10505"
         },
-        "publishedAt": "2026-12-19T17:38:28Z",
-        "releaseId": 489300880,
-        "tag": "v1.5.4",
-        "tagCommit": "e8995f823947ea383c45475d4fbb7de14eeed424",
-        "version": "v1.5.4-0.85.2",
-        "versionCode": 10504
+        "publishedAt": "2026-12-19T18:58:52Z",
+        "releaseId": 489359671,
+        "tag": "v1.5.5",
+        "tagCommit": "0d2e2270d345462a0dd67a17ca5b39f23dcd0124",
+        "version": "v1.5.5-0.85.2",
+        "versionCode": 10505
       },
       "stars": {
         "count": 13,
