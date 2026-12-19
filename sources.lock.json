@@ -7859,28 +7859,28 @@
       "fullName": "AHLLX/AnCLI",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-19T11:13:06.774Z",
-        "lastSuccessAt": "2026-12-19T11:13:06.774Z",
+        "lastAttemptAt": "2026-12-19T11:35:12.332Z",
+        "lastSuccessAt": "2026-12-19T11:35:12.332Z",
         "message": null,
         "status": "ok"
       },
       "id": "ancli",
       "installationId": 181201921,
       "maxStableVersionCode": 90,
-      "maxVersionCode": 91,
+      "maxVersionCode": 92,
       "prerelease": {
         "asset": {
-          "digest": "sha256:6a4620d82f8f30ea987fa65483d86eae361e35cc7149c3d907340647d9913b04",
-          "id": 905637376,
-          "name": "ancli-91-v1.2.679-beta.zip",
-          "sha256": "6a4620d82f8f30ea987fa65483d86eae361e35cc7149c3d907340647d9913b04",
-          "size": 1237569,
-          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.679-beta/ancli-91-v1.2.679-beta.zip"
+          "digest": "sha256:d47106964e01aa3ae10262e78af4484189fd5a746ebecbf352beb5a811d6fa12",
+          "id": 905711423,
+          "name": "ancli-92-v1.2.680-beta.zip",
+          "sha256": "d47106964e01aa3ae10262e78af4484189fd5a746ebecbf352beb5a811d6fa12",
+          "size": 1238288,
+          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.680-beta/ancli-92-v1.2.680-beta.zip"
         },
-        "body": "## v1.2.679-beta\n\n### WebUI 与网络下载\n\n- 统一模块更新器、容器下载和 PRoot 请求的代理环境，直接调用模块更新器时也会加载当前代理模式。\n- 开机保留一小时内的代理回退缓存，避免网络初始化期间错误退回直连。\n- 日志来源使用应用图标分类，应用卡片支持双列和单行布局，并显示后台下载进度。\n",
-        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.679-beta",
+        "body": "## v1.2.680-beta\n\n- 修复手机双列和单行应用卡片布局，改善 Pad 双列卡片的正文与操作区排版。\n- 将应用卸载入口收进卡片右上角“更多”菜单。\n- 首次使用指南补充 Codex 等全屏 CLI 画面未刷新时的输入、调整终端尺寸和手动刷新提示。\n",
+        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.680-beta",
         "immutable": true,
-        "name": "v1.2.679-beta",
+        "name": "v1.2.680-beta",
         "prerelease": true,
         "prop": {
           "author": "AHLLX",
@@ -7888,17 +7888,47 @@
           "id": "ancli",
           "name": "AnCLI",
           "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
-          "version": "v1.2.679-beta",
-          "versionCode": "91"
+          "version": "v1.2.680-beta",
+          "versionCode": "92"
         },
-        "publishedAt": "2026-12-19T11:12:46Z",
-        "releaseId": 489017430,
-        "tag": "v1.2.679-beta",
-        "tagCommit": "c832b5bf27a2164e9995c47ef1df5f58e840cd03",
-        "version": "v1.2.679-beta",
-        "versionCode": 91
+        "publishedAt": "2026-12-19T11:34:46Z",
+        "releaseId": 489032465,
+        "tag": "v1.2.680-beta",
+        "tagCommit": "0bd2b7677351dbd74ae86125bed10657bff8d8f8",
+        "version": "v1.2.680-beta",
+        "versionCode": 92
       },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d47106964e01aa3ae10262e78af4484189fd5a746ebecbf352beb5a811d6fa12",
+            "id": 905711423,
+            "name": "ancli-92-v1.2.680-beta.zip",
+            "sha256": "d47106964e01aa3ae10262e78af4484189fd5a746ebecbf352beb5a811d6fa12",
+            "size": 1238288,
+            "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.680-beta/ancli-92-v1.2.680-beta.zip"
+          },
+          "body": "## v1.2.680-beta\n\n- 修复手机双列和单行应用卡片布局，改善 Pad 双列卡片的正文与操作区排版。\n- 将应用卸载入口收进卡片右上角“更多”菜单。\n- 首次使用指南补充 Codex 等全屏 CLI 画面未刷新时的输入、调整终端尺寸和手动刷新提示。\n",
+          "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.680-beta",
+          "immutable": true,
+          "name": "v1.2.680-beta",
+          "prerelease": true,
+          "prop": {
+            "author": "AHLLX",
+            "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
+            "id": "ancli",
+            "name": "AnCLI",
+            "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
+            "version": "v1.2.680-beta",
+            "versionCode": "92"
+          },
+          "publishedAt": "2026-12-19T11:34:46Z",
+          "releaseId": 489032465,
+          "tag": "v1.2.680-beta",
+          "tagCommit": "0bd2b7677351dbd74ae86125bed10657bff8d8f8",
+          "version": "v1.2.680-beta",
+          "versionCode": 92
+        },
         {
           "asset": {
             "digest": "sha256:6a4620d82f8f30ea987fa65483d86eae361e35cc7149c3d907340647d9913b04",
@@ -8208,6 +8238,10 @@
         },
         "489017430": {
           "checkedAt": "2026-12-19T11:13:06.774Z",
+          "ok": true
+        },
+        "489032465": {
+          "checkedAt": "2026-12-19T11:35:12.332Z",
           "ok": true
         }
       },
