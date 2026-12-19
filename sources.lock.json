@@ -15346,16 +15346,16 @@
     "magisk-netbird": {
       "content": {
         "blobs": {
-          "README.md": "2f0d3228078438721a93ed5242fab20d8d0e197b",
+          "README.md": "65d5a4a25b5f572dc3f9ccf4c201ad30c435e658",
           "assets/icon.png": "4b5299236cdfdf9e533636d5a53e4b2f196c27f7",
           "docs/kernelsu-webui.jpg": "9825995bd7adb3e3a178f1df4984799f3693c182",
           "docs/netbird-logo.png": "1b2405c07e06ec4e2599fc6f205ba962c6697316",
           "module.yaml": "741634b1072058f3b3a3c426bebed63218d4559b"
         },
-        "commit": "7854fbdc37c333aea21510b040b041a58bd2b388",
-        "fetchedAt": "2026-12-16T03:54:17.190Z",
+        "commit": "6ee8e1a4441c14a4d2642321d9cffbe7d4c435b1",
+        "fetchedAt": "2026-12-19T17:39:15.297Z",
         "files": {
-          "README.md": "ff21712c86c45c4b8bbeed552767d78ae2abb65d7958783af3cddf094ec1b62b",
+          "README.md": "543d5048d69f7ca7bfde1fd7b46773a946aa2d8ae5d01ccca67e3a71a0f9987b",
           "assets/icon.png": "f02f1e5d4edd4fbef8420d768a555b23a179bf24a86413714d03e409598e136e",
           "docs/kernelsu-webui.jpg": "b069466f6ded92b6db727f80aa54f1aff33418b9a2d0ec59c7d56f4f25b4ce6f",
           "docs/netbird-logo.png": "33d92428742e9c48b58cbb7b62cdd00987c73e37211ab890a0f721c8b35a1dec",
@@ -15367,17 +15367,48 @@
       "fullName": "ahsaboy/magisk-netbird",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-16T03:54:17.190Z",
-        "lastSuccessAt": "2026-12-16T03:54:17.190Z",
+        "lastAttemptAt": "2026-12-19T17:39:15.297Z",
+        "lastSuccessAt": "2026-12-19T17:39:15.297Z",
         "message": null,
         "status": "ok"
       },
       "id": "magisk-netbird",
       "installationId": 171209105,
-      "maxStableVersionCode": 10503,
-      "maxVersionCode": 10503,
+      "maxStableVersionCode": 10504,
+      "maxVersionCode": 10504,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:544de39d611d8529a91317b0935e98555ca89a07e57d91b3dc3313718f1ac34d",
+            "id": 907000325,
+            "name": "magisk-netbird-10504-v1.5.4-0.85.2.zip",
+            "sha256": "544de39d611d8529a91317b0935e98555ca89a07e57d91b3dc3313718f1ac34d",
+            "size": 50542773,
+            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.4/magisk-netbird-10504-v1.5.4-0.85.2.zip"
+          },
+          "body": "## v1.5.4 — NetBird v0.85.2\n- Fixed automation notifications not appearing: post them as the shell uid (`busybox setuidgid 2000`) instead of root, and detach stdin during rule evaluation so `cmd notification post` succeeds.\n- Updated the bundled official NetBird client to v0.85.2 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- Includes the upstream `NB_DNS_KEEP_UPSTREAM_ORDER` option to keep the configured DNS upstream order, plus refreshed UBI base images.\n- 修复自动化通知不显示的问题：改为以 shell 用户（`busybox setuidgid 2000`）发送通知，避免 root 发送的通知在新版 Android/HyperOS 上被静默丢弃；规则执行时断开 stdin，避免 `cmd notification post` 调用失败。\n- 更新随包官方 NetBird 客户端至 v0.85.2，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。\n- 包含上游新增的 `NB_DNS_KEEP_UPSTREAM_ORDER` 选项（保持 DNS 上游顺序），以及 UBI 基础镜像刷新。\n",
+          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.4",
+          "immutable": true,
+          "name": "v1.5.4",
+          "prerelease": false,
+          "prop": {
+            "author": "ahsaboy",
+            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
+            "id": "magisk-netbird",
+            "minMagisk": "20400",
+            "name": "Magisk NetBird",
+            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
+            "version": "v1.5.4-0.85.2",
+            "versionCode": "10504"
+          },
+          "publishedAt": "2026-12-19T17:38:28Z",
+          "releaseId": 489300880,
+          "tag": "v1.5.4",
+          "tagCommit": "e8995f823947ea383c45475d4fbb7de14eeed424",
+          "version": "v1.5.4-0.85.2",
+          "versionCode": 10504
+        },
         {
           "asset": {
             "digest": "sha256:1339c92ed0ead969994410d6f42897deb4fb9e836ddc37732ccae8d6e45f34b2",
@@ -15787,21 +15818,25 @@
         "484238734": {
           "checkedAt": "2026-12-16T03:54:17.190Z",
           "ok": true
+        },
+        "489300880": {
+          "checkedAt": "2026-12-19T17:39:15.297Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:1339c92ed0ead969994410d6f42897deb4fb9e836ddc37732ccae8d6e45f34b2",
-          "id": 888535313,
-          "name": "magisk-netbird-10503-v1.5.3-0.85.1.zip",
-          "sha256": "1339c92ed0ead969994410d6f42897deb4fb9e836ddc37732ccae8d6e45f34b2",
-          "size": 50540457,
-          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.3/magisk-netbird-10503-v1.5.3-0.85.1.zip"
+          "digest": "sha256:544de39d611d8529a91317b0935e98555ca89a07e57d91b3dc3313718f1ac34d",
+          "id": 907000325,
+          "name": "magisk-netbird-10504-v1.5.4-0.85.2.zip",
+          "sha256": "544de39d611d8529a91317b0935e98555ca89a07e57d91b3dc3313718f1ac34d",
+          "size": 50542773,
+          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.4/magisk-netbird-10504-v1.5.4-0.85.2.zip"
         },
-        "body": "## v1.5.3 — NetBird v0.85.1\n- Updated the bundled official NetBird client to v0.85.1 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- Includes upstream client fixes for PTY request bounds and preserving configured preshared keys for idle peers with the kernel backend.\n- Added per-rule Android system notifications for automation success, skipped, failed, and conflict outcomes. Legacy rules default to notifications off, and notification failures do not affect network actions.\n- Reduced redundant WebUI work in status loading, automation log statistics, and peer sorting; defer network prefetch to idle time and improve long-list rendering.\n- 更新随包官方 NetBird 客户端至 v0.85.1，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。\n- 包含上游客户端对 PTY 请求长度的检查，以及内核后端保留空闲 Peer 预共享密钥的修复。\n- 自动化规则新增独立的 Android 系统通知开关，支持成功、跳过、失败和冲突结果；旧规则默认关闭通知，通知失败不影响网络动作。\n- 优化状态加载、自动化日志统计和 Peer 排序中的重复工作；将网络预取延后至空闲时执行，并改善长列表渲染。\n",
-        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.3",
+        "body": "## v1.5.4 — NetBird v0.85.2\n- Fixed automation notifications not appearing: post them as the shell uid (`busybox setuidgid 2000`) instead of root, and detach stdin during rule evaluation so `cmd notification post` succeeds.\n- Updated the bundled official NetBird client to v0.85.2 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- Includes the upstream `NB_DNS_KEEP_UPSTREAM_ORDER` option to keep the configured DNS upstream order, plus refreshed UBI base images.\n- 修复自动化通知不显示的问题：改为以 shell 用户（`busybox setuidgid 2000`）发送通知，避免 root 发送的通知在新版 Android/HyperOS 上被静默丢弃；规则执行时断开 stdin，避免 `cmd notification post` 调用失败。\n- 更新随包官方 NetBird 客户端至 v0.85.2，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。\n- 包含上游新增的 `NB_DNS_KEEP_UPSTREAM_ORDER` 选项（保持 DNS 上游顺序），以及 UBI 基础镜像刷新。\n",
+        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.4",
         "immutable": true,
-        "name": "v1.5.3",
+        "name": "v1.5.4",
         "prerelease": false,
         "prop": {
           "author": "ahsaboy",
@@ -15810,15 +15845,15 @@
           "minMagisk": "20400",
           "name": "Magisk NetBird",
           "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-          "version": "v1.5.3-0.85.1",
-          "versionCode": "10503"
+          "version": "v1.5.4-0.85.2",
+          "versionCode": "10504"
         },
-        "publishedAt": "2026-12-16T03:53:58Z",
-        "releaseId": 484238734,
-        "tag": "v1.5.3",
-        "tagCommit": "4f40230085721d9e5d58a91939174dcc260eb3f9",
-        "version": "v1.5.3-0.85.1",
-        "versionCode": 10503
+        "publishedAt": "2026-12-19T17:38:28Z",
+        "releaseId": 489300880,
+        "tag": "v1.5.4",
+        "tagCommit": "e8995f823947ea383c45475d4fbb7de14eeed424",
+        "version": "v1.5.4-0.85.2",
+        "versionCode": 10504
       },
       "stars": {
         "count": 13,
