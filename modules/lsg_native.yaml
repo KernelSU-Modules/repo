@@ -1,0 +1,24 @@
+id: lsg_native
+status: pending
+request:
+  submissionId: 0alivwxj2m
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1503914499
+    ownerId: 38775606
+    fullName: QQ1135424526/lsg_native
+    manifestPath: module.yaml
+  submittedBy: 38775606
+  submittedByLogin: QQ1135424526
+  submittedAt: 2026-12-20T04:09:24.274Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65625
+  note: |-
+    锁屏手势·原生版：纯 KernelSU 原生实现的锁屏双击息屏，不依赖 LSPosed/Xposed。
+    背景：HyperOS/MIUI 官方「锁屏双击息屏」仅在经典/无界主题生效，第三方 MAML 主题（如补全计划one）的锁屏视图会消费触摸事件导致官方机制失效。
+    方案：root 守护进程在输入层(evdev)监听触摸，识别双击后注入电源键熄屏，跟随系统 gesture_wakeup 开关，对任意主题生效。纯事件驱动、无轮询无唤醒锁，耗电可忽略。
+    已在小米17 / HyperOS 4.0 (Android 17) 实测通过。
+createdAt: 2026-12-20T04:09:24.274Z
+updatedAt: 2026-12-20T04:09:24.274Z
