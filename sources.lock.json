@@ -14418,15 +14418,15 @@
     "magic_mount_rs": {
       "content": {
         "blobs": {
-          "docs/README.md": "85427ba348f0f79e9062bd404fb61f38dd358c58",
+          "docs/README.md": "553455be6a27e9a05987852136b7af5221bf037a",
           "docs/mmrs.svg": "df3dfff4e307b059783ba7e409e19319d97348f6",
           "module.yaml": "aa5cee805cb13addd0b69d43f2a00d70fa88d0ef",
           "module/launcher.png": "5ed784350dab2ac6cf9dc4c394a1e626840e65b0"
         },
-        "commit": "edb5d4b0c9ced0c66b8d3dadefa0702e72a3c917",
-        "fetchedAt": "2026-12-11T13:30:25.613Z",
+        "commit": "5e0463660348179af361b108d1614e626d5a6f97",
+        "fetchedAt": "2026-12-20T06:52:14.535Z",
         "files": {
-          "docs/README.md": "4bcd8ceb5268de822aafe9a3985ef42f6fde41f957e20945f386200be96d9b17",
+          "docs/README.md": "d1deb2ecdd54e3101114dbf38432621f477a1d999059aec29c8dddaef6fb267c",
           "docs/mmrs.svg": "1579163e6f10ba05acd8a6fac32600eecc0b43d0f1854f098843fc197d5a5c3c",
           "module.yaml": "d9e86cb0a9f10ff86b268fe68fa5e44559f914229140f3efcd4eea0ede3deb52",
           "module/launcher.png": "d03aff7290c7f834cb2ec18e81ff5813d3e98120326d52b02b6d85b16dbfae63"
@@ -14437,8 +14437,8 @@
       "fullName": "Tools-cx-app/meta-magic_mount-rs",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-12T13:56:27.535Z",
-        "lastSuccessAt": "2026-12-12T13:56:27.535Z",
+        "lastAttemptAt": "2026-12-20T06:52:14.535Z",
+        "lastSuccessAt": "2026-12-20T06:52:14.535Z",
         "message": null,
         "status": "ok"
       },
@@ -15434,17 +15434,48 @@
       "fullName": "ahsaboy/magisk-netbird",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-19T19:15:59.245Z",
-        "lastSuccessAt": "2026-12-19T19:15:59.245Z",
+        "lastAttemptAt": "2026-12-20T06:52:14.535Z",
+        "lastSuccessAt": "2026-12-20T06:52:14.535Z",
         "message": null,
         "status": "ok"
       },
       "id": "magisk-netbird",
       "installationId": 171209105,
-      "maxStableVersionCode": 10506,
-      "maxVersionCode": 10506,
+      "maxStableVersionCode": 10507,
+      "maxVersionCode": 10507,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d088ab822a5aa0c957bc80e4c3f4b51870e6e86077e55210d2f93f3c3cee38f7",
+            "id": 909438736,
+            "name": "magisk-netbird-10507-v1.5.7-0.85.2.zip",
+            "sha256": "d088ab822a5aa0c957bc80e4c3f4b51870e6e86077e55210d2f93f3c3cee38f7",
+            "size": 3793570,
+            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.7/magisk-netbird-10507-v1.5.7-0.85.2.zip"
+          },
+          "body": "## v1.5.7 — NetBird v0.85.2\n- Added a Management URL row to the WebUI connection details, hidden as `***` by default with a small reveal button. Tapping the address (hidden or visible) opens it in the system browser, or copies it when external opening is unavailable.\n- WebUI 连接信息新增\"管理地址\"一行，默认显示 `***` 隐藏，旁边有小按钮用于查看；点击地址（隐藏或显示状态下）会直接跳转系统浏览器，不支持跳转时改为复制地址。\n",
+          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.7",
+          "immutable": true,
+          "name": "v1.5.7",
+          "prerelease": false,
+          "prop": {
+            "author": "ahsaboy",
+            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
+            "id": "magisk-netbird",
+            "minMagisk": "20400",
+            "name": "Magisk NetBird",
+            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
+            "version": "v1.5.7-0.85.2",
+            "versionCode": "10507"
+          },
+          "publishedAt": "2026-12-20T06:51:49Z",
+          "releaseId": 489778914,
+          "tag": "v1.5.7",
+          "tagCommit": "cb5b39ec5fd295c48525de297f70a25c4c5aa012",
+          "version": "v1.5.7-0.85.2",
+          "versionCode": 10507
+        },
         {
           "asset": {
             "digest": "sha256:60e966d9d4f5f76d0777e9ced15d0914622eb6440c669bd22bd1281f1cf307d3",
@@ -15723,37 +15754,6 @@
           "tagCommit": "4da7eab0de412f6d694308b32e575e152334ce40",
           "version": "v1.4.12-0.82.0",
           "versionCode": 10412
-        },
-        {
-          "asset": {
-            "digest": "sha256:dde91fe41419682d2667200bddb0d3a0e9c756343df1c4a37bc8dd161b6e7ac2",
-            "id": 679995769,
-            "name": "magisk-netbird-10411-v1.4.11-0.81.5.zip",
-            "sha256": "dde91fe41419682d2667200bddb0d3a0e9c756343df1c4a37bc8dd161b6e7ac2",
-            "size": 45129474,
-            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.11/magisk-netbird-10411-v1.4.11-0.81.5.zip"
-          },
-          "body": "## v1.4.11 — NetBird v0.81.4\n- Added scheduled connect/disconnect rules with priorities and a persistent execution journal.\n- Kept the daemon watcher independent from connection state, with 30-second heartbeats and 30/300-second status probes.\n- Updated the official NetBird client to v0.81.4 and improved WebUI feedback and mobile behavior.\n",
-          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.4.11",
-          "immutable": true,
-          "name": "v1.4.11",
-          "prerelease": false,
-          "prop": {
-            "author": "ahsaboy",
-            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
-            "id": "magisk-netbird",
-            "minMagisk": "20400",
-            "name": "Magisk NetBird",
-            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-            "version": "v1.4.11-0.81.5",
-            "versionCode": "10411"
-          },
-          "publishedAt": "2026-10-27T00:55:48Z",
-          "releaseId": 424924781,
-          "tag": "v1.4.11",
-          "tagCommit": "7d68b17b5fdc7357b838638fbfa10b86b8932301",
-          "version": "v1.4.11-0.81.5",
-          "versionCode": 10411
         }
       ],
       "repositoryId": 1274372941,
@@ -15897,21 +15897,25 @@
         "489372556": {
           "checkedAt": "2026-12-19T19:15:59.245Z",
           "ok": true
+        },
+        "489778914": {
+          "checkedAt": "2026-12-20T06:52:14.535Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:60e966d9d4f5f76d0777e9ced15d0914622eb6440c669bd22bd1281f1cf307d3",
-          "id": 907352943,
-          "name": "magisk-netbird-10506-v1.5.6-0.85.2.zip",
-          "sha256": "60e966d9d4f5f76d0777e9ced15d0914622eb6440c669bd22bd1281f1cf307d3",
-          "size": 3792392,
-          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.6/magisk-netbird-10506-v1.5.6-0.85.2.zip"
+          "digest": "sha256:d088ab822a5aa0c957bc80e4c3f4b51870e6e86077e55210d2f93f3c3cee38f7",
+          "id": 909438736,
+          "name": "magisk-netbird-10507-v1.5.7-0.85.2.zip",
+          "sha256": "d088ab822a5aa0c957bc80e4c3f4b51870e6e86077e55210d2f93f3c3cee38f7",
+          "size": 3793570,
+          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.7/magisk-netbird-10507-v1.5.7-0.85.2.zip"
         },
-        "body": "## v1.5.6 — NetBird v0.85.2\n- Improved mirror fallback when the installer downloads the pinned NetBird binary: added more built-in public GitHub proxy mirrors and optional custom mirrors in `/data/adb/netbird/mirrors` (one prefix or `{url}` template per line; `#` comments). Every attempt is still verified against the SHA-256 checksums embedded in the module package.\n- 完善安装器下载固定版本 NetBird 二进制时的镜像回退：增加多个内置公共 GitHub 加速镜像，并支持在 `/data/adb/netbird/mirrors` 配置自定义镜像（每行一个前缀或包含 `{url}` 的模板，`#` 开头为注释）；所有下载源仍会使用包内 SHA-256 校验和验证。\n",
-        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.6",
+        "body": "## v1.5.7 — NetBird v0.85.2\n- Added a Management URL row to the WebUI connection details, hidden as `***` by default with a small reveal button. Tapping the address (hidden or visible) opens it in the system browser, or copies it when external opening is unavailable.\n- WebUI 连接信息新增\"管理地址\"一行，默认显示 `***` 隐藏，旁边有小按钮用于查看；点击地址（隐藏或显示状态下）会直接跳转系统浏览器，不支持跳转时改为复制地址。\n",
+        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.7",
         "immutable": true,
-        "name": "v1.5.6",
+        "name": "v1.5.7",
         "prerelease": false,
         "prop": {
           "author": "ahsaboy",
@@ -15920,15 +15924,15 @@
           "minMagisk": "20400",
           "name": "Magisk NetBird",
           "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-          "version": "v1.5.6-0.85.2",
-          "versionCode": "10506"
+          "version": "v1.5.7-0.85.2",
+          "versionCode": "10507"
         },
-        "publishedAt": "2026-12-19T19:15:33Z",
-        "releaseId": 489372556,
-        "tag": "v1.5.6",
-        "tagCommit": "770233cace6977ec85079b03763f70e78a42e001",
-        "version": "v1.5.6-0.85.2",
-        "versionCode": 10506
+        "publishedAt": "2026-12-20T06:51:49Z",
+        "releaseId": 489778914,
+        "tag": "v1.5.7",
+        "tagCommit": "cb5b39ec5fd295c48525de297f70a25c4c5aa012",
+        "version": "v1.5.7-0.85.2",
+        "versionCode": 10507
       },
       "stars": {
         "count": 13,
