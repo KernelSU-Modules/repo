@@ -1,0 +1,37 @@
+id: wifi_config_tuner
+status: pending
+request:
+  submissionId: zwwwxz8cgd
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1081054947
+    ownerId: 153254393
+    fullName: sms1sis/WiFi-Config-Tuner
+    manifestPath: module.yaml
+  submittedBy: 153254393
+  submittedByLogin: sms1sis
+  submittedAt: 2026-12-21T05:47:56.891Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65626
+  note: |-
+    ## Note for reviewers
+
+    **WiFi Config Tuner** (`wifi_config_tuner`) tunes Qualcomm Wi-Fi settings in `WCNSS_qcom_cfg.ini` using Balanced, Performance or Custom profiles, managed from a WebUI.
+
+    **What it does as root**
+    - Overlays a copy of the device's Wi-Fi config through `system/`, and patches that copy. If the config exists only under `/data`, it is edited in place after a backup is made.
+    - On boot, re-applies the saved profile.
+    - On modular drivers, turns Wi-Fi off, unbinds and rebinds the driver, then turns Wi-Fi back on. Built-in drivers need a reboot instead.
+    - Stores the saved profile, snapshots and a boot log in `/data/adb/wcs/`. This folder remains after the module is removed.
+
+    **Requirements**
+    - A Qualcomm Wi-Fi chipset.
+    - On KernelSU 3.0 or newer, a metamodule such as `meta-overlayfs`.
+
+    **Source and build**
+    - Fully open source (GPL-3.0): https://github.com/sms1sis/WiFi-Config-Tuner
+    - The release ZIP is built by the public GitHub Actions workflow from that source, with Rust bi
+createdAt: 2026-12-21T05:47:56.891Z
+updatedAt: 2026-12-21T05:47:56.891Z
