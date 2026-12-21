@@ -1,0 +1,20 @@
+id: shizuku-autostart
+status: pending
+request:
+  submissionId: mt52rx5na0
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1506025179
+    ownerId: 37119488
+    fullName: yegetables/shizuku-autostart
+    manifestPath: module.yaml
+  submittedBy: 37119488
+  submittedByLogin: yegetables
+  submittedAt: 2026-12-21T19:13:13.632Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65640
+  note: 这是一个纯 Shell 的轻量 KernelSU 模块：在 root 会话可用时，自动以 root 身份启动 Shizuku；如果已有 adb 模式（uid 2000）的 Shizuku 正在运行，会在短暂延迟后替换为 root 模式（uid 0）并校验。仅在 root 会话生效，完整重启后的干净状态不运行。模块无内置二进制、无网络请求，只调用系统已安装的 Shizuku（13.6.0+，arm64）自带的启动组件。MIT 许可，源码与本模块完全公开。
+createdAt: 2026-12-21T19:13:13.632Z
+updatedAt: 2026-12-21T19:13:13.632Z
