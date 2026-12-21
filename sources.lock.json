@@ -26584,17 +26584,76 @@
       "fullName": "Dr-TSNG/ZygiskNext",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-18T14:31:08.829Z",
-        "lastSuccessAt": "2026-12-18T14:31:08.829Z",
+        "lastAttemptAt": "2026-12-21T12:22:39.208Z",
+        "lastSuccessAt": "2026-12-21T12:22:39.208Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisksu",
       "installationId": 171730441,
       "maxStableVersionCode": 880,
-      "maxVersionCode": 880,
-      "prerelease": null,
+      "maxVersionCode": 891,
+      "prerelease": {
+        "asset": {
+          "digest": "sha256:d050daaba1f2223d9b7dab31683936ca71fc4065f7785bd3c5f3871cb7906355",
+          "id": 915734076,
+          "name": "Zygisk-Next-1.5.3-891-717b057-release.zip",
+          "sha256": "d050daaba1f2223d9b7dab31683936ca71fc4065f7785bd3c5f3871cb7906355",
+          "size": 6901543,
+          "url": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-891/Zygisk-Next-1.5.3-891-717b057-release.zip"
+        },
+        "body": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-21 12:21 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.3-891-717b057-release.zip` | 6.58 MiB | `d050daaba1f2223d9b7dab31683936ca71fc4065f7785bd3c5f3871cb7906355` |\n",
+        "htmlUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-891",
+        "immutable": true,
+        "name": "CI Pre-Release — v1.5.3 (891)",
+        "prerelease": true,
+        "prop": {
+          "author": "LSPosed Developers",
+          "description": "Standalone implementation of Zygisk.",
+          "id": "zygisksu",
+          "name": "Zygisk Next",
+          "updateJson": "https://lsposed.zip/zygisk-next/update.json",
+          "version": "1.5.3 (891-717b057-release)",
+          "versionCode": "891"
+        },
+        "publishedAt": "2026-12-21T12:22:32Z",
+        "releaseId": 491168391,
+        "tag": "ci-891",
+        "tagCommit": "a638ed1d6a60f8cd732b07223a95fcadf7ec09f2",
+        "version": "1.5.3 (891-717b057-release)",
+        "versionCode": 891
+      },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d050daaba1f2223d9b7dab31683936ca71fc4065f7785bd3c5f3871cb7906355",
+            "id": 915734076,
+            "name": "Zygisk-Next-1.5.3-891-717b057-release.zip",
+            "sha256": "d050daaba1f2223d9b7dab31683936ca71fc4065f7785bd3c5f3871cb7906355",
+            "size": 6901543,
+            "url": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-891/Zygisk-Next-1.5.3-891-717b057-release.zip"
+          },
+          "body": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-21 12:21 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.3-891-717b057-release.zip` | 6.58 MiB | `d050daaba1f2223d9b7dab31683936ca71fc4065f7785bd3c5f3871cb7906355` |\n",
+          "htmlUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-891",
+          "immutable": true,
+          "name": "CI Pre-Release — v1.5.3 (891)",
+          "prerelease": true,
+          "prop": {
+            "author": "LSPosed Developers",
+            "description": "Standalone implementation of Zygisk.",
+            "id": "zygisksu",
+            "name": "Zygisk Next",
+            "updateJson": "https://lsposed.zip/zygisk-next/update.json",
+            "version": "1.5.3 (891-717b057-release)",
+            "versionCode": "891"
+          },
+          "publishedAt": "2026-12-21T12:22:32Z",
+          "releaseId": 491168391,
+          "tag": "ci-891",
+          "tagCommit": "a638ed1d6a60f8cd732b07223a95fcadf7ec09f2",
+          "version": "1.5.3 (891-717b057-release)",
+          "versionCode": 891
+        },
         {
           "asset": {
             "digest": "sha256:186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67",
@@ -26805,6 +26864,10 @@
         "437695261": {
           "checkedAt": "2026-12-18T14:31:08.829Z",
           "ok": true
+        },
+        "491168391": {
+          "checkedAt": "2026-12-21T12:22:39.208Z",
+          "ok": true
         }
       },
       "stable": {
@@ -26838,8 +26901,8 @@
         "versionCode": 880
       },
       "stars": {
-        "count": 11592,
-        "fetchedAt": "2026-12-20T14:52:00.458Z",
+        "count": 11605,
+        "fetchedAt": "2026-12-21T12:22:39.208Z",
         "fullName": "Dr-TSNG/ZygiskNext",
         "repositoryId": 594330628,
         "verified": "self"
