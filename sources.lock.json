@@ -8952,17 +8952,47 @@
       "fullName": "lihenggui/bigbrother",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-21T23:12:10.132Z",
-        "lastSuccessAt": "2026-12-21T23:12:10.132Z",
+        "lastAttemptAt": "2026-12-21T23:49:41.232Z",
+        "lastSuccessAt": "2026-12-21T23:49:41.232Z",
         "message": null,
         "status": "ok"
       },
       "id": "big_brother",
       "installationId": 183938023,
-      "maxStableVersionCode": 21,
-      "maxVersionCode": 21,
+      "maxStableVersionCode": 22,
+      "maxVersionCode": 22,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:30225bb021354b3d1071026e54fd86f5395ad3de63c9c489e5f8df926338e79d",
+            "id": 918514577,
+            "name": "big_brother-v0.7.4.apk.zip",
+            "sha256": "30225bb021354b3d1071026e54fd86f5395ad3de63c9c489e5f8df926338e79d",
+            "size": 11526520,
+            "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.4/big_brother-v0.7.4.apk.zip"
+          },
+          "body": "## What's Changed\n* Project authorized photos and videos at original paths in storage=photos by @lihenggui in https://github.com/lihenggui/bigbrother/pull/339\n* Release v0.7.4 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/340\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.3...v0.7.4",
+          "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.7.4",
+          "immutable": true,
+          "name": "v0.7.4",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon.png",
+            "author": "Mercury Li",
+            "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
+            "id": "big_brother",
+            "name": "Big Brother",
+            "version": "v0.7.4",
+            "versionCode": "22"
+          },
+          "publishedAt": "2026-12-21T23:49:19Z",
+          "releaseId": 492024235,
+          "tag": "v0.7.4",
+          "tagCommit": "03bc44b7337d056a8d15a92711cd6f6cb2cb6410",
+          "version": "v0.7.4",
+          "versionCode": 22
+        },
         {
           "asset": {
             "digest": "sha256:2f30c9ca79694ae132d0f72020fae2ef40fe78a34cdf99396e5b0907d1d5cc20",
@@ -9270,21 +9300,25 @@
         "489426760": {
           "checkedAt": "2026-12-19T20:34:02.537Z",
           "ok": true
+        },
+        "492024235": {
+          "checkedAt": "2026-12-21T23:49:41.232Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:2f30c9ca79694ae132d0f72020fae2ef40fe78a34cdf99396e5b0907d1d5cc20",
-          "id": 907605529,
-          "name": "big_brother-v0.7.3.apk.zip",
-          "sha256": "2f30c9ca79694ae132d0f72020fae2ef40fe78a34cdf99396e5b0907d1d5cc20",
-          "size": 11381856,
-          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.3/big_brother-v0.7.3.apk.zip"
+          "digest": "sha256:30225bb021354b3d1071026e54fd86f5395ad3de63c9c489e5f8df926338e79d",
+          "id": 918514577,
+          "name": "big_brother-v0.7.4.apk.zip",
+          "sha256": "30225bb021354b3d1071026e54fd86f5395ad3de63c9c489e5f8df926338e79d",
+          "size": 11526520,
+          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.4/big_brother-v0.7.4.apk.zip"
         },
-        "body": "## What's Changed\n* Allow photos and videos while isolating storage by @lihenggui in https://github.com/lihenggui/bigbrother/pull/331\n* Reconcile stale runtime-permission app op modes on Android 15+ by @lihenggui in https://github.com/lihenggui/bigbrother/pull/333\n* Release v0.7.3 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/334\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.2...v0.7.3",
-        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.7.3",
+        "body": "## What's Changed\n* Project authorized photos and videos at original paths in storage=photos by @lihenggui in https://github.com/lihenggui/bigbrother/pull/339\n* Release v0.7.4 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/340\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.3...v0.7.4",
+        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.7.4",
         "immutable": true,
-        "name": "v0.7.3",
+        "name": "v0.7.4",
         "prerelease": false,
         "prop": {
           "actionIcon": "icon.png",
@@ -9292,15 +9326,15 @@
           "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
           "id": "big_brother",
           "name": "Big Brother",
-          "version": "v0.7.3",
-          "versionCode": "21"
+          "version": "v0.7.4",
+          "versionCode": "22"
         },
-        "publishedAt": "2026-12-19T20:33:20Z",
-        "releaseId": 489426760,
-        "tag": "v0.7.3",
-        "tagCommit": "17f64d5bc2926a73a34439fe94d890a74e3ed885",
-        "version": "v0.7.3",
-        "versionCode": 21
+        "publishedAt": "2026-12-21T23:49:19Z",
+        "releaseId": 492024235,
+        "tag": "v0.7.4",
+        "tagCommit": "03bc44b7337d056a8d15a92711cd6f6cb2cb6410",
+        "version": "v0.7.4",
+        "versionCode": 22
       },
       "stars": {
         "count": 31,
