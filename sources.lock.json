@@ -5869,8 +5869,8 @@
         "versionCode": 22
       },
       "stars": {
-        "count": 219,
-        "fetchedAt": "2026-12-20T01:35:06.907Z",
+        "count": 221,
+        "fetchedAt": "2026-12-21T01:45:14.814Z",
         "fullName": "ahmed-alnassif/ReSuSFS",
         "repositoryId": 1352101411,
         "verified": "self"
@@ -12653,8 +12653,8 @@
         "versionCode": 602006999
       },
       "stars": {
-        "count": 1969,
-        "fetchedAt": "2026-12-20T01:35:06.907Z",
+        "count": 1978,
+        "fetchedAt": "2026-12-21T01:45:14.814Z",
         "fullName": "Hybrid-Mount/meta-hybrid_mount",
         "repositoryId": 1103029590,
         "verified": "self"
@@ -17619,8 +17619,8 @@
         "versionCode": 875
       },
       "stars": {
-        "count": 868,
-        "fetchedAt": "2026-12-20T01:35:06.907Z",
+        "count": 870,
+        "fetchedAt": "2026-12-21T01:45:14.814Z",
         "fullName": "maxsteeel/nomount",
         "repositoryId": 1128821046,
         "verified": "self"
@@ -18370,8 +18370,8 @@
         "versionCode": 4100
       },
       "stars": {
-        "count": 4347,
-        "fetchedAt": "2026-12-20T01:35:06.907Z",
+        "count": 4351,
+        "fetchedAt": "2026-12-21T01:45:14.814Z",
         "fullName": "KOWX712/PlayIntegrityFix",
         "repositoryId": 908441330,
         "verified": "self"
@@ -20655,17 +20655,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-21T00:12:37.892Z",
-        "lastSuccessAt": "2026-12-21T00:12:37.892Z",
+        "lastAttemptAt": "2026-12-21T01:45:14.814Z",
+        "lastSuccessAt": "2026-12-21T01:45:14.814Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 2900,
-      "maxVersionCode": 2900,
+      "maxStableVersionCode": 2901,
+      "maxVersionCode": 2901,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:4fd14334975591e7036324a4e98abe4bfc9b83510b66cbc44f7f49ef46cc4012",
+            "id": 913458641,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "4fd14334975591e7036324a4e98abe4bfc9b83510b66cbc44f7f49ef46cc4012",
+            "size": 6358466,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.1/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP v0.29.1 — verified native updates\n\n- Both `ssmcp update` and `ssmcpd update` now stage and validate official releases before replacing a manually installed native executable.\n- Check a candidate with `--check`, pin a version with `--version`, or restore the previous executable without a download with `--rollback`.\n- Per-component locking prevents concurrent replacement; unchanged binaries preserve the rollback; implicit downgrades are rejected.\n- Running processes keep their loaded image. Updating the executable does not stop services or modify configuration, credentials, or trust. Restart separately to activate a new image; active session migration across a receiver restart is not included.\n- The POSIX and PowerShell installers now accept the receiver component, as well as the default client.\n- Android continues to use the complete Magisk/KernelSU module. Package-manager installations should continue using the package manager.\n\n[CLI update guide](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.md#native-updates) · [中文指南](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.zh-CN.md#原生程序更新)\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.29.1",
+          "immutable": true,
+          "name": "SSMCP v0.29.1 · Verified native updates",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "❌ Stopped",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.29.1",
+            "versionCode": "2901"
+          },
+          "publishedAt": "2026-12-21T01:44:41Z",
+          "releaseId": 490591349,
+          "tag": "v0.29.1",
+          "tagCommit": "48252f2c1be06f5580442e4955ee54733365f126",
+          "version": "v0.29.1",
+          "versionCode": 2901
+        },
         {
           "asset": {
             "digest": "sha256:1a664baebe2ae7606565cdb5797db6671065f9c08e71e578e32ba70455770b62",
@@ -20944,37 +20975,6 @@
           "tagCommit": "115d590923a34386bcffcaa2a455eb181fda9886",
           "version": "v0.24.0",
           "versionCode": 2400
-        },
-        {
-          "asset": {
-            "digest": "sha256:260e40ffba865ae6e69e28108212798e1cc943f6420a3a749625a931122b76fb",
-            "id": 867137286,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "260e40ffba865ae6e69e28108212798e1cc943f6420a3a749625a931122b76fb",
-            "size": 2533736,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.23.1/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.23.1\n\n## 设备互传\n\n- 两端和中继均升级后，源设备边读边算 SHA-256，目标设备校验成功后才发布文件。旧设备自动沿用原流程。\n- 传输段随速度在 1–32 MiB 间调整。遇到暂时断线，已开始投递的任务会按目标端确认的位置自动续传，最多重试六次。\n- 新协议下，持续传输的设备互传任务最长可运行六小时。端点连续 15 分钟没有数据进展时凭证失效。公开链接和 `receive_file` 仍为 15 分钟。重启进程或授权过期后需新建任务。\n- `transfer status ID` 分别显示两段隧道的压缩前字节数、实际载荷、压缩块数和重试进度。计费规则不变。\n- Android 管理器和附带管理器的 Magisk 包同步至 0.2.4。\n\n## 传输配置\n\n设备端在 `config.d/30-transfer.toml` 设置压缩和单遍校验。原生中继在自己的 TOML 中设置自动续传、自适应分段、起始大小和单遍校验。默认自动启用。可用 `--check-config` 先检查配置。请先升级程序，再添加配置，重启对应服务后生效。\n\n## Device transfers\n\nUpgraded peers compute SHA-256 in one pass and publish only after verification. Interrupted deliveries retry up to six times from confirmed offsets. Segments adapt between 1 and 32 MiB. Per-leg WebSocket payload counters include HTTP headers and retries, excluding WebSocket framing and TLS.\n\nStreaming copies run for up to six hours with a 15-minute publisher inactivity timeout. Existing authorization limits still apply. Older publishers, public URLs and `receive_file` keep their 15-minute lifetimes. Restarted processes require a fresh job.\n\nPublisher and relay settings are now explicit. Both binaries accept `-F FILE --check-config`. Upgrade before adding the new settings and restart the service after validation.\n\n[Transfer guide](https://github.com/LIghtJUNction/ssmcp/blob/v0.23.1/docs/file-transfer.md)\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.23.1",
-          "immutable": true,
-          "name": "SSMCP v0.23.1 · Streaming verification & automatic resume / 单遍校验与自动续传",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ Stopped",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.23.1",
-            "versionCode": "2301"
-          },
-          "publishedAt": "2026-12-11T20:32:56Z",
-          "releaseId": 478803641,
-          "tag": "v0.23.1",
-          "tagCommit": "4190383e66ded99f2045b312300e2cc756282bae",
-          "version": "v0.23.1",
-          "versionCode": 2301
         }
       ],
       "repositoryId": 1459020791,
@@ -21420,21 +21420,25 @@
           "code": "asset-none",
           "message": "Release paper-v1.1.1 has no asset matching \"ssmcp-magisk-arm64.zip\".",
           "ok": false
+        },
+        "490591349": {
+          "checkedAt": "2026-12-21T01:45:14.814Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:1a664baebe2ae7606565cdb5797db6671065f9c08e71e578e32ba70455770b62",
-          "id": 912021729,
+          "digest": "sha256:4fd14334975591e7036324a4e98abe4bfc9b83510b66cbc44f7f49ef46cc4012",
+          "id": 913458641,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "1a664baebe2ae7606565cdb5797db6671065f9c08e71e578e32ba70455770b62",
-          "size": 6358534,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.0/ssmcp-magisk-arm64.zip"
+          "sha256": "4fd14334975591e7036324a4e98abe4bfc9b83510b66cbc44f7f49ef46cc4012",
+          "size": 6358466,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.1/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.29.0\n\n- Add explicit account-owned Windows CMD/PowerShell terminal support and typed terminal configuration, with separate owner and ordinary OAuth profiles.\n- Save a resource and its mount atomically; preserve complete terminal results across HTTP connection closure without replaying a command.\n- Add Android mobile confirmation login, opt-in PIN/biometric app lock, and authenticated one-click Android MCP setup.\n- Simplify installer entry points and expand isolated native Windows, Meter OAuth, and configuration regression coverage.\n\nRelease binaries and installer verification are built from the immutable version tag. Android app version remains independently managed at 0.2.11.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.29.0",
+        "body": "# SSMCP v0.29.1 — verified native updates\n\n- Both `ssmcp update` and `ssmcpd update` now stage and validate official releases before replacing a manually installed native executable.\n- Check a candidate with `--check`, pin a version with `--version`, or restore the previous executable without a download with `--rollback`.\n- Per-component locking prevents concurrent replacement; unchanged binaries preserve the rollback; implicit downgrades are rejected.\n- Running processes keep their loaded image. Updating the executable does not stop services or modify configuration, credentials, or trust. Restart separately to activate a new image; active session migration across a receiver restart is not included.\n- The POSIX and PowerShell installers now accept the receiver component, as well as the default client.\n- Android continues to use the complete Magisk/KernelSU module. Package-manager installations should continue using the package manager.\n\n[CLI update guide](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.md#native-updates) · [中文指南](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.zh-CN.md#原生程序更新)\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.29.1",
         "immutable": true,
-        "name": "SSMCP v0.29.0 · Windows terminal & Android integration",
+        "name": "SSMCP v0.29.1 · Verified native updates",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -21443,19 +21447,19 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.29.0",
-          "versionCode": "2900"
+          "version": "v0.29.1",
+          "versionCode": "2901"
         },
-        "publishedAt": "2026-12-20T18:38:01Z",
-        "releaseId": 490296001,
-        "tag": "v0.29.0",
-        "tagCommit": "0fa830fb9fe61a114d0f8208462bba2d0b00641b",
-        "version": "v0.29.0",
-        "versionCode": 2900
+        "publishedAt": "2026-12-21T01:44:41Z",
+        "releaseId": 490591349,
+        "tag": "v0.29.1",
+        "tagCommit": "48252f2c1be06f5580442e4955ee54733365f126",
+        "version": "v0.29.1",
+        "versionCode": 2901
       },
       "stars": {
-        "count": 19,
-        "fetchedAt": "2026-12-18T05:34:32.057Z",
+        "count": 20,
+        "fetchedAt": "2026-12-21T01:45:14.814Z",
         "fullName": "LIghtJUNction/ssmcp",
         "repositoryId": 1459020791,
         "verified": "self"
@@ -23351,8 +23355,8 @@
         "versionCode": 102000
       },
       "stars": {
-        "count": 180,
-        "fetchedAt": "2026-12-20T01:35:06.907Z",
+        "count": 181,
+        "fetchedAt": "2026-12-21T01:45:14.814Z",
         "fullName": "VD171/VD-Google",
         "repositoryId": 1404566213,
         "verified": "self"
