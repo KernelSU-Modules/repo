@@ -20655,16 +20655,46 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-21T01:45:14.814Z",
-        "lastSuccessAt": "2026-12-21T01:45:14.814Z",
-        "message": null,
+        "lastAttemptAt": "2026-12-21T01:47:16.153Z",
+        "lastSuccessAt": "2026-12-21T01:47:16.153Z",
+        "message": "stable-fallback: the stable release (versionCode 2901) was deleted or marked as prerelease; listing the older v0.29.0 (versionCode 2900) until a release with a versionCode above 2901 is published.",
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
       "maxStableVersionCode": 2901,
       "maxVersionCode": 2901,
-      "prerelease": null,
+      "prerelease": {
+        "asset": {
+          "digest": "sha256:4fd14334975591e7036324a4e98abe4bfc9b83510b66cbc44f7f49ef46cc4012",
+          "id": 913458641,
+          "name": "ssmcp-magisk-arm64.zip",
+          "sha256": "4fd14334975591e7036324a4e98abe4bfc9b83510b66cbc44f7f49ef46cc4012",
+          "size": 6358466,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.1/ssmcp-magisk-arm64.zip"
+        },
+        "body": "# SSMCP v0.29.1 — verified native updates\n\n- Both `ssmcp update` and `ssmcpd update` now stage and validate official releases before replacing a manually installed native executable.\n- Check a candidate with `--check`, pin a version with `--version`, or restore the previous executable without a download with `--rollback`.\n- Per-component locking prevents concurrent replacement; unchanged binaries preserve the rollback; implicit downgrades are rejected.\n- Running processes keep their loaded image. Updating the executable does not stop services or modify configuration, credentials, or trust. Restart separately to activate a new image; active session migration across a receiver restart is not included.\n- The POSIX and PowerShell installers now accept the receiver component, as well as the default client.\n- Android continues to use the complete Magisk/KernelSU module. Package-manager installations should continue using the package manager.\n\n[CLI update guide](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.md#native-updates) · [中文指南](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.zh-CN.md#原生程序更新)\n\n**Release gate:** all six native builds passed, but the Windows published installer update check exposed a PowerShell verbatim-path incompatibility. This candidate is not promoted to latest. Use v0.29.2 after its complete verification. See https://github.com/LIghtJUNction/ssmcp/actions/runs/50709504906.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.29.1",
+        "immutable": true,
+        "name": "SSMCP v0.29.1 · Candidate (Windows update gate failed)",
+        "prerelease": true,
+        "prop": {
+          "author": "LIghtJUNction",
+          "description": "❌ Stopped",
+          "id": "ssmcp",
+          "metamodule": "false",
+          "name": "SSMCP",
+          "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+          "version": "v0.29.1",
+          "versionCode": "2901"
+        },
+        "publishedAt": "2026-12-21T01:44:41Z",
+        "releaseId": 490591349,
+        "tag": "v0.29.1",
+        "tagCommit": "48252f2c1be06f5580442e4955ee54733365f126",
+        "version": "v0.29.1",
+        "versionCode": 2901
+      },
       "releases": [
         {
           "asset": {
@@ -20675,11 +20705,11 @@
             "size": 6358466,
             "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.1/ssmcp-magisk-arm64.zip"
           },
-          "body": "# SSMCP v0.29.1 — verified native updates\n\n- Both `ssmcp update` and `ssmcpd update` now stage and validate official releases before replacing a manually installed native executable.\n- Check a candidate with `--check`, pin a version with `--version`, or restore the previous executable without a download with `--rollback`.\n- Per-component locking prevents concurrent replacement; unchanged binaries preserve the rollback; implicit downgrades are rejected.\n- Running processes keep their loaded image. Updating the executable does not stop services or modify configuration, credentials, or trust. Restart separately to activate a new image; active session migration across a receiver restart is not included.\n- The POSIX and PowerShell installers now accept the receiver component, as well as the default client.\n- Android continues to use the complete Magisk/KernelSU module. Package-manager installations should continue using the package manager.\n\n[CLI update guide](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.md#native-updates) · [中文指南](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.zh-CN.md#原生程序更新)\n",
+          "body": "# SSMCP v0.29.1 — verified native updates\n\n- Both `ssmcp update` and `ssmcpd update` now stage and validate official releases before replacing a manually installed native executable.\n- Check a candidate with `--check`, pin a version with `--version`, or restore the previous executable without a download with `--rollback`.\n- Per-component locking prevents concurrent replacement; unchanged binaries preserve the rollback; implicit downgrades are rejected.\n- Running processes keep their loaded image. Updating the executable does not stop services or modify configuration, credentials, or trust. Restart separately to activate a new image; active session migration across a receiver restart is not included.\n- The POSIX and PowerShell installers now accept the receiver component, as well as the default client.\n- Android continues to use the complete Magisk/KernelSU module. Package-manager installations should continue using the package manager.\n\n[CLI update guide](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.md#native-updates) · [中文指南](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.zh-CN.md#原生程序更新)\n\n**Release gate:** all six native builds passed, but the Windows published installer update check exposed a PowerShell verbatim-path incompatibility. This candidate is not promoted to latest. Use v0.29.2 after its complete verification. See https://github.com/LIghtJUNction/ssmcp/actions/runs/50709504906.\n",
           "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.29.1",
           "immutable": true,
-          "name": "SSMCP v0.29.1 · Verified native updates",
-          "prerelease": false,
+          "name": "SSMCP v0.29.1 · Candidate (Windows update gate failed)",
+          "prerelease": true,
           "prop": {
             "author": "LIghtJUNction",
             "description": "❌ Stopped",
@@ -21428,17 +21458,17 @@
       },
       "stable": {
         "asset": {
-          "digest": "sha256:4fd14334975591e7036324a4e98abe4bfc9b83510b66cbc44f7f49ef46cc4012",
-          "id": 913458641,
+          "digest": "sha256:1a664baebe2ae7606565cdb5797db6671065f9c08e71e578e32ba70455770b62",
+          "id": 912021729,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "4fd14334975591e7036324a4e98abe4bfc9b83510b66cbc44f7f49ef46cc4012",
-          "size": 6358466,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.1/ssmcp-magisk-arm64.zip"
+          "sha256": "1a664baebe2ae7606565cdb5797db6671065f9c08e71e578e32ba70455770b62",
+          "size": 6358534,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.0/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.29.1 — verified native updates\n\n- Both `ssmcp update` and `ssmcpd update` now stage and validate official releases before replacing a manually installed native executable.\n- Check a candidate with `--check`, pin a version with `--version`, or restore the previous executable without a download with `--rollback`.\n- Per-component locking prevents concurrent replacement; unchanged binaries preserve the rollback; implicit downgrades are rejected.\n- Running processes keep their loaded image. Updating the executable does not stop services or modify configuration, credentials, or trust. Restart separately to activate a new image; active session migration across a receiver restart is not included.\n- The POSIX and PowerShell installers now accept the receiver component, as well as the default client.\n- Android continues to use the complete Magisk/KernelSU module. Package-manager installations should continue using the package manager.\n\n[CLI update guide](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.md#native-updates) · [中文指南](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.zh-CN.md#原生程序更新)\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.29.1",
+        "body": "# SSMCP v0.29.0\n\n- Add explicit account-owned Windows CMD/PowerShell terminal support and typed terminal configuration, with separate owner and ordinary OAuth profiles.\n- Save a resource and its mount atomically; preserve complete terminal results across HTTP connection closure without replaying a command.\n- Add Android mobile confirmation login, opt-in PIN/biometric app lock, and authenticated one-click Android MCP setup.\n- Simplify installer entry points and expand isolated native Windows, Meter OAuth, and configuration regression coverage.\n\nRelease binaries and installer verification are built from the immutable version tag. Android app version remains independently managed at 0.2.11.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.29.0",
         "immutable": true,
-        "name": "SSMCP v0.29.1 · Verified native updates",
+        "name": "SSMCP v0.29.0 · Windows terminal & Android integration",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -21447,15 +21477,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.29.1",
-          "versionCode": "2901"
+          "version": "v0.29.0",
+          "versionCode": "2900"
         },
-        "publishedAt": "2026-12-21T01:44:41Z",
-        "releaseId": 490591349,
-        "tag": "v0.29.1",
-        "tagCommit": "48252f2c1be06f5580442e4955ee54733365f126",
-        "version": "v0.29.1",
-        "versionCode": 2901
+        "publishedAt": "2026-12-20T18:38:01Z",
+        "releaseId": 490296001,
+        "tag": "v0.29.0",
+        "tagCommit": "0fa830fb9fe61a114d0f8208462bba2d0b00641b",
+        "version": "v0.29.0",
+        "versionCode": 2900
       },
       "stars": {
         "count": 20,
