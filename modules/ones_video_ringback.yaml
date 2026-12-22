@@ -1,0 +1,20 @@
+id: ones_video_ringback
+status: pending
+request:
+  submissionId: 4kn1f8cxsh
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1507258974
+    ownerId: 59814600
+    fullName: Ones97/HyperOS-NoVideoRingback
+    manifestPath: module.yaml
+  submittedBy: 59814600
+  submittedByLogin: Ones97
+  submittedAt: 2026-12-22T14:44:04.465Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65649
+  note: 该模块通过小米电话服务关闭拨号等待时的视频彩铃，安装时检查 HyperOS 4 和接口签名。系统启动完成后等待 5 秒调用，失败时最多重试两次。仓库含 Java 源码、Shell 脚本和构建校验流程。用户已反馈小米 14（HyperOS 4.0.2.0）和 REDMI K90 Pro Max（HyperOS 4.0.8.0）关闭视频彩铃有效。
+createdAt: 2026-12-22T14:44:04.465Z
+updatedAt: 2026-12-22T14:44:04.465Z
