@@ -8700,8 +8700,8 @@
         "versionCode": 1108
       },
       "stars": {
-        "count": 59,
-        "fetchedAt": "2026-12-19T00:54:55.007Z",
+        "count": 60,
+        "fetchedAt": "2026-12-22T02:51:23.568Z",
         "fullName": "pavelc4/auriya",
         "repositoryId": 1081222414,
         "verified": "self"
@@ -24846,17 +24846,77 @@
       "fullName": "XiaoTong6666/zygisk-sui",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-18T12:20:40.417Z",
-        "lastSuccessAt": "2026-12-18T12:20:40.417Z",
-        "message": "stable-fallback: the stable release (versionCode 609) was deleted or marked as prerelease; listing the older v608-17b6f49 (versionCode 608) until a release with a versionCode above 609 is published.",
+        "lastAttemptAt": "2026-12-22T02:51:23.568Z",
+        "lastSuccessAt": "2026-12-22T02:51:23.568Z",
+        "message": null,
         "status": "ok"
       },
       "id": "zygisk-sui",
       "installationId": 170178853,
-      "maxStableVersionCode": 609,
-      "maxVersionCode": 609,
+      "maxStableVersionCode": 610,
+      "maxVersionCode": 610,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:172f707e5ff9eb0e989733f409a9df55a80a339cf90036ea9f0571b47ec09082",
+            "id": 919173029,
+            "name": "Sui-v13.5.4.3_610-f695408-release.zip",
+            "sha256": "172f707e5ff9eb0e989733f409a9df55a80a339cf90036ea9f0571b47ec09082",
+            "size": 1632165,
+            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v610-f695408/Sui-v13.5.4.3_610-f695408-release.zip"
+          },
+          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (610-f695408-release)`\n- **VersionCode:** `610`\n- **Commit:** [`f695408`](https://github.com/XiaoTong6666/Sui/commit/f6954089d16b308bf35d2aa2e64411710b2d8a00)\n- **Build time:** `2m 17s`\n- **SHA256:** `172f707e5ff9eb0e989733f409a9df55a80a339cf90036ea9f0571b47ec09082`\n\n## Message\n\n```text\nfix(management): Skip stale toolbar callbacks, Meow\n\n管理页销毁或重建后，之前投递到工具栏的回调仍可能执行，导致已分离的 Fragment 调用 requireActivity() 时崩溃。\n\n初始化菜单按钮前检查 Fragment 是否仍附着，并确认当前绑定的根视图就是投递回调时的视图喵\n\n```\n",
+          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v610-f695408",
+          "immutable": true,
+          "name": "v13.5.4.3 (610-f695408-release)",
+          "prerelease": false,
+          "prop": {
+            "author": "Sui Contributors",
+            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
+            "id": "zygisk-sui",
+            "name": "Zygisk - Sui",
+            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
+            "version": "v13.5.4.3 (610-f695408-release)",
+            "versionCode": "610"
+          },
+          "publishedAt": "2026-12-22T02:50:52Z",
+          "releaseId": 492174356,
+          "tag": "v610-f695408",
+          "tagCommit": "f0053c25e48c2e552fdbf95584400bd62998cfad",
+          "version": "v13.5.4.3 (610-f695408-release)",
+          "versionCode": 610
+        },
+        {
+          "asset": {
+            "digest": "sha256:3e4345f669e217b2028a2f2c05b0c8766988efcb469138ead2db6fb0c222d620",
+            "id": 900973734,
+            "name": "Sui-v13.5.4.3_609-8e2916f-release.zip",
+            "sha256": "3e4345f669e217b2028a2f2c05b0c8766988efcb469138ead2db6fb0c222d620",
+            "size": 1632410,
+            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v609-8e2916f/Sui-v13.5.4.3_609-8e2916f-release.zip"
+          },
+          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (609-8e2916f-release)`\n- **VersionCode:** `609`\n- **Commit:** [`8e2916f`](https://github.com/XiaoTong6666/Sui/commit/8e2916f2691e3c347aafbd20d2abebce8780ad06)\n- **Build time:** `1m 06s`\n- **SHA256:** `3e4345f669e217b2028a2f2c05b0c8766988efcb469138ead2db6fb0c222d620`\n\n## Message\n\n```text\nbuild(deps): update Shizuku-API submodule, Meow (#160)\n\n```\n",
+          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v609-8e2916f",
+          "immutable": true,
+          "name": "v13.5.4.3 (609-8e2916f-release)",
+          "prerelease": false,
+          "prop": {
+            "author": "Sui Contributors",
+            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
+            "id": "zygisk-sui",
+            "name": "Zygisk - Sui",
+            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
+            "version": "v13.5.4.3 (609-8e2916f-release)",
+            "versionCode": "609"
+          },
+          "publishedAt": "2026-12-18T12:20:17Z",
+          "releaseId": 487851721,
+          "tag": "v609-8e2916f",
+          "tagCommit": "bace123038b0d8fba6885a1ef98c6c6e59ab92b8",
+          "version": "v13.5.4.3 (609-8e2916f-release)",
+          "versionCode": 609
+        },
         {
           "asset": {
             "digest": "sha256:b798c5efff3cee3844e0b8b0ed07ab3346202ad3ccb6722c777c047707eaaf3f",
@@ -25096,36 +25156,6 @@
           "tagCommit": "3f144c76ff0ea0c85f197639b16884880a603200",
           "version": "v13.5.4.3 (601-5f7f753-release)",
           "versionCode": 601
-        },
-        {
-          "asset": {
-            "digest": "sha256:ea5a7c45255d2447353e55c2ec3c2ddd020bbd3ef6f9ae86d6fa59fc9c315687",
-            "id": 868630170,
-            "name": "Sui-v13.5.4.3_599-953efa3-release.zip",
-            "sha256": "ea5a7c45255d2447353e55c2ec3c2ddd020bbd3ef6f9ae86d6fa59fc9c315687",
-            "size": 1608937,
-            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v599-953efa3/Sui-v13.5.4.3_599-953efa3-release.zip"
-          },
-          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (599-953efa3-release)`\n- **VersionCode:** `599`\n- **Commit:** [`953efa3`](https://github.com/XiaoTong6666/Sui/commit/953efa3f192f012aafcedeec25c37a4a0daa008f)\n- **Build time:** `1m 59s`\n- **SHA256:** `ea5a7c45255d2447353e55c2ec3c2ddd020bbd3ef6f9ae86d6fa59fc9c315687`\n\n## Message\n\n```text\nfix(database): preserve files when recovery fails, Meow\n\nStop recovery when quarantine or database closure fails. Restore earlier moves on partial quarantine failure and use a non-deleting corruption handler across supported Android versions.\n\n```\n",
-          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v599-953efa3",
-          "immutable": true,
-          "name": "v13.5.4.3 (599-953efa3-release)",
-          "prerelease": false,
-          "prop": {
-            "author": "Sui Contributors",
-            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
-            "id": "zygisk-sui",
-            "name": "Zygisk - Sui",
-            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-            "version": "v13.5.4.3 (599-953efa3-release)",
-            "versionCode": "599"
-          },
-          "publishedAt": "2026-12-12T04:49:20Z",
-          "releaseId": 479168972,
-          "tag": "v599-953efa3",
-          "tagCommit": "7084d48460d7b22260d848d1cec0ba28cadea197",
-          "version": "v13.5.4.3 (599-953efa3-release)",
-          "versionCode": 599
         }
       ],
       "repositoryId": 1415623276,
@@ -25295,23 +25325,27 @@
           "ok": true
         },
         "487851721": {
-          "checkedAt": "2026-12-18T12:20:40.417Z",
+          "checkedAt": "2026-12-22T02:51:23.568Z",
+          "ok": true
+        },
+        "492174356": {
+          "checkedAt": "2026-12-22T02:51:23.568Z",
           "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:b798c5efff3cee3844e0b8b0ed07ab3346202ad3ccb6722c777c047707eaaf3f",
-          "id": 891541952,
-          "name": "Sui-v13.5.4.3_608-17b6f49-release.zip",
-          "sha256": "b798c5efff3cee3844e0b8b0ed07ab3346202ad3ccb6722c777c047707eaaf3f",
-          "size": 1632531,
-          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v608-17b6f49/Sui-v13.5.4.3_608-17b6f49-release.zip"
+          "digest": "sha256:172f707e5ff9eb0e989733f409a9df55a80a339cf90036ea9f0571b47ec09082",
+          "id": 919173029,
+          "name": "Sui-v13.5.4.3_610-f695408-release.zip",
+          "sha256": "172f707e5ff9eb0e989733f409a9df55a80a339cf90036ea9f0571b47ec09082",
+          "size": 1632165,
+          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v610-f695408/Sui-v13.5.4.3_610-f695408-release.zip"
         },
-        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (608-17b6f49-release)`\n- **VersionCode:** `608`\n- **Commit:** [`17b6f49`](https://github.com/XiaoTong6666/Sui/commit/17b6f49901130d6d8a750f6cc3eb40a901f9e125)\n- **Build time:** `5m 14s`\n- **SHA256:** `b798c5efff3cee3844e0b8b0ed07ab3346202ad3ccb6722c777c047707eaaf3f`\n\n## Message\n\n```text\nbuild(deps): bump gradle-wrapper from 9.9.3 to 9.9.4 (#166)\n\nBumps [gradle-wrapper](https://github.com/gradle/gradle) from 9.9.3 to 9.9.4.\n- [Release notes](https://github.com/gradle/gradle/releases)\n- [Commits](https://github.com/gradle/gradle/compare/v9.9.3...v9.9.4)\n\n---\nupdated-dependencies:\n- dependency-name: gradle-wrapper\n  dependency-version: 9.9.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
-        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v608-17b6f49",
+        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (610-f695408-release)`\n- **VersionCode:** `610`\n- **Commit:** [`f695408`](https://github.com/XiaoTong6666/Sui/commit/f6954089d16b308bf35d2aa2e64411710b2d8a00)\n- **Build time:** `2m 17s`\n- **SHA256:** `172f707e5ff9eb0e989733f409a9df55a80a339cf90036ea9f0571b47ec09082`\n\n## Message\n\n```text\nfix(management): Skip stale toolbar callbacks, Meow\n\n管理页销毁或重建后，之前投递到工具栏的回调仍可能执行，导致已分离的 Fragment 调用 requireActivity() 时崩溃。\n\n初始化菜单按钮前检查 Fragment 是否仍附着，并确认当前绑定的根视图就是投递回调时的视图喵\n\n```\n",
+        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v610-f695408",
         "immutable": true,
-        "name": "v13.5.4.3 (608-17b6f49-release)",
+        "name": "v13.5.4.3 (610-f695408-release)",
         "prerelease": false,
         "prop": {
           "author": "Sui Contributors",
@@ -25319,15 +25353,15 @@
           "id": "zygisk-sui",
           "name": "Zygisk - Sui",
           "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-          "version": "v13.5.4.3 (608-17b6f49-release)",
-          "versionCode": "608"
+          "version": "v13.5.4.3 (610-f695408-release)",
+          "versionCode": "610"
         },
-        "publishedAt": "2026-12-16T17:11:43Z",
-        "releaseId": 485170339,
-        "tag": "v608-17b6f49",
-        "tagCommit": "968122a80f7c00d33bda03aa3cdfb75e0871fc80",
-        "version": "v13.5.4.3 (608-17b6f49-release)",
-        "versionCode": 608
+        "publishedAt": "2026-12-22T02:50:52Z",
+        "releaseId": 492174356,
+        "tag": "v610-f695408",
+        "tagCommit": "f0053c25e48c2e552fdbf95584400bd62998cfad",
+        "version": "v13.5.4.3 (610-f695408-release)",
+        "versionCode": 610
       },
       "stars": {
         "count": 30,
