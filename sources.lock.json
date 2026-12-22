@@ -2929,13 +2929,13 @@
     "Clear_Rubbish": {
       "content": {
         "blobs": {
-          "MODULE_DESCRIPTION.md": "64b8a7ef6d3d9675a8e9298c244de5b28d136885",
+          "MODULE_DESCRIPTION.md": "67f01be81e2870a4db87aba321a3987498d9ca57",
           "module.yaml": "95191a2e92e8b5c2a350303b363bf1012d228ef3"
         },
-        "commit": "c479bb43f2e3f0671c950379b1695595b4670b79",
-        "fetchedAt": "2026-12-15T10:12:17.889Z",
+        "commit": "33985b2ce1687d12e887a2cf956512d8946bc262",
+        "fetchedAt": "2026-12-22T09:51:34.780Z",
         "files": {
-          "MODULE_DESCRIPTION.md": "76ad2e4de250d649e2a71d7d62a7a2c9f51913b5cd3e086b8f4ec595d2ee048c",
+          "MODULE_DESCRIPTION.md": "2da6e3487d703ff51e747493c7317214a8c14a10e559f30a5877988c428f94a9",
           "module.yaml": "7bfaae6530146f1283f8e5b1fdb27144e6ca00793e2d0c05b5637aee20e5851d"
         },
         "manifestPath": "module.yaml",
@@ -2944,17 +2944,47 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-15T10:15:23.048Z",
-        "lastSuccessAt": "2026-12-15T10:15:23.048Z",
+        "lastAttemptAt": "2026-12-22T09:51:34.780Z",
+        "lastSuccessAt": "2026-12-22T09:51:34.780Z",
         "message": null,
         "status": "ok"
       },
       "id": "Clear_Rubbish",
       "installationId": 179494625,
-      "maxStableVersionCode": 5003,
-      "maxVersionCode": 5003,
+      "maxStableVersionCode": 5004,
+      "maxVersionCode": 5004,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:b926d2fa1fe0f9c5c95f665113c37e33afd87549542eb2e6dcc110992c302961",
+            "id": 920811780,
+            "name": "Clear_Rubbish-5004-v5.0.4.zip",
+            "sha256": "b926d2fa1fe0f9c5c95f665113c37e33afd87549542eb2e6dcc110992c302961",
+            "size": 3538211,
+            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.4/Clear_Rubbish-5004-v5.0.4.zip"
+          },
+          "body": "# AutoPurge Pro 更新记录\n\n当前发布基线：**v5.0.4 · VersionCode 5004 · 模块 ID `Clear_Rubbish`**。\n\n本文件同时作为 KernelSU Release 的更新说明来源。实际安装版本以 ZIP 根目录中的 `module.prop` 为准。\n\n## v5.0.4\n\n### 修复与安全加固\n\n- 卸载残留列表的勾选框改为按序号定位条目。此前目录名会被拼进页面的脚本字符串，共享存储中带引号的目录名在用户点击该行勾选框时，可能在 WebUI 中执行脚本并调用 Root 桥接。\n- 清理结果改用随机文件名保存，文件由 Root 独占创建并在读取后删除，避免 `/data/local/tmp` 下的同名路径被符号链接抢占后由 Root 覆写其他文件。\n- C 清理执行端在删除前会核对包名型白名单。此前执行端只检查路径型白名单。\n- 缓存扫描使用 `--offset` 分页时输出的 JSON 多出一个逗号，已修正。WebUI 固定读取全量结果，此前未受影响。\n- 文件名中的连续点（如 `a..b`）不再被当作目录穿越拦截，真正的 `..` 路径段仍然拒绝。\n\n### 规则名单保护\n\n旧版 MT 与黑名单组件不读取白名单。从本版起，模块在名单或白名单发生变化后的下一次操作（包括安装、升级和执行清理）时会检查这两份名单，移除下面的规则，并把每条移除记录写入 `Clear.log`：\n\n- MT 名单中指向用户数据目录的规则：`/data/media/0/` 下的 `TWRP`、`Recordings`、`Alarms`、`Ringtones`、`Audiobooks`、`Podcasts`、`Subtitles`、`backups`，以及通配范围不明确的 `com.*`。默认 MT 名单同步去掉了这些条目，以及与默认白名单冲突的 `Tencent` 和 `Pictures/dragImgs`。\n- MT 名单和黑名单中落在白名单路径之下的规则，以及覆盖白名单路径上级目录的规则。\n- 黑名单中指向系统关键目录（`/system`、`/vendor`、`/data/adb`、`/data/system` 等）或共享存储根目录本身的规则。\n\n说明：\n\n- 通用缓存规则（如 `/data/data/*/cache/*`）保持不变。\n- 只是通过通配符替换才落到受保护目录内部的规则不会被自动移除，请自行核对带 `*` 的规则。\n- 默认黑名单因此不再包含 QQ、微信和 `Tencent` 目录下与默认白名单冲突的 31 条规则。如果确实需要清理这些位置，请先调整白名单，再重新添加规则。\n- WebUI 的规则编辑页会拦截这类规则并给出提示。\n\n### 构建与发布\n\n- `source/engine/build.sh` 改用与 CI 相同的动态 PIE 编译参数，并在产物不是 Android（Bionic）程序时报错，避免把宿主机的 glibc 产物打进模块包。\n- CI 增加版本号一致性检查、Bionic 产物检查，以及规则迁移和清理执行端的新测试。\n- 发布工作流在推送 tag 后会先等待该提交的验证与构建成功，最长等待 30 分钟。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录；升级后请在 WebUI 的规则页面核对 MT 名单和黑名单。\n\n### 验证说明\n\nCI 静态检查、规则迁移测试和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。\n\n## v5.0.3\n\n### 许可与文档\n\n- 项目新增标准许可证 **PolyForm Noncommercial License 1.0.0**（SPDX：`PolyForm-Noncommercial-1.0.0`），允许个人、学习研究、非营利组织等非商业使用、修改与分发；商业使用或收费分发须事先取得作者书面许可。\n- 根目录与模块包内新增 `LICENSE` 文件，并同步更新版权说明、README 与模块详情页的许可与分发声明。\n- `module.yaml` 补充 `license` 字段，KernelSU Modules 页面将展示对应协议。\n- 版本标识同步为 `v5.0.3`（versionCode 5003），功能与 v5.0.2 一致。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\n本版仅涉及许可证与文档更新，清理逻辑未改动；CI 静态检查、ARM64 构建与 KernelSU 模块校验通过。\n\n## v5.0.2\n\n### 修复与安全加固\n\n- MT 清理规则不再包含共享存储根级通配符 `/data/media/0/.*`，避免删除 Android 11+ MediaProvider 依赖的 `.transforms` 目录，修复 Photo Picker 等媒体功能报 `ENOENT` 的问题。\n- 默认 MT 规则同步移除 `/data/media/0/Download/.*` 与 `/data/media/0/Pictures/.*` 等过宽隐藏通配符，避免误删媒体回收站文件（`.trashed-*`）等隐藏数据。\n- 安装/升级时执行规则迁移：旧 `MT.conf` 中命中共享存储根目录、`.transforms` 或上述过宽通配符的规则会被忽略并移除，其余规则保持不变。\n- MT 清理执行前再次过滤高风险规则；WebUI 保存 MT 名单时拦截受保护路径，并明确提示旧版黑名单 / MT 名单组件不读取白名单。\n- 发布工作流不再硬编码 versionCode，改为与 `source/module.prop` 比对，避免后续发版遗漏。\n- 版本标识统一为正式版 **v5.0.2**，安装器、扫描引擎与 WebUI 版本显示保持一致。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查、MT 规则迁移测试和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n\n## v5.0.1-dev\n\n### 本版基线\n\n- 完成 v5 系列安全清理架构：Shell 控制层、C 原生扫描/清理引擎与 WebUI 协作。\n- 应用缓存扫描支持多 Android 用户，并将应用私有目录清理限制在精确 cache 路径。\n- 系统垃圾候选使用风险级别与精确路径 allowlist 控制清理资格。\n- 卸载残留扫描遇到不完整结果、权限错误或安全条件不满足时，不开放删除。\n- 清理执行端使用目录文件描述符相对操作并拒绝跟随符号链接；执行前重新校验路径与文件类型。\n- 文件页提供存储分析、大文件发现、重复文件只读识别及 APK / XAPK / APKS / APKM 扫描。\n- 保留可配置的定时 APK 清理开关、安装向导设置与后台执行流程；自动清理范围限定为用户配置的共享存储下载目录，最多两层。\n- 安装包扫描同时保留安全范围内的手动删除；ZIP 文件头检查不代表 APK 签名验证。\n- CI 对 Shell、JavaScript、C 扫描器、清理边界、符号链接保护、APK 清理范围、调度和模块 ZIP 结构执行静态与模拟测试。\n- ARM64 原生扫描器由固定版本 Android NDK 从 C 源码重新构建。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n",
+          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.0.4",
+          "immutable": true,
+          "name": "v5.0.4",
+          "prerelease": false,
+          "prop": {
+            "author": "liancan",
+            "description": "KernelSU Root cleanup module with WebUI, safe cache scanning and storage analysis",
+            "id": "Clear_Rubbish",
+            "name": "AutoPurge Pro",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
+            "version": "v5.0.4",
+            "versionCode": "5004"
+          },
+          "publishedAt": "2026-12-22T09:51:09Z",
+          "releaseId": 492579723,
+          "tag": "v5.0.4",
+          "tagCommit": "33985b2ce1687d12e887a2cf956512d8946bc262",
+          "version": "v5.0.4",
+          "versionCode": 5004
+        },
         {
           "asset": {
             "digest": "sha256:37b523dd754e9dc0fa39791caf133b2341df261da13d5b7bee2499d8f64dd4a0",
@@ -3272,21 +3302,25 @@
         "483018428": {
           "checkedAt": "2026-12-15T10:12:17.889Z",
           "ok": true
+        },
+        "492579723": {
+          "checkedAt": "2026-12-22T09:51:34.780Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:37b523dd754e9dc0fa39791caf133b2341df261da13d5b7bee2499d8f64dd4a0",
-          "id": 884504680,
-          "name": "Clear_Rubbish-5003-v5.0.3.zip",
-          "sha256": "37b523dd754e9dc0fa39791caf133b2341df261da13d5b7bee2499d8f64dd4a0",
-          "size": 3533818,
-          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.3/Clear_Rubbish-5003-v5.0.3.zip"
+          "digest": "sha256:b926d2fa1fe0f9c5c95f665113c37e33afd87549542eb2e6dcc110992c302961",
+          "id": 920811780,
+          "name": "Clear_Rubbish-5004-v5.0.4.zip",
+          "sha256": "b926d2fa1fe0f9c5c95f665113c37e33afd87549542eb2e6dcc110992c302961",
+          "size": 3538211,
+          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.4/Clear_Rubbish-5004-v5.0.4.zip"
         },
-        "body": "# AutoPurge Pro 更新记录\n\n当前发布基线：**v5.0.3 · VersionCode 5003 · 模块 ID `Clear_Rubbish`**。\n\n本文件同时作为 KernelSU Release 的更新说明来源。实际安装版本以 ZIP 根目录中的 `module.prop` 为准。\n\n## v5.0.3\n\n### 许可与文档\n\n- 项目新增标准许可证 **PolyForm Noncommercial License 1.0.0**（SPDX：`PolyForm-Noncommercial-1.0.0`），允许个人、学习研究、非营利组织等非商业使用、修改与分发；商业使用或收费分发须事先取得作者书面许可。\n- 根目录与模块包内新增 `LICENSE` 文件，并同步更新版权说明、README 与模块详情页的许可与分发声明。\n- `module.yaml` 补充 `license` 字段，KernelSU Modules 页面将展示对应协议。\n- 版本标识同步为 `v5.0.3`（versionCode 5003），功能与 v5.0.2 一致。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\n本版仅涉及许可证与文档更新，清理逻辑未改动；CI 静态检查、ARM64 构建与 KernelSU 模块校验通过。\n\n## v5.0.2\n\n### 修复与安全加固\n\n- MT 清理规则不再包含共享存储根级通配符 `/data/media/0/.*`，避免删除 Android 11+ MediaProvider 依赖的 `.transforms` 目录，修复 Photo Picker 等媒体功能报 `ENOENT` 的问题。\n- 默认 MT 规则同步移除 `/data/media/0/Download/.*` 与 `/data/media/0/Pictures/.*` 等过宽隐藏通配符，避免误删媒体回收站文件（`.trashed-*`）等隐藏数据。\n- 安装/升级时执行规则迁移：旧 `MT.conf` 中命中共享存储根目录、`.transforms` 或上述过宽通配符的规则会被忽略并移除，其余规则保持不变。\n- MT 清理执行前再次过滤高风险规则；WebUI 保存 MT 名单时拦截受保护路径，并明确提示旧版黑名单 / MT 名单组件不读取白名单。\n- 发布工作流不再硬编码 versionCode，改为与 `source/module.prop` 比对，避免后续发版遗漏。\n- 版本标识统一为正式版 **v5.0.2**，安装器、扫描引擎与 WebUI 版本显示保持一致。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查、MT 规则迁移测试和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n\n## v5.0.1-dev\n\n### 本版基线\n\n- 完成 v5 系列安全清理架构：Shell 控制层、C 原生扫描/清理引擎与 WebUI 协作。\n- 应用缓存扫描支持多 Android 用户，并将应用私有目录清理限制在精确 cache 路径。\n- 系统垃圾候选使用风险级别与精确路径 allowlist 控制清理资格。\n- 卸载残留扫描遇到不完整结果、权限错误或安全条件不满足时，不开放删除。\n- 清理执行端使用目录文件描述符相对操作并拒绝跟随符号链接；执行前重新校验路径与文件类型。\n- 文件页提供存储分析、大文件发现、重复文件只读识别及 APK / XAPK / APKS / APKM 扫描。\n- 保留可配置的定时 APK 清理开关、安装向导设置与后台执行流程；自动清理范围限定为用户配置的共享存储下载目录，最多两层。\n- 安装包扫描同时保留安全范围内的手动删除；ZIP 文件头检查不代表 APK 签名验证。\n- CI 对 Shell、JavaScript、C 扫描器、清理边界、符号链接保护、APK 清理范围、调度和模块 ZIP 结构执行静态与模拟测试。\n- ARM64 原生扫描器由固定版本 Android NDK 从 C 源码重新构建。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n",
-        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.0.3",
+        "body": "# AutoPurge Pro 更新记录\n\n当前发布基线：**v5.0.4 · VersionCode 5004 · 模块 ID `Clear_Rubbish`**。\n\n本文件同时作为 KernelSU Release 的更新说明来源。实际安装版本以 ZIP 根目录中的 `module.prop` 为准。\n\n## v5.0.4\n\n### 修复与安全加固\n\n- 卸载残留列表的勾选框改为按序号定位条目。此前目录名会被拼进页面的脚本字符串，共享存储中带引号的目录名在用户点击该行勾选框时，可能在 WebUI 中执行脚本并调用 Root 桥接。\n- 清理结果改用随机文件名保存，文件由 Root 独占创建并在读取后删除，避免 `/data/local/tmp` 下的同名路径被符号链接抢占后由 Root 覆写其他文件。\n- C 清理执行端在删除前会核对包名型白名单。此前执行端只检查路径型白名单。\n- 缓存扫描使用 `--offset` 分页时输出的 JSON 多出一个逗号，已修正。WebUI 固定读取全量结果，此前未受影响。\n- 文件名中的连续点（如 `a..b`）不再被当作目录穿越拦截，真正的 `..` 路径段仍然拒绝。\n\n### 规则名单保护\n\n旧版 MT 与黑名单组件不读取白名单。从本版起，模块在名单或白名单发生变化后的下一次操作（包括安装、升级和执行清理）时会检查这两份名单，移除下面的规则，并把每条移除记录写入 `Clear.log`：\n\n- MT 名单中指向用户数据目录的规则：`/data/media/0/` 下的 `TWRP`、`Recordings`、`Alarms`、`Ringtones`、`Audiobooks`、`Podcasts`、`Subtitles`、`backups`，以及通配范围不明确的 `com.*`。默认 MT 名单同步去掉了这些条目，以及与默认白名单冲突的 `Tencent` 和 `Pictures/dragImgs`。\n- MT 名单和黑名单中落在白名单路径之下的规则，以及覆盖白名单路径上级目录的规则。\n- 黑名单中指向系统关键目录（`/system`、`/vendor`、`/data/adb`、`/data/system` 等）或共享存储根目录本身的规则。\n\n说明：\n\n- 通用缓存规则（如 `/data/data/*/cache/*`）保持不变。\n- 只是通过通配符替换才落到受保护目录内部的规则不会被自动移除，请自行核对带 `*` 的规则。\n- 默认黑名单因此不再包含 QQ、微信和 `Tencent` 目录下与默认白名单冲突的 31 条规则。如果确实需要清理这些位置，请先调整白名单，再重新添加规则。\n- WebUI 的规则编辑页会拦截这类规则并给出提示。\n\n### 构建与发布\n\n- `source/engine/build.sh` 改用与 CI 相同的动态 PIE 编译参数，并在产物不是 Android（Bionic）程序时报错，避免把宿主机的 glibc 产物打进模块包。\n- CI 增加版本号一致性检查、Bionic 产物检查，以及规则迁移和清理执行端的新测试。\n- 发布工作流在推送 tag 后会先等待该提交的验证与构建成功，最长等待 30 分钟。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录；升级后请在 WebUI 的规则页面核对 MT 名单和黑名单。\n\n### 验证说明\n\nCI 静态检查、规则迁移测试和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。\n\n## v5.0.3\n\n### 许可与文档\n\n- 项目新增标准许可证 **PolyForm Noncommercial License 1.0.0**（SPDX：`PolyForm-Noncommercial-1.0.0`），允许个人、学习研究、非营利组织等非商业使用、修改与分发；商业使用或收费分发须事先取得作者书面许可。\n- 根目录与模块包内新增 `LICENSE` 文件，并同步更新版权说明、README 与模块详情页的许可与分发声明。\n- `module.yaml` 补充 `license` 字段，KernelSU Modules 页面将展示对应协议。\n- 版本标识同步为 `v5.0.3`（versionCode 5003），功能与 v5.0.2 一致。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\n本版仅涉及许可证与文档更新，清理逻辑未改动；CI 静态检查、ARM64 构建与 KernelSU 模块校验通过。\n\n## v5.0.2\n\n### 修复与安全加固\n\n- MT 清理规则不再包含共享存储根级通配符 `/data/media/0/.*`，避免删除 Android 11+ MediaProvider 依赖的 `.transforms` 目录，修复 Photo Picker 等媒体功能报 `ENOENT` 的问题。\n- 默认 MT 规则同步移除 `/data/media/0/Download/.*` 与 `/data/media/0/Pictures/.*` 等过宽隐藏通配符，避免误删媒体回收站文件（`.trashed-*`）等隐藏数据。\n- 安装/升级时执行规则迁移：旧 `MT.conf` 中命中共享存储根目录、`.transforms` 或上述过宽通配符的规则会被忽略并移除，其余规则保持不变。\n- MT 清理执行前再次过滤高风险规则；WebUI 保存 MT 名单时拦截受保护路径，并明确提示旧版黑名单 / MT 名单组件不读取白名单。\n- 发布工作流不再硬编码 versionCode，改为与 `source/module.prop` 比对，避免后续发版遗漏。\n- 版本标识统一为正式版 **v5.0.2**，安装器、扫描引擎与 WebUI 版本显示保持一致。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查、MT 规则迁移测试和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n\n## v5.0.1-dev\n\n### 本版基线\n\n- 完成 v5 系列安全清理架构：Shell 控制层、C 原生扫描/清理引擎与 WebUI 协作。\n- 应用缓存扫描支持多 Android 用户，并将应用私有目录清理限制在精确 cache 路径。\n- 系统垃圾候选使用风险级别与精确路径 allowlist 控制清理资格。\n- 卸载残留扫描遇到不完整结果、权限错误或安全条件不满足时，不开放删除。\n- 清理执行端使用目录文件描述符相对操作并拒绝跟随符号链接；执行前重新校验路径与文件类型。\n- 文件页提供存储分析、大文件发现、重复文件只读识别及 APK / XAPK / APKS / APKM 扫描。\n- 保留可配置的定时 APK 清理开关、安装向导设置与后台执行流程；自动清理范围限定为用户配置的共享存储下载目录，最多两层。\n- 安装包扫描同时保留安全范围内的手动删除；ZIP 文件头检查不代表 APK 签名验证。\n- CI 对 Shell、JavaScript、C 扫描器、清理边界、符号链接保护、APK 清理范围、调度和模块 ZIP 结构执行静态与模拟测试。\n- ARM64 原生扫描器由固定版本 Android NDK 从 C 源码重新构建。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n",
+        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.0.4",
         "immutable": true,
-        "name": "AutoPurge Pro v5.0.3 · 许可更新",
+        "name": "v5.0.4",
         "prerelease": false,
         "prop": {
           "author": "liancan",
@@ -3294,15 +3328,15 @@
           "id": "Clear_Rubbish",
           "name": "AutoPurge Pro",
           "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
-          "version": "v5.0.3",
-          "versionCode": "5003"
+          "version": "v5.0.4",
+          "versionCode": "5004"
         },
-        "publishedAt": "2026-12-15T10:11:54Z",
-        "releaseId": 483018428,
-        "tag": "v5.0.3",
-        "tagCommit": "c479bb43f2e3f0671c950379b1695595b4670b79",
-        "version": "v5.0.3",
-        "versionCode": 5003
+        "publishedAt": "2026-12-22T09:51:09Z",
+        "releaseId": 492579723,
+        "tag": "v5.0.4",
+        "tagCommit": "33985b2ce1687d12e887a2cf956512d8946bc262",
+        "version": "v5.0.4",
+        "versionCode": 5004
       },
       "stars": {
         "count": 39,
@@ -10706,8 +10740,8 @@
         "versionCode": 20261109
       },
       "stars": {
-        "count": 971,
-        "fetchedAt": "2026-12-21T09:12:05.130Z",
+        "count": 970,
+        "fetchedAt": "2026-12-22T09:51:34.780Z",
         "fullName": "Seyud/device_faker",
         "repositoryId": 1086377826,
         "requested": "Seyud/device_faker",
@@ -20726,13 +20760,13 @@
     "ssmcp": {
       "content": {
         "blobs": {
-          "module.yaml": "4d9de945239f9f06dfe3ee22b9b41bba4c18fa33",
+          "module.yaml": "47113560ae099784506b0b66efef4b97e30583be",
           "packaging/magisk/README.md": "f6ab413d7778233da63dfc076d0943cedd791eb1"
         },
-        "commit": "ef2c73b2c5fa88f970fe3b8174616755ec9e2274",
-        "fetchedAt": "2026-12-22T05:51:31.324Z",
+        "commit": "cf367a9fed4684925a194faeb0fb2f61d8464fa5",
+        "fetchedAt": "2026-12-22T09:51:34.780Z",
         "files": {
-          "module.yaml": "e1cf2729e96c9e90cdae726bd1036f79bbb29cb3bb153696e1785c1c964bf2bb",
+          "module.yaml": "fb79196f53c4d1e1089724b00717c250b150cca6fb602cc7b89f93661d585e80",
           "packaging/magisk/README.md": "ed09d9ef8e904ab9e69edbf77b0c297be9af2d160156ebe1fbed5cd3f77f7206"
         },
         "manifestPath": "module.yaml",
@@ -20741,8 +20775,8 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-22T05:51:31.324Z",
-        "lastSuccessAt": "2026-12-22T05:51:31.324Z",
+        "lastAttemptAt": "2026-12-22T09:51:34.780Z",
+        "lastSuccessAt": "2026-12-22T09:51:34.780Z",
         "message": null,
         "status": "ok"
       },
@@ -21562,8 +21596,8 @@
         "versionCode": 3001
       },
       "stars": {
-        "count": 20,
-        "fetchedAt": "2026-12-21T01:45:14.814Z",
+        "count": 21,
+        "fetchedAt": "2026-12-22T09:51:34.780Z",
         "fullName": "LIghtJUNction/ssmcp",
         "repositoryId": 1459020791,
         "verified": "self"
