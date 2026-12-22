@@ -19587,17 +19587,78 @@
       "fullName": "KyuubiRan/Shellscaled",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-07T14:24:54.880Z",
-        "lastSuccessAt": "2026-12-07T14:24:54.880Z",
+        "lastAttemptAt": "2026-12-22T02:33:39.875Z",
+        "lastSuccessAt": "2026-12-22T02:33:39.875Z",
         "message": null,
         "status": "ok"
       },
       "id": "shellscaled",
       "installationId": 176083809,
       "maxStableVersionCode": 110600400,
-      "maxVersionCode": 110600400,
-      "prerelease": null,
+      "maxVersionCode": 110600701,
+      "prerelease": {
+        "asset": {
+          "digest": "sha256:c92aa66ebe2e46760b57366fe86d09a5a8e35dcb77b2d51ce0f4e39380ce9546",
+          "id": 919110234,
+          "name": "Shellscaled-1.106.7-r1-arm64.zip",
+          "sha256": "c92aa66ebe2e46760b57366fe86d09a5a8e35dcb77b2d51ce0f4e39380ce9546",
+          "size": 13619013,
+          "url": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.106.7-r1/Shellscaled-1.106.7-r1-arm64.zip"
+        },
+        "body": "Tailscale 1.106.7 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.106.7-dev.15](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.106.7-dev.15)\n",
+        "htmlUrl": "https://github.com/KyuubiRan/Shellscaled/releases/tag/v1.106.7-r1",
+        "immutable": true,
+        "name": "Shellscaled 1.106.7 (r1) RC",
+        "prerelease": true,
+        "prop": {
+          "architecture": "arm64",
+          "author": "KyuubiRan",
+          "description": "Tailscale for Android · Tailscale v1.106.7",
+          "id": "shellscaled",
+          "name": "Shellscaled",
+          "updateJson": "https://modules.kernelsu.org/api/v1/modules/shellscaled/update.json",
+          "version": "1.106.7",
+          "versionCode": "110600701"
+        },
+        "publishedAt": "2026-12-22T02:33:20Z",
+        "releaseId": 492160128,
+        "tag": "v1.106.7-r1",
+        "tagCommit": "d872d694c18b9ee17bce65b2eb90e18cf87e8b9b",
+        "version": "1.106.7",
+        "versionCode": 110600701
+      },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:c92aa66ebe2e46760b57366fe86d09a5a8e35dcb77b2d51ce0f4e39380ce9546",
+            "id": 919110234,
+            "name": "Shellscaled-1.106.7-r1-arm64.zip",
+            "sha256": "c92aa66ebe2e46760b57366fe86d09a5a8e35dcb77b2d51ce0f4e39380ce9546",
+            "size": 13619013,
+            "url": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.106.7-r1/Shellscaled-1.106.7-r1-arm64.zip"
+          },
+          "body": "Tailscale 1.106.7 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.106.7-dev.15](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.106.7-dev.15)\n",
+          "htmlUrl": "https://github.com/KyuubiRan/Shellscaled/releases/tag/v1.106.7-r1",
+          "immutable": true,
+          "name": "Shellscaled 1.106.7 (r1) RC",
+          "prerelease": true,
+          "prop": {
+            "architecture": "arm64",
+            "author": "KyuubiRan",
+            "description": "Tailscale for Android · Tailscale v1.106.7",
+            "id": "shellscaled",
+            "name": "Shellscaled",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/shellscaled/update.json",
+            "version": "1.106.7",
+            "versionCode": "110600701"
+          },
+          "publishedAt": "2026-12-22T02:33:20Z",
+          "releaseId": 492160128,
+          "tag": "v1.106.7-r1",
+          "tagCommit": "d872d694c18b9ee17bce65b2eb90e18cf87e8b9b",
+          "version": "1.106.7",
+          "versionCode": 110600701
+        },
         {
           "asset": {
             "digest": "sha256:a772c513ea9cd72237ae4fcabf7e78d25cfcbd0b370586b47d147d07f185ed78",
@@ -19869,36 +19930,6 @@
           "tagCommit": "83ac3df387613add33b5d2626a4866a8ec295d38",
           "version": "1.104.4",
           "versionCode": 110400414
-        },
-        {
-          "asset": {
-            "digest": "sha256:619a77b38416d828ddb04ec6f3262fd11819b3258989cb94f94d24de25f013d9",
-            "id": 701920410,
-            "name": "Shellscaled-1.104.4-r13-arm64.zip",
-            "sha256": "619a77b38416d828ddb04ec6f3262fd11819b3258989cb94f94d24de25f013d9",
-            "size": 13454017,
-            "url": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r13/Shellscaled-1.104.4-r13-arm64.zip"
-          },
-          "body": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-dev.7](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-dev.7)\n",
-          "htmlUrl": "https://github.com/KyuubiRan/Shellscaled/releases/tag/v1.104.4-r13",
-          "immutable": true,
-          "name": "Shellscaled 1.104.4 (r13) RC",
-          "prerelease": true,
-          "prop": {
-            "architecture": "arm64",
-            "author": "KyuubiRan",
-            "description": "Tailscale for Android · Tailscale v1.104.4",
-            "id": "shellscaled",
-            "name": "Shellscaled",
-            "version": "1.104.4",
-            "versionCode": "110400413"
-          },
-          "publishedAt": "2026-11-02T13:51:24Z",
-          "releaseId": 431519120,
-          "tag": "v1.104.4-r13",
-          "tagCommit": "6272bc4090ae7b89ddbdf172bfdf6c24c28097f2",
-          "version": "1.104.4",
-          "versionCode": 110400413
         }
       ],
       "repositoryId": 1435874117,
@@ -20018,6 +20049,10 @@
         "472411277": {
           "checkedAt": "2026-12-07T14:24:54.880Z",
           "ok": true
+        },
+        "492160128": {
+          "checkedAt": "2026-12-22T02:33:39.875Z",
+          "ok": true
         }
       },
       "stable": {
@@ -20052,8 +20087,8 @@
         "versionCode": 110600400
       },
       "stars": {
-        "count": 69,
-        "fetchedAt": "2026-12-21T05:48:30.702Z",
+        "count": 70,
+        "fetchedAt": "2026-12-22T02:33:39.875Z",
         "fullName": "KyuubiRan/Shellscaled",
         "repositoryId": 1435874117,
         "verified": "self"
