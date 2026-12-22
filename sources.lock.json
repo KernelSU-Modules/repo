@@ -19587,17 +19587,78 @@
       "fullName": "KyuubiRan/Shellscaled",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-22T02:56:19.703Z",
-        "lastSuccessAt": "2026-12-22T02:56:19.703Z",
+        "lastAttemptAt": "2026-12-22T06:16:40.507Z",
+        "lastSuccessAt": "2026-12-22T06:16:40.507Z",
         "message": null,
         "status": "ok"
       },
       "id": "shellscaled",
       "installationId": 176083809,
       "maxStableVersionCode": 110600702,
-      "maxVersionCode": 110600702,
-      "prerelease": null,
+      "maxVersionCode": 110600703,
+      "prerelease": {
+        "asset": {
+          "digest": "sha256:1cfe6ea3292b85533aef723bfbde543aa684d0db97f34adbee40a357014b93fc",
+          "id": 919928406,
+          "name": "Shellscaled-1.106.7-r3-arm64.zip",
+          "sha256": "1cfe6ea3292b85533aef723bfbde543aa684d0db97f34adbee40a357014b93fc",
+          "size": 13653883,
+          "url": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.106.7-r3/Shellscaled-1.106.7-r3-arm64.zip"
+        },
+        "body": "Tailscale 1.106.7 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.106.7-r16](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.106.7-r16)\n",
+        "htmlUrl": "https://github.com/KyuubiRan/Shellscaled/releases/tag/v1.106.7-r3",
+        "immutable": true,
+        "name": "Shellscaled 1.106.7 (r3) RC",
+        "prerelease": true,
+        "prop": {
+          "architecture": "arm64",
+          "author": "KyuubiRan",
+          "description": "Tailscale for Android · Tailscale v1.106.7",
+          "id": "shellscaled",
+          "name": "Shellscaled",
+          "updateJson": "https://modules.kernelsu.org/api/v1/modules/shellscaled/update.json",
+          "version": "1.106.7",
+          "versionCode": "110600703"
+        },
+        "publishedAt": "2026-12-22T06:16:09Z",
+        "releaseId": 492342695,
+        "tag": "v1.106.7-r3",
+        "tagCommit": "716f555061562ec17452d0571b9dac76231d69b4",
+        "version": "1.106.7",
+        "versionCode": 110600703
+      },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:1cfe6ea3292b85533aef723bfbde543aa684d0db97f34adbee40a357014b93fc",
+            "id": 919928406,
+            "name": "Shellscaled-1.106.7-r3-arm64.zip",
+            "sha256": "1cfe6ea3292b85533aef723bfbde543aa684d0db97f34adbee40a357014b93fc",
+            "size": 13653883,
+            "url": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.106.7-r3/Shellscaled-1.106.7-r3-arm64.zip"
+          },
+          "body": "Tailscale 1.106.7 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.106.7-r16](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.106.7-r16)\n",
+          "htmlUrl": "https://github.com/KyuubiRan/Shellscaled/releases/tag/v1.106.7-r3",
+          "immutable": true,
+          "name": "Shellscaled 1.106.7 (r3) RC",
+          "prerelease": true,
+          "prop": {
+            "architecture": "arm64",
+            "author": "KyuubiRan",
+            "description": "Tailscale for Android · Tailscale v1.106.7",
+            "id": "shellscaled",
+            "name": "Shellscaled",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/shellscaled/update.json",
+            "version": "1.106.7",
+            "versionCode": "110600703"
+          },
+          "publishedAt": "2026-12-22T06:16:09Z",
+          "releaseId": 492342695,
+          "tag": "v1.106.7-r3",
+          "tagCommit": "716f555061562ec17452d0571b9dac76231d69b4",
+          "version": "1.106.7",
+          "versionCode": 110600703
+        },
         {
           "asset": {
             "digest": "sha256:3b44875bb6eea30f745b9235df04c69f4044ed44cb7635eeecf518601c08d1a0",
@@ -19871,36 +19932,6 @@
           "tagCommit": "e9fd7361cbfd458da9eb1e30e7e70dc5acbbecff",
           "version": "1.104.5",
           "versionCode": 110400501
-        },
-        {
-          "asset": {
-            "digest": "sha256:79f147aaecc29e8ba586c86e55789dcd748c9397487d58777ae5e06f9b0d0dc2",
-            "id": 704414039,
-            "name": "Shellscaled-1.104.5-r0-arm64.zip",
-            "sha256": "79f147aaecc29e8ba586c86e55789dcd748c9397487d58777ae5e06f9b0d0dc2",
-            "size": 13452081,
-            "url": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.5-r0/Shellscaled-1.104.5-r0-arm64.zip"
-          },
-          "body": "Tailscale 1.104.5 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.5-dev.9](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.5-dev.9)\n",
-          "htmlUrl": "https://github.com/KyuubiRan/Shellscaled/releases/tag/v1.104.5-r0",
-          "immutable": true,
-          "name": "Shellscaled 1.104.5 (r0) RC",
-          "prerelease": true,
-          "prop": {
-            "architecture": "arm64",
-            "author": "KyuubiRan",
-            "description": "Tailscale for Android · Tailscale v1.104.5",
-            "id": "shellscaled",
-            "name": "Shellscaled",
-            "version": "1.104.5",
-            "versionCode": "110400500"
-          },
-          "publishedAt": "2026-11-03T05:21:28Z",
-          "releaseId": 432306750,
-          "tag": "v1.104.5-r0",
-          "tagCommit": "d0a70579065df01711c8fdefd85479d0ebd9eb3c",
-          "version": "1.104.5",
-          "versionCode": 110400500
         }
       ],
       "repositoryId": 1435874117,
@@ -20027,6 +20058,10 @@
         },
         "492178128": {
           "checkedAt": "2026-12-22T02:56:19.703Z",
+          "ok": true
+        },
+        "492342695": {
+          "checkedAt": "2026-12-22T06:16:40.507Z",
           "ok": true
         }
       },
