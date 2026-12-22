@@ -3373,8 +3373,8 @@
         "versionCode": 5005
       },
       "stars": {
-        "count": 39,
-        "fetchedAt": "2026-12-20T04:07:38.798Z",
+        "count": 40,
+        "fetchedAt": "2026-12-22T11:16:58.517Z",
         "fullName": "yunyu614/AutoPurge-Pro",
         "repositoryId": 1442603685,
         "verified": "self"
@@ -6027,17 +6027,47 @@
       "fullName": "LimpidMo/SvcHub",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-19T16:44:17.217Z",
-        "lastSuccessAt": "2026-12-19T16:44:17.217Z",
+        "lastAttemptAt": "2026-12-22T11:16:58.517Z",
+        "lastSuccessAt": "2026-12-22T11:16:58.517Z",
         "message": null,
         "status": "ok"
       },
       "id": "SvcHub",
       "installationId": 170178615,
-      "maxStableVersionCode": 15,
-      "maxVersionCode": 15,
+      "maxStableVersionCode": 16,
+      "maxVersionCode": 16,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:a96f867a0c678a9fd9768f5570b709d982ccb13989bed5d654528d8ab20f801d",
+            "id": 921190782,
+            "name": "SvcHub-16-1.5.3.zip",
+            "sha256": "a96f867a0c678a9fd9768f5570b709d982ccb13989bed5d654528d8ab20f801d",
+            "size": 192306,
+            "url": "https://github.com/LimpidMo/SvcHub/releases/download/v1.5.3/SvcHub-16-1.5.3.zip"
+          },
+          "body": "## [1.5.3] - 2026-12-22\n\n### Added\n\n- 新增资源下载市场\n  - 服务配置页二进制服务区新增资源下载入口，分为服务下载和运行环境下载\n  - 读取仓库资源清单，将二进制、运行环境下载到服务目录，提供下载、仓库查看、与复制导入命令等操作\n\n### Changed\n\n- 二进制更新相关\n  - 二进制更新的解包方式精简为解压与不解压两种，旧配置非单文件自动按解压方式处理\n  - 二进制更新支持通配符匹配资产文件名，下载失败日志显示具体原因，解压完成后显示落点路径\n\n### Fixed\n\n- 修复二进制更新与资源下载在代理加速失效时自动回退原始链接重试\n\n",
+          "htmlUrl": "https://github.com/LimpidMo/SvcHub/releases/tag/v1.5.3",
+          "immutable": true,
+          "name": "SvcHub v1.5.3",
+          "prerelease": false,
+          "prop": {
+            "author": "LimpidMo",
+            "description": "开机自启和保活 Termux 服务与二进制服务，支持多种启停策略、服务资源下载/更新和 WebUI 聚合管理",
+            "id": "SvcHub",
+            "name": "SvcHub",
+            "updateJson": "https://v6.gh-proxy.org/https://github.com/LimpidMo/SvcHub/releases/latest/download/update.json",
+            "version": "1.5.3",
+            "versionCode": "16"
+          },
+          "publishedAt": "2026-12-22T11:16:35Z",
+          "releaseId": 492690603,
+          "tag": "v1.5.3",
+          "tagCommit": "fdb8ca6b2f8cda16fc7e180c2ac5c6c1137c3f3c",
+          "version": "1.5.3",
+          "versionCode": 16
+        },
         {
           "asset": {
             "digest": "sha256:8b10d9a4f47d9788a269394d3dfb6fba3b955210d364da328df21a51e2372018",
@@ -6354,37 +6384,41 @@
         "483056572": {
           "checkedAt": "2026-12-15T10:41:51.368Z",
           "ok": true
+        },
+        "492690603": {
+          "checkedAt": "2026-12-22T11:16:58.517Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:8b10d9a4f47d9788a269394d3dfb6fba3b955210d364da328df21a51e2372018",
-          "id": 884613397,
-          "name": "SvcHub-15-1.5.2.zip",
-          "sha256": "8b10d9a4f47d9788a269394d3dfb6fba3b955210d364da328df21a51e2372018",
-          "size": 175529,
-          "url": "https://github.com/LimpidMo/SvcHub/releases/download/v1.5.2/SvcHub-15-1.5.2.zip"
+          "digest": "sha256:a96f867a0c678a9fd9768f5570b709d982ccb13989bed5d654528d8ab20f801d",
+          "id": 921190782,
+          "name": "SvcHub-16-1.5.3.zip",
+          "sha256": "a96f867a0c678a9fd9768f5570b709d982ccb13989bed5d654528d8ab20f801d",
+          "size": 192306,
+          "url": "https://github.com/LimpidMo/SvcHub/releases/download/v1.5.3/SvcHub-16-1.5.3.zip"
         },
-        "body": "## [1.5.2] - 2026-12-15\n### Added\n\n- 服务项支持关联并编辑配置文件：\n  - 编辑服务时从 Termux files（默认进入 home，可访问 usr 等目录）或服务目录选择文本文件\n  - 配置页与状态页（服务未启动时）均可修改保存配置文件。编辑器带行号、不换行横向滚动、搜索替换和跳转到行\n- 二进制更新配置支持排序：点击排序按钮后上下调整条目顺序\n\n### Changed\n\n- 界面优化\n  - 导航栏改为底部悬浮，图标与文字并排，下滑隐藏上滑回显，保留左右滑动切换界面\n  - 界面文字按钮改为线性图标按钮\n- 二进制更新配置导入合并为「识别并导入」单按钮：仅追加未配置的新条目，已有条目保持不动\n- 管理器 Action 执行时立即巡检一轮， Action 状态摘要信息优化输出：运行中的服务按 PID | RAM | CPU | UPTIME 输出具体值\n\n",
-        "htmlUrl": "https://github.com/LimpidMo/SvcHub/releases/tag/v1.5.2",
+        "body": "## [1.5.3] - 2026-12-22\n\n### Added\n\n- 新增资源下载市场\n  - 服务配置页二进制服务区新增资源下载入口，分为服务下载和运行环境下载\n  - 读取仓库资源清单，将二进制、运行环境下载到服务目录，提供下载、仓库查看、与复制导入命令等操作\n\n### Changed\n\n- 二进制更新相关\n  - 二进制更新的解包方式精简为解压与不解压两种，旧配置非单文件自动按解压方式处理\n  - 二进制更新支持通配符匹配资产文件名，下载失败日志显示具体原因，解压完成后显示落点路径\n\n### Fixed\n\n- 修复二进制更新与资源下载在代理加速失效时自动回退原始链接重试\n\n",
+        "htmlUrl": "https://github.com/LimpidMo/SvcHub/releases/tag/v1.5.3",
         "immutable": true,
-        "name": "SvcHub v1.5.2",
+        "name": "SvcHub v1.5.3",
         "prerelease": false,
         "prop": {
           "author": "LimpidMo",
-          "description": "开机自启和保活 Termux 服务与二进制服务，并提供定时/亮屏/ WIFI 启停服务和 WebUI 聚合管理",
+          "description": "开机自启和保活 Termux 服务与二进制服务，支持多种启停策略、服务资源下载/更新和 WebUI 聚合管理",
           "id": "SvcHub",
           "name": "SvcHub",
-          "updateJson": "https://github.com/LimpidMo/SvcHub/releases/latest/download/update.json",
-          "version": "1.5.2",
-          "versionCode": "15"
+          "updateJson": "https://v6.gh-proxy.org/https://github.com/LimpidMo/SvcHub/releases/latest/download/update.json",
+          "version": "1.5.3",
+          "versionCode": "16"
         },
-        "publishedAt": "2026-12-15T10:41:33Z",
-        "releaseId": 483056572,
-        "tag": "v1.5.2",
-        "tagCommit": "11f7e9c590f849bb51a9f72fafc868665126c5b2",
-        "version": "1.5.2",
-        "versionCode": 15
+        "publishedAt": "2026-12-22T11:16:35Z",
+        "releaseId": 492690603,
+        "tag": "v1.5.3",
+        "tagCommit": "fdb8ca6b2f8cda16fc7e180c2ac5c6c1137c3f3c",
+        "version": "1.5.3",
+        "versionCode": 16
       },
       "stars": {
         "count": 54,
