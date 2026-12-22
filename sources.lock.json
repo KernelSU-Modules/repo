@@ -20827,46 +20827,16 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-22T22:42:58.523Z",
-        "lastSuccessAt": "2026-12-22T22:42:58.523Z",
+        "lastAttemptAt": "2026-12-22T22:44:39.595Z",
+        "lastSuccessAt": "2026-12-22T22:44:39.595Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 3001,
+      "maxStableVersionCode": 3004,
       "maxVersionCode": 3004,
-      "prerelease": {
-        "asset": {
-          "digest": "sha256:4c20f34c3e0f833bd50a4f5e0d608745d0083f90a5752137cc1afd1e00813859",
-          "id": 924345985,
-          "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "4c20f34c3e0f833bd50a4f5e0d608745d0083f90a5752137cc1afd1e00813859",
-          "size": 6505260,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.4/ssmcp-magisk-arm64.zip"
-        },
-        "body": "# SSMCP v0.30.4\n\n- Named, versioned plugin configuration fragments with reviewed, explicit activation and updates.\n- Built-in p2mcp and Desktop Commander presets, manifest schema and bilingual plugin catalog.\n- Plugin management in the Magisk Action menu and Android manager (0.2.15); the included non-root publisher companion targets core 0.30.4.\n- The optional [SSMCP Unix Runtime companion](https://github.com/LIghtJUNction/ssmcp-android-unix) independently updates Bash, BusyBox, jq and ripgrep. The main module retains a complete bundled fallback.\n- Release the Android control lock when the operation ends, including when a concurrently forked process temporarily retains the same open file description. Independent operations remain mutually exclusive.\n- Upgrades preserve existing publisher configuration, identities, routing and authorization. Legacy authenticated or host-specific mounts are not overwritten by plugin installation.\n\n## 中文\n\n- 插件配置独立版本、清单审阅、默认禁用安装、明确启用及更新。\n- 内置 p2mcp、Desktop Commander 官方预设和中英文插件目录。\n- Magisk 操作菜单、Android 管理应用（0.2.15）支持插件管理，非 Root 发布端组件对应核心 0.30.4。\n- Unix 环境插件可独立更新 Bash、BusyBox、jq、ripgrep；主模块保留完整内置回退。\n- 修复 Android 控制文件锁在并发子进程暂留同一文件描述时未及时释放的问题，保持操作互斥。\n- 升级保留原有配置、身份、路由及授权；插件安装不覆盖原有冲突挂载。\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.4",
-        "immutable": true,
-        "name": "SSMCP v0.30.4",
-        "prerelease": true,
-        "prop": {
-          "author": "LIghtJUNction",
-          "description": "❌ Stopped",
-          "id": "ssmcp",
-          "metamodule": "false",
-          "name": "SSMCP",
-          "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.4",
-          "versionCode": "3004"
-        },
-        "publishedAt": "2026-12-22T22:42:44Z",
-        "releaseId": 493654705,
-        "tag": "v0.30.4",
-        "tagCommit": "5515fe091bde406f7198fee11fc36ff8abbcb17f",
-        "version": "v0.30.4",
-        "versionCode": 3004
-      },
+      "prerelease": null,
       "releases": [
         {
           "asset": {
@@ -20881,7 +20851,7 @@
           "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.4",
           "immutable": true,
           "name": "SSMCP v0.30.4",
-          "prerelease": true,
+          "prerelease": false,
           "prop": {
             "author": "LIghtJUNction",
             "description": "❌ Stopped",
@@ -21652,17 +21622,17 @@
       },
       "stable": {
         "asset": {
-          "digest": "sha256:c9fc188d2a52f0c13806e103477227861c247d50115fef748e9ecacf5bc898bd",
-          "id": 919640292,
+          "digest": "sha256:4c20f34c3e0f833bd50a4f5e0d608745d0083f90a5752137cc1afd1e00813859",
+          "id": 924345985,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "c9fc188d2a52f0c13806e103477227861c247d50115fef748e9ecacf5bc898bd",
-          "size": 6421920,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.1/ssmcp-magisk-arm64.zip"
+          "sha256": "4c20f34c3e0f833bd50a4f5e0d608745d0083f90a5752137cc1afd1e00813859",
+          "size": 6505260,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.4/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.30.1\n\n- Device roots use the relay’s read-only `_skills` catalog. Publishers now identify a separate local `/$$skills` directory in mount diagnostics. Explicit shares remain accessible until their owner removes them. [Migration instructions](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.1/docs/getting-started.md).\n- Desktop editor suggestions use ordinary project directories. Android examples distinguish current device roots from older shared views.\n- Desktop media refresh and Android storage scan retries improve visibility of newly written files. MCP shell tool annotations describe command effects.\n- Includes the unchanged signed Android manager 0.2.12 and the updated ARM64 publisher.\n\n## 中文\n\n设备技能目录统一使用 `_skills`。发布端会提示单独配置的旧挂载 `/$$skills`，[迁移说明](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.1/docs/getting-started.zh-CN.md)介绍如何撤销共享并保留本地文件。更新桌面配置补全和安卓示例，改善文件写入后的媒体刷新。安卓发布端升级至 0.30.1，管理应用沿用已签名的 0.2.12。\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.1",
+        "body": "# SSMCP v0.30.4\n\n- Named, versioned plugin configuration fragments with reviewed, explicit activation and updates.\n- Built-in p2mcp and Desktop Commander presets, manifest schema and bilingual plugin catalog.\n- Plugin management in the Magisk Action menu and Android manager (0.2.15); the included non-root publisher companion targets core 0.30.4.\n- The optional [SSMCP Unix Runtime companion](https://github.com/LIghtJUNction/ssmcp-android-unix) independently updates Bash, BusyBox, jq and ripgrep. The main module retains a complete bundled fallback.\n- Release the Android control lock when the operation ends, including when a concurrently forked process temporarily retains the same open file description. Independent operations remain mutually exclusive.\n- Upgrades preserve existing publisher configuration, identities, routing and authorization. Legacy authenticated or host-specific mounts are not overwritten by plugin installation.\n\n## 中文\n\n- 插件配置独立版本、清单审阅、默认禁用安装、明确启用及更新。\n- 内置 p2mcp、Desktop Commander 官方预设和中英文插件目录。\n- Magisk 操作菜单、Android 管理应用（0.2.15）支持插件管理，非 Root 发布端组件对应核心 0.30.4。\n- Unix 环境插件可独立更新 Bash、BusyBox、jq、ripgrep；主模块保留完整内置回退。\n- 修复 Android 控制文件锁在并发子进程暂留同一文件描述时未及时释放的问题，保持操作互斥。\n- 升级保留原有配置、身份、路由及授权；插件安装不覆盖原有冲突挂载。\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.4",
         "immutable": true,
-        "name": "SSMCP v0.30.1 · Device skill directories and media refresh",
+        "name": "SSMCP v0.30.4",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -21671,15 +21641,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.1",
-          "versionCode": "3001"
+          "version": "v0.30.4",
+          "versionCode": "3004"
         },
-        "publishedAt": "2026-12-22T04:58:37Z",
-        "releaseId": 492276959,
-        "tag": "v0.30.1",
-        "tagCommit": "6865c186c2e577d7e72a8e137f8cae9e39e11c29",
-        "version": "v0.30.1",
-        "versionCode": 3001
+        "publishedAt": "2026-12-22T22:42:44Z",
+        "releaseId": 493654705,
+        "tag": "v0.30.4",
+        "tagCommit": "5515fe091bde406f7198fee11fc36ff8abbcb17f",
+        "version": "v0.30.4",
+        "versionCode": 3004
       },
       "stars": {
         "count": 21,
