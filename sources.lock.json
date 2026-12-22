@@ -24821,17 +24821,47 @@
       "fullName": "XiaoTong6666/zygisk-sui",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-22T02:51:23.568Z",
-        "lastSuccessAt": "2026-12-22T02:51:23.568Z",
+        "lastAttemptAt": "2026-12-22T03:06:01.815Z",
+        "lastSuccessAt": "2026-12-22T03:06:01.815Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisk-sui",
       "installationId": 170178853,
-      "maxStableVersionCode": 610,
-      "maxVersionCode": 610,
+      "maxStableVersionCode": 611,
+      "maxVersionCode": 611,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:b34abe26f97e90cee9530e28595d15a3a43cad5cf31967751795c5c5bc7a7f86",
+            "id": 919225973,
+            "name": "Sui-v13.5.4.3_611-3b34bc1-release.zip",
+            "sha256": "b34abe26f97e90cee9530e28595d15a3a43cad5cf31967751795c5c5bc7a7f86",
+            "size": 1632309,
+            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v611-3b34bc1/Sui-v13.5.4.3_611-3b34bc1-release.zip"
+          },
+          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (611-3b34bc1-release)`\n- **VersionCode:** `611`\n- **Commit:** [`3b34bc1`](https://github.com/XiaoTong6666/Sui/commit/3b34bc11c548fd114a9d5daca0c04b1bb7d756d7)\n- **Build time:** `2m 51s`\n- **SHA256:** `b34abe26f97e90cee9530e28595d15a3a43cad5cf31967751795c5c5bc7a7f86`\n\n## Message\n\n```text\nfix(management): Guard menu callbacks after view teardown, Meow\n\n工具栏初始化完成后，按钮和菜单项的点击回调仍可能晚于页面销毁。用创建菜单时的视图生命周期和锚点挂载状态判断点击是否有效，避免旧回调访问已分离的 Fragment 喵。\n\n关闭菜单时不再通过 requireContext() 查询主题，销毁视图时关闭主菜单，并忽略旧界面的搜索、窗口边距和快速滚动回调。\n\n```\n",
+          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v611-3b34bc1",
+          "immutable": true,
+          "name": "v13.5.4.3 (611-3b34bc1-release)",
+          "prerelease": false,
+          "prop": {
+            "author": "Sui Contributors",
+            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
+            "id": "zygisk-sui",
+            "name": "Zygisk - Sui",
+            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
+            "version": "v13.5.4.3 (611-3b34bc1-release)",
+            "versionCode": "611"
+          },
+          "publishedAt": "2026-12-22T03:05:11Z",
+          "releaseId": 492185853,
+          "tag": "v611-3b34bc1",
+          "tagCommit": "10dd4cf033192cecfabd7444416cb46aa4830987",
+          "version": "v13.5.4.3 (611-3b34bc1-release)",
+          "versionCode": 611
+        },
         {
           "asset": {
             "digest": "sha256:172f707e5ff9eb0e989733f409a9df55a80a339cf90036ea9f0571b47ec09082",
@@ -25101,36 +25131,6 @@
           "tagCommit": "152e3cd589a4a880c324274b819d077d97e82012",
           "version": "v13.5.4.3 (602-f394819-release)",
           "versionCode": 602
-        },
-        {
-          "asset": {
-            "digest": "sha256:23e85e12a2a92cae73685a4164741f88ccd6813db0d793ca617be97e6bed68b7",
-            "id": 868956416,
-            "name": "Sui-v13.5.4.3_601-5f7f753-release.zip",
-            "sha256": "23e85e12a2a92cae73685a4164741f88ccd6813db0d793ca617be97e6bed68b7",
-            "size": 1608113,
-            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v601-5f7f753/Sui-v13.5.4.3_601-5f7f753-release.zip"
-          },
-          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (601-5f7f753-release)`\n- **VersionCode:** `601`\n- **Commit:** [`5f7f753`](https://github.com/XiaoTong6666/Sui/commit/5f7f7536b909e5e24d43de3a4cf984be04d7c4c3)\n- **Build time:** `3m 14s`\n- **SHA256:** `23e85e12a2a92cae73685a4164741f88ccd6813db0d793ca617be97e6bed68b7`\n\n## Message\n\n```text\nbuild(deps): bump org.jetbrains.kotlin.android from 2.4.21 to 2.5.0 (#163)\n\nBumps [org.jetbrains.kotlin.android](https://github.com/JetBrains/kotlin) from 2.4.21 to 2.5.0.\n- [Release notes](https://github.com/JetBrains/kotlin/releases)\n- [Changelog](https://github.com/JetBrains/kotlin/blob/master/ChangeLog.md)\n- [Commits](https://github.com/JetBrains/kotlin/compare/v2.4.21...v2.5.0)\n\n---\nupdated-dependencies:\n- dependency-name: org.jetbrains.kotlin.android\n  dependency-version: 2.5.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
-          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v601-5f7f753",
-          "immutable": true,
-          "name": "v13.5.4.3 (601-5f7f753-release)",
-          "prerelease": false,
-          "prop": {
-            "author": "Sui Contributors",
-            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
-            "id": "zygisk-sui",
-            "name": "Zygisk - Sui",
-            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-            "version": "v13.5.4.3 (601-5f7f753-release)",
-            "versionCode": "601"
-          },
-          "publishedAt": "2026-12-12T06:43:16Z",
-          "releaseId": 479230193,
-          "tag": "v601-5f7f753",
-          "tagCommit": "3f144c76ff0ea0c85f197639b16884880a603200",
-          "version": "v13.5.4.3 (601-5f7f753-release)",
-          "versionCode": 601
         }
       ],
       "repositoryId": 1415623276,
@@ -25306,21 +25306,25 @@
         "492174356": {
           "checkedAt": "2026-12-22T02:51:23.568Z",
           "ok": true
+        },
+        "492185853": {
+          "checkedAt": "2026-12-22T03:06:01.815Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:172f707e5ff9eb0e989733f409a9df55a80a339cf90036ea9f0571b47ec09082",
-          "id": 919173029,
-          "name": "Sui-v13.5.4.3_610-f695408-release.zip",
-          "sha256": "172f707e5ff9eb0e989733f409a9df55a80a339cf90036ea9f0571b47ec09082",
-          "size": 1632165,
-          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v610-f695408/Sui-v13.5.4.3_610-f695408-release.zip"
+          "digest": "sha256:b34abe26f97e90cee9530e28595d15a3a43cad5cf31967751795c5c5bc7a7f86",
+          "id": 919225973,
+          "name": "Sui-v13.5.4.3_611-3b34bc1-release.zip",
+          "sha256": "b34abe26f97e90cee9530e28595d15a3a43cad5cf31967751795c5c5bc7a7f86",
+          "size": 1632309,
+          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v611-3b34bc1/Sui-v13.5.4.3_611-3b34bc1-release.zip"
         },
-        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (610-f695408-release)`\n- **VersionCode:** `610`\n- **Commit:** [`f695408`](https://github.com/XiaoTong6666/Sui/commit/f6954089d16b308bf35d2aa2e64411710b2d8a00)\n- **Build time:** `2m 17s`\n- **SHA256:** `172f707e5ff9eb0e989733f409a9df55a80a339cf90036ea9f0571b47ec09082`\n\n## Message\n\n```text\nfix(management): Skip stale toolbar callbacks, Meow\n\n管理页销毁或重建后，之前投递到工具栏的回调仍可能执行，导致已分离的 Fragment 调用 requireActivity() 时崩溃。\n\n初始化菜单按钮前检查 Fragment 是否仍附着，并确认当前绑定的根视图就是投递回调时的视图喵\n\n```\n",
-        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v610-f695408",
+        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (611-3b34bc1-release)`\n- **VersionCode:** `611`\n- **Commit:** [`3b34bc1`](https://github.com/XiaoTong6666/Sui/commit/3b34bc11c548fd114a9d5daca0c04b1bb7d756d7)\n- **Build time:** `2m 51s`\n- **SHA256:** `b34abe26f97e90cee9530e28595d15a3a43cad5cf31967751795c5c5bc7a7f86`\n\n## Message\n\n```text\nfix(management): Guard menu callbacks after view teardown, Meow\n\n工具栏初始化完成后，按钮和菜单项的点击回调仍可能晚于页面销毁。用创建菜单时的视图生命周期和锚点挂载状态判断点击是否有效，避免旧回调访问已分离的 Fragment 喵。\n\n关闭菜单时不再通过 requireContext() 查询主题，销毁视图时关闭主菜单，并忽略旧界面的搜索、窗口边距和快速滚动回调。\n\n```\n",
+        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v611-3b34bc1",
         "immutable": true,
-        "name": "v13.5.4.3 (610-f695408-release)",
+        "name": "v13.5.4.3 (611-3b34bc1-release)",
         "prerelease": false,
         "prop": {
           "author": "Sui Contributors",
@@ -25328,15 +25332,15 @@
           "id": "zygisk-sui",
           "name": "Zygisk - Sui",
           "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-          "version": "v13.5.4.3 (610-f695408-release)",
-          "versionCode": "610"
+          "version": "v13.5.4.3 (611-3b34bc1-release)",
+          "versionCode": "611"
         },
-        "publishedAt": "2026-12-22T02:50:52Z",
-        "releaseId": 492174356,
-        "tag": "v610-f695408",
-        "tagCommit": "f0053c25e48c2e552fdbf95584400bd62998cfad",
-        "version": "v13.5.4.3 (610-f695408-release)",
-        "versionCode": 610
+        "publishedAt": "2026-12-22T03:05:11Z",
+        "releaseId": 492185853,
+        "tag": "v611-3b34bc1",
+        "tagCommit": "10dd4cf033192cecfabd7444416cb46aa4830987",
+        "version": "v13.5.4.3 (611-3b34bc1-release)",
+        "versionCode": 611
       },
       "stars": {
         "count": 30,
