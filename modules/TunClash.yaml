@@ -1,0 +1,25 @@
+id: TunClash
+status: pending
+request:
+  submissionId: tpay7go18t
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1430921702
+    ownerId: 84314683
+    fullName: De4869/TunClash
+    manifestPath: module.yaml
+  submittedBy: 84314683
+  submittedByLogin: De4869
+  submittedAt: 2026-12-22T05:51:03.208Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65647
+  note: |-
+    TunClash 是一款完全开源（MIT）的 Root 级 mihomo（Clash.Meta）透明代理模块，通过 TUN 全局接管流量、不占用系统 VPN 槽位，支持零延迟切网、节点异常自切、热点共享与独立 KernelSU WebUI。
+
+    说明：
+    1. Release 中的 TunClash-Module-Full-*.zip 由本仓库 GitHub Actions 自动构建，内置官方 mihomo 内核、meta-rules-dat 规则库以及本仓库同源编译签名的配套控制 App；刷入时通过音量键交互询问是否安装配套 App（音量- 可跳过，跳过后也可完全通过模块内置 WebUI 独立使用）。
+    2. 不含任何闭源二进制、遥测或广告，全部源码、构建脚本与校验流程均公开在本仓库中。
+createdAt: 2026-12-22T05:51:03.208Z
+updatedAt: 2026-12-22T05:51:03.208Z
