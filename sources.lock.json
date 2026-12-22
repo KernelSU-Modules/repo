@@ -6027,8 +6027,8 @@
       "fullName": "LimpidMo/SvcHub",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-22T11:25:13.287Z",
-        "lastSuccessAt": "2026-12-22T11:25:13.287Z",
+        "lastAttemptAt": "2026-12-22T11:29:11.840Z",
+        "lastSuccessAt": "2026-12-22T11:29:11.840Z",
         "message": "stable-fallback: the stable release (versionCode 16) was deleted or marked as prerelease; listing the older v1.5.2 (versionCode 15) until a release with a versionCode above 16 is published.",
         "status": "ok"
       },
@@ -6358,6 +6358,12 @@
         "492690603": {
           "checkedAt": "2026-12-22T11:16:58.517Z",
           "ok": true
+        },
+        "492705787": {
+          "checkedAt": "2026-12-22T11:29:11.840Z",
+          "code": "version-not-newer",
+          "message": "versionCode 16 must exceed the highest stable versionCode (16).",
+          "ok": false
         }
       },
       "stable": {
