@@ -1535,7 +1535,7 @@
     "COPG-VD": {
       "content": {
         "blobs": {
-          "README.md": "dfc9629fd16a5bda5b1ec9ba740dfc64bbed85b1",
+          "README.md": "a3907a43ea7a6c9f58499e085e1106085c2e28e9",
           "docs/screenshots/en/device.png": "4dba4f4f0e1e9650bf430ef43b7b95bdb98b4cbb",
           "docs/screenshots/en/spoofing.png": "ae704a96ae952c52f93c9e78430159530afab014",
           "docs/screenshots/en/system.png": "b51806b6f208e28ad7966211b7e9d4402022ad8a",
@@ -1544,10 +1544,10 @@
           "module.yaml": "aa3f5b98552f6d4d8afa48ee076988f3914db026",
           "module/webroot/icon.png": "49a308b480838015800e0953844c4430ef44b4e3"
         },
-        "commit": "e74b56f00172d734749d545b53f9995a408b416f",
-        "fetchedAt": "2026-12-22T00:41:35.186Z",
+        "commit": "b14eb4d27537eacb49f746a8bad80e7b7e4401f8",
+        "fetchedAt": "2026-12-23T09:13:47.645Z",
         "files": {
-          "README.md": "2b5598df374c13eb756dc0c121e592251b420ba0f6d930ab2c93cf1c14798bc4",
+          "README.md": "7e6dbcd18c9aac0903c66089ffaf02a9fff9a854ca1032e11a4b164e7b047f3a",
           "docs/screenshots/en/device.png": "716ae004ae8fff0ab98853abd0423d0f1f2e37dfa57a4106aa463c17fa5227fb",
           "docs/screenshots/en/spoofing.png": "1d3918dca4ad59093a83df07e0306ff456c2516c0970ecf378e78637f240d05f",
           "docs/screenshots/en/system.png": "159d6a366bc9c266b3b64933e472c3d67f16727ee251b0cb52b896fdedff79ed",
@@ -1562,17 +1562,49 @@
       "fullName": "VD171/COPG-VD",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-22T00:41:35.186Z",
-        "lastSuccessAt": "2026-12-22T00:41:35.186Z",
+        "lastAttemptAt": "2026-12-23T09:13:47.645Z",
+        "lastSuccessAt": "2026-12-23T09:13:47.645Z",
         "message": null,
         "status": "ok"
       },
       "id": "COPG-VD",
       "installationId": 186637840,
-      "maxStableVersionCode": 602500,
-      "maxVersionCode": 602500,
+      "maxStableVersionCode": 602600,
+      "maxVersionCode": 602600,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:fec66fc7fbd8e2f1244479b888d7f813244e1949ac6dfc0e58775f7865f4e6b3",
+            "id": 926971247,
+            "name": "COPG-VD-v6.26-vd.zip",
+            "sha256": "fec66fc7fbd8e2f1244479b888d7f813244e1949ac6dfc0e58775f7865f4e6b3",
+            "size": 927290,
+            "url": "https://github.com/VD171/COPG-VD/releases/download/v6.26-vd/COPG-VD-v6.26-vd.zip"
+          },
+          "body": "\n- The Settings scale control now shows a live percentage as you drag the slider.\n- The themed dropdowns are fully keyboard-navigable (arrow keys and Enter) with a visible focus style.\n- The Updates tab is more reliable: it no longer stalls while checking for updates, and the in-app updater can reach its feed.\n- Fetch Pixel profile classifies the release, beta, or canary channel by the build itself, not the product name.\n- The About tab lists the full contact chain.\n- Internal robustness and build-tooling fixes.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.26-vd",
+          "immutable": true,
+          "name": "v6.26-vd",
+          "prerelease": false,
+          "prop": {
+            "author": "fork by VD171",
+            "description": "Spoof your device.",
+            "id": "COPG-VD",
+            "minMagisk": "20.4",
+            "name": "COPG-VD",
+            "support": "https://t.me/Priv8_VD",
+            "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
+            "version": "v6.26-vd",
+            "versionCode": "602600"
+          },
+          "publishedAt": "2026-12-23T09:13:20Z",
+          "releaseId": 494300942,
+          "tag": "v6.26-vd",
+          "tagCommit": "b14eb4d27537eacb49f746a8bad80e7b7e4401f8",
+          "version": "v6.26-vd",
+          "versionCode": 602600
+        },
         {
           "asset": {
             "digest": "sha256:37b38c4502cd8c25d3cfbfb73e2d36d24fd323660708cbb4ee03b574f37c0f75",
@@ -1989,21 +2021,25 @@
         "488758144": {
           "checkedAt": "2026-12-19T04:00:06.711Z",
           "ok": true
+        },
+        "494300942": {
+          "checkedAt": "2026-12-23T09:13:47.645Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:37b38c4502cd8c25d3cfbfb73e2d36d24fd323660708cbb4ee03b574f37c0f75",
-          "id": 904314049,
-          "name": "COPG-VD-v6.25-vd.zip",
-          "sha256": "37b38c4502cd8c25d3cfbfb73e2d36d24fd323660708cbb4ee03b574f37c0f75",
-          "size": 919533,
-          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.25-vd/COPG-VD-v6.25-vd.zip"
+          "digest": "sha256:fec66fc7fbd8e2f1244479b888d7f813244e1949ac6dfc0e58775f7865f4e6b3",
+          "id": 926971247,
+          "name": "COPG-VD-v6.26-vd.zip",
+          "sha256": "fec66fc7fbd8e2f1244479b888d7f813244e1949ac6dfc0e58775f7865f4e6b3",
+          "size": 927290,
+          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.26-vd/COPG-VD-v6.26-vd.zip"
         },
-        "body": "\n- Fix the English label of the build selector, which showed the raw key instead of \"Build\".\n- Fix inconsistent German umlauts across the translations.\n- An unrecognized or \"auto\" language setting now auto-detects the device language instead of falling back to English.\n- The updater config selects (channel, profile, network) now use the same themed dropdown as the rest of the app.\n- The updater no longer offers the non-hardened signature profile, so manifest verification can no longer be weakened by a tap.\n- Internal consistency fixes to the version-spoofing logic.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.25-vd",
+        "body": "\n- The Settings scale control now shows a live percentage as you drag the slider.\n- The themed dropdowns are fully keyboard-navigable (arrow keys and Enter) with a visible focus style.\n- The Updates tab is more reliable: it no longer stalls while checking for updates, and the in-app updater can reach its feed.\n- Fetch Pixel profile classifies the release, beta, or canary channel by the build itself, not the product name.\n- The About tab lists the full contact chain.\n- Internal robustness and build-tooling fixes.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.26-vd",
         "immutable": true,
-        "name": "v6.25-vd",
+        "name": "v6.26-vd",
         "prerelease": false,
         "prop": {
           "author": "fork by VD171",
@@ -2013,15 +2049,15 @@
           "name": "COPG-VD",
           "support": "https://t.me/Priv8_VD",
           "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
-          "version": "v6.25-vd",
-          "versionCode": "602500"
+          "version": "v6.26-vd",
+          "versionCode": "602600"
         },
-        "publishedAt": "2026-12-19T03:59:40Z",
-        "releaseId": 488758144,
-        "tag": "v6.25-vd",
-        "tagCommit": "6017abb56f5df045db19da0256ccac39f2756dca",
-        "version": "v6.25-vd",
-        "versionCode": 602500
+        "publishedAt": "2026-12-23T09:13:20Z",
+        "releaseId": 494300942,
+        "tag": "v6.26-vd",
+        "tagCommit": "b14eb4d27537eacb49f746a8bad80e7b7e4401f8",
+        "version": "v6.26-vd",
+        "versionCode": 602600
       },
       "stars": {
         "count": 212,
@@ -26328,8 +26364,8 @@
         "versionCode": 7982
       },
       "stars": {
-        "count": 26249,
-        "fetchedAt": "2026-12-22T08:46:19.923Z",
+        "count": 26279,
+        "fetchedAt": "2026-12-23T09:13:47.645Z",
         "fullName": "LSPosed/LSPosed",
         "repositoryId": 320785435,
         "verified": "self"
