@@ -6772,8 +6772,8 @@
         "versionCode": 10700
       },
       "stars": {
-        "count": 27,
-        "fetchedAt": "2026-12-22T06:33:20.366Z",
+        "count": 28,
+        "fetchedAt": "2026-12-23T06:34:38.654Z",
         "fullName": "Infiniti151/acc-with-webui",
         "repositoryId": 1296470014,
         "verified": "self"
@@ -20400,17 +20400,78 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T06:23:44.029Z",
-        "lastSuccessAt": "2026-12-23T06:23:44.029Z",
+        "lastAttemptAt": "2026-12-23T06:34:38.654Z",
+        "lastSuccessAt": "2026-12-23T06:34:38.654Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
       "maxStableVersionCode": 3006,
-      "maxVersionCode": 3006,
-      "prerelease": null,
+      "maxVersionCode": 3007,
+      "prerelease": {
+        "asset": {
+          "digest": "sha256:97f45caba42249187c92b302182a111a6541faabfd64aec54931c6baa43d9a52",
+          "id": 926271001,
+          "name": "ssmcp-magisk-arm64.zip",
+          "sha256": "97f45caba42249187c92b302182a111a6541faabfd64aec54931c6baa43d9a52",
+          "size": 6577864,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.7/ssmcp-magisk-arm64.zip"
+        },
+        "body": "# SSMCP v0.30.7\n\n## 中文\n\n- 新配置使用 `publisher_name = \"${HOSTNAME}\"`，发布时解析本机主机名；无效或通用主机名使用私有本地持久随机别名。既有显式设备名与旧版未命名配置保持兼容。\n- 登录授权、发布隧道和临时文件分享使用同一真实设备名。同一中继上的不同账号保持各自的身份与路由。\n- Magisk/KernelSU 管理界面整理了 UNIX 命令行环境插件、MCP 插件及其配置入口；Omarchy 支持经审核的插件管理操作。\n- Android 登录支持设备码、手机 App 审批与浏览器 OAuth。管理应用 0.2.18 对应非 Root 发布端 0.30.7.1。\n- 发布名重复时显示明确 HTTP 409 提示，请选择不同名称或停止自己原有的发布进程。\n\n旧版本回滚：已有显式设备名不变。旧二进制不识别新增占位符；如需回滚新配置，请先将该占位符替换成中继实际列出的设备名，并保留 SSMCP 本地身份状态。\n\n## English\n\n- New configurations use `publisher_name = \"${HOSTNAME}\"`, resolved when publishing. Generic or invalid hostnames use a privately persisted random alias. Explicit names and legacy unnamed configurations remain compatible.\n- The authorization label, tunnel name and temporary file references use the resolved identity. Accounts on the same relay retain independent identity and routing.\n- The rooted Android manager organizes the UNIX environment and MCP plugin configuration; Omarchy supports reviewed plugin management actions.\n- Android sign-in exposes device code, mobile-app approval, and browser OAuth. Manager 0.2.18 pairs with the non-root publisher 0.30.7.1.\n- Name conflicts report HTTP 409 with guidance to choose a unique name or stop your own previous publisher.\n\nRollback: Older binaries cannot parse the new placeholder. Before rolling back a new configuration, substitute the actual name shown by the relay and preserve local identity state.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.7",
+        "immutable": true,
+        "name": "SSMCP v0.30.7",
+        "prerelease": true,
+        "prop": {
+          "author": "LIghtJUNction",
+          "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+          "id": "ssmcp",
+          "metamodule": "false",
+          "name": "SSMCP",
+          "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+          "version": "v0.30.7",
+          "versionCode": "3007"
+        },
+        "publishedAt": "2026-12-23T06:34:29Z",
+        "releaseId": 494126078,
+        "tag": "v0.30.7",
+        "tagCommit": "8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2",
+        "version": "v0.30.7",
+        "versionCode": 3007
+      },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:97f45caba42249187c92b302182a111a6541faabfd64aec54931c6baa43d9a52",
+            "id": 926271001,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "97f45caba42249187c92b302182a111a6541faabfd64aec54931c6baa43d9a52",
+            "size": 6577864,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.7/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP v0.30.7\n\n## 中文\n\n- 新配置使用 `publisher_name = \"${HOSTNAME}\"`，发布时解析本机主机名；无效或通用主机名使用私有本地持久随机别名。既有显式设备名与旧版未命名配置保持兼容。\n- 登录授权、发布隧道和临时文件分享使用同一真实设备名。同一中继上的不同账号保持各自的身份与路由。\n- Magisk/KernelSU 管理界面整理了 UNIX 命令行环境插件、MCP 插件及其配置入口；Omarchy 支持经审核的插件管理操作。\n- Android 登录支持设备码、手机 App 审批与浏览器 OAuth。管理应用 0.2.18 对应非 Root 发布端 0.30.7.1。\n- 发布名重复时显示明确 HTTP 409 提示，请选择不同名称或停止自己原有的发布进程。\n\n旧版本回滚：已有显式设备名不变。旧二进制不识别新增占位符；如需回滚新配置，请先将该占位符替换成中继实际列出的设备名，并保留 SSMCP 本地身份状态。\n\n## English\n\n- New configurations use `publisher_name = \"${HOSTNAME}\"`, resolved when publishing. Generic or invalid hostnames use a privately persisted random alias. Explicit names and legacy unnamed configurations remain compatible.\n- The authorization label, tunnel name and temporary file references use the resolved identity. Accounts on the same relay retain independent identity and routing.\n- The rooted Android manager organizes the UNIX environment and MCP plugin configuration; Omarchy supports reviewed plugin management actions.\n- Android sign-in exposes device code, mobile-app approval, and browser OAuth. Manager 0.2.18 pairs with the non-root publisher 0.30.7.1.\n- Name conflicts report HTTP 409 with guidance to choose a unique name or stop your own previous publisher.\n\nRollback: Older binaries cannot parse the new placeholder. Before rolling back a new configuration, substitute the actual name shown by the relay and preserve local identity state.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.7",
+          "immutable": true,
+          "name": "SSMCP v0.30.7",
+          "prerelease": true,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.30.7",
+            "versionCode": "3007"
+          },
+          "publishedAt": "2026-12-23T06:34:29Z",
+          "releaseId": 494126078,
+          "tag": "v0.30.7",
+          "tagCommit": "8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2",
+          "version": "v0.30.7",
+          "versionCode": 3007
+        },
         {
           "asset": {
             "digest": "sha256:75af1533610bb657743a7574e0db1ae645429a4f9cc0a4a354213845d81bfdab",
@@ -20689,37 +20750,6 @@
           "tagCommit": "16f4c86a097f84c693a5dc9304df7a56dab5d113",
           "version": "v0.28.0",
           "versionCode": 2800
-        },
-        {
-          "asset": {
-            "digest": "sha256:d4bbf3d0a497cf9a650f14ac2a9cd01329fb986f8ffe05a4b69cdbdcd53acb9e",
-            "id": 878330132,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "d4bbf3d0a497cf9a650f14ac2a9cd01329fb986f8ffe05a4b69cdbdcd53acb9e",
-            "size": 6310672,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.2/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP 0.27.2\n\n## 中文\n\nAndroid 模块现在为每条 sudo 命令分配独立的临时目录。请在提权后的命令中使用 `$TMPDIR`。命令结束后目录自动清理。服务意外中断时，下一次 sudo 会回收已失去锁的临时目录。\n\n跨服务重启的手动更新可以使用 [单个更新目录](https://github.com/LIghtJUNction/ssmcp/blob/v0.27.2/packaging/magisk/README.md#maintenance-files)。确认新版本正常运行或回滚成功后，再释放目录。未完成的更新会保留恢复文件，并阻止重复创建。安装程序不会扫描删除 `/data/adb` 下来源不明的旧备份。\n\nWindows 安装器会在下次成功安装时，重试清理此前被占用且内容未变的已替换程序。未标记的备份和失败回滚文件会保留。\n\nAndroid 管理应用仍为 0.2.9。刷入新模块并重启后，新的临时目录规则生效。\n\n## English\n\nAndroid sudo requests now get separate temporary directories. Use `$TMPDIR` inside the privileged command. SSMCP removes the directory on exit and reclaims abandoned directories on the next sudo request.\n\n[Manual updates](https://github.com/LIghtJUNction/ssmcp/blob/v0.27.2/packaging/magisk/README.md#maintenance-files) that span a publisher restart have one staging slot. Release it after checking the new installation or completing recovery. Unfinished updates keep their rollback files. Older unrecognized backups are left alone.\n\nThe Windows installer retries cleanup of retired, unchanged binaries after a successful installation. Unmarked backups and failed rollback files are preserved.\n\nThe Android manager remains at 0.2.9. Install the updated module and reboot to activate the changes.\n\n[Checksums](https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.2/SHA256SUMS) · [Build manifest](https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.2/RELEASE-MANIFEST.json)\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.27.2",
-          "immutable": true,
-          "name": "SSMCP v0.27.2 · Update cleanup / 更新残留清理",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ Stopped",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.27.2",
-            "versionCode": "2702"
-          },
-          "publishedAt": "2026-12-14T07:08:34Z",
-          "releaseId": 481229337,
-          "tag": "v0.27.2",
-          "tagCommit": "5f62c6e7e365cceba89f8727cbb5118e399748dd",
-          "version": "v0.27.2",
-          "versionCode": 2702
         }
       ],
       "repositoryId": 1459020791,
@@ -21194,6 +21224,10 @@
         },
         "493831420": {
           "checkedAt": "2026-12-23T01:04:58.823Z",
+          "ok": true
+        },
+        "494126078": {
+          "checkedAt": "2026-12-23T06:34:38.654Z",
           "ok": true
         }
       },
