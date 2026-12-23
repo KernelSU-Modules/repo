@@ -1018,14 +1018,14 @@
     "COPG": {
       "content": {
         "blobs": {
-          "README.md": "ef7b894e77b9e9af25c11cdb1db98d4db4c54a44",
+          "README.md": "0fc5978fd74ec4f80bd5a0dd50347faef02ceda2",
           "module.yaml": "65c97353e48968b9871bca6f9725e725a3968f8e",
           "webroot/icon.png": "5519173a9f787695f892487d2cc1d7a51eccf8c3"
         },
-        "commit": "a1fb5a1be28a9833ee25d403667c636f7171c441",
-        "fetchedAt": "2026-12-23T19:34:40.521Z",
+        "commit": "84770b6b79bbe4bc5a32ecbc509d4d0e0dd49c1f",
+        "fetchedAt": "2026-12-23T21:17:56.793Z",
         "files": {
-          "README.md": "046398c2fc7d15176b97ad49c06c1f70c8262f39d0d447c2bc921833c4387c88",
+          "README.md": "e6256d546c9d9190a9eb8a8e869d6d92819caa50967b85094665ad18dde7762b",
           "module.yaml": "8b8a5dc946de9df87dc6dc62b320e4a1ef8c1bb64e4f1a17dbcdf0ea61c46f90",
           "webroot/icon.png": "4b6804c0f27f12f59c55c566835f2bbffd16dfab66f8415cc175bc5a09ad2e9b"
         },
@@ -1035,17 +1035,50 @@
       "fullName": "AlirezaParsi/COPG",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T19:34:40.521Z",
-        "lastSuccessAt": "2026-12-23T19:34:40.521Z",
+        "lastAttemptAt": "2026-12-23T21:17:56.793Z",
+        "lastSuccessAt": "2026-12-23T21:17:56.793Z",
         "message": null,
         "status": "ok"
       },
       "id": "COPG",
       "installationId": 174213522,
-      "maxStableVersionCode": 795,
-      "maxVersionCode": 795,
+      "maxStableVersionCode": 796,
+      "maxVersionCode": 796,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:8da08d541d4f539c0d8c063ea05efddb2c2b4d8933ef33f449632da3cf2f41cd",
+            "id": 930507257,
+            "name": "COPG-v7.9.6.zip",
+            "sha256": "8da08d541d4f539c0d8c063ea05efddb2c2b4d8933ef33f449632da3cf2f41cd",
+            "size": 12389592,
+            "url": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.6/COPG-v7.9.6.zip"
+          },
+          "body": "## COPG v7.9.6\n\n*Important update if you are on v7.9.5: many options did nothing in that version. This one fixes them, makes proxies entered by name work, and lets apps see your spoofed phone's name.*\n\n### Fixes\n*   **Options that did nothing in v7.9.5 work again.** This affected most System-Server Spoofs and several per-app options, for example screenshot unlock, Keep Overlay Windows, CorePatch and the in-app VPN hide. Device profiles, props, CPU and GPU were not affected. Reboot once after updating.\n*   **Per-app proxy: a proxy entered by name works.** Before, only a proxy entered as an IP address could connect on many phones.\n*   **Tweaks** (Do Not Disturb, auto-brightness, keep screen on, stop logging). Saving in the WebUI could crash the service behind them, and it now uses less power.\n*   **Uninstalling COPG** puts your own brightness, screen timeout, Do Not Disturb and DPI back first.\n*   **Canvas fingerprint.** A randomized seed was ignored. If you already have one, open that app and save it once after updating.\n\n### New\n*   **Phone name.** Apps on a device profile now see that phone's name instead of yours, both the device name and the Bluetooth name. The Bluetooth name needs System-Server Spoofs on. Apps on the Random profile still see your real Bluetooth name. FREE.\n*   **Spoof templates can keep exact IDs.** When you save a template you can now keep that app's IDs, instead of each app getting its own. Apps that share IDs can be linked to each other.\n\n---\n---\n**Build Date**: 2026-12-23 21:17:24 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)\n",
+          "htmlUrl": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.9.6",
+          "immutable": true,
+          "name": "COPG v7.9.6",
+          "prerelease": false,
+          "prop": {
+            "author": "AlirezaParsi",
+            "banner": "banner.png",
+            "description": "Spoof your device for games/apps to unlock new features. Website: https://vendors.copg.my",
+            "id": "COPG",
+            "minMagisk": "20.4",
+            "name": "✨ COPG SPOOF ✨",
+            "support": "https://t.me/theaosp",
+            "updateJson": "https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/JSON/update.json",
+            "version": "7.9.6",
+            "versionCode": "796"
+          },
+          "publishedAt": "2026-12-23T21:17:27Z",
+          "releaseId": 495244843,
+          "tag": "v7.9.6",
+          "tagCommit": "a1fb5a1be28a9833ee25d403667c636f7171c441",
+          "version": "7.9.6",
+          "versionCode": 796
+        },
         {
           "asset": {
             "digest": "sha256:fbe2709727b2b3ac75dd24749cf7750932ebf4e2b3316975212f15b03073e2e9",
@@ -1526,21 +1559,25 @@
         "494525423": {
           "checkedAt": "2026-12-23T12:10:34.035Z",
           "ok": true
+        },
+        "495244843": {
+          "checkedAt": "2026-12-23T21:17:56.793Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:fbe2709727b2b3ac75dd24749cf7750932ebf4e2b3316975212f15b03073e2e9",
-          "id": 927819981,
-          "name": "COPG-v7.9.5.zip",
-          "sha256": "fbe2709727b2b3ac75dd24749cf7750932ebf4e2b3316975212f15b03073e2e9",
-          "size": 12398456,
-          "url": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.5/COPG-v7.9.5.zip"
+          "digest": "sha256:8da08d541d4f539c0d8c063ea05efddb2c2b4d8933ef33f449632da3cf2f41cd",
+          "id": 930507257,
+          "name": "COPG-v7.9.6.zip",
+          "sha256": "8da08d541d4f539c0d8c063ea05efddb2c2b4d8933ef33f449632da3cf2f41cd",
+          "size": 12389592,
+          "url": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.6/COPG-v7.9.6.zip"
         },
-        "body": "## COPG v7.9.5\n\n*Record the sound of apps that block it, a stealth GPU mode with a lower ban risk, spoof templates you can apply to any app, a CPU and GPU spoof for apps that skip the normal checks, a per-app proxy that works with every login and with HTTP and SOCKS4, and a much faster WebUI start on older phones.*\n\n### New\n*   **Record Internal Audio** (global, FREE). Lets a screen recorder capture the sound of apps that normally block it, like Discord, AI voice chats and Spotify. Normal phone calls are not covered. To record your own voice at the same time, also turn on Concurrent Mic. On some phones it adds about 20-40 ms of playback delay in voice apps and can change the call volume while it is on; it all goes back when you turn it off. In Settings, no reboot.\n*   **Stealth GPU mode.** GPU Spoof now has two modes. **Stealth** changes the GPU name the app sees and is made for a lower ban risk. It works on phones with a Qualcomm Adreno GPU, with plain Adreno names like Adreno 830, and is the default there. **Full** is the old mode with every GPU value; it can be detected and keeps its warning. Stealth lowers the ban risk, it does not remove it. PRO.\n*   **/sys CPU + GPU** (`sysfs`). For apps that still show your real CPU or GPU with the spoofs on. It follows your CPU and GPU spoofs, so turn those on too. PRO, behind the \"use at your own risk\" warning.\n*   **Spoof templates.** Save an app's spoof settings under a name, then long-press apps in the Library and apply the template to all of them. Pinned IDs are not saved, so each app still gets its own. Templates survive updates.\n*   **More chip details in device profiles.** The Advanced group has more chip fields, so fewer apps see your real chip. They apply to apps with COW Prop Spoof or getprop Consistency on.\n\n### Per-app proxy\n*   **HTTP and SOCKS4 proxies resolve names again.** These proxy types cannot carry normal DNS traffic, so lookups failed while one was in use. This is fixed. Your proxy must allow port 53; if sites still do not open, use SOCKS5.\n*   **Any username and password works.** A login with a space, a quote or a backslash was cut short or stopped the proxy from starting, and a username without a password was sent wrong. If you already have a proxy like that, open it and save it once after updating.\n*   **Works on phones with an old kernel.** On a Linux 3.18 kernel, for example the Pixel 1 on Android 10, the proxy never started and apps kept using the real connection.\n*   **No real-IP leak while the proxy restarts.** If the proxy engine crashed, apps could go out on your real connection until it was back. They now wait for the proxy.\n\n### Fixes\n*   **DRM spoof.** A Widevine read that fails on your phone now still fails, instead of returning a made-up value, and the fake ID is more consistent.\n*   **Add SIM works on Android 14 and newer.** Apps that refuse to open without a SIM card could still see the slot as empty. They now see a ready SIM.\n*   **MAC and Boot ID spoofs** could break apps that create temporary files. Fixed.\n*   **Keep Overlay Windows** could turn itself off when you changed another global option. Fixed.\n*   **Edit together** now says clearly that it replaces the spoof settings of every selected app.\n\n### WebUI\n*   **Much faster start.** Opening the WebUI now runs 12 root commands instead of 117, and slow checks run in the background, so older phones no longer freeze.\n*   **Every option explains itself.** Global options on the Device tab have a (!) that says what they do and whether they need a reboot.\n*   **New COPG icon**, and the selection bar no longer runs off narrow screens.\n\n### Under the hood\n*   Early support for Android 18 Beta 2.\n*   Bug reports now include the audio and DRM system files needed to fix ROM-specific problems.\n\n---\n---\n**Build Date**: 2026-12-23 12:09:39 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)\n",
-        "htmlUrl": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.9.5",
+        "body": "## COPG v7.9.6\n\n*Important update if you are on v7.9.5: many options did nothing in that version. This one fixes them, makes proxies entered by name work, and lets apps see your spoofed phone's name.*\n\n### Fixes\n*   **Options that did nothing in v7.9.5 work again.** This affected most System-Server Spoofs and several per-app options, for example screenshot unlock, Keep Overlay Windows, CorePatch and the in-app VPN hide. Device profiles, props, CPU and GPU were not affected. Reboot once after updating.\n*   **Per-app proxy: a proxy entered by name works.** Before, only a proxy entered as an IP address could connect on many phones.\n*   **Tweaks** (Do Not Disturb, auto-brightness, keep screen on, stop logging). Saving in the WebUI could crash the service behind them, and it now uses less power.\n*   **Uninstalling COPG** puts your own brightness, screen timeout, Do Not Disturb and DPI back first.\n*   **Canvas fingerprint.** A randomized seed was ignored. If you already have one, open that app and save it once after updating.\n\n### New\n*   **Phone name.** Apps on a device profile now see that phone's name instead of yours, both the device name and the Bluetooth name. The Bluetooth name needs System-Server Spoofs on. Apps on the Random profile still see your real Bluetooth name. FREE.\n*   **Spoof templates can keep exact IDs.** When you save a template you can now keep that app's IDs, instead of each app getting its own. Apps that share IDs can be linked to each other.\n\n---\n---\n**Build Date**: 2026-12-23 21:17:24 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)\n",
+        "htmlUrl": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.9.6",
         "immutable": true,
-        "name": "COPG v7.9.5",
+        "name": "COPG v7.9.6",
         "prerelease": false,
         "prop": {
           "author": "AlirezaParsi",
@@ -1551,15 +1588,15 @@
           "name": "✨ COPG SPOOF ✨",
           "support": "https://t.me/theaosp",
           "updateJson": "https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/JSON/update.json",
-          "version": "7.9.5",
-          "versionCode": "795"
+          "version": "7.9.6",
+          "versionCode": "796"
         },
-        "publishedAt": "2026-12-23T12:09:43Z",
-        "releaseId": 494525423,
-        "tag": "v7.9.5",
-        "tagCommit": "92992c67e7efdddb5603435133227d3b6506ed0a",
-        "version": "7.9.5",
-        "versionCode": 795
+        "publishedAt": "2026-12-23T21:17:27Z",
+        "releaseId": 495244843,
+        "tag": "v7.9.6",
+        "tagCommit": "a1fb5a1be28a9833ee25d403667c636f7171c441",
+        "version": "7.9.6",
+        "versionCode": 796
       },
       "stars": {
         "count": 458,
@@ -7338,7 +7375,7 @@
     "adblocker": {
       "content": {
         "blobs": {
-          "README.md": "ebe2b175f04343c87cc740d5029ee11771cb4f63",
+          "README.md": "16ee4337267bb46bed360881c74ae1318a49ccbe",
           "android/feature/activity/impl/src/test/screenshots/Activity_phone.png": "31c097ec9f57317d9711ffff926c2a974a8a0f27",
           "android/feature/apps/impl/src/test/screenshots/AppsAll_phone.png": "b48e4689185909b63db26f56ccd488027be9097d",
           "android/feature/filters/impl/src/test/screenshots/Filters_phone.png": "f555c1fce267b630cf4a98d8d5821bb269d2d179",
@@ -7346,10 +7383,10 @@
           "assets/icon.png": "b66ea9ff272d898b182acbd7622f8be8cd6270e4",
           "module.yaml": "75afa5077eb153311eee70f7d477ea3956950f3f"
         },
-        "commit": "28bde22dd6f41eccd20e276f661ea5840755c9ed",
-        "fetchedAt": "2026-12-23T20:11:55.383Z",
+        "commit": "e7f8a6c40657deea8931a39a2e094c880f8fb011",
+        "fetchedAt": "2026-12-23T21:17:56.793Z",
         "files": {
-          "README.md": "896b45954aa5eec4d907e13bc749e31b6a4f2d3f4ef9caa8a3efaa411a124022",
+          "README.md": "d00022522bbf069fd7671bee26859840765410643f8d2722a8bc9b96d1a4b9bd",
           "android/feature/activity/impl/src/test/screenshots/Activity_phone.png": "eebce07c3e6c9931b6676018616472e86d23301d6f5a2df39f351375c678c02c",
           "android/feature/apps/impl/src/test/screenshots/AppsAll_phone.png": "6600947e470684d020024f145aef126b2eff229d4712a014ddbddc749030ee83",
           "android/feature/filters/impl/src/test/screenshots/Filters_phone.png": "519fe54d8e7e26eceeb6a6d68cf60916aa31f6327edba2a0775c989788c901bd",
@@ -7363,8 +7400,8 @@
       "fullName": "lihenggui/ADBlocker",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T20:11:55.383Z",
-        "lastSuccessAt": "2026-12-23T20:11:55.383Z",
+        "lastAttemptAt": "2026-12-23T21:17:56.793Z",
+        "lastSuccessAt": "2026-12-23T21:17:56.793Z",
         "message": null,
         "status": "ok"
       },
