@@ -9137,7 +9137,7 @@
     "big_brother": {
       "content": {
         "blobs": {
-          "README.md": "f817f22c06e2b49f50c6e6a8c38a55bae1aa461a",
+          "README.md": "ad388f39bcf01effbc0b96b7acf6e5d44f057db1",
           "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "ca6552a2001ce17ae100477066ab53d1fdd509a4",
           "assets/icon.png": "8836be60165a6263e2c1641d9119627b1740cd0d",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/1_overview.png": "a57324e278868ba714615eb57c39ff1dec4c9cee",
@@ -9146,10 +9146,10 @@
           "fastlane/metadata/android/en-US/images/tenInchScreenshots/1_list_detail.png": "5b48d5b2877dfb998d83a8ad7d58f0f3d6a6649e",
           "module.yaml": "caa2411b6da356bf3789aa102a9508aef21c05ff"
         },
-        "commit": "6c1777fa0da2538ff35e9a5d19b9e854a2e99618",
-        "fetchedAt": "2026-12-23T19:34:40.521Z",
+        "commit": "46e565b80446e0fa44c85b8df516f0b41f817ab3",
+        "fetchedAt": "2026-12-23T20:37:46.639Z",
         "files": {
-          "README.md": "16c7b1263ad7e808a483691e9add66aec8ce29809836a67561a898a675892a42",
+          "README.md": "08c60e43c6177ae3eb2be8af7c771ba05881291ad032248fbe4fe7bb1791f9c0",
           "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "68e2b0160719e187cacdd18c3a8425fc361fcc164b847581792ce67f95326e4c",
           "assets/icon.png": "2ea2c0086123f94213e1e2919459ca39607e03b44adbb9986b8df1e8e76f2e93",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/1_overview.png": "7a635bf3377a71401ee7be5a5cbd3f60e3170c50713d0145883bd6a41994f581",
@@ -9164,17 +9164,47 @@
       "fullName": "lihenggui/bigbrother",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T19:34:40.521Z",
-        "lastSuccessAt": "2026-12-23T19:34:40.521Z",
+        "lastAttemptAt": "2026-12-23T20:37:46.639Z",
+        "lastSuccessAt": "2026-12-23T20:37:46.639Z",
         "message": null,
         "status": "ok"
       },
       "id": "big_brother",
       "installationId": 183938023,
-      "maxStableVersionCode": 22,
-      "maxVersionCode": 22,
+      "maxStableVersionCode": 23,
+      "maxVersionCode": 23,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:81836a0420dfd9d21e5ee566ff10522aae233a958b35890d8821093bf48af147",
+            "id": 930324572,
+            "name": "big_brother-v0.7.5.apk.zip",
+            "sha256": "81836a0420dfd9d21e5ee566ff10522aae233a958b35890d8821093bf48af147",
+            "size": 12160852,
+            "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.5/big_brother-v0.7.5.apk.zip"
+          },
+          "body": "## What's Changed\n* Speed up the daemon's queries and the app's pages by @lihenggui in https://github.com/lihenggui/bigbrother/pull/341\n* Shrink path and binder events, and find an app's own files at once by @lihenggui in https://github.com/lihenggui/bigbrother/pull/342\n* Regenerate the baseline and startup profiles by @github-actions[bot] in https://github.com/lihenggui/bigbrother/pull/336\n* Simplify the app ops state, mediafs and the sandbox hook by @lihenggui in https://github.com/lihenggui/bigbrother/pull/343\n* Update dependencies to their latest stable versions by @lihenggui in https://github.com/lihenggui/bigbrother/pull/344\n* Keep apps blocked where a Jail mode cannot work, and show partial file isolation by @lihenggui in https://github.com/lihenggui/bigbrother/pull/345\n* Record opens while many others are waiting by @lihenggui in https://github.com/lihenggui/bigbrother/pull/346\n* Release v0.7.5 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/347\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.4...v0.7.5",
+          "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.7.5",
+          "immutable": true,
+          "name": "v0.7.5",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon.png",
+            "author": "Mercury Li",
+            "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
+            "id": "big_brother",
+            "name": "Big Brother",
+            "version": "v0.7.5",
+            "versionCode": "23"
+          },
+          "publishedAt": "2026-12-23T20:37:26Z",
+          "releaseId": 495200326,
+          "tag": "v0.7.5",
+          "tagCommit": "13b487cb2c747e6ed91fc3c1a490777bc9212995",
+          "version": "v0.7.5",
+          "versionCode": 23
+        },
         {
           "asset": {
             "digest": "sha256:30225bb021354b3d1071026e54fd86f5395ad3de63c9c489e5f8df926338e79d",
@@ -9516,21 +9546,25 @@
         "492024235": {
           "checkedAt": "2026-12-21T23:49:41.232Z",
           "ok": true
+        },
+        "495200326": {
+          "checkedAt": "2026-12-23T20:37:46.639Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:30225bb021354b3d1071026e54fd86f5395ad3de63c9c489e5f8df926338e79d",
-          "id": 918514577,
-          "name": "big_brother-v0.7.4.apk.zip",
-          "sha256": "30225bb021354b3d1071026e54fd86f5395ad3de63c9c489e5f8df926338e79d",
-          "size": 11526520,
-          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.4/big_brother-v0.7.4.apk.zip"
+          "digest": "sha256:81836a0420dfd9d21e5ee566ff10522aae233a958b35890d8821093bf48af147",
+          "id": 930324572,
+          "name": "big_brother-v0.7.5.apk.zip",
+          "sha256": "81836a0420dfd9d21e5ee566ff10522aae233a958b35890d8821093bf48af147",
+          "size": 12160852,
+          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.5/big_brother-v0.7.5.apk.zip"
         },
-        "body": "## What's Changed\n* Project authorized photos and videos at original paths in storage=photos by @lihenggui in https://github.com/lihenggui/bigbrother/pull/339\n* Release v0.7.4 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/340\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.3...v0.7.4",
-        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.7.4",
+        "body": "## What's Changed\n* Speed up the daemon's queries and the app's pages by @lihenggui in https://github.com/lihenggui/bigbrother/pull/341\n* Shrink path and binder events, and find an app's own files at once by @lihenggui in https://github.com/lihenggui/bigbrother/pull/342\n* Regenerate the baseline and startup profiles by @github-actions[bot] in https://github.com/lihenggui/bigbrother/pull/336\n* Simplify the app ops state, mediafs and the sandbox hook by @lihenggui in https://github.com/lihenggui/bigbrother/pull/343\n* Update dependencies to their latest stable versions by @lihenggui in https://github.com/lihenggui/bigbrother/pull/344\n* Keep apps blocked where a Jail mode cannot work, and show partial file isolation by @lihenggui in https://github.com/lihenggui/bigbrother/pull/345\n* Record opens while many others are waiting by @lihenggui in https://github.com/lihenggui/bigbrother/pull/346\n* Release v0.7.5 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/347\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.4...v0.7.5",
+        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.7.5",
         "immutable": true,
-        "name": "v0.7.4",
+        "name": "v0.7.5",
         "prerelease": false,
         "prop": {
           "actionIcon": "icon.png",
@@ -9538,15 +9572,15 @@
           "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
           "id": "big_brother",
           "name": "Big Brother",
-          "version": "v0.7.4",
-          "versionCode": "22"
+          "version": "v0.7.5",
+          "versionCode": "23"
         },
-        "publishedAt": "2026-12-21T23:49:19Z",
-        "releaseId": 492024235,
-        "tag": "v0.7.4",
-        "tagCommit": "03bc44b7337d056a8d15a92711cd6f6cb2cb6410",
-        "version": "v0.7.4",
-        "versionCode": 22
+        "publishedAt": "2026-12-23T20:37:26Z",
+        "releaseId": 495200326,
+        "tag": "v0.7.5",
+        "tagCommit": "13b487cb2c747e6ed91fc3c1a490777bc9212995",
+        "version": "v0.7.5",
+        "versionCode": 23
       },
       "stars": {
         "count": 36,
