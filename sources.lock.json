@@ -20837,46 +20837,16 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T22:13:40.876Z",
-        "lastSuccessAt": "2026-12-23T22:13:40.876Z",
+        "lastAttemptAt": "2026-12-23T22:15:18.407Z",
+        "lastSuccessAt": "2026-12-23T22:15:18.407Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 3008,
+      "maxStableVersionCode": 3009,
       "maxVersionCode": 3009,
-      "prerelease": {
-        "asset": {
-          "digest": "sha256:11237128bc448eae3766ced32287d606b87a246ae3c908cf8c0ee50c3765e78e",
-          "id": 930759699,
-          "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "11237128bc448eae3766ced32287d606b87a246ae3c908cf8c0ee50c3765e78e",
-          "size": 6621988,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.9/ssmcp-magisk-arm64.zip"
-        },
-        "body": "# SSMCP v0.30.9\n\n## 中文\n\n- Android Manager 0.2.20（32）新增本机模块流量统计：本机中继传输有效负载当月总量、上传/下载以及各配置连接标签，支持中英文、UTC 自然月和时间戳。\n- 计数基于发布端实际中继 WebSocket 二进制负载（压缩后），账号配额、运营商流量、TLS/WS控制、握手与直连 LAN 分开。\n- 私有持久化有界、原子检查点、独占写锁与正常停止限时补存；时间断层独立隔离，时钟校正/存储延迟/旧模块通过受限或不可用状态明确提示。\n- 核心 0.30.9 与普通模式发布端 0.30.9.1（14）同步构建；本机统计目前仅适用于 Root 模块发布端。\n\n## English\n\n- Android Manager 0.2.20 (32) provides month-to-date device-local relay binary payload totals, upload/download and configured connection labels in the local Root module screen, with UTC dates and bilingual labels.\n- Counts measured publisher relay WebSocket binary payload after compression, separately from account quotas, carrier data, TLS/control/handshake overhead and direct LAN.\n- Bounded private atomic checkpoints, exclusive writer lock and bounded shutdown flush; clock gaps are quarantined, and clock corrections, storage staleness and older modules are shown honestly.\n- Core 0.30.9 and non-root publisher 0.30.9.1 (14) are rebuilt together. The local traffic view currently covers the Root module publisher only.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.9",
-        "immutable": true,
-        "name": "SSMCP v0.30.9",
-        "prerelease": true,
-        "prop": {
-          "author": "LIghtJUNction",
-          "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
-          "id": "ssmcp",
-          "metamodule": "false",
-          "name": "SSMCP",
-          "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.9",
-          "versionCode": "3009"
-        },
-        "publishedAt": "2026-12-23T22:13:23Z",
-        "releaseId": 495302554,
-        "tag": "v0.30.9",
-        "tagCommit": "4feb350720bebb809b4feaefbb8687cdda49b34e",
-        "version": "v0.30.9",
-        "versionCode": 3009
-      },
+      "prerelease": null,
       "releases": [
         {
           "asset": {
@@ -20891,7 +20861,7 @@
           "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.9",
           "immutable": true,
           "name": "SSMCP v0.30.9",
-          "prerelease": true,
+          "prerelease": false,
           "prop": {
             "author": "LIghtJUNction",
             "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
@@ -21678,17 +21648,17 @@
       },
       "stable": {
         "asset": {
-          "digest": "sha256:b27872be81989307820e47439d59c40166c21aeb136f3f660bdf220d36742731",
-          "id": 926544673,
+          "digest": "sha256:11237128bc448eae3766ced32287d606b87a246ae3c908cf8c0ee50c3765e78e",
+          "id": 930759699,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "b27872be81989307820e47439d59c40166c21aeb136f3f660bdf220d36742731",
-          "size": 6589268,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.8/ssmcp-magisk-arm64.zip"
+          "sha256": "11237128bc448eae3766ced32287d606b87a246ae3c908cf8c0ee50c3765e78e",
+          "size": 6621988,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.9/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.30.8\n\n## 中文\n\n- 插件管理提供结构化配置查询、安全字段的旧值校验、准确的更新预览，以及基于 SHA-256 指纹的原子审阅安装、更新和启用。清单内容不进入审阅修改命令的进程参数或日志。\n- Omarchy、Magisk WebUI 与 Android Manager 使用统一的插件操作契约；旧 CLI 明确限制不支持的操作。已启用表示配置状态，而非服务运行状态。\n- Android UNIX 命令行环境是独立的运行时伴侣，与本地 MCP 插件分类管理。MCP 插件不会自动安装第三方软件或执行安装脚本。模块管理器负责伴侣升级。\n- Android Manager 0.2.19（31），非 Root 发布端 0.30.8.1（13）。公开指南优化插件信息展示与中英文安装入口。\n- 已有挂载、显式发布设备名和账号配置继续保留。该版本未改变中继身份认证、邮箱登录或生产部署。\n\n## English\n\n- Typed plugin settings, compare-and-set changes, accurate update previews, and atomic SHA-256 fingerprint-reviewed install, update and activation. Reviewed manifest content is excluded from mutation arguments and diagnostics.\n- Unified plugin operations in Omarchy, Magisk WebUI and Android Manager, with explicit legacy-CLI capability checks. Enabled configuration does not assert that a service is running.\n- The Android UNIX environment is a platform-specific runtime companion, separate from local MCP resource plugins. The module manager owns runtime updates; plugin management does not install or execute third-party packages or scripts automatically.\n- Android Manager 0.2.19 (31), non-root publisher 0.30.8.1 (13). Simplified bilingual public guide and plugin catalog.\n- Existing mounts, explicit publisher names and account configuration are retained. This release does not change relay authentication, email login or production deployment.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.8",
+        "body": "# SSMCP v0.30.9\n\n## 中文\n\n- Android Manager 0.2.20（32）新增本机模块流量统计：本机中继传输有效负载当月总量、上传/下载以及各配置连接标签，支持中英文、UTC 自然月和时间戳。\n- 计数基于发布端实际中继 WebSocket 二进制负载（压缩后），账号配额、运营商流量、TLS/WS控制、握手与直连 LAN 分开。\n- 私有持久化有界、原子检查点、独占写锁与正常停止限时补存；时间断层独立隔离，时钟校正/存储延迟/旧模块通过受限或不可用状态明确提示。\n- 核心 0.30.9 与普通模式发布端 0.30.9.1（14）同步构建；本机统计目前仅适用于 Root 模块发布端。\n\n## English\n\n- Android Manager 0.2.20 (32) provides month-to-date device-local relay binary payload totals, upload/download and configured connection labels in the local Root module screen, with UTC dates and bilingual labels.\n- Counts measured publisher relay WebSocket binary payload after compression, separately from account quotas, carrier data, TLS/control/handshake overhead and direct LAN.\n- Bounded private atomic checkpoints, exclusive writer lock and bounded shutdown flush; clock gaps are quarantined, and clock corrections, storage staleness and older modules are shown honestly.\n- Core 0.30.9 and non-root publisher 0.30.9.1 (14) are rebuilt together. The local traffic view currently covers the Root module publisher only.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.9",
         "immutable": true,
-        "name": "SSMCP v0.30.8",
+        "name": "SSMCP v0.30.9",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -21697,15 +21667,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.8",
-          "versionCode": "3008"
+          "version": "v0.30.9",
+          "versionCode": "3009"
         },
-        "publishedAt": "2026-12-23T07:37:36Z",
-        "releaseId": 494191579,
-        "tag": "v0.30.8",
-        "tagCommit": "9a8dd933583ecc20e540ce95877dea1f0da80451",
-        "version": "v0.30.8",
-        "versionCode": 3008
+        "publishedAt": "2026-12-23T22:13:23Z",
+        "releaseId": 495302554,
+        "tag": "v0.30.9",
+        "tagCommit": "4feb350720bebb809b4feaefbb8687cdda49b34e",
+        "version": "v0.30.9",
+        "versionCode": 3009
       },
       "stars": {
         "count": 22,
