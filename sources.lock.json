@@ -1018,14 +1018,14 @@
     "COPG": {
       "content": {
         "blobs": {
-          "README.md": "3b15c23955a39dc74f38fb6ac71ad0275f7085e8",
+          "README.md": "ef7b894e77b9e9af25c11cdb1db98d4db4c54a44",
           "module.yaml": "65c97353e48968b9871bca6f9725e725a3968f8e",
           "webroot/icon.png": "5519173a9f787695f892487d2cc1d7a51eccf8c3"
         },
-        "commit": "b3fd7ae3c6a02020fcb60aeb1bb7356395355d09",
-        "fetchedAt": "2026-12-23T12:10:34.035Z",
+        "commit": "a1fb5a1be28a9833ee25d403667c636f7171c441",
+        "fetchedAt": "2026-12-23T19:34:40.521Z",
         "files": {
-          "README.md": "7173451f44003c3731b38f7fba06ca72d606dfd4a9bd79d99a30e797f6fc1c50",
+          "README.md": "046398c2fc7d15176b97ad49c06c1f70c8262f39d0d447c2bc921833c4387c88",
           "module.yaml": "8b8a5dc946de9df87dc6dc62b320e4a1ef8c1bb64e4f1a17dbcdf0ea61c46f90",
           "webroot/icon.png": "4b6804c0f27f12f59c55c566835f2bbffd16dfab66f8415cc175bc5a09ad2e9b"
         },
@@ -1035,8 +1035,8 @@
       "fullName": "AlirezaParsi/COPG",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T12:10:34.035Z",
-        "lastSuccessAt": "2026-12-23T12:10:34.035Z",
+        "lastAttemptAt": "2026-12-23T19:34:40.521Z",
+        "lastSuccessAt": "2026-12-23T19:34:40.521Z",
         "message": null,
         "status": "ok"
       },
@@ -1055,7 +1055,7 @@
             "size": 12398456,
             "url": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.5/COPG-v7.9.5.zip"
           },
-          "body": "## COPG v7.9.5\n\n*Record the sound of apps that block it, a stealth GPU mode that leaves nothing inside the app, spoof templates you can apply to any app, a new /sys spoof for apps that read the real CPU and GPU there, a per-app proxy that works with every login and with HTTP and SOCKS4, and a much faster WebUI start on older phones.*\n\n### New\n*   **Record Internal Audio** (global, FREE). Lets a screen recorder capture the sound of apps that normally block it, like Discord, AI voice chats and Spotify. Normal phone calls are not covered. To record your own voice at the same time, also turn on Concurrent Mic. On some phones it adds about 20-40 ms of playback delay in voice apps and can change the call volume while it is on; it all goes back when you turn it off. In Settings, no reboot.\n*   **Stealth GPU mode.** GPU Spoof now has two modes. **Stealth** changes only the GPU name (OpenGL and Vulkan) before the app starts, then COPG unloads, so no hook stays in the app. It works on phones with a Qualcomm Adreno GPU, with plain Adreno names like Adreno 830, and is the default there. **Full** is the old mode with every GPU value; it stays loaded and keeps its warning. Stealth lowers the ban risk, it does not remove it. PRO.\n*   **/sys CPU + GPU** (`sysfs`). Some apps skip the normal checks and read the CPU core count and GPU model from raw `/sys` files. This makes those files match your CPU and GPU spoofs, so turn those on too. PRO, behind the \"use at your own risk\" warning.\n*   **Spoof templates.** Save an app's spoof settings under a name, then long-press apps in the Library and apply the template to all of them. Pinned IDs are not saved, so each app still gets its own. Templates survive updates.\n*   **More chip props in device profiles.** The Advanced group can now set the arch, board platform, chipname, EGL, gralloc and ISA variant props, so apps that read them no longer see your real chip. They apply to apps with COW Prop Spoof or getprop Consistency on.\n\n### Per-app proxy\n*   **HTTP and SOCKS4 proxies resolve names again.** These proxy types cannot carry normal DNS traffic, so lookups failed while one was in use. DNS now goes through them over TCP. Your proxy must allow port 53; if sites still do not open, use SOCKS5.\n*   **Any username and password works.** A login with a space, a quote or a backslash was cut short or stopped the proxy from starting, and a username without a password was sent wrong. If you already have a proxy like that, open it and save it once after updating.\n*   **Works on phones with an old kernel.** On a Linux 3.18 kernel, for example the Pixel 1 on Android 10, the proxy never started and apps kept using the real connection.\n*   **No real-IP leak while the proxy restarts.** If the proxy engine crashed, apps could go out on your real connection until it was back. They now wait for the proxy.\n\n### Fixes\n*   **DRM spoof.** A Widevine read that fails on your phone now still fails, instead of returning a made-up value, and the provisioning ID is covered too.\n*   **Add SIM works on Android 14 and newer.** Apps that refuse to open without a SIM card could still see the slot as empty. They now see a ready SIM.\n*   **MAC and Boot ID spoofs** could break apps that create temporary files. Fixed.\n*   **Keep Overlay Windows** could turn itself off when you changed another global option. Fixed.\n*   **Edit together** now says clearly that it replaces the spoof settings of every selected app.\n\n### WebUI\n*   **Much faster start.** Opening the WebUI now runs 12 root commands instead of 117, and slow checks run in the background, so older phones no longer freeze.\n*   **Every option explains itself.** Global options on the Device tab have a (!) that says what they do and whether they need a reboot.\n*   **New COPG icon**, and the selection bar no longer runs off narrow screens.\n\n### Under the hood\n*   Early support for Android 18 Beta 2.\n*   Bug reports now include the audio and DRM system files needed to fix ROM-specific problems.\n\n---\n---\n**Build Date**: 2026-12-23 12:09:39 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)\n",
+          "body": "## COPG v7.9.5\n\n*Record the sound of apps that block it, a stealth GPU mode with a lower ban risk, spoof templates you can apply to any app, a CPU and GPU spoof for apps that skip the normal checks, a per-app proxy that works with every login and with HTTP and SOCKS4, and a much faster WebUI start on older phones.*\n\n### New\n*   **Record Internal Audio** (global, FREE). Lets a screen recorder capture the sound of apps that normally block it, like Discord, AI voice chats and Spotify. Normal phone calls are not covered. To record your own voice at the same time, also turn on Concurrent Mic. On some phones it adds about 20-40 ms of playback delay in voice apps and can change the call volume while it is on; it all goes back when you turn it off. In Settings, no reboot.\n*   **Stealth GPU mode.** GPU Spoof now has two modes. **Stealth** changes the GPU name the app sees and is made for a lower ban risk. It works on phones with a Qualcomm Adreno GPU, with plain Adreno names like Adreno 830, and is the default there. **Full** is the old mode with every GPU value; it can be detected and keeps its warning. Stealth lowers the ban risk, it does not remove it. PRO.\n*   **/sys CPU + GPU** (`sysfs`). For apps that still show your real CPU or GPU with the spoofs on. It follows your CPU and GPU spoofs, so turn those on too. PRO, behind the \"use at your own risk\" warning.\n*   **Spoof templates.** Save an app's spoof settings under a name, then long-press apps in the Library and apply the template to all of them. Pinned IDs are not saved, so each app still gets its own. Templates survive updates.\n*   **More chip details in device profiles.** The Advanced group has more chip fields, so fewer apps see your real chip. They apply to apps with COW Prop Spoof or getprop Consistency on.\n\n### Per-app proxy\n*   **HTTP and SOCKS4 proxies resolve names again.** These proxy types cannot carry normal DNS traffic, so lookups failed while one was in use. This is fixed. Your proxy must allow port 53; if sites still do not open, use SOCKS5.\n*   **Any username and password works.** A login with a space, a quote or a backslash was cut short or stopped the proxy from starting, and a username without a password was sent wrong. If you already have a proxy like that, open it and save it once after updating.\n*   **Works on phones with an old kernel.** On a Linux 3.18 kernel, for example the Pixel 1 on Android 10, the proxy never started and apps kept using the real connection.\n*   **No real-IP leak while the proxy restarts.** If the proxy engine crashed, apps could go out on your real connection until it was back. They now wait for the proxy.\n\n### Fixes\n*   **DRM spoof.** A Widevine read that fails on your phone now still fails, instead of returning a made-up value, and the fake ID is more consistent.\n*   **Add SIM works on Android 14 and newer.** Apps that refuse to open without a SIM card could still see the slot as empty. They now see a ready SIM.\n*   **MAC and Boot ID spoofs** could break apps that create temporary files. Fixed.\n*   **Keep Overlay Windows** could turn itself off when you changed another global option. Fixed.\n*   **Edit together** now says clearly that it replaces the spoof settings of every selected app.\n\n### WebUI\n*   **Much faster start.** Opening the WebUI now runs 12 root commands instead of 117, and slow checks run in the background, so older phones no longer freeze.\n*   **Every option explains itself.** Global options on the Device tab have a (!) that says what they do and whether they need a reboot.\n*   **New COPG icon**, and the selection bar no longer runs off narrow screens.\n\n### Under the hood\n*   Early support for Android 18 Beta 2.\n*   Bug reports now include the audio and DRM system files needed to fix ROM-specific problems.\n\n---\n---\n**Build Date**: 2026-12-23 12:09:39 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)\n",
           "htmlUrl": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.9.5",
           "immutable": true,
           "name": "COPG v7.9.5",
@@ -1537,7 +1537,7 @@
           "size": 12398456,
           "url": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.5/COPG-v7.9.5.zip"
         },
-        "body": "## COPG v7.9.5\n\n*Record the sound of apps that block it, a stealth GPU mode that leaves nothing inside the app, spoof templates you can apply to any app, a new /sys spoof for apps that read the real CPU and GPU there, a per-app proxy that works with every login and with HTTP and SOCKS4, and a much faster WebUI start on older phones.*\n\n### New\n*   **Record Internal Audio** (global, FREE). Lets a screen recorder capture the sound of apps that normally block it, like Discord, AI voice chats and Spotify. Normal phone calls are not covered. To record your own voice at the same time, also turn on Concurrent Mic. On some phones it adds about 20-40 ms of playback delay in voice apps and can change the call volume while it is on; it all goes back when you turn it off. In Settings, no reboot.\n*   **Stealth GPU mode.** GPU Spoof now has two modes. **Stealth** changes only the GPU name (OpenGL and Vulkan) before the app starts, then COPG unloads, so no hook stays in the app. It works on phones with a Qualcomm Adreno GPU, with plain Adreno names like Adreno 830, and is the default there. **Full** is the old mode with every GPU value; it stays loaded and keeps its warning. Stealth lowers the ban risk, it does not remove it. PRO.\n*   **/sys CPU + GPU** (`sysfs`). Some apps skip the normal checks and read the CPU core count and GPU model from raw `/sys` files. This makes those files match your CPU and GPU spoofs, so turn those on too. PRO, behind the \"use at your own risk\" warning.\n*   **Spoof templates.** Save an app's spoof settings under a name, then long-press apps in the Library and apply the template to all of them. Pinned IDs are not saved, so each app still gets its own. Templates survive updates.\n*   **More chip props in device profiles.** The Advanced group can now set the arch, board platform, chipname, EGL, gralloc and ISA variant props, so apps that read them no longer see your real chip. They apply to apps with COW Prop Spoof or getprop Consistency on.\n\n### Per-app proxy\n*   **HTTP and SOCKS4 proxies resolve names again.** These proxy types cannot carry normal DNS traffic, so lookups failed while one was in use. DNS now goes through them over TCP. Your proxy must allow port 53; if sites still do not open, use SOCKS5.\n*   **Any username and password works.** A login with a space, a quote or a backslash was cut short or stopped the proxy from starting, and a username without a password was sent wrong. If you already have a proxy like that, open it and save it once after updating.\n*   **Works on phones with an old kernel.** On a Linux 3.18 kernel, for example the Pixel 1 on Android 10, the proxy never started and apps kept using the real connection.\n*   **No real-IP leak while the proxy restarts.** If the proxy engine crashed, apps could go out on your real connection until it was back. They now wait for the proxy.\n\n### Fixes\n*   **DRM spoof.** A Widevine read that fails on your phone now still fails, instead of returning a made-up value, and the provisioning ID is covered too.\n*   **Add SIM works on Android 14 and newer.** Apps that refuse to open without a SIM card could still see the slot as empty. They now see a ready SIM.\n*   **MAC and Boot ID spoofs** could break apps that create temporary files. Fixed.\n*   **Keep Overlay Windows** could turn itself off when you changed another global option. Fixed.\n*   **Edit together** now says clearly that it replaces the spoof settings of every selected app.\n\n### WebUI\n*   **Much faster start.** Opening the WebUI now runs 12 root commands instead of 117, and slow checks run in the background, so older phones no longer freeze.\n*   **Every option explains itself.** Global options on the Device tab have a (!) that says what they do and whether they need a reboot.\n*   **New COPG icon**, and the selection bar no longer runs off narrow screens.\n\n### Under the hood\n*   Early support for Android 18 Beta 2.\n*   Bug reports now include the audio and DRM system files needed to fix ROM-specific problems.\n\n---\n---\n**Build Date**: 2026-12-23 12:09:39 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)\n",
+        "body": "## COPG v7.9.5\n\n*Record the sound of apps that block it, a stealth GPU mode with a lower ban risk, spoof templates you can apply to any app, a CPU and GPU spoof for apps that skip the normal checks, a per-app proxy that works with every login and with HTTP and SOCKS4, and a much faster WebUI start on older phones.*\n\n### New\n*   **Record Internal Audio** (global, FREE). Lets a screen recorder capture the sound of apps that normally block it, like Discord, AI voice chats and Spotify. Normal phone calls are not covered. To record your own voice at the same time, also turn on Concurrent Mic. On some phones it adds about 20-40 ms of playback delay in voice apps and can change the call volume while it is on; it all goes back when you turn it off. In Settings, no reboot.\n*   **Stealth GPU mode.** GPU Spoof now has two modes. **Stealth** changes the GPU name the app sees and is made for a lower ban risk. It works on phones with a Qualcomm Adreno GPU, with plain Adreno names like Adreno 830, and is the default there. **Full** is the old mode with every GPU value; it can be detected and keeps its warning. Stealth lowers the ban risk, it does not remove it. PRO.\n*   **/sys CPU + GPU** (`sysfs`). For apps that still show your real CPU or GPU with the spoofs on. It follows your CPU and GPU spoofs, so turn those on too. PRO, behind the \"use at your own risk\" warning.\n*   **Spoof templates.** Save an app's spoof settings under a name, then long-press apps in the Library and apply the template to all of them. Pinned IDs are not saved, so each app still gets its own. Templates survive updates.\n*   **More chip details in device profiles.** The Advanced group has more chip fields, so fewer apps see your real chip. They apply to apps with COW Prop Spoof or getprop Consistency on.\n\n### Per-app proxy\n*   **HTTP and SOCKS4 proxies resolve names again.** These proxy types cannot carry normal DNS traffic, so lookups failed while one was in use. This is fixed. Your proxy must allow port 53; if sites still do not open, use SOCKS5.\n*   **Any username and password works.** A login with a space, a quote or a backslash was cut short or stopped the proxy from starting, and a username without a password was sent wrong. If you already have a proxy like that, open it and save it once after updating.\n*   **Works on phones with an old kernel.** On a Linux 3.18 kernel, for example the Pixel 1 on Android 10, the proxy never started and apps kept using the real connection.\n*   **No real-IP leak while the proxy restarts.** If the proxy engine crashed, apps could go out on your real connection until it was back. They now wait for the proxy.\n\n### Fixes\n*   **DRM spoof.** A Widevine read that fails on your phone now still fails, instead of returning a made-up value, and the fake ID is more consistent.\n*   **Add SIM works on Android 14 and newer.** Apps that refuse to open without a SIM card could still see the slot as empty. They now see a ready SIM.\n*   **MAC and Boot ID spoofs** could break apps that create temporary files. Fixed.\n*   **Keep Overlay Windows** could turn itself off when you changed another global option. Fixed.\n*   **Edit together** now says clearly that it replaces the spoof settings of every selected app.\n\n### WebUI\n*   **Much faster start.** Opening the WebUI now runs 12 root commands instead of 117, and slow checks run in the background, so older phones no longer freeze.\n*   **Every option explains itself.** Global options on the Device tab have a (!) that says what they do and whether they need a reboot.\n*   **New COPG icon**, and the selection bar no longer runs off narrow screens.\n\n### Under the hood\n*   Early support for Android 18 Beta 2.\n*   Bug reports now include the audio and DRM system files needed to fix ROM-specific problems.\n\n---\n---\n**Build Date**: 2026-12-23 12:09:39 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)\n",
         "htmlUrl": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.9.5",
         "immutable": true,
         "name": "COPG v7.9.5",
@@ -3038,14 +3038,14 @@
     "Clear_Rubbish": {
       "content": {
         "blobs": {
-          "MODULE_DESCRIPTION.md": "e6592f1c3043ff9cd8cbd9c9a880fe816b642e4b",
-          "module.yaml": "95191a2e92e8b5c2a350303b363bf1012d228ef3"
+          "MODULE_DESCRIPTION.md": "23cf660b2c158d850652e36cd7d1a1b348492dc2",
+          "module.yaml": "1784e0893fe8679fc7471ee4a07e0c5bc64a923b"
         },
-        "commit": "987d09b01d53018da7ba076e332d9f91b47ae704",
-        "fetchedAt": "2026-12-23T18:12:52.380Z",
+        "commit": "fe092fe52905a81d613e83cc270e9798a248a709",
+        "fetchedAt": "2026-12-23T19:34:40.521Z",
         "files": {
-          "MODULE_DESCRIPTION.md": "ec72e69d2260baa24f1ca0a52435c5e5a8cd983797064ec2dc1a995f9f812145",
-          "module.yaml": "7bfaae6530146f1283f8e5b1fdb27144e6ca00793e2d0c05b5637aee20e5851d"
+          "MODULE_DESCRIPTION.md": "8a8a20a6c004a34ed59909c3e598f278c7856e6eed2156f0d63f1ab878c5179e",
+          "module.yaml": "f276a7f9a058634f677d33cda0093b134e8a179c868cc740d96bfa65b9fd5ab3"
         },
         "manifestPath": "module.yaml",
         "ref": "main"
@@ -3053,8 +3053,8 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T18:12:52.380Z",
-        "lastSuccessAt": "2026-12-23T18:12:52.380Z",
+        "lastAttemptAt": "2026-12-23T19:34:40.521Z",
+        "lastSuccessAt": "2026-12-23T19:34:40.521Z",
         "message": null,
         "status": "ok"
       },
@@ -6697,14 +6697,14 @@
     "acc": {
       "content": {
         "blobs": {
-          "README.md": "0f1eade3d1d7933d7dd532250c2253db1c7af170",
+          "README.md": "4a7486afbdbae0d836ad97106e0933aaab591c84",
           "install/icon/webui.png": "7ccf08e2d10443ace2fc0589c408f22939b94eaa",
           "module.yaml": "217c4de4210853cb54c07fba50df2fc12bf66175"
         },
-        "commit": "061576eb8f47137e070c0b6301a703198b4102ac",
-        "fetchedAt": "2026-12-21T04:22:09.000Z",
+        "commit": "9a5a101039ec6abbbcd21a7eb77aa09fdf54f73f",
+        "fetchedAt": "2026-12-23T19:34:40.521Z",
         "files": {
-          "README.md": "612baa123458f2a6732daf1a1f5e30c0f9e97b40de48abf548509a604f2ffee8",
+          "README.md": "82d13e8a4ab4dd5f5c4e0bd672a0d510c1cfd4dcb67a0d027a8e4354f0a187a9",
           "install/icon/webui.png": "26ef13138d9c44b8b7fdcc741cc921ba51b1c2b40b8764cc609d2715933a8eea",
           "module.yaml": "e2b5b7270353dafb71358e635bcadeaf321aad421239e1f3d55ef6c9c5db1ef9"
         },
@@ -6714,8 +6714,8 @@
       "fullName": "Infiniti151/acc-with-webui",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-21T04:22:09.000Z",
-        "lastSuccessAt": "2026-12-21T04:22:09.000Z",
+        "lastAttemptAt": "2026-12-23T19:34:40.521Z",
+        "lastSuccessAt": "2026-12-23T19:34:40.521Z",
         "message": null,
         "status": "ok"
       },
@@ -9137,7 +9137,7 @@
     "big_brother": {
       "content": {
         "blobs": {
-          "README.md": "2d99aaff2b7b98d79dbbf6e6918d548f5f2f69a3",
+          "README.md": "f817f22c06e2b49f50c6e6a8c38a55bae1aa461a",
           "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "ca6552a2001ce17ae100477066ab53d1fdd509a4",
           "assets/icon.png": "8836be60165a6263e2c1641d9119627b1740cd0d",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/1_overview.png": "a57324e278868ba714615eb57c39ff1dec4c9cee",
@@ -9146,10 +9146,10 @@
           "fastlane/metadata/android/en-US/images/tenInchScreenshots/1_list_detail.png": "5b48d5b2877dfb998d83a8ad7d58f0f3d6a6649e",
           "module.yaml": "caa2411b6da356bf3789aa102a9508aef21c05ff"
         },
-        "commit": "66a4a842e990f90980bf9f8cd730d064188e9c6c",
-        "fetchedAt": "2026-12-22T22:42:58.523Z",
+        "commit": "6c1777fa0da2538ff35e9a5d19b9e854a2e99618",
+        "fetchedAt": "2026-12-23T19:34:40.521Z",
         "files": {
-          "README.md": "73cec7aa932535a00d212e1bc49577603224bb5491526219ec4d33dd8e43abf3",
+          "README.md": "16c7b1263ad7e808a483691e9add66aec8ce29809836a67561a898a675892a42",
           "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "68e2b0160719e187cacdd18c3a8425fc361fcc164b847581792ce67f95326e4c",
           "assets/icon.png": "2ea2c0086123f94213e1e2919459ca39607e03b44adbb9986b8df1e8e76f2e93",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/1_overview.png": "7a635bf3377a71401ee7be5a5cbd3f60e3170c50713d0145883bd6a41994f581",
@@ -9164,8 +9164,8 @@
       "fullName": "lihenggui/bigbrother",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-22T22:42:58.523Z",
-        "lastSuccessAt": "2026-12-22T22:42:58.523Z",
+        "lastAttemptAt": "2026-12-23T19:34:40.521Z",
+        "lastSuccessAt": "2026-12-23T19:34:40.521Z",
         "message": null,
         "status": "ok"
       },
@@ -9549,8 +9549,8 @@
         "versionCode": 22
       },
       "stars": {
-        "count": 35,
-        "fetchedAt": "2026-12-22T22:42:58.523Z",
+        "count": 36,
+        "fetchedAt": "2026-12-23T19:34:40.521Z",
         "fullName": "lihenggui/bigbrother",
         "repositoryId": 1459530172,
         "verified": "self"
@@ -22646,8 +22646,8 @@
         "versionCode": 102900
       },
       "stars": {
-        "count": 141,
-        "fetchedAt": "2026-12-22T19:04:33.543Z",
+        "count": 142,
+        "fetchedAt": "2026-12-23T19:34:40.521Z",
         "fullName": "VD171/VD-Backup",
         "repositoryId": 1444762742,
         "verified": "self"
