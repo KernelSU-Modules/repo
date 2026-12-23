@@ -23418,7 +23418,7 @@
     "vdinstaller": {
       "content": {
         "blobs": {
-          "README.md": "21da573fd6a5a6f8373bb53a340810816f69e856",
+          "README.md": "9b8ce7e42db71c1ab0a1dd95e517b1ee1425aacb",
           "docs/screenshots/en/about-dark.png": "09d001ba0d1a1fdd49707253cea8e26301cea14f",
           "docs/screenshots/en/install-dark.png": "90ca2a8e953d497ae658cabf9d1b0b11f77fdbc3",
           "docs/screenshots/en/options-dark.png": "a0a6776ef952ff7603d48e854cbab2a157deb6da",
@@ -23427,10 +23427,10 @@
           "module/webroot/assets/logo-wordmark.png": "40094fa85ecd924059eb489e7b7ec33cf108eb32",
           "module/webroot/icon.png": "e4b8de8ea79505852d0389e9d8dba24d82bedd99"
         },
-        "commit": "64d196874fb596da9dc7a00559aa960db6c2a9e9",
-        "fetchedAt": "2026-12-18T18:14:34.375Z",
+        "commit": "95d12f07f412010c83ae5d92cebe37078584bd45",
+        "fetchedAt": "2026-12-23T07:21:49.672Z",
         "files": {
-          "README.md": "33ad25f60801d96b97faf9d7141a6fa4835dd46ef38a05f59402116d63c57a99",
+          "README.md": "e4158315919ae09817d7898fb7b314b62a15f6996462c70102c26f6e753a7588",
           "docs/screenshots/en/about-dark.png": "41668fe5ac29fe20234972eaa0ae065dc1118d7b8373725bf699978cc21b2141",
           "docs/screenshots/en/install-dark.png": "c8788f620caa7f24b3e3a4ad577b84d58a1c93cd0263c3bd208d0b9c416cad41",
           "docs/screenshots/en/options-dark.png": "5c3e5702b4e121a73557694ceb681df7f9dcad9e8252a6c443d68c44b5c70683",
@@ -23445,17 +23445,47 @@
       "fullName": "VD171/VD-Installer",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-18T18:14:34.375Z",
-        "lastSuccessAt": "2026-12-18T18:14:34.375Z",
+        "lastAttemptAt": "2026-12-23T07:21:49.672Z",
+        "lastSuccessAt": "2026-12-23T07:21:49.672Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdinstaller",
       "installationId": 186637840,
-      "maxStableVersionCode": 101100,
-      "maxVersionCode": 101100,
+      "maxStableVersionCode": 101200,
+      "maxVersionCode": 101200,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:7da9624d52edd967910d2816418ba4f94fd0857e6cbb592c4d1f1ea0fbf18d4f",
+            "id": 926471376,
+            "name": "VD-Installer-v1.12-universal.zip",
+            "sha256": "7da9624d52edd967910d2816418ba4f94fd0857e6cbb592c4d1f1ea0fbf18d4f",
+            "size": 4165333,
+            "url": "https://github.com/VD171/VD-Installer/releases/download/v1.12/VD-Installer-v1.12-universal.zip"
+          },
+          "body": "- The Theme and Target user selectors now render as the themed dropdown instead of falling back to the plain native control.\n- The Theme and Target user dropdowns are now fully keyboard-navigable and screen-reader friendly (ARIA listbox, arrow keys, typeahead, Escape).\n- The self-updater no longer re-applies the current version over an already up-to-date install, so a redundant check never re-hashes or rewrites the live module tree.\n- The self-updater no longer stalls while comparing a large update journal.\n- Opening the Updates panel no longer blocks the WebUI while an automatic check runs, the check now runs in the background and the panel stays responsive.\n- Changing the theme or the interface scale no longer rewrites the saved install options.\n- Further hardened the backend against a crafted APK manifest on the update path.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.12",
+          "immutable": true,
+          "name": "v1.12",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
+            "id": "vdinstaller",
+            "name": "VDInstaller",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Installer/main/module/update.json",
+            "version": "v1.12",
+            "versionCode": "101200"
+          },
+          "publishedAt": "2026-12-23T07:21:27Z",
+          "releaseId": 494175381,
+          "tag": "v1.12",
+          "tagCommit": "6901e0651ecb197ebef275685ef10964eba81b7d",
+          "version": "v1.12",
+          "versionCode": 101200
+        },
         {
           "asset": {
             "digest": "sha256:3534350becb8ca640130e33bf646a0e81d624570c296cb44283834594b459b28",
@@ -23760,21 +23790,25 @@
         "488295300": {
           "checkedAt": "2026-12-18T18:14:34.375Z",
           "ok": true
+        },
+        "494175381": {
+          "checkedAt": "2026-12-23T07:21:49.672Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:3534350becb8ca640130e33bf646a0e81d624570c296cb44283834594b459b28",
-          "id": 902396715,
-          "name": "VD-Installer-v1.11-universal.zip",
-          "sha256": "3534350becb8ca640130e33bf646a0e81d624570c296cb44283834594b459b28",
-          "size": 4159866,
-          "url": "https://github.com/VD171/VD-Installer/releases/download/v1.11/VD-Installer-v1.11-universal.zip"
+          "digest": "sha256:7da9624d52edd967910d2816418ba4f94fd0857e6cbb592c4d1f1ea0fbf18d4f",
+          "id": 926471376,
+          "name": "VD-Installer-v1.12-universal.zip",
+          "sha256": "7da9624d52edd967910d2816418ba4f94fd0857e6cbb592c4d1f1ea0fbf18d4f",
+          "size": 4165333,
+          "url": "https://github.com/VD171/VD-Installer/releases/download/v1.12/VD-Installer-v1.12-universal.zip"
         },
-        "body": "- The WebUI follows the device language again. It was falling back to English on non-English devices because the saved automatic-language setting was never resolved to a detected language.\n- The mount-collision prompt now shows which tool already mounted the app, instead of a literal placeholder.\n- Hardened the backend against malformed or crafted APKs and path-unsafe input: the binary-manifest reader is bounded against a corrupt string table, a package name read from an APK is validated before it is used in a file path, and the system-app delete rejects path-traversal names.\n- Installing an app as a system app now releases its mount lock promptly and clears a leftover store install-source, so a mounted system app never looks store-installed.\n- The pre-A12 ABX fallback is required at build time, a failed fetch now fails the build instead of shipping a partial module.\n- The Theme and Target user selectors use a custom dropdown that follows the theme and matches the rest of the fleet WebUI.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.11",
+        "body": "- The Theme and Target user selectors now render as the themed dropdown instead of falling back to the plain native control.\n- The Theme and Target user dropdowns are now fully keyboard-navigable and screen-reader friendly (ARIA listbox, arrow keys, typeahead, Escape).\n- The self-updater no longer re-applies the current version over an already up-to-date install, so a redundant check never re-hashes or rewrites the live module tree.\n- The self-updater no longer stalls while comparing a large update journal.\n- Opening the Updates panel no longer blocks the WebUI while an automatic check runs, the check now runs in the background and the panel stays responsive.\n- Changing the theme or the interface scale no longer rewrites the saved install options.\n- Further hardened the backend against a crafted APK manifest on the update path.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.12",
         "immutable": true,
-        "name": "v1.11",
+        "name": "v1.12",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -23782,15 +23816,15 @@
           "id": "vdinstaller",
           "name": "VDInstaller",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Installer/main/module/update.json",
-          "version": "v1.11",
-          "versionCode": "101100"
+          "version": "v1.12",
+          "versionCode": "101200"
         },
-        "publishedAt": "2026-12-18T18:14:48Z",
-        "releaseId": 488295300,
-        "tag": "v1.11",
-        "tagCommit": "edd1e3c3c52fc4b1d8fc5b5e5085d2dd7285b6dc",
-        "version": "v1.11",
-        "versionCode": 101100
+        "publishedAt": "2026-12-23T07:21:27Z",
+        "releaseId": 494175381,
+        "tag": "v1.12",
+        "tagCommit": "6901e0651ecb197ebef275685ef10964eba81b7d",
+        "version": "v1.12",
+        "versionCode": 101200
       },
       "stars": {
         "count": 55,
