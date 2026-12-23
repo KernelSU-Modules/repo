@@ -6409,8 +6409,8 @@
         "versionCode": 15
       },
       "stars": {
-        "count": 54,
-        "fetchedAt": "2026-12-21T14:51:41.068Z",
+        "count": 55,
+        "fetchedAt": "2026-12-23T06:36:46.988Z",
         "fullName": "LimpidMo/SvcHub",
         "repositoryId": 1353509468,
         "verified": "self"
@@ -17039,25 +17039,226 @@
       }
     },
     "netproxy": {
-      "content": null,
+      "content": {
+        "blobs": {
+          ".github/kernelsu/README.md": "67776c5cc10f49da7c3019f8181aa01f00bc4329",
+          ".github/kernelsu/icon.png": "254e22882aebd2be8cc7fb43add4c500edaf8bf9",
+          "module.yaml": "d17f3f7fc209af5f50a1347399ea28bb3d049a1f"
+        },
+        "commit": "f07fb563d9e3f199a2f1a621d4f67a656a679341",
+        "fetchedAt": "2026-12-23T06:36:46.988Z",
+        "files": {
+          ".github/kernelsu/README.md": "373f9d4229424cb3fad0663b7d3a8d692723a832505e81ec469622090bfdf042",
+          ".github/kernelsu/icon.png": "4bef947f9024d913659019df00d0345166417ee42c06e16877adc7899f4874c0",
+          "module.yaml": "76689468b539aca5ac3c83d9e8384735c3a6874338abb6bb6ba26e288b755164"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
       "fullName": "NetProxy-Project/NetProxy-KernelSU",
       "health": {
-        "installation": "missing",
-        "lastAttemptAt": "2026-12-23T05:13:05.769Z",
-        "lastSuccessAt": null,
-        "message": "installation-missing: the KernelSU Modules App is not installed on the repository; using the last synced data",
-        "status": "error"
+        "installation": "present",
+        "lastAttemptAt": "2026-12-23T06:36:46.988Z",
+        "lastSuccessAt": "2026-12-23T06:36:46.988Z",
+        "message": null,
+        "status": "ok"
       },
       "id": "netproxy",
-      "installationId": null,
+      "installationId": 196395584,
       "maxStableVersionCode": 1234,
       "maxVersionCode": 1234,
       "prerelease": null,
-      "releases": [],
-      "repositoryId": 1508142525,
-      "seen": {},
-      "stable": null,
-      "transferStableSha256": "8807c57250a38b0c8bce2e50af251d2a6695a757f3df2beaf4e9ca644cf48374"
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:8807c57250a38b0c8bce2e50af251d2a6695a757f3df2beaf4e9ca644cf48374",
+            "id": 921842699,
+            "name": "netproxy-1234-v9.0.0.zip",
+            "sha256": "8807c57250a38b0c8bce2e50af251d2a6695a757f3df2beaf4e9ca644cf48374",
+            "size": 24250772,
+            "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.0.0/netproxy-1234-v9.0.0.zip"
+          },
+          "body": "## 版本 9.0.0\n\n### 桌面端\n\n- 新增 Windows 11 x64 和 Linux x64 支持，分别提供 MSI 与 Debian / Ubuntu DEB 安装包。后台由 Windows 服务或 systemd 管理，桌面端使用 TUN；支持开机自启、系统托盘驻留，关闭管理器不会停止代理。\n- Windows 与 Linux 安装时可选择保留数据、重置配置并保留节点订阅，或全新安装清除数据。\n\n### 管理器与 Web\n\n- 管理器从 Android 扩展至 Windows 和 Linux；四端共用页面与主要业务逻辑，并按平台提供对应能力。桌面端不提供 eBPF、分应用代理和 Wi-Fi 策略。\n- 新增在线 Web 面板，并支持 KernelSU 模块内置 WebUI。面板直接连接设备 API；首次连接填写 API 地址和密钥，验证后保存。\n- 共享界面适配宽屏布局，统一资源详情和 JSON 编辑体验。\n\n### 模块与 API\n\n- 使用 `netproxyd` 统一管理三端后台、内核生命周期、配置和数据目录。Android 模块安装支持保留数据、仅保留节点与订阅、全新安装，并可选择是否安装管理器。\n- 管理 API 支持三端和 Web 客户端，提供 REST、SSE 与 OpenAPI 文档。API 设置统一保存在 `config/netproxy.json`；默认监听 `127.0.0.1:9090`，默认密钥为 `NETPROXY`，默认允许任意网页来源。\n- 默认入站关闭 IPv6 流量接管；这不影响 sing-box 本身使用 IPv6。设备统计扩展到桌面端，官方构建默认开启，详见[隐私政策](https://www.netproxy.store/privacy)。\n\n### 升级说明\n\n- 从 V8 或 V9 预发布版升级需要[全新安装](https://www.netproxy.store/guide/installation)。请先备份节点和订阅，再按对应平台说明移除旧版并安装 V9；V9 不迁移旧版本配置。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/937d2088618d10ca2a4c1506ff01f29a5713b833)\n\nSHA-256: `8807c57250a38b0c8bce2e50af251d2a6695a757f3df2beaf4e9ca644cf48374`\n",
+          "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.0.0",
+          "immutable": true,
+          "name": "v9.0.0",
+          "prerelease": false,
+          "prop": {
+            "author": "Fanju",
+            "description": "基于 sing-box 内核的透明代理工具",
+            "id": "netproxy",
+            "name": "NetProxy",
+            "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
+            "version": "v9.0.0",
+            "versionCode": "1234"
+          },
+          "publishedAt": "2026-12-22T13:40:53Z",
+          "releaseId": 492908819,
+          "tag": "v9.0.0",
+          "tagCommit": "f07fb563d9e3f199a2f1a621d4f67a656a679341",
+          "version": "v9.0.0",
+          "versionCode": 1234
+        }
+      ],
+      "repositoryId": 1414363922,
+      "seen": {
+        "409717805": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "411166441": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "413612610": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "413861145": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "423864238": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "442681035": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "450954474": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "454206029": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "457780127": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "460022238": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "480934370": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "482444127": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "482799304": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "484699224": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "485922032": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "486720876": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "487216113": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "490113780": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "490698610": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "492908819": {
+          "checkedAt": "2026-12-23T06:36:46.988Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:8807c57250a38b0c8bce2e50af251d2a6695a757f3df2beaf4e9ca644cf48374",
+          "id": 921842699,
+          "name": "netproxy-1234-v9.0.0.zip",
+          "sha256": "8807c57250a38b0c8bce2e50af251d2a6695a757f3df2beaf4e9ca644cf48374",
+          "size": 24250772,
+          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.0.0/netproxy-1234-v9.0.0.zip"
+        },
+        "body": "## 版本 9.0.0\n\n### 桌面端\n\n- 新增 Windows 11 x64 和 Linux x64 支持，分别提供 MSI 与 Debian / Ubuntu DEB 安装包。后台由 Windows 服务或 systemd 管理，桌面端使用 TUN；支持开机自启、系统托盘驻留，关闭管理器不会停止代理。\n- Windows 与 Linux 安装时可选择保留数据、重置配置并保留节点订阅，或全新安装清除数据。\n\n### 管理器与 Web\n\n- 管理器从 Android 扩展至 Windows 和 Linux；四端共用页面与主要业务逻辑，并按平台提供对应能力。桌面端不提供 eBPF、分应用代理和 Wi-Fi 策略。\n- 新增在线 Web 面板，并支持 KernelSU 模块内置 WebUI。面板直接连接设备 API；首次连接填写 API 地址和密钥，验证后保存。\n- 共享界面适配宽屏布局，统一资源详情和 JSON 编辑体验。\n\n### 模块与 API\n\n- 使用 `netproxyd` 统一管理三端后台、内核生命周期、配置和数据目录。Android 模块安装支持保留数据、仅保留节点与订阅、全新安装，并可选择是否安装管理器。\n- 管理 API 支持三端和 Web 客户端，提供 REST、SSE 与 OpenAPI 文档。API 设置统一保存在 `config/netproxy.json`；默认监听 `127.0.0.1:9090`，默认密钥为 `NETPROXY`，默认允许任意网页来源。\n- 默认入站关闭 IPv6 流量接管；这不影响 sing-box 本身使用 IPv6。设备统计扩展到桌面端，官方构建默认开启，详见[隐私政策](https://www.netproxy.store/privacy)。\n\n### 升级说明\n\n- 从 V8 或 V9 预发布版升级需要[全新安装](https://www.netproxy.store/guide/installation)。请先备份节点和订阅，再按对应平台说明移除旧版并安装 V9；V9 不迁移旧版本配置。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/937d2088618d10ca2a4c1506ff01f29a5713b833)\n\nSHA-256: `8807c57250a38b0c8bce2e50af251d2a6695a757f3df2beaf4e9ca644cf48374`\n",
+        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.0.0",
+        "immutable": true,
+        "name": "v9.0.0",
+        "prerelease": false,
+        "prop": {
+          "author": "Fanju",
+          "description": "基于 sing-box 内核的透明代理工具",
+          "id": "netproxy",
+          "name": "NetProxy",
+          "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
+          "version": "v9.0.0",
+          "versionCode": "1234"
+        },
+        "publishedAt": "2026-12-22T13:40:53Z",
+        "releaseId": 492908819,
+        "tag": "v9.0.0",
+        "tagCommit": "f07fb563d9e3f199a2f1a621d4f67a656a679341",
+        "version": "v9.0.0",
+        "versionCode": 1234
+      },
+      "stars": {
+        "count": 1575,
+        "fetchedAt": "2026-12-23T06:36:46.988Z",
+        "fullName": "NetProxy-Project/NetProxy",
+        "repositoryId": 981411467,
+        "requested": "NetProxy-Project/NetProxy",
+        "verified": "owner"
+      }
     },
     "nomount": {
       "content": {
@@ -20400,46 +20601,16 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T06:34:38.654Z",
-        "lastSuccessAt": "2026-12-23T06:34:38.654Z",
+        "lastAttemptAt": "2026-12-23T06:36:46.988Z",
+        "lastSuccessAt": "2026-12-23T06:36:46.988Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 3006,
+      "maxStableVersionCode": 3007,
       "maxVersionCode": 3007,
-      "prerelease": {
-        "asset": {
-          "digest": "sha256:97f45caba42249187c92b302182a111a6541faabfd64aec54931c6baa43d9a52",
-          "id": 926271001,
-          "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "97f45caba42249187c92b302182a111a6541faabfd64aec54931c6baa43d9a52",
-          "size": 6577864,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.7/ssmcp-magisk-arm64.zip"
-        },
-        "body": "# SSMCP v0.30.7\n\n## 中文\n\n- 新配置使用 `publisher_name = \"${HOSTNAME}\"`，发布时解析本机主机名；无效或通用主机名使用私有本地持久随机别名。既有显式设备名与旧版未命名配置保持兼容。\n- 登录授权、发布隧道和临时文件分享使用同一真实设备名。同一中继上的不同账号保持各自的身份与路由。\n- Magisk/KernelSU 管理界面整理了 UNIX 命令行环境插件、MCP 插件及其配置入口；Omarchy 支持经审核的插件管理操作。\n- Android 登录支持设备码、手机 App 审批与浏览器 OAuth。管理应用 0.2.18 对应非 Root 发布端 0.30.7.1。\n- 发布名重复时显示明确 HTTP 409 提示，请选择不同名称或停止自己原有的发布进程。\n\n旧版本回滚：已有显式设备名不变。旧二进制不识别新增占位符；如需回滚新配置，请先将该占位符替换成中继实际列出的设备名，并保留 SSMCP 本地身份状态。\n\n## English\n\n- New configurations use `publisher_name = \"${HOSTNAME}\"`, resolved when publishing. Generic or invalid hostnames use a privately persisted random alias. Explicit names and legacy unnamed configurations remain compatible.\n- The authorization label, tunnel name and temporary file references use the resolved identity. Accounts on the same relay retain independent identity and routing.\n- The rooted Android manager organizes the UNIX environment and MCP plugin configuration; Omarchy supports reviewed plugin management actions.\n- Android sign-in exposes device code, mobile-app approval, and browser OAuth. Manager 0.2.18 pairs with the non-root publisher 0.30.7.1.\n- Name conflicts report HTTP 409 with guidance to choose a unique name or stop your own previous publisher.\n\nRollback: Older binaries cannot parse the new placeholder. Before rolling back a new configuration, substitute the actual name shown by the relay and preserve local identity state.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.7",
-        "immutable": true,
-        "name": "SSMCP v0.30.7",
-        "prerelease": true,
-        "prop": {
-          "author": "LIghtJUNction",
-          "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
-          "id": "ssmcp",
-          "metamodule": "false",
-          "name": "SSMCP",
-          "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.7",
-          "versionCode": "3007"
-        },
-        "publishedAt": "2026-12-23T06:34:29Z",
-        "releaseId": 494126078,
-        "tag": "v0.30.7",
-        "tagCommit": "8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2",
-        "version": "v0.30.7",
-        "versionCode": 3007
-      },
+      "prerelease": null,
       "releases": [
         {
           "asset": {
@@ -20454,7 +20625,7 @@
           "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.7",
           "immutable": true,
           "name": "SSMCP v0.30.7",
-          "prerelease": true,
+          "prerelease": false,
           "prop": {
             "author": "LIghtJUNction",
             "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
@@ -21233,17 +21404,17 @@
       },
       "stable": {
         "asset": {
-          "digest": "sha256:75af1533610bb657743a7574e0db1ae645429a4f9cc0a4a354213845d81bfdab",
-          "id": 924928967,
+          "digest": "sha256:97f45caba42249187c92b302182a111a6541faabfd64aec54931c6baa43d9a52",
+          "id": 926271001,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "75af1533610bb657743a7574e0db1ae645429a4f9cc0a4a354213845d81bfdab",
-          "size": 6560390,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.6/ssmcp-magisk-arm64.zip"
+          "sha256": "97f45caba42249187c92b302182a111a6541faabfd64aec54931c6baa43d9a52",
+          "size": 6577864,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.7/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.30.6\n\n## 中文\n\n- 本轮包含未正式发布的 0.30.5 功能；固定内置技能文档使用 LF，保证 Windows、Linux 和 macOS 构建的内容、文件大小及 UTF-8 范围读取一致。\n\n- 原生中继支持同一中继的多个 OAuth 消费账号：独立本地身份配置、服务端身份校验、独立凭据和显式路由选择。仅支持旧版接口的中继及 Worker 仍使用旧版单账号模式。\n- Android 管理应用 0.2.17 可区分同一中继下的账号；非 Root 发布端 0.30.6.1 对应核心 0.30.6。\n- Magisk 操作界面采用简洁暖纸风格，自动跟随系统语言与明暗主题，可手动覆盖。\n- 插件目录新增 Unix Runtime，显示实际运行环境、内置回退、独立组件版本及匹配状态。Bash、BusyBox、jq、ripgrep 可通过[独立模块](https://github.com/LIghtJUNction/ssmcp-android-unix/releases/latest)更新；sudo 与诊断助手继续由主模块管理。\n- 升级保留现有配置、账号及授权；旧中继兼容模式不自动提升权限。\n\n## English\n\n- Includes the unpublished 0.30.5 changes and fixes LF checkout for embedded skill documents, preserving identical content, sizes and UTF-8 ranges on Windows, Linux and macOS.\n\n- Native relays support multiple OAuth consumer accounts on one relay through distinct local profiles, server identity checks, separate credentials and explicit route selection. Older receivers and Workers without identity support retain the legacy single-account mode.\n- Android manager 0.2.17 distinguishes accounts on the same relay; non-root publisher 0.30.6.1 targets core 0.30.6.\n- The Magisk menu has a compact editorial design, automatic system language and color scheme, and explicit overrides.\n- The Unix Runtime plugin catalog exposes actual tools, bundled fallback, companion version and matching status. Bash, BusyBox, jq and ripgrep can be updated through the [independent companion](https://github.com/LIghtJUNction/ssmcp-android-unix/releases/latest); sudo and the diagnostic helper remain managed by the core module.\n- Upgrades preserve existing configuration, accounts and authorization; compatibility mode does not elevate privileges.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.6",
+        "body": "# SSMCP v0.30.7\n\n## 中文\n\n- 新配置使用 `publisher_name = \"${HOSTNAME}\"`，发布时解析本机主机名；无效或通用主机名使用私有本地持久随机别名。既有显式设备名与旧版未命名配置保持兼容。\n- 登录授权、发布隧道和临时文件分享使用同一真实设备名。同一中继上的不同账号保持各自的身份与路由。\n- Magisk/KernelSU 管理界面整理了 UNIX 命令行环境插件、MCP 插件及其配置入口；Omarchy 支持经审核的插件管理操作。\n- Android 登录支持设备码、手机 App 审批与浏览器 OAuth。管理应用 0.2.18 对应非 Root 发布端 0.30.7.1。\n- 发布名重复时显示明确 HTTP 409 提示，请选择不同名称或停止自己原有的发布进程。\n\n旧版本回滚：已有显式设备名不变。旧二进制不识别新增占位符；如需回滚新配置，请先将该占位符替换成中继实际列出的设备名，并保留 SSMCP 本地身份状态。\n\n## English\n\n- New configurations use `publisher_name = \"${HOSTNAME}\"`, resolved when publishing. Generic or invalid hostnames use a privately persisted random alias. Explicit names and legacy unnamed configurations remain compatible.\n- The authorization label, tunnel name and temporary file references use the resolved identity. Accounts on the same relay retain independent identity and routing.\n- The rooted Android manager organizes the UNIX environment and MCP plugin configuration; Omarchy supports reviewed plugin management actions.\n- Android sign-in exposes device code, mobile-app approval, and browser OAuth. Manager 0.2.18 pairs with the non-root publisher 0.30.7.1.\n- Name conflicts report HTTP 409 with guidance to choose a unique name or stop your own previous publisher.\n\nRollback: Older binaries cannot parse the new placeholder. Before rolling back a new configuration, substitute the actual name shown by the relay and preserve local identity state.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.7",
         "immutable": true,
-        "name": "SSMCP v0.30.6",
+        "name": "SSMCP v0.30.7",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -21252,15 +21423,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.6",
-          "versionCode": "3006"
+          "version": "v0.30.7",
+          "versionCode": "3007"
         },
-        "publishedAt": "2026-12-23T01:04:56Z",
-        "releaseId": 493831420,
-        "tag": "v0.30.6",
-        "tagCommit": "447667f874c931ad3eebea01f1afb45c4f07409b",
-        "version": "v0.30.6",
-        "versionCode": 3006
+        "publishedAt": "2026-12-23T06:34:29Z",
+        "releaseId": 494126078,
+        "tag": "v0.30.7",
+        "tagCommit": "8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2",
+        "version": "v0.30.7",
+        "versionCode": 3007
       },
       "stars": {
         "count": 22,
