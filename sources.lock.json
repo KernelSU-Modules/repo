@@ -20837,17 +20837,78 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T07:39:29.471Z",
-        "lastSuccessAt": "2026-12-23T07:39:29.471Z",
+        "lastAttemptAt": "2026-12-23T22:13:40.876Z",
+        "lastSuccessAt": "2026-12-23T22:13:40.876Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
       "maxStableVersionCode": 3008,
-      "maxVersionCode": 3008,
-      "prerelease": null,
+      "maxVersionCode": 3009,
+      "prerelease": {
+        "asset": {
+          "digest": "sha256:11237128bc448eae3766ced32287d606b87a246ae3c908cf8c0ee50c3765e78e",
+          "id": 930759699,
+          "name": "ssmcp-magisk-arm64.zip",
+          "sha256": "11237128bc448eae3766ced32287d606b87a246ae3c908cf8c0ee50c3765e78e",
+          "size": 6621988,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.9/ssmcp-magisk-arm64.zip"
+        },
+        "body": "# SSMCP v0.30.9\n\n## 中文\n\n- Android Manager 0.2.20（32）新增本机模块流量统计：本机中继传输有效负载当月总量、上传/下载以及各配置连接标签，支持中英文、UTC 自然月和时间戳。\n- 计数基于发布端实际中继 WebSocket 二进制负载（压缩后），账号配额、运营商流量、TLS/WS控制、握手与直连 LAN 分开。\n- 私有持久化有界、原子检查点、独占写锁与正常停止限时补存；时间断层独立隔离，时钟校正/存储延迟/旧模块通过受限或不可用状态明确提示。\n- 核心 0.30.9 与普通模式发布端 0.30.9.1（14）同步构建；本机统计目前仅适用于 Root 模块发布端。\n\n## English\n\n- Android Manager 0.2.20 (32) provides month-to-date device-local relay binary payload totals, upload/download and configured connection labels in the local Root module screen, with UTC dates and bilingual labels.\n- Counts measured publisher relay WebSocket binary payload after compression, separately from account quotas, carrier data, TLS/control/handshake overhead and direct LAN.\n- Bounded private atomic checkpoints, exclusive writer lock and bounded shutdown flush; clock gaps are quarantined, and clock corrections, storage staleness and older modules are shown honestly.\n- Core 0.30.9 and non-root publisher 0.30.9.1 (14) are rebuilt together. The local traffic view currently covers the Root module publisher only.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.9",
+        "immutable": true,
+        "name": "SSMCP v0.30.9",
+        "prerelease": true,
+        "prop": {
+          "author": "LIghtJUNction",
+          "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+          "id": "ssmcp",
+          "metamodule": "false",
+          "name": "SSMCP",
+          "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+          "version": "v0.30.9",
+          "versionCode": "3009"
+        },
+        "publishedAt": "2026-12-23T22:13:23Z",
+        "releaseId": 495302554,
+        "tag": "v0.30.9",
+        "tagCommit": "4feb350720bebb809b4feaefbb8687cdda49b34e",
+        "version": "v0.30.9",
+        "versionCode": 3009
+      },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:11237128bc448eae3766ced32287d606b87a246ae3c908cf8c0ee50c3765e78e",
+            "id": 930759699,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "11237128bc448eae3766ced32287d606b87a246ae3c908cf8c0ee50c3765e78e",
+            "size": 6621988,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.9/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP v0.30.9\n\n## 中文\n\n- Android Manager 0.2.20（32）新增本机模块流量统计：本机中继传输有效负载当月总量、上传/下载以及各配置连接标签，支持中英文、UTC 自然月和时间戳。\n- 计数基于发布端实际中继 WebSocket 二进制负载（压缩后），账号配额、运营商流量、TLS/WS控制、握手与直连 LAN 分开。\n- 私有持久化有界、原子检查点、独占写锁与正常停止限时补存；时间断层独立隔离，时钟校正/存储延迟/旧模块通过受限或不可用状态明确提示。\n- 核心 0.30.9 与普通模式发布端 0.30.9.1（14）同步构建；本机统计目前仅适用于 Root 模块发布端。\n\n## English\n\n- Android Manager 0.2.20 (32) provides month-to-date device-local relay binary payload totals, upload/download and configured connection labels in the local Root module screen, with UTC dates and bilingual labels.\n- Counts measured publisher relay WebSocket binary payload after compression, separately from account quotas, carrier data, TLS/control/handshake overhead and direct LAN.\n- Bounded private atomic checkpoints, exclusive writer lock and bounded shutdown flush; clock gaps are quarantined, and clock corrections, storage staleness and older modules are shown honestly.\n- Core 0.30.9 and non-root publisher 0.30.9.1 (14) are rebuilt together. The local traffic view currently covers the Root module publisher only.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.9",
+          "immutable": true,
+          "name": "SSMCP v0.30.9",
+          "prerelease": true,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.30.9",
+            "versionCode": "3009"
+          },
+          "publishedAt": "2026-12-23T22:13:23Z",
+          "releaseId": 495302554,
+          "tag": "v0.30.9",
+          "tagCommit": "4feb350720bebb809b4feaefbb8687cdda49b34e",
+          "version": "v0.30.9",
+          "versionCode": 3009
+        },
         {
           "asset": {
             "digest": "sha256:b27872be81989307820e47439d59c40166c21aeb136f3f660bdf220d36742731",
@@ -21126,37 +21187,6 @@
           "tagCommit": "0fa830fb9fe61a114d0f8208462bba2d0b00641b",
           "version": "v0.29.0",
           "versionCode": 2900
-        },
-        {
-          "asset": {
-            "digest": "sha256:f67a9c71dc010b647dd7ffb600dd7b3de9f5aed0221571b72a881c89594b02d3",
-            "id": 892028468,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "f67a9c71dc010b647dd7ffb600dd7b3de9f5aed0221571b72a881c89594b02d3",
-            "size": 6310853,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.28.1/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.28.1\n\n本次修复了启用 Meter 权限检查的中继未返回本机提示的问题。解析设备别名与当前目录后按实际目标匹配，其他账号的同名设备不会触发提示。\n\nThis patch enables local device notices on Meter-backed relays after device and working directory resolution. Devices belonging to other accounts are excluded.\n本地 Agent 首次通过中继操作自己声明的设备时，会在命令结果后收到「你当前所处环境就是这台主机。」同一活跃身份只提示一次，并发请求也不会重复。命令执行和权限保持不变。\n\n首次调用 shell 时，用 `agent_host` 或 `params._meta[\"ssmcp/agentHost\"]` 提供本机在 `/_hosts` 下的准确名称。来源未知时请省略。无状态客户端需提供稳定的私有 `agent_id` 或会话标识。升级中继即可启用。\n\nThe relay now appends a one-time notice when a shell request targets the agent’s own declared device. Execution, structured results and permissions stay unchanged. Concurrent calls share the notice for the active agent identity.\n\nPass the exact local device name once via `agent_host` or `params._meta[\"ssmcp/agentHost\"]`. Omit it if unknown. Stateless clients need a stable private agent or conversation ID.\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.28.1",
-          "immutable": true,
-          "name": "SSMCP v0.28.1 · 本机操作首次提示 / One-time local device notice",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ Stopped",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.28.1",
-            "versionCode": "2801"
-          },
-          "publishedAt": "2026-12-16T19:15:21Z",
-          "releaseId": 485327918,
-          "tag": "v0.28.1",
-          "tagCommit": "8c63d33b99369578b3f529dd48b5e63cab28a59d",
-          "version": "v0.28.1",
-          "versionCode": 2801
         }
       ],
       "repositoryId": 1459020791,
@@ -21639,6 +21669,10 @@
         },
         "494191579": {
           "checkedAt": "2026-12-23T07:37:43.527Z",
+          "ok": true
+        },
+        "495302554": {
+          "checkedAt": "2026-12-23T22:13:40.876Z",
           "ok": true
         }
       },
