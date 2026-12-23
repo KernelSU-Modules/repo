@@ -20601,46 +20601,16 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T07:37:43.527Z",
-        "lastSuccessAt": "2026-12-23T07:37:43.527Z",
+        "lastAttemptAt": "2026-12-23T07:39:29.471Z",
+        "lastSuccessAt": "2026-12-23T07:39:29.471Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 3007,
+      "maxStableVersionCode": 3008,
       "maxVersionCode": 3008,
-      "prerelease": {
-        "asset": {
-          "digest": "sha256:b27872be81989307820e47439d59c40166c21aeb136f3f660bdf220d36742731",
-          "id": 926544673,
-          "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "b27872be81989307820e47439d59c40166c21aeb136f3f660bdf220d36742731",
-          "size": 6589268,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.8/ssmcp-magisk-arm64.zip"
-        },
-        "body": "# SSMCP v0.30.8\n\n## 中文\n\n- 插件管理提供结构化配置查询、安全字段的旧值校验、准确的更新预览，以及基于 SHA-256 指纹的原子审阅安装、更新和启用。清单内容不进入审阅修改命令的进程参数或日志。\n- Omarchy、Magisk WebUI 与 Android Manager 使用统一的插件操作契约；旧 CLI 明确限制不支持的操作。已启用表示配置状态，而非服务运行状态。\n- Android UNIX 命令行环境是独立的运行时伴侣，与本地 MCP 插件分类管理。MCP 插件不会自动安装第三方软件或执行安装脚本。模块管理器负责伴侣升级。\n- Android Manager 0.2.19（31），非 Root 发布端 0.30.8.1（13）。公开指南优化插件信息展示与中英文安装入口。\n- 已有挂载、显式发布设备名和账号配置继续保留。该版本未改变中继身份认证、邮箱登录或生产部署。\n\n## English\n\n- Typed plugin settings, compare-and-set changes, accurate update previews, and atomic SHA-256 fingerprint-reviewed install, update and activation. Reviewed manifest content is excluded from mutation arguments and diagnostics.\n- Unified plugin operations in Omarchy, Magisk WebUI and Android Manager, with explicit legacy-CLI capability checks. Enabled configuration does not assert that a service is running.\n- The Android UNIX environment is a platform-specific runtime companion, separate from local MCP resource plugins. The module manager owns runtime updates; plugin management does not install or execute third-party packages or scripts automatically.\n- Android Manager 0.2.19 (31), non-root publisher 0.30.8.1 (13). Simplified bilingual public guide and plugin catalog.\n- Existing mounts, explicit publisher names and account configuration are retained. This release does not change relay authentication, email login or production deployment.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.8",
-        "immutable": true,
-        "name": "SSMCP v0.30.8",
-        "prerelease": true,
-        "prop": {
-          "author": "LIghtJUNction",
-          "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
-          "id": "ssmcp",
-          "metamodule": "false",
-          "name": "SSMCP",
-          "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.8",
-          "versionCode": "3008"
-        },
-        "publishedAt": "2026-12-23T07:37:36Z",
-        "releaseId": 494191579,
-        "tag": "v0.30.8",
-        "tagCommit": "9a8dd933583ecc20e540ce95877dea1f0da80451",
-        "version": "v0.30.8",
-        "versionCode": 3008
-      },
+      "prerelease": null,
       "releases": [
         {
           "asset": {
@@ -20655,7 +20625,7 @@
           "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.8",
           "immutable": true,
           "name": "SSMCP v0.30.8",
-          "prerelease": true,
+          "prerelease": false,
           "prop": {
             "author": "LIghtJUNction",
             "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
@@ -21438,17 +21408,17 @@
       },
       "stable": {
         "asset": {
-          "digest": "sha256:97f45caba42249187c92b302182a111a6541faabfd64aec54931c6baa43d9a52",
-          "id": 926271001,
+          "digest": "sha256:b27872be81989307820e47439d59c40166c21aeb136f3f660bdf220d36742731",
+          "id": 926544673,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "97f45caba42249187c92b302182a111a6541faabfd64aec54931c6baa43d9a52",
-          "size": 6577864,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.7/ssmcp-magisk-arm64.zip"
+          "sha256": "b27872be81989307820e47439d59c40166c21aeb136f3f660bdf220d36742731",
+          "size": 6589268,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.8/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.30.7\n\n## 中文\n\n- 新配置使用 `publisher_name = \"${HOSTNAME}\"`，发布时解析本机主机名；无效或通用主机名使用私有本地持久随机别名。既有显式设备名与旧版未命名配置保持兼容。\n- 登录授权、发布隧道和临时文件分享使用同一真实设备名。同一中继上的不同账号保持各自的身份与路由。\n- Magisk/KernelSU 管理界面整理了 UNIX 命令行环境插件、MCP 插件及其配置入口；Omarchy 支持经审核的插件管理操作。\n- Android 登录支持设备码、手机 App 审批与浏览器 OAuth。管理应用 0.2.18 对应非 Root 发布端 0.30.7.1。\n- 发布名重复时显示明确 HTTP 409 提示，请选择不同名称或停止自己原有的发布进程。\n\n旧版本回滚：已有显式设备名不变。旧二进制不识别新增占位符；如需回滚新配置，请先将该占位符替换成中继实际列出的设备名，并保留 SSMCP 本地身份状态。\n\n## English\n\n- New configurations use `publisher_name = \"${HOSTNAME}\"`, resolved when publishing. Generic or invalid hostnames use a privately persisted random alias. Explicit names and legacy unnamed configurations remain compatible.\n- The authorization label, tunnel name and temporary file references use the resolved identity. Accounts on the same relay retain independent identity and routing.\n- The rooted Android manager organizes the UNIX environment and MCP plugin configuration; Omarchy supports reviewed plugin management actions.\n- Android sign-in exposes device code, mobile-app approval, and browser OAuth. Manager 0.2.18 pairs with the non-root publisher 0.30.7.1.\n- Name conflicts report HTTP 409 with guidance to choose a unique name or stop your own previous publisher.\n\nRollback: Older binaries cannot parse the new placeholder. Before rolling back a new configuration, substitute the actual name shown by the relay and preserve local identity state.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.7",
+        "body": "# SSMCP v0.30.8\n\n## 中文\n\n- 插件管理提供结构化配置查询、安全字段的旧值校验、准确的更新预览，以及基于 SHA-256 指纹的原子审阅安装、更新和启用。清单内容不进入审阅修改命令的进程参数或日志。\n- Omarchy、Magisk WebUI 与 Android Manager 使用统一的插件操作契约；旧 CLI 明确限制不支持的操作。已启用表示配置状态，而非服务运行状态。\n- Android UNIX 命令行环境是独立的运行时伴侣，与本地 MCP 插件分类管理。MCP 插件不会自动安装第三方软件或执行安装脚本。模块管理器负责伴侣升级。\n- Android Manager 0.2.19（31），非 Root 发布端 0.30.8.1（13）。公开指南优化插件信息展示与中英文安装入口。\n- 已有挂载、显式发布设备名和账号配置继续保留。该版本未改变中继身份认证、邮箱登录或生产部署。\n\n## English\n\n- Typed plugin settings, compare-and-set changes, accurate update previews, and atomic SHA-256 fingerprint-reviewed install, update and activation. Reviewed manifest content is excluded from mutation arguments and diagnostics.\n- Unified plugin operations in Omarchy, Magisk WebUI and Android Manager, with explicit legacy-CLI capability checks. Enabled configuration does not assert that a service is running.\n- The Android UNIX environment is a platform-specific runtime companion, separate from local MCP resource plugins. The module manager owns runtime updates; plugin management does not install or execute third-party packages or scripts automatically.\n- Android Manager 0.2.19 (31), non-root publisher 0.30.8.1 (13). Simplified bilingual public guide and plugin catalog.\n- Existing mounts, explicit publisher names and account configuration are retained. This release does not change relay authentication, email login or production deployment.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.8",
         "immutable": true,
-        "name": "SSMCP v0.30.7",
+        "name": "SSMCP v0.30.8",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -21457,15 +21427,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.7",
-          "versionCode": "3007"
+          "version": "v0.30.8",
+          "versionCode": "3008"
         },
-        "publishedAt": "2026-12-23T06:34:29Z",
-        "releaseId": 494126078,
-        "tag": "v0.30.7",
-        "tagCommit": "8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2",
-        "version": "v0.30.7",
-        "versionCode": 3007
+        "publishedAt": "2026-12-23T07:37:36Z",
+        "releaseId": 494191579,
+        "tag": "v0.30.8",
+        "tagCommit": "9a8dd933583ecc20e540ce95877dea1f0da80451",
+        "version": "v0.30.8",
+        "versionCode": 3008
       },
       "stars": {
         "count": 22,
