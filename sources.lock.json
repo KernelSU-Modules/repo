@@ -1562,17 +1562,49 @@
       "fullName": "VD171/COPG-VD",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T09:13:47.645Z",
-        "lastSuccessAt": "2026-12-23T09:13:47.645Z",
+        "lastAttemptAt": "2026-12-23T09:31:58.588Z",
+        "lastSuccessAt": "2026-12-23T09:31:58.588Z",
         "message": null,
         "status": "ok"
       },
       "id": "COPG-VD",
       "installationId": 186637840,
-      "maxStableVersionCode": 602600,
-      "maxVersionCode": 602600,
+      "maxStableVersionCode": 602601,
+      "maxVersionCode": 602601,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:e67a699cdd5973fc1394e7bdd2a94c6468300c8ec3bf00004bacc413ab096c27",
+            "id": 927057173,
+            "name": "COPG-VD-v6.26.1-vd.zip",
+            "sha256": "e67a699cdd5973fc1394e7bdd2a94c6468300c8ec3bf00004bacc413ab096c27",
+            "size": 927299,
+            "url": "https://github.com/VD171/COPG-VD/releases/download/v6.26.1-vd/COPG-VD-v6.26.1-vd.zip"
+          },
+          "body": "\n- Packaging: the signed update baseline now matches the shipped build, so a fresh install no longer performs a one-time redundant self-update.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.26.1-vd",
+          "immutable": true,
+          "name": "v6.26.1-vd",
+          "prerelease": false,
+          "prop": {
+            "author": "fork by VD171",
+            "description": "Spoof your device.",
+            "id": "COPG-VD",
+            "minMagisk": "20.4",
+            "name": "COPG-VD",
+            "support": "https://t.me/Priv8_VD",
+            "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
+            "version": "v6.26.1-vd",
+            "versionCode": "602601"
+          },
+          "publishedAt": "2026-12-23T09:31:28Z",
+          "releaseId": 494323253,
+          "tag": "v6.26.1-vd",
+          "tagCommit": "9331ef083e98559010d5a5e5956f318fede9c545",
+          "version": "v6.26.1-vd",
+          "versionCode": 602601
+        },
         {
           "asset": {
             "digest": "sha256:fec66fc7fbd8e2f1244479b888d7f813244e1949ac6dfc0e58775f7865f4e6b3",
@@ -2025,21 +2057,25 @@
         "494300942": {
           "checkedAt": "2026-12-23T09:13:47.645Z",
           "ok": true
+        },
+        "494323253": {
+          "checkedAt": "2026-12-23T09:31:58.588Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:fec66fc7fbd8e2f1244479b888d7f813244e1949ac6dfc0e58775f7865f4e6b3",
-          "id": 926971247,
-          "name": "COPG-VD-v6.26-vd.zip",
-          "sha256": "fec66fc7fbd8e2f1244479b888d7f813244e1949ac6dfc0e58775f7865f4e6b3",
-          "size": 927290,
-          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.26-vd/COPG-VD-v6.26-vd.zip"
+          "digest": "sha256:e67a699cdd5973fc1394e7bdd2a94c6468300c8ec3bf00004bacc413ab096c27",
+          "id": 927057173,
+          "name": "COPG-VD-v6.26.1-vd.zip",
+          "sha256": "e67a699cdd5973fc1394e7bdd2a94c6468300c8ec3bf00004bacc413ab096c27",
+          "size": 927299,
+          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.26.1-vd/COPG-VD-v6.26.1-vd.zip"
         },
-        "body": "\n- The Settings scale control now shows a live percentage as you drag the slider.\n- The themed dropdowns are fully keyboard-navigable (arrow keys and Enter) with a visible focus style.\n- The Updates tab is more reliable: it no longer stalls while checking for updates, and the in-app updater can reach its feed.\n- Fetch Pixel profile classifies the release, beta, or canary channel by the build itself, not the product name.\n- The About tab lists the full contact chain.\n- Internal robustness and build-tooling fixes.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.26-vd",
+        "body": "\n- Packaging: the signed update baseline now matches the shipped build, so a fresh install no longer performs a one-time redundant self-update.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.26.1-vd",
         "immutable": true,
-        "name": "v6.26-vd",
+        "name": "v6.26.1-vd",
         "prerelease": false,
         "prop": {
           "author": "fork by VD171",
@@ -2049,19 +2085,19 @@
           "name": "COPG-VD",
           "support": "https://t.me/Priv8_VD",
           "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
-          "version": "v6.26-vd",
-          "versionCode": "602600"
+          "version": "v6.26.1-vd",
+          "versionCode": "602601"
         },
-        "publishedAt": "2026-12-23T09:13:20Z",
-        "releaseId": 494300942,
-        "tag": "v6.26-vd",
-        "tagCommit": "b14eb4d27537eacb49f746a8bad80e7b7e4401f8",
-        "version": "v6.26-vd",
-        "versionCode": 602600
+        "publishedAt": "2026-12-23T09:31:28Z",
+        "releaseId": 494323253,
+        "tag": "v6.26.1-vd",
+        "tagCommit": "9331ef083e98559010d5a5e5956f318fede9c545",
+        "version": "v6.26.1-vd",
+        "versionCode": 602601
       },
       "stars": {
-        "count": 212,
-        "fetchedAt": "2026-12-22T00:41:35.186Z",
+        "count": 211,
+        "fetchedAt": "2026-12-23T09:31:58.588Z",
         "fullName": "VD171/COPG-VD",
         "repositoryId": 1120312669,
         "verified": "self"
