@@ -3065,8 +3065,8 @@
         "versionCode": 50210
       },
       "stars": {
-        "count": 92,
-        "fetchedAt": "2026-12-20T18:05:02.047Z",
+        "count": 93,
+        "fetchedAt": "2026-12-23T23:36:36.773Z",
         "fullName": "Eikeitsu/CertBridge",
         "repositoryId": 1306329220,
         "verified": "self"
@@ -4400,14 +4400,14 @@
     "MagicNet": {
       "content": {
         "blobs": {
-          "README.md": "87082abe0dda5d1d34c8ff56dd0b0680c8abd101",
+          "README.md": "ba7fbb4d61802c9e0f1c191779ceec1f0605bf4f",
           "icon.png": "926257fcbd9316dcfe7844695071347395680fdb",
           "module.yaml": "f465bff455fc03751f2fff8d8f00b082127c0d5d"
         },
-        "commit": "091af98871cc9be994f0b51d074024a807a8b2b5",
-        "fetchedAt": "2026-12-23T23:06:29.309Z",
+        "commit": "d61ba85a09ac9ac086a9b386bf57b1adff51ba60",
+        "fetchedAt": "2026-12-23T23:36:36.773Z",
         "files": {
-          "README.md": "63891ac6d06c287c5d19849c16800ff11fe9e7645d8a39030b5c0d77735205e2",
+          "README.md": "1c244e9e4652cd605bccddd6e1821353bbf8247fd1722575696db7d135b18745",
           "icon.png": "3c34d4d23d484c3b39b56cec30a58911cb3cb01c090fb054883aa3b0dea6bf1e",
           "module.yaml": "5f9e544c585e35d408fc6484cbe95e0d74faaf923f1cb8cb2fa322da48177a48"
         },
@@ -4417,17 +4417,47 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T23:06:29.309Z",
-        "lastSuccessAt": "2026-12-23T23:06:29.309Z",
+        "lastAttemptAt": "2026-12-23T23:36:36.773Z",
+        "lastSuccessAt": "2026-12-23T23:36:36.773Z",
         "message": null,
         "status": "ok"
       },
       "id": "MagicNet",
       "installationId": 172483675,
-      "maxStableVersionCode": 10639,
-      "maxVersionCode": 10639,
+      "maxStableVersionCode": 10640,
+      "maxVersionCode": 10640,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:bc8ad95459ffab9b67ab6f056c3e8088d1d71846e7a69ad1192b7a3fff03e725",
+            "id": 931127190,
+            "name": "MagicNet-full.zip",
+            "sha256": "bc8ad95459ffab9b67ab6f056c3e8088d1d71846e7a69ad1192b7a3fff03e725",
+            "size": 53162277,
+            "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.22/MagicNet-full.zip"
+          },
+          "body": "# MagicNet v1.9.22\n\nSource: [e21436c2ca9d1da01cdec17ae3373e9775488e32](https://github.com/LIghtJUNction/magicnet-android/commit/e21436c2ca9d1da01cdec17ae3373e9775488e32)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: c0136efcaf402c877b0dbe8d7d9d7a2191e6d0cf\nSource commit: e21436c2ca9d1da01cdec17ae3373e9775488e32\n\n<!-- magicnet-release run=51461071459 artifact=17718606076 snapshot=c0136efcaf402c877b0dbe8d7d9d7a2191e6d0cf -->\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.22",
+          "immutable": true,
+          "name": "MagicNet-10640-v1.9.22",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
+            "id": "MagicNet",
+            "name": "MagicNet",
+            "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
+            "version": "v1.9.22",
+            "versionCode": "10640"
+          },
+          "publishedAt": "2026-12-23T23:36:31Z",
+          "releaseId": 495381252,
+          "tag": "v1.9.22",
+          "tagCommit": "c0136efcaf402c877b0dbe8d7d9d7a2191e6d0cf",
+          "version": "v1.9.22",
+          "versionCode": 10640
+        },
         {
           "asset": {
             "digest": "sha256:0578523daa9a8f7c39fa50b1e5290bc0de7e371974d3e497058364b585a29f12",
@@ -4697,36 +4727,6 @@
           "tagCommit": "a892e059408fa1facfb3d89adfe4137e06355cbe",
           "version": "v1.9.13",
           "versionCode": 10631
-        },
-        {
-          "asset": {
-            "digest": "sha256:fab9c206186a59298e16a5fdae90a6e85130e6d9e754a6be784cab4247024667",
-            "id": 867295290,
-            "name": "MagicNet-full.zip",
-            "sha256": "fab9c206186a59298e16a5fdae90a6e85130e6d9e754a6be784cab4247024667",
-            "size": 52936579,
-            "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.12/MagicNet-full.zip"
-          },
-          "body": "# MagicNet v1.9.12\n\nSource: [4e24f86e2c3678639c5b85a5ce10e61e8e52cf4a](https://github.com/LIghtJUNction/magicnet-android/commit/4e24f86e2c3678639c5b85a5ce10e61e8e52cf4a)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 15d0d21017a58c97263a015bad73f8348ffde42b\nSource commit: 4e24f86e2c3678639c5b85a5ce10e61e8e52cf4a\n\n<!-- magicnet-release run=48873472305 artifact=16569969501 snapshot=15d0d21017a58c97263a015bad73f8348ffde42b -->\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.12",
-          "immutable": true,
-          "name": "MagicNet-10630-v1.9.12",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
-            "id": "MagicNet",
-            "name": "MagicNet",
-            "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
-            "version": "v1.9.12",
-            "versionCode": "10630"
-          },
-          "publishedAt": "2026-12-11T21:18:02Z",
-          "releaseId": 478846600,
-          "tag": "v1.9.12",
-          "tagCommit": "15d0d21017a58c97263a015bad73f8348ffde42b",
-          "version": "v1.9.12",
-          "versionCode": 10630
         }
       ],
       "repositoryId": 998453022,
@@ -5076,21 +5076,25 @@
         "495352055": {
           "checkedAt": "2026-12-23T23:04:46.223Z",
           "ok": true
+        },
+        "495381252": {
+          "checkedAt": "2026-12-23T23:36:36.773Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:0578523daa9a8f7c39fa50b1e5290bc0de7e371974d3e497058364b585a29f12",
-          "id": 930988339,
+          "digest": "sha256:bc8ad95459ffab9b67ab6f056c3e8088d1d71846e7a69ad1192b7a3fff03e725",
+          "id": 931127190,
           "name": "MagicNet-full.zip",
-          "sha256": "0578523daa9a8f7c39fa50b1e5290bc0de7e371974d3e497058364b585a29f12",
-          "size": 53120365,
-          "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.21/MagicNet-full.zip"
+          "sha256": "bc8ad95459ffab9b67ab6f056c3e8088d1d71846e7a69ad1192b7a3fff03e725",
+          "size": 53162277,
+          "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.22/MagicNet-full.zip"
         },
-        "body": "# MagicNet v1.9.21\n\nSource: [27578e15f7b963aa00bf9aa53c8d02c7a8abd1b0](https://github.com/LIghtJUNction/magicnet-android/commit/27578e15f7b963aa00bf9aa53c8d02c7a8abd1b0)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: d37fcaebf95373a9aa6301e67b5a2a65754693f4\nSource commit: 27578e15f7b963aa00bf9aa53c8d02c7a8abd1b0\n\n<!-- magicnet-release run=51455231795 artifact=17716205489 snapshot=d37fcaebf95373a9aa6301e67b5a2a65754693f4 -->\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.21",
+        "body": "# MagicNet v1.9.22\n\nSource: [e21436c2ca9d1da01cdec17ae3373e9775488e32](https://github.com/LIghtJUNction/magicnet-android/commit/e21436c2ca9d1da01cdec17ae3373e9775488e32)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: c0136efcaf402c877b0dbe8d7d9d7a2191e6d0cf\nSource commit: e21436c2ca9d1da01cdec17ae3373e9775488e32\n\n<!-- magicnet-release run=51461071459 artifact=17718606076 snapshot=c0136efcaf402c877b0dbe8d7d9d7a2191e6d0cf -->\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.22",
         "immutable": true,
-        "name": "MagicNet-10639-v1.9.21",
+        "name": "MagicNet-10640-v1.9.22",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -5098,15 +5102,15 @@
           "id": "MagicNet",
           "name": "MagicNet",
           "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
-          "version": "v1.9.21",
-          "versionCode": "10639"
+          "version": "v1.9.22",
+          "versionCode": "10640"
         },
-        "publishedAt": "2026-12-23T23:04:48Z",
-        "releaseId": 495352055,
-        "tag": "v1.9.21",
-        "tagCommit": "d37fcaebf95373a9aa6301e67b5a2a65754693f4",
-        "version": "v1.9.21",
-        "versionCode": 10639
+        "publishedAt": "2026-12-23T23:36:31Z",
+        "releaseId": 495381252,
+        "tag": "v1.9.22",
+        "tagCommit": "c0136efcaf402c877b0dbe8d7d9d7a2191e6d0cf",
+        "version": "v1.9.22",
+        "versionCode": 10640
       },
       "stars": {
         "count": 257,
@@ -22743,7 +22747,7 @@
     "vddropbear": {
       "content": {
         "blobs": {
-          "README.md": "20e23f3d65f0be1c2a9d49e2486135d3160383ca",
+          "README.md": "3578276540181289467611ec01017ed394d78f5b",
           "module.yaml": "53df94b18509c4e8e6d757f58808a28faf02c135",
           "module/webroot/assets/logo-wordmark.svg": "04fc9a482d2ba7a6604b81f9c87e9151db659039",
           "module/webroot/icon.png": "72189a3ed2af366f9e9e3674cea05aee769637f2",
@@ -22752,10 +22756,10 @@
           "screenshots/settings.png": "ee9b8b67bc65df6ca6298a6e78a13556f362b77d",
           "screenshots/status.png": "9d986135fa7e6bd599429be892ea01ffcc2efc77"
         },
-        "commit": "9d6b8af50a35e9891ade0ac42170792db03bf54c",
-        "fetchedAt": "2026-12-23T02:35:52.279Z",
+        "commit": "9ffcbeee7b5b2cdd6a50cc838876bb3427296f1a",
+        "fetchedAt": "2026-12-23T23:36:36.773Z",
         "files": {
-          "README.md": "f7060b855c0203d32cf4c4741718cc6efe0ff48ee8ca3657efa463870efac2c0",
+          "README.md": "2e2eb6d1f9af5d7795f1e05c1569c3dadaf7f8ecfda2be34b1fac8ce64ffc09e",
           "module.yaml": "4b234277f6aa7f159e12114b1d1ea8d507f825c83c4124229c9fcdef1b2b0f46",
           "module/webroot/assets/logo-wordmark.svg": "2c5138c7830380a7d96b99eff69a092db1da963fce9c94c9e919d92f03f1b0cf",
           "module/webroot/icon.png": "4590f3c034f6957426b9af31e0af8f2710c59de1c1d1b1b7944cafb3ddcf7e63",
@@ -22770,8 +22774,8 @@
       "fullName": "VD171/VD-dropbear",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T02:35:52.279Z",
-        "lastSuccessAt": "2026-12-23T02:35:52.279Z",
+        "lastAttemptAt": "2026-12-23T23:36:36.773Z",
+        "lastSuccessAt": "2026-12-23T23:36:36.773Z",
         "message": null,
         "status": "ok"
       },
