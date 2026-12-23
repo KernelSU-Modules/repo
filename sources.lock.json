@@ -11000,13 +11000,13 @@
     "duck-toolbox": {
       "content": {
         "blobs": {
-          "README.md": "f119c0dcb11a10133c661a53ff652dd771d1135d",
+          "README.md": "501c18019be25a1ebad35115c0a34afc6c837dcb",
           "module.yaml": "895e6462e2734743a77d85ad998c0fbb73ce828d"
         },
-        "commit": "3e872632382357c91e0f94b5de6f028f0a6984b8",
-        "fetchedAt": "2026-11-09T06:33:16.530Z",
+        "commit": "7b298b0d0a6952d6e603d3c3a96ff4dcc908537c",
+        "fetchedAt": "2026-12-23T21:47:48.681Z",
         "files": {
-          "README.md": "79325f02aa98cc091f5ea377e2fa986a65c5940de50399b0def69238c375ab4a",
+          "README.md": "c086f2ef3a0af3354306149afb9eb3b91c44068f62ec98adc96b700a94f9bd9b",
           "module.yaml": "11c9f688d565ba2b7310a01599ce6d0535f217781bf03d2ac022bf8e3d422e21"
         },
         "manifestPath": "module.yaml",
@@ -11015,17 +11015,76 @@
       "fullName": "eltavine/Duck-ToolBox",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-11-09T06:47:01.385Z",
-        "lastSuccessAt": "2026-11-09T06:47:01.385Z",
+        "lastAttemptAt": "2026-12-23T21:47:48.681Z",
+        "lastSuccessAt": "2026-12-23T21:47:48.681Z",
         "message": null,
         "status": "ok"
       },
       "id": "duck-toolbox",
       "installationId": 170179902,
       "maxStableVersionCode": 155,
-      "maxVersionCode": 155,
-      "prerelease": null,
+      "maxVersionCode": 198,
+      "prerelease": {
+        "asset": {
+          "digest": "sha256:e876dbe94a0adeb4e80718974717ee411d0e80ff77ecc87526a29fd44f6e81a5",
+          "id": 930641374,
+          "name": "duck-toolbox-0.2.3-Stable-198-canary.zip",
+          "sha256": "e876dbe94a0adeb4e80718974717ee411d0e80ff77ecc87526a29fd44f6e81a5",
+          "size": 12302347,
+          "url": "https://github.com/eltavine/Duck-ToolBox/releases/download/nightly-7b298b0d-20261223T214618978758Z/duck-toolbox-0.2.3-Stable-198-canary.zip"
+        },
+        "body": "Canary module built from commit 7b298b0d0a6952d6e603d3c3a96ff4dcc908537c.\n\n\nCI run: https://github.com/eltavine/Duck-ToolBox/actions/runs/51443991651\n\nGPLv3 device-faker corresponding source: https://github.com/eltavine/Duck-ToolBox/tree/7b298b0d0a6952d6e603d3c3a96ff4dcc908537c/components/device-faker\n\nGPLv3 play-integrity corresponding source: https://github.com/eltavine/Duck-ToolBox/tree/7b298b0d0a6952d6e603d3c3a96ff4dcc908537c/components/play-integrity\n\n- Full (default update): `duck-toolbox-0.2.3-Stable-198-canary.zip`\n- Lite (manual installation and updates): `duck-lite-0.2.3-Stable-198-canary.zip`\n\nLite includes the Tricky Store manager, RKP workbench and device RKP issuer. It uses a separate module ID. Uninstall the other edition and reboot before switching.\n\nEach installable ZIP has build-provenance and SPDX 2.3 SBOM attestations. The SBOM inventories delivered files and pinned source/build inputs; it is not a measured binary dependency graph.\n\nVerify the downloaded ZIP with GitHub CLI:\n\n```sh\ngh attestation verify 'duck-toolbox-0.2.3-Stable-198-canary.zip' --repo eltavine/Duck-ToolBox --signer-workflow eltavine/Duck-ToolBox/.github/workflows/ci.yml --source-digest 7b298b0d0a6952d6e603d3c3a96ff4dcc908537c --source-ref refs/heads/main --deny-self-hosted-runners\n```\n\nFor the SBOM attestation, add `--predicate-type https://spdx.dev/Document/v2.3`. Substitute the Lite filename to verify Lite. The matching Sigstore bundles can also be supplied with `--bundle`.\n",
+        "htmlUrl": "https://github.com/eltavine/Duck-ToolBox/releases/tag/nightly-7b298b0d-20261223T214618978758Z",
+        "immutable": true,
+        "name": "nightly-7b298b0d-20261223T214618978758Z",
+        "prerelease": true,
+        "prop": {
+          "author": "Eltavine & KOW & MhmRdd",
+          "description": "Android attestation toolbox: Tricky Store / TEESimulator / OhMyKeymint manager (a full Tricky Addon port), RKP workbench and device ID provisioning (Qualcomm / MediaTek TrustKernel), in one WebUI.",
+          "id": "duck-toolbox",
+          "name": "Duck ToolBox",
+          "updateJson": "https://raw.githubusercontent.com/eltavine/Duck-ToolBox/main/update.json",
+          "version": "0.2.3-Stable (198-canary)",
+          "versionCode": "198"
+        },
+        "publishedAt": "2026-12-23T21:47:26Z",
+        "releaseId": 495276802,
+        "tag": "nightly-7b298b0d-20261223T214618978758Z",
+        "tagCommit": "7b298b0d0a6952d6e603d3c3a96ff4dcc908537c",
+        "version": "0.2.3-Stable (198-canary)",
+        "versionCode": 198
+      },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:e876dbe94a0adeb4e80718974717ee411d0e80ff77ecc87526a29fd44f6e81a5",
+            "id": 930641374,
+            "name": "duck-toolbox-0.2.3-Stable-198-canary.zip",
+            "sha256": "e876dbe94a0adeb4e80718974717ee411d0e80ff77ecc87526a29fd44f6e81a5",
+            "size": 12302347,
+            "url": "https://github.com/eltavine/Duck-ToolBox/releases/download/nightly-7b298b0d-20261223T214618978758Z/duck-toolbox-0.2.3-Stable-198-canary.zip"
+          },
+          "body": "Canary module built from commit 7b298b0d0a6952d6e603d3c3a96ff4dcc908537c.\n\n\nCI run: https://github.com/eltavine/Duck-ToolBox/actions/runs/51443991651\n\nGPLv3 device-faker corresponding source: https://github.com/eltavine/Duck-ToolBox/tree/7b298b0d0a6952d6e603d3c3a96ff4dcc908537c/components/device-faker\n\nGPLv3 play-integrity corresponding source: https://github.com/eltavine/Duck-ToolBox/tree/7b298b0d0a6952d6e603d3c3a96ff4dcc908537c/components/play-integrity\n\n- Full (default update): `duck-toolbox-0.2.3-Stable-198-canary.zip`\n- Lite (manual installation and updates): `duck-lite-0.2.3-Stable-198-canary.zip`\n\nLite includes the Tricky Store manager, RKP workbench and device RKP issuer. It uses a separate module ID. Uninstall the other edition and reboot before switching.\n\nEach installable ZIP has build-provenance and SPDX 2.3 SBOM attestations. The SBOM inventories delivered files and pinned source/build inputs; it is not a measured binary dependency graph.\n\nVerify the downloaded ZIP with GitHub CLI:\n\n```sh\ngh attestation verify 'duck-toolbox-0.2.3-Stable-198-canary.zip' --repo eltavine/Duck-ToolBox --signer-workflow eltavine/Duck-ToolBox/.github/workflows/ci.yml --source-digest 7b298b0d0a6952d6e603d3c3a96ff4dcc908537c --source-ref refs/heads/main --deny-self-hosted-runners\n```\n\nFor the SBOM attestation, add `--predicate-type https://spdx.dev/Document/v2.3`. Substitute the Lite filename to verify Lite. The matching Sigstore bundles can also be supplied with `--bundle`.\n",
+          "htmlUrl": "https://github.com/eltavine/Duck-ToolBox/releases/tag/nightly-7b298b0d-20261223T214618978758Z",
+          "immutable": true,
+          "name": "nightly-7b298b0d-20261223T214618978758Z",
+          "prerelease": true,
+          "prop": {
+            "author": "Eltavine & KOW & MhmRdd",
+            "description": "Android attestation toolbox: Tricky Store / TEESimulator / OhMyKeymint manager (a full Tricky Addon port), RKP workbench and device ID provisioning (Qualcomm / MediaTek TrustKernel), in one WebUI.",
+            "id": "duck-toolbox",
+            "name": "Duck ToolBox",
+            "updateJson": "https://raw.githubusercontent.com/eltavine/Duck-ToolBox/main/update.json",
+            "version": "0.2.3-Stable (198-canary)",
+            "versionCode": "198"
+          },
+          "publishedAt": "2026-12-23T21:47:26Z",
+          "releaseId": 495276802,
+          "tag": "nightly-7b298b0d-20261223T214618978758Z",
+          "tagCommit": "7b298b0d0a6952d6e603d3c3a96ff4dcc908537c",
+          "version": "0.2.3-Stable (198-canary)",
+          "versionCode": 198
+        },
         {
           "asset": {
             "digest": "sha256:c95549fd561349407d9eb6ec32a29595199fe9039a0ebc11ba1bbfe7277240d2",
@@ -11295,36 +11354,6 @@
           "tagCommit": "55fb08595afd53e3e171bf734ed93607c27e0f94",
           "version": "0.2.1-Stable (137-canary)",
           "versionCode": 137
-        },
-        {
-          "asset": {
-            "digest": "sha256:45cf7cdd99e8a5867c56e4057fbc1924d91e2a972cd5f99282bb4901b9bb8312",
-            "id": 694752519,
-            "name": "duck-toolbox-0.2.1-Stable-135-canary.zip",
-            "sha256": "45cf7cdd99e8a5867c56e4057fbc1924d91e2a972cd5f99282bb4901b9bb8312",
-            "size": 92228193,
-            "url": "https://github.com/eltavine/Duck-ToolBox/releases/download/nightly-e01da3cb-20261031T075142804499Z/duck-toolbox-0.2.1-Stable-135-canary.zip"
-          },
-          "body": "Canary module built from commit e01da3cbb128b894197ae098c9a8a3721c467dda.\n\nCI run: https://github.com/eltavine/Duck-ToolBox/actions/runs/41181793848\n\nGPLv3 Device Faker corresponding source (build commit): https://github.com/eltavine/Duck-ToolBox/tree/e01da3cbb128b894197ae098c9a8a3721c467dda/components/device-faker\n\nGPLv3 Play Integrity corresponding source (build commit): https://github.com/eltavine/Duck-ToolBox/tree/e01da3cbb128b894197ae098c9a8a3721c467dda/components/play-integrity\n",
-          "htmlUrl": "https://github.com/eltavine/Duck-ToolBox/releases/tag/nightly-e01da3cb-20261031T075142804499Z",
-          "immutable": true,
-          "name": "nightly-e01da3cb-20261031T075142804499Z",
-          "prerelease": true,
-          "prop": {
-            "author": "Eltavine & KOW & MhmRdd",
-            "description": "Android attestation toolbox: Tricky Store / TEESimulator / OhMyKeymint manager (a full Tricky Addon port), RKP workbench and device ID provisioning (Qualcomm / MediaTek TrustKernel), in one WebUI.",
-            "id": "duck-toolbox",
-            "name": "Duck ToolBox",
-            "updateJson": "https://raw.githubusercontent.com/eltavine/Duck-ToolBox/main/update.json",
-            "version": "0.2.1-Stable (135-canary)",
-            "versionCode": "135"
-          },
-          "publishedAt": "2026-10-31T07:51:47Z",
-          "releaseId": 429796051,
-          "tag": "nightly-e01da3cb-20261031T075142804499Z",
-          "tagCommit": "e01da3cbb128b894197ae098c9a8a3721c467dda",
-          "version": "0.2.1-Stable (135-canary)",
-          "versionCode": 135
         }
       ],
       "repositoryId": 1196357682,
@@ -11556,6 +11585,10 @@
         "438812411": {
           "checkedAt": "2026-11-09T06:47:01.385Z",
           "ok": true
+        },
+        "495276802": {
+          "checkedAt": "2026-12-23T21:47:48.681Z",
+          "ok": true
         }
       },
       "stable": {
@@ -11589,8 +11622,8 @@
         "versionCode": 155
       },
       "stars": {
-        "count": 562,
-        "fetchedAt": "2026-12-22T21:42:09.272Z",
+        "count": 563,
+        "fetchedAt": "2026-12-23T21:47:48.681Z",
         "fullName": "eltavine/Duck-ToolBox",
         "repositoryId": 1196357682,
         "verified": "self"
