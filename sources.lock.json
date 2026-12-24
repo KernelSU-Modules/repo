@@ -4405,14 +4405,14 @@
     "MagicNet": {
       "content": {
         "blobs": {
-          "README.md": "ecd4d9c04936befcb980786c68672a534d79f700",
+          "README.md": "9724673f7f2c0c9f4ff5e92dd53c3f0bbd8f88b8",
           "icon.png": "926257fcbd9316dcfe7844695071347395680fdb",
           "module.yaml": "f465bff455fc03751f2fff8d8f00b082127c0d5d"
         },
-        "commit": "3ad0d84c01ecd6d137c60b7cda7efaa5e5b16e29",
-        "fetchedAt": "2026-12-24T10:15:02.660Z",
+        "commit": "8e4e3ae59492156f6e07f86d227829e749f9d575",
+        "fetchedAt": "2026-12-24T17:02:17.005Z",
         "files": {
-          "README.md": "68ebd1bb047e9433763807f16a489b0fba6da481ec5552912e4d56269f365446",
+          "README.md": "787138ff10bf29397f1307f4d846476974d06bb8f79134eeb6fa385bc33513c9",
           "icon.png": "3c34d4d23d484c3b39b56cec30a58911cb3cb01c090fb054883aa3b0dea6bf1e",
           "module.yaml": "5f9e544c585e35d408fc6484cbe95e0d74faaf923f1cb8cb2fa322da48177a48"
         },
@@ -4422,8 +4422,8 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-24T10:15:02.660Z",
-        "lastSuccessAt": "2026-12-24T10:15:02.660Z",
+        "lastAttemptAt": "2026-12-24T17:02:17.005Z",
+        "lastSuccessAt": "2026-12-24T17:02:17.005Z",
         "message": null,
         "status": "ok"
       },
@@ -15905,17 +15905,48 @@
       "fullName": "ahsaboy/magisk-netbird",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-20T08:15:27.785Z",
-        "lastSuccessAt": "2026-12-20T08:15:27.785Z",
+        "lastAttemptAt": "2026-12-24T17:02:17.005Z",
+        "lastSuccessAt": "2026-12-24T17:02:17.005Z",
         "message": null,
         "status": "ok"
       },
       "id": "magisk-netbird",
       "installationId": 171209105,
-      "maxStableVersionCode": 10508,
-      "maxVersionCode": 10508,
+      "maxStableVersionCode": 10509,
+      "maxVersionCode": 10509,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:68ead5bb10935386a7c62014a7794b087971687e775f5cb2cf940667325228a5",
+            "id": 935703323,
+            "name": "magisk-netbird-10509-v1.5.9-0.85.2.zip",
+            "sha256": "68ead5bb10935386a7c62014a7794b087971687e775f5cb2cf940667325228a5",
+            "size": 3799982,
+            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.9/magisk-netbird-10509-v1.5.9-0.85.2.zip"
+          },
+          "body": "## v1.5.9 — NetBird v0.85.2\n- Added screen-state automation conditions (screen on/off and sustained duration) plus time-range conditions that support crossing midnight. Screen detection falls back through dumpsys power, window policy and deviceidle; rules are evaluated by priority (time → screen → peer) and only query lower-priority sources when needed, with screen durations accumulated only inside their time window.\n- Updated the WebUI automation editor with time-range and screen controls, duration units and clearer hints.\n- 自动化新增熄屏/亮屏及持续时长条件，并新增支持跨午夜的时间范围条件；屏幕检测按 dumpsys power → window policy → deviceidle 回退。规则按“时间 → 屏幕 → Peer”优先级短路评估、按需查询，屏幕持续时长仅在时间窗内累计。\n- WebUI 自动化编辑器新增时间范围与屏幕条件控件、时长单位和提示。\n",
+          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.9",
+          "immutable": true,
+          "name": "v1.5.9",
+          "prerelease": false,
+          "prop": {
+            "author": "ahsaboy",
+            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
+            "id": "magisk-netbird",
+            "minMagisk": "20400",
+            "name": "Magisk NetBird",
+            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
+            "version": "v1.5.9-0.85.2",
+            "versionCode": "10509"
+          },
+          "publishedAt": "2026-12-24T17:01:55Z",
+          "releaseId": 496388249,
+          "tag": "v1.5.9",
+          "tagCommit": "6793aeeb2fdf69408a9dbb8a98f32c6ff271ae57",
+          "version": "v1.5.9-0.85.2",
+          "versionCode": 10509
+        },
         {
           "asset": {
             "digest": "sha256:9ecb178530093c4a6092440f28e5d85f1f5abe846b536472e122b480b8ec6385",
@@ -16194,37 +16225,6 @@
           "tagCommit": "03ee01371d4a28f3cc6ecfadccc5ca2d8b373710",
           "version": "v1.5.0-0.83.1",
           "versionCode": 10500
-        },
-        {
-          "asset": {
-            "digest": "sha256:b58076527ef5bac981a3417887af59e9f43f6e1764754d1713ac980e0e7aa5f8",
-            "id": 735974424,
-            "name": "magisk-netbird-10413-v1.4.13-0.82.1.zip",
-            "sha256": "b58076527ef5bac981a3417887af59e9f43f6e1764754d1713ac980e0e7aa5f8",
-            "size": 45255524,
-            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.13/magisk-netbird-10413-v1.4.13-0.82.1.zip"
-          },
-          "body": "## v1.4.13 — NetBird v0.82.1\n- Updated the official NetBird client to v0.82.1 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- Hardened SSH authentication and lifecycle handling: reject username changes during JWT authentication, close handshakes and unauthorized sessions, run SFTP through `su`, and default SSH off for stored configs without a peer key.\n- Fixed userspace firewall handling of unspecified local addresses, prevented forwarded traffic from exiting its ingress interface, and corrected nftables peer-protocol matching behind IPv6 extension headers.\n- Removed peers from the interface when they leave the network map and their lazy connection is idle.\n- 更新官方 NetBird 客户端至 v0.82.1，覆盖 x86_64、arm64-v8a 和 armv7；发布时校验上游 SHA-256。\n- 加固 SSH 认证与会话管理：拒绝 JWT 认证期间变更用户名，关闭握手中及已失去授权的会话，SFTP 通过 `su` 启动；缺少 peer key 的旧配置默认关闭 SSH。\n- 修正用户态防火墙对未指定本地地址的识别，阻止转发流量从入站接口原路发出，并修复 IPv6 扩展头后的 nftables peer 协议匹配。\n- peer 离开 network map 且 lazy connection 空闲时，从接口移除该 peer。\n",
-          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.4.13",
-          "immutable": true,
-          "name": "v1.4.13",
-          "prerelease": false,
-          "prop": {
-            "author": "ahsaboy",
-            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
-            "id": "magisk-netbird",
-            "minMagisk": "20400",
-            "name": "Magisk NetBird",
-            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-            "version": "v1.4.13-0.82.1",
-            "versionCode": "10413"
-          },
-          "publishedAt": "2026-11-11T15:30:49Z",
-          "releaseId": 441875016,
-          "tag": "v1.4.13",
-          "tagCommit": "6b6d86e6ae69a7f4dfaced3238da280b5b9199ca",
-          "version": "v1.4.13-0.82.1",
-          "versionCode": 10413
         }
       ],
       "repositoryId": 1274372941,
@@ -16376,21 +16376,25 @@
         "489826607": {
           "checkedAt": "2026-12-20T08:15:27.785Z",
           "ok": true
+        },
+        "496388249": {
+          "checkedAt": "2026-12-24T17:02:17.005Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:9ecb178530093c4a6092440f28e5d85f1f5abe846b536472e122b480b8ec6385",
-          "id": 909683644,
-          "name": "magisk-netbird-10508-v1.5.8-0.85.2.zip",
-          "sha256": "9ecb178530093c4a6092440f28e5d85f1f5abe846b536472e122b480b8ec6385",
-          "size": 3795377,
-          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.8/magisk-netbird-10508-v1.5.8-0.85.2.zip"
+          "digest": "sha256:68ead5bb10935386a7c62014a7794b087971687e775f5cb2cf940667325228a5",
+          "id": 935703323,
+          "name": "magisk-netbird-10509-v1.5.9-0.85.2.zip",
+          "sha256": "68ead5bb10935386a7c62014a7794b087971687e775f5cb2cf940667325228a5",
+          "size": 3799982,
+          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.9/magisk-netbird-10509-v1.5.9-0.85.2.zip"
         },
-        "body": "## v1.5.8 — NetBird v0.85.2\n- Added peer-event automation triggers for a specific peer: peer online, peer offline, and connection type change to P2P or Relayed. Peer state is tracked between evaluations so rules fire only on transitions.\n- Added a Notify automation action that sends a system notification with the rule name; notify actions do not conflict with connect/disconnect rules in the same minute.\n- Updated the WebUI automation editor for peer triggers and the Notify action, and fixed the edit-rule bottom sheet: opening it no longer auto-focuses an input or pops up the keyboard, and keyboard layout uses native viewport resizing instead of per-frame JS viewport updates to avoid lag and page height deformation.\n- 自动化触发条件新增指定 Peer 的上线、下线以及连接方式变为 P2P/Relayed；在两次评估之间记录 Peer 状态，仅在状态切换时触发。\n- 自动化动作新增“通知”，使用规则名称发送系统通知；通知动作不会与同一分钟的 connect/disconnect 规则冲突。\n- WebUI 自动化编辑器适配 Peer 触发条件与通知动作；修复编辑规则 Bottom Sheet：弹出时不再自动聚焦输入框或弹出键盘，键盘布局交由原生视口处理，移除逐帧 JS 视口计算，避免卡顿和页面高度变形。\n",
-        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.8",
+        "body": "## v1.5.9 — NetBird v0.85.2\n- Added screen-state automation conditions (screen on/off and sustained duration) plus time-range conditions that support crossing midnight. Screen detection falls back through dumpsys power, window policy and deviceidle; rules are evaluated by priority (time → screen → peer) and only query lower-priority sources when needed, with screen durations accumulated only inside their time window.\n- Updated the WebUI automation editor with time-range and screen controls, duration units and clearer hints.\n- 自动化新增熄屏/亮屏及持续时长条件，并新增支持跨午夜的时间范围条件；屏幕检测按 dumpsys power → window policy → deviceidle 回退。规则按“时间 → 屏幕 → Peer”优先级短路评估、按需查询，屏幕持续时长仅在时间窗内累计。\n- WebUI 自动化编辑器新增时间范围与屏幕条件控件、时长单位和提示。\n",
+        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.9",
         "immutable": true,
-        "name": "v1.5.8",
+        "name": "v1.5.9",
         "prerelease": false,
         "prop": {
           "author": "ahsaboy",
@@ -16399,15 +16403,15 @@
           "minMagisk": "20400",
           "name": "Magisk NetBird",
           "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-          "version": "v1.5.8-0.85.2",
-          "versionCode": "10508"
+          "version": "v1.5.9-0.85.2",
+          "versionCode": "10509"
         },
-        "publishedAt": "2026-12-20T08:15:05Z",
-        "releaseId": 489826607,
-        "tag": "v1.5.8",
-        "tagCommit": "3ef8521aa4047fb4313079d532036e7d07f34f90",
-        "version": "v1.5.8-0.85.2",
-        "versionCode": 10508
+        "publishedAt": "2026-12-24T17:01:55Z",
+        "releaseId": 496388249,
+        "tag": "v1.5.9",
+        "tagCommit": "6793aeeb2fdf69408a9dbb8a98f32c6ff271ae57",
+        "version": "v1.5.9-0.85.2",
+        "versionCode": 10509
       },
       "stars": {
         "count": 14,
