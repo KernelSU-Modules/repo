@@ -4405,14 +4405,14 @@
     "MagicNet": {
       "content": {
         "blobs": {
-          "README.md": "ed6c9c9d36c7b3df1ffcebf50075b42f1263179e",
+          "README.md": "ecd4d9c04936befcb980786c68672a534d79f700",
           "icon.png": "926257fcbd9316dcfe7844695071347395680fdb",
           "module.yaml": "f465bff455fc03751f2fff8d8f00b082127c0d5d"
         },
-        "commit": "7ea096acd6726d4d44c2a0188a9ee157ecea8521",
-        "fetchedAt": "2026-12-24T10:13:29.168Z",
+        "commit": "3ad0d84c01ecd6d137c60b7cda7efaa5e5b16e29",
+        "fetchedAt": "2026-12-24T10:15:02.660Z",
         "files": {
-          "README.md": "6afa14c777906ac0ecb7e1890fff171cfae74d293d950c487133870bdbdb675d",
+          "README.md": "68ebd1bb047e9433763807f16a489b0fba6da481ec5552912e4d56269f365446",
           "icon.png": "3c34d4d23d484c3b39b56cec30a58911cb3cb01c090fb054883aa3b0dea6bf1e",
           "module.yaml": "5f9e544c585e35d408fc6484cbe95e0d74faaf923f1cb8cb2fa322da48177a48"
         },
@@ -4422,17 +4422,47 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-24T10:13:29.168Z",
-        "lastSuccessAt": "2026-12-24T10:13:29.168Z",
+        "lastAttemptAt": "2026-12-24T10:15:02.660Z",
+        "lastSuccessAt": "2026-12-24T10:15:02.660Z",
         "message": null,
         "status": "ok"
       },
       "id": "MagicNet",
       "installationId": 172483675,
-      "maxStableVersionCode": 10642,
-      "maxVersionCode": 10642,
+      "maxStableVersionCode": 10643,
+      "maxVersionCode": 10643,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:042a2bf3695fe3b7a0dd71ed5c9e1b281a2e31e0a3aa95ae07040a19da0eb0ca",
+            "id": 933776052,
+            "name": "MagicNet-full.zip",
+            "sha256": "042a2bf3695fe3b7a0dd71ed5c9e1b281a2e31e0a3aa95ae07040a19da0eb0ca",
+            "size": 53162087,
+            "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.25/MagicNet-full.zip"
+          },
+          "body": "# MagicNet v1.9.25\n\nSource: [f9a2336f00f8192c29b1de0770ded6bfc09dde73](https://github.com/LIghtJUNction/magicnet-android/commit/f9a2336f00f8192c29b1de0770ded6bfc09dde73)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 62e1735f0dbcdccdd1a33fac78138972b5a18c54\nSource commit: f9a2336f00f8192c29b1de0770ded6bfc09dde73\n\n<!-- magicnet-release run=51559151453 artifact=17757614242 snapshot=62e1735f0dbcdccdd1a33fac78138972b5a18c54 -->\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.25",
+          "immutable": true,
+          "name": "MagicNet-10643-v1.9.25",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
+            "id": "MagicNet",
+            "name": "MagicNet",
+            "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
+            "version": "v1.9.25",
+            "versionCode": "10643"
+          },
+          "publishedAt": "2026-12-24T10:14:03Z",
+          "releaseId": 495939990,
+          "tag": "v1.9.25",
+          "tagCommit": "62e1735f0dbcdccdd1a33fac78138972b5a18c54",
+          "version": "v1.9.25",
+          "versionCode": 10643
+        },
         {
           "asset": {
             "digest": "sha256:aeb8d84d673098e8ef6d025ce197527e05997363377b036abc76ebbf679c0589",
@@ -4702,36 +4732,6 @@
           "tagCommit": "a1ea2f3d3073db2bbe846d9a81d9a4bc973dac68",
           "version": "v1.9.16",
           "versionCode": 10634
-        },
-        {
-          "asset": {
-            "digest": "sha256:d09c00fe6e44397a3b05c6a6cb32cd5b71aebd8936a3aef3fa9e168381b32ff8",
-            "id": 891977718,
-            "name": "MagicNet-full.zip",
-            "sha256": "d09c00fe6e44397a3b05c6a6cb32cd5b71aebd8936a3aef3fa9e168381b32ff8",
-            "size": 52943227,
-            "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.15/MagicNet-full.zip"
-          },
-          "body": "# MagicNet v1.9.15\n\n## 卸载反馈\n\n- 在告别页选一个原因，或写几句使用体验，即可打开 GitHub 草稿。直接跳过也不影响卸载。空白内容无法打开草稿，示例和未填写的段落不会出现在正文里。[#470](https://github.com/LIghtJUNction/MagicNet/issues/470)\n- 打开草稿时，GitHub 会收到版本和填写的内容。页面会提示移除常见链接、IP 和凭据。可以返回修改，最后由你在 GitHub 确认公开提交。\n\n## Play 商店加载失败\n\n- 路由反馈优先列出能对应到 Play 商店的连接，单独统计 Google 服务。只有普通 Google 域名时，商店样本数为零。快捷填写不会覆盖已经写好的说明。[#467](https://github.com/LIghtJUNction/MagicNet/issues/467)\n- 从「工具 → Play 商店联网修复 → 检查联网限制」查看结果。若系统不提供可验证的接口，请检查 Play 商店和 Google Play 服务的移动数据、Wi-Fi 和后台联网权限。系统策略检查无法代替商店搜索和下载测试。\n\n## 其他改进\n\n- 重置配置复写需要确认，保存后启用失败可以直接重试。修正切换订阅基础配置后的复写状态、输入法选词时的快速跳转和运行日志切页后的进度显示。\n- [停服状态](https://github.com/LIghtJUNction/MagicNet/issues/460)沿用新版回读确认，过期的运行中响应不会覆盖已停止状态。[订阅自带策略组](https://github.com/LIghtJUNction/MagicNet/issues/463)可在单个 Clash/Mihomo 来源的订阅设置中开启，支持 select 和 url-test。\n\n[Android 源码](https://github.com/LIghtJUNction/magicnet-android/commit/447d6247fc4dc9817f05b6cc2d26c195fdcc3999)\n\n\nRecipe snapshot: 94da5e6b40c8b369bd93864edf92c09b65893d04\nSource commit: 447d6247fc4dc9817f05b6cc2d26c195fdcc3999\n\n<!-- magicnet-release run=49874330377 artifact=17037900168 snapshot=94da5e6b40c8b369bd93864edf92c09b65893d04 -->\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.15",
-          "immutable": true,
-          "name": "MagicNet-10633-v1.9.15",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
-            "id": "MagicNet",
-            "name": "MagicNet",
-            "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
-            "version": "v1.9.15",
-            "versionCode": "10633"
-          },
-          "publishedAt": "2026-12-16T19:02:43Z",
-          "releaseId": 485308731,
-          "tag": "v1.9.15",
-          "tagCommit": "94da5e6b40c8b369bd93864edf92c09b65893d04",
-          "version": "v1.9.15",
-          "versionCode": 10633
         }
       ],
       "repositoryId": 998453022,
@@ -5093,21 +5093,25 @@
         "495722364": {
           "checkedAt": "2026-12-24T06:35:32.448Z",
           "ok": true
+        },
+        "495939990": {
+          "checkedAt": "2026-12-24T10:15:02.660Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:aeb8d84d673098e8ef6d025ce197527e05997363377b036abc76ebbf679c0589",
-          "id": 932814527,
+          "digest": "sha256:042a2bf3695fe3b7a0dd71ed5c9e1b281a2e31e0a3aa95ae07040a19da0eb0ca",
+          "id": 933776052,
           "name": "MagicNet-full.zip",
-          "sha256": "aeb8d84d673098e8ef6d025ce197527e05997363377b036abc76ebbf679c0589",
-          "size": 53162185,
-          "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.24/MagicNet-full.zip"
+          "sha256": "042a2bf3695fe3b7a0dd71ed5c9e1b281a2e31e0a3aa95ae07040a19da0eb0ca",
+          "size": 53162087,
+          "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.25/MagicNet-full.zip"
         },
-        "body": "# MagicNet v1.9.24\n\nSource: [6be2f0ef966d4a06c70dfda24e1525cec006d82e](https://github.com/LIghtJUNction/magicnet-android/commit/6be2f0ef966d4a06c70dfda24e1525cec006d82e)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 425f7ac789b75e0055e6fafb3cc5be260e98c464\nSource commit: 6be2f0ef966d4a06c70dfda24e1525cec006d82e\n\n<!-- magicnet-release run=51520467377 artifact=17742001929 snapshot=425f7ac789b75e0055e6fafb3cc5be260e98c464 -->\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.24",
+        "body": "# MagicNet v1.9.25\n\nSource: [f9a2336f00f8192c29b1de0770ded6bfc09dde73](https://github.com/LIghtJUNction/magicnet-android/commit/f9a2336f00f8192c29b1de0770ded6bfc09dde73)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 62e1735f0dbcdccdd1a33fac78138972b5a18c54\nSource commit: f9a2336f00f8192c29b1de0770ded6bfc09dde73\n\n<!-- magicnet-release run=51559151453 artifact=17757614242 snapshot=62e1735f0dbcdccdd1a33fac78138972b5a18c54 -->\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.25",
         "immutable": true,
-        "name": "MagicNet-10642-v1.9.24",
+        "name": "MagicNet-10643-v1.9.25",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -5115,15 +5119,15 @@
           "id": "MagicNet",
           "name": "MagicNet",
           "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
-          "version": "v1.9.24",
-          "versionCode": "10642"
+          "version": "v1.9.25",
+          "versionCode": "10643"
         },
-        "publishedAt": "2026-12-24T06:35:32Z",
-        "releaseId": 495722364,
-        "tag": "v1.9.24",
-        "tagCommit": "425f7ac789b75e0055e6fafb3cc5be260e98c464",
-        "version": "v1.9.24",
-        "versionCode": 10642
+        "publishedAt": "2026-12-24T10:14:03Z",
+        "releaseId": 495939990,
+        "tag": "v1.9.25",
+        "tagCommit": "62e1735f0dbcdccdd1a33fac78138972b5a18c54",
+        "version": "v1.9.25",
+        "versionCode": 10643
       },
       "stars": {
         "count": 258,
@@ -25223,17 +25227,47 @@
       "fullName": "XiaoTong6666/zygisk-sui",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-24T10:13:29.168Z",
-        "lastSuccessAt": "2026-12-24T10:13:29.168Z",
+        "lastAttemptAt": "2026-12-24T10:15:02.660Z",
+        "lastSuccessAt": "2026-12-24T10:15:02.660Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisk-sui",
       "installationId": 170178853,
-      "maxStableVersionCode": 613,
-      "maxVersionCode": 613,
+      "maxStableVersionCode": 618,
+      "maxVersionCode": 618,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:cc0e39148fbb414cfa37366edae8b5c5fedff570bd7131655dc12d841c08f41e",
+            "id": 933777213,
+            "name": "Sui-v13.5.4.3_618-0a0e9a7-release.zip",
+            "sha256": "cc0e39148fbb414cfa37366edae8b5c5fedff570bd7131655dc12d841c08f41e",
+            "size": 1704455,
+            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v618-0a0e9a7/Sui-v13.5.4.3_618-0a0e9a7-release.zip"
+          },
+          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (618-0a0e9a7-release)`\n- **VersionCode:** `618`\n- **Commit:** [`0a0e9a7`](https://github.com/XiaoTong6666/Sui/commit/0a0e9a7144165ccd3a3b5dd5c9170cb985ee263e)\n- **Build time:** `2m 02s`\n- **SHA256:** `cc0e39148fbb414cfa37366edae8b5c5fedff570bd7131655dc12d841c08f41e`\n\n## Message\n\n```text\nfeat(management): Drive runtime adb root switching from the UI, Meow\n\n保存ADB Root配置后，服务还需要一点时间才能确认是否生效，旋转屏幕或离开管理页时也要继续等这次操作的结果喵（轻轻摇尾巴）\n\n把等待回调和状态更新交给应用级的AdbRootController，切换开关和更换后端共用同一套结果处理逻辑，在主线程更新菜单状态，并丢弃操作前发起的过期查询喵\n\n菜单去掉仅下次开机生效的选项，只在服务确认后勾选始终启用或关闭，暂时无法确认时两项都不勾选喵\n每次操作只提示一次结果，旧服务需要重启时再提醒用户，单独保存后端偏好时只提示已保存喵（耳朵轻轻动了动）\n\nMaterial菜单只给可用的选项绑定点击监听，避免切换期间误触禁用项把菜单关掉喵\n过滤应用列表时也会先记下这次的搜索词，避免遍历到一半又读到已经清空的查询值喵\n\n```\n",
+          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v618-0a0e9a7",
+          "immutable": true,
+          "name": "v13.5.4.3 (618-0a0e9a7-release)",
+          "prerelease": false,
+          "prop": {
+            "author": "Sui Contributors",
+            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
+            "id": "zygisk-sui",
+            "name": "Zygisk - Sui",
+            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
+            "version": "v13.5.4.3 (618-0a0e9a7-release)",
+            "versionCode": "618"
+          },
+          "publishedAt": "2026-12-24T10:14:03Z",
+          "releaseId": 495940923,
+          "tag": "v618-0a0e9a7",
+          "tagCommit": "1bcddfeea11e96e9ec2c99415ed4d6764621b8c5",
+          "version": "v13.5.4.3 (618-0a0e9a7-release)",
+          "versionCode": 618
+        },
         {
           "asset": {
             "digest": "sha256:cc570f7c19bcf7e652a6891f2fd481eae880bd2f71a953dcba8345f72f875079",
@@ -25503,36 +25537,6 @@
           "tagCommit": "f44b1717fa70305f4f1477a82077aa5214851bf5",
           "version": "v13.5.4.3 (605-9e74267-release)",
           "versionCode": 605
-        },
-        {
-          "asset": {
-            "digest": "sha256:3019ba7e3f4cd8cda5b7bb7f87c81da91ae9b5b97e8d70985a555fd0ea189ac5",
-            "id": 873068501,
-            "name": "Sui-v13.5.4.3_604-513fc1b-release.zip",
-            "sha256": "3019ba7e3f4cd8cda5b7bb7f87c81da91ae9b5b97e8d70985a555fd0ea189ac5",
-            "size": 1608723,
-            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v604-513fc1b/Sui-v13.5.4.3_604-513fc1b-release.zip"
-          },
-          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (604-513fc1b-release)`\n- **VersionCode:** `604`\n- **Commit:** [`513fc1b`](https://github.com/XiaoTong6666/Sui/commit/513fc1b293970fbbd64ed6cbc706d0da02fe774e)\n- **Build time:** `1m 55s`\n- **SHA256:** `3019ba7e3f4cd8cda5b7bb7f87c81da91ae9b5b97e8d70985a555fd0ea189ac5`\n\n## Message\n\n```text\nfix(ui): correct popup placement near screen edges, Meow\n\n弹出菜单使用 WRAP_CONTENT 高度时，定位阶段无法可靠判断下方剩余空间，导致靠近屏幕底部的菜单被裁切。\n\n展示前测量菜单的实际高度，使 PopupWindow 在下方空间不足时自动选择上方位置。保留原有样式和操作逻辑。\n\n```\n",
-          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v604-513fc1b",
-          "immutable": true,
-          "name": "v13.5.4.3 (604-513fc1b-release)",
-          "prerelease": false,
-          "prop": {
-            "author": "Sui Contributors",
-            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
-            "id": "zygisk-sui",
-            "name": "Zygisk - Sui",
-            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-            "version": "v13.5.4.3 (604-513fc1b-release)",
-            "versionCode": "604"
-          },
-          "publishedAt": "2026-12-13T04:40:54Z",
-          "releaseId": 480095066,
-          "tag": "v604-513fc1b",
-          "tagCommit": "c0b9b3885ac56e7942ac0132c31ea07c2f5d1987",
-          "version": "v13.5.4.3 (604-513fc1b-release)",
-          "versionCode": 604
         }
       ],
       "repositoryId": 1415623276,
@@ -25724,21 +25728,25 @@
         "495757494": {
           "checkedAt": "2026-12-24T07:15:40.605Z",
           "ok": true
+        },
+        "495940923": {
+          "checkedAt": "2026-12-24T10:15:02.660Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:cc570f7c19bcf7e652a6891f2fd481eae880bd2f71a953dcba8345f72f875079",
-          "id": 932978776,
-          "name": "Sui-v13.5.4.3_613-ffd8bd9-release.zip",
-          "sha256": "cc570f7c19bcf7e652a6891f2fd481eae880bd2f71a953dcba8345f72f875079",
-          "size": 1648017,
-          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v613-ffd8bd9/Sui-v13.5.4.3_613-ffd8bd9-release.zip"
+          "digest": "sha256:cc0e39148fbb414cfa37366edae8b5c5fedff570bd7131655dc12d841c08f41e",
+          "id": 933777213,
+          "name": "Sui-v13.5.4.3_618-0a0e9a7-release.zip",
+          "sha256": "cc0e39148fbb414cfa37366edae8b5c5fedff570bd7131655dc12d841c08f41e",
+          "size": 1704455,
+          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v618-0a0e9a7/Sui-v13.5.4.3_618-0a0e9a7-release.zip"
         },
-        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (613-ffd8bd9-release)`\n- **VersionCode:** `613`\n- **Commit:** [`ffd8bd9`](https://github.com/XiaoTong6666/Sui/commit/ffd8bd92484224313f4113bc6a3ed064fdd5a0cb)\n- **Build time:** `1m 59s`\n- **SHA256:** `cc570f7c19bcf7e652a6891f2fd481eae880bd2f71a953dcba8345f72f875079`\n\n## Message\n\n```text\nbuild(deps): bump androidx.fragment:fragment from 1.9.1 to 1.9.2 (#171)\n\nBumps androidx.fragment:fragment from 1.9.1 to 1.9.2.\n\n---\nupdated-dependencies:\n- dependency-name: androidx.fragment:fragment\n  dependency-version: 1.9.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
-        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v613-ffd8bd9",
+        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (618-0a0e9a7-release)`\n- **VersionCode:** `618`\n- **Commit:** [`0a0e9a7`](https://github.com/XiaoTong6666/Sui/commit/0a0e9a7144165ccd3a3b5dd5c9170cb985ee263e)\n- **Build time:** `2m 02s`\n- **SHA256:** `cc0e39148fbb414cfa37366edae8b5c5fedff570bd7131655dc12d841c08f41e`\n\n## Message\n\n```text\nfeat(management): Drive runtime adb root switching from the UI, Meow\n\n保存ADB Root配置后，服务还需要一点时间才能确认是否生效，旋转屏幕或离开管理页时也要继续等这次操作的结果喵（轻轻摇尾巴）\n\n把等待回调和状态更新交给应用级的AdbRootController，切换开关和更换后端共用同一套结果处理逻辑，在主线程更新菜单状态，并丢弃操作前发起的过期查询喵\n\n菜单去掉仅下次开机生效的选项，只在服务确认后勾选始终启用或关闭，暂时无法确认时两项都不勾选喵\n每次操作只提示一次结果，旧服务需要重启时再提醒用户，单独保存后端偏好时只提示已保存喵（耳朵轻轻动了动）\n\nMaterial菜单只给可用的选项绑定点击监听，避免切换期间误触禁用项把菜单关掉喵\n过滤应用列表时也会先记下这次的搜索词，避免遍历到一半又读到已经清空的查询值喵\n\n```\n",
+        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v618-0a0e9a7",
         "immutable": true,
-        "name": "v13.5.4.3 (613-ffd8bd9-release)",
+        "name": "v13.5.4.3 (618-0a0e9a7-release)",
         "prerelease": false,
         "prop": {
           "author": "Sui Contributors",
@@ -25746,15 +25754,15 @@
           "id": "zygisk-sui",
           "name": "Zygisk - Sui",
           "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-          "version": "v13.5.4.3 (613-ffd8bd9-release)",
-          "versionCode": "613"
+          "version": "v13.5.4.3 (618-0a0e9a7-release)",
+          "versionCode": "618"
         },
-        "publishedAt": "2026-12-24T07:15:14Z",
-        "releaseId": 495757494,
-        "tag": "v613-ffd8bd9",
-        "tagCommit": "c8d94319afec31e00e15e3f1f431be69e140cec6",
-        "version": "v13.5.4.3 (613-ffd8bd9-release)",
-        "versionCode": 613
+        "publishedAt": "2026-12-24T10:14:03Z",
+        "releaseId": 495940923,
+        "tag": "v618-0a0e9a7",
+        "tagCommit": "1bcddfeea11e96e9ec2c99415ed4d6764621b8c5",
+        "version": "v13.5.4.3 (618-0a0e9a7-release)",
+        "versionCode": 618
       },
       "stars": {
         "count": 34,
