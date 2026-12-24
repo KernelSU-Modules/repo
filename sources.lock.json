@@ -11047,8 +11047,8 @@
         "versionCode": 20261109
       },
       "stars": {
-        "count": 972,
-        "fetchedAt": "2026-12-23T10:30:09.025Z",
+        "count": 973,
+        "fetchedAt": "2026-12-24T11:09:07.767Z",
         "fullName": "Seyud/device_faker",
         "repositoryId": 1086377826,
         "requested": "Seyud/device_faker",
@@ -15201,8 +15201,8 @@
         "versionCode": 402001
       },
       "stars": {
-        "count": 683,
-        "fetchedAt": "2026-12-23T11:04:36.637Z",
+        "count": 684,
+        "fetchedAt": "2026-12-24T11:09:07.767Z",
         "fullName": "Tools-cx-app/meta-magic_mount-rs",
         "repositoryId": 1154057975,
         "requested": "Tools-cx-app/meta-magic_mount-rs",
@@ -20943,17 +20943,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-24T08:31:56.780Z",
-        "lastSuccessAt": "2026-12-24T08:31:56.780Z",
+        "lastAttemptAt": "2026-12-24T11:09:07.767Z",
+        "lastSuccessAt": "2026-12-24T11:09:07.767Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 3016,
-      "maxVersionCode": 3016,
+      "maxStableVersionCode": 3018,
+      "maxVersionCode": 3018,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:b149c945501a5d3e61ff9d6acec9fedf4912517fc82ccf14a77522cc65f559a6",
+            "id": 934028642,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "b149c945501a5d3e61ff9d6acec9fedf4912517fc82ccf14a77522cc65f559a6",
+            "size": 6676180,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.18/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP v0.30.18\n\n## 中文\n\n- 发布前缀新增**本机预演**：`ssmcp config layout-migrate TARGET --dry-run --prefix /work`，只针对直接本机路径声明给出候选显示名称。拒绝重复、重叠、歧义或保留前缀，修订号绑定所选前缀与原配置快照。它不读取资源文件、不验证注册身份、不检查服务器占用、不写配置、不发布别名；实际迁移和旧路径停用仍未启用。旧配置、路径和授权保持原样。\n- CLI 帮助保留原有 `Usage: ssmcp` 首行合同，随后展示日常命令；中英文 README 说明主配置文件及片段目录，SPEC 明确插件来源、变量、Shell 职责分离与跨中继文件分享均按当前功能或未来规划分别描述。未新增远程操作接口或权限。\n- Android Manager 使用已有协议协商快照提示旧版或未知版本；协议不兼容时停止该操作。Omarchy 插件详情复用统一的次要文字样式，保留既有操作。\n- 正式发布流程仅缓存公开 Cargo 下载，保留完整测试、重新编译、制品与安装验收；命中与否不影响发布门禁。既有跨平台原生 smoke 同时加入日常 Linux CI；未削弱任何断言。0.30.17 候选未发布，保留原签名标签。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.18；Manager 0.2.29（41）；配套 Publisher 0.30.18.1（23）。\n\n## English\n\n- **Local-only prefix rehearsal:** `ssmcp config layout-migrate TARGET --dry-run --prefix /work` proposes display names for direct native path declarations. It rejects duplicate, overlapping, ambiguous or reserved paths and binds the selected prefix to the snapshot revision. It neither opens resource files, verifies registered identities, checks server occupancy, writes configuration, nor publishes aliases. Actual migration and retirement of legacy paths are not enabled. Existing configuration, paths and authorization stay unchanged.\n- CLI help preserves its existing `Usage: ssmcp` first-line contract, followed by everyday commands; bilingual README explains configuration locations. SPEC distinguishes current behavior from proposed plugin sources, variables, shell separation and cross-relay file sharing. No new remote operation interface or grant is added.\n- Android Manager explains old or unknown peer versions using existing handshake state and stops incompatible operations. Omarchy plugin details share consistent secondary text formatting; existing controls remain intact.\n- Release workflow caches public Cargo downloads only; complete tests, rebuilds, artifact verification and installer gates remain required whether or not a cache is hit. The existing portable native smoke now runs in ordinary Linux CI as well, with every assertion retained. The unpublished 0.30.17 candidate retains its immutable signed tag.\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.18; Manager 0.2.29 (41); Publisher 0.30.18.1 (23).\n\nSource provenance: stable v0.30.16 `c27248635c45ceebab14606de5a7c35f5395c0e1`; reviewed next candidate `ed2dc7b605f096e11fa2c7bd1af11b4334e536da`, plus the usage-first help correction `596494ce586ad5e476a63b851225b34794b85d40`.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.18",
+          "immutable": true,
+          "name": "SSMCP v0.30.18",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.30.18",
+            "versionCode": "3018"
+          },
+          "publishedAt": "2026-12-24T11:09:27Z",
+          "releaseId": 496000595,
+          "tag": "v0.30.18",
+          "tagCommit": "64138b13f922036cc73460b536d6cda29f6a56ec",
+          "version": "v0.30.18",
+          "versionCode": 3018
+        },
         {
           "asset": {
             "digest": "sha256:4ef5eba5c302fb0cbd325722b17c81042631ac892da558f5801599527bc32a38",
@@ -21232,37 +21263,6 @@
           "tagCommit": "8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2",
           "version": "v0.30.7",
           "versionCode": 3007
-        },
-        {
-          "asset": {
-            "digest": "sha256:75af1533610bb657743a7574e0db1ae645429a4f9cc0a4a354213845d81bfdab",
-            "id": 924928967,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "75af1533610bb657743a7574e0db1ae645429a4f9cc0a4a354213845d81bfdab",
-            "size": 6560390,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.6/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.30.6\n\n## 中文\n\n- 本轮包含未正式发布的 0.30.5 功能；固定内置技能文档使用 LF，保证 Windows、Linux 和 macOS 构建的内容、文件大小及 UTF-8 范围读取一致。\n\n- 原生中继支持同一中继的多个 OAuth 消费账号：独立本地身份配置、服务端身份校验、独立凭据和显式路由选择。仅支持旧版接口的中继及 Worker 仍使用旧版单账号模式。\n- Android 管理应用 0.2.17 可区分同一中继下的账号；非 Root 发布端 0.30.6.1 对应核心 0.30.6。\n- Magisk 操作界面采用简洁暖纸风格，自动跟随系统语言与明暗主题，可手动覆盖。\n- 插件目录新增 Unix Runtime，显示实际运行环境、内置回退、独立组件版本及匹配状态。Bash、BusyBox、jq、ripgrep 可通过[独立模块](https://github.com/LIghtJUNction/ssmcp-android-unix/releases/latest)更新；sudo 与诊断助手继续由主模块管理。\n- 升级保留现有配置、账号及授权；旧中继兼容模式不自动提升权限。\n\n## English\n\n- Includes the unpublished 0.30.5 changes and fixes LF checkout for embedded skill documents, preserving identical content, sizes and UTF-8 ranges on Windows, Linux and macOS.\n\n- Native relays support multiple OAuth consumer accounts on one relay through distinct local profiles, server identity checks, separate credentials and explicit route selection. Older receivers and Workers without identity support retain the legacy single-account mode.\n- Android manager 0.2.17 distinguishes accounts on the same relay; non-root publisher 0.30.6.1 targets core 0.30.6.\n- The Magisk menu has a compact editorial design, automatic system language and color scheme, and explicit overrides.\n- The Unix Runtime plugin catalog exposes actual tools, bundled fallback, companion version and matching status. Bash, BusyBox, jq and ripgrep can be updated through the [independent companion](https://github.com/LIghtJUNction/ssmcp-android-unix/releases/latest); sudo and the diagnostic helper remain managed by the core module.\n- Upgrades preserve existing configuration, accounts and authorization; compatibility mode does not elevate privileges.\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.6",
-          "immutable": true,
-          "name": "SSMCP v0.30.6",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.30.6",
-            "versionCode": "3006"
-          },
-          "publishedAt": "2026-12-23T01:04:56Z",
-          "releaseId": 493831420,
-          "tag": "v0.30.6",
-          "tagCommit": "447667f874c931ad3eebea01f1afb45c4f07409b",
-          "version": "v0.30.6",
-          "versionCode": 3006
         }
       ],
       "repositoryId": 1459020791,
@@ -21774,21 +21774,25 @@
         "495830504": {
           "checkedAt": "2026-12-24T08:31:56.780Z",
           "ok": true
+        },
+        "496000595": {
+          "checkedAt": "2026-12-24T11:09:07.767Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:4ef5eba5c302fb0cbd325722b17c81042631ac892da558f5801599527bc32a38",
-          "id": 933306002,
+          "digest": "sha256:b149c945501a5d3e61ff9d6acec9fedf4912517fc82ccf14a77522cc65f559a6",
+          "id": 934028642,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "4ef5eba5c302fb0cbd325722b17c81042631ac892da558f5801599527bc32a38",
-          "size": 6672565,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.16/ssmcp-magisk-arm64.zip"
+          "sha256": "b149c945501a5d3e61ff9d6acec9fedf4912517fc82ccf14a77522cc65f559a6",
+          "size": 6676180,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.18/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.30.16\n\n## 中文\n\n- 本机 Android/Magisk 工作台采用真实四页导航：首页、连接、插件和设置；连接状态与登录请求独立呈现，配置及日志沿用原有本地操作。\n- 插件目录区分清单、来源、配置启用及实际运行状态。已安装预设使用审核确认后的启用/禁用开关和受支持的类型化设置；Omarchy 面板同步配置状态及清单来源术语。\n- 文件优先配置是可选示例，不覆盖旧配置，不自动迁移目录。设备相对路径、JSON Pointer、规范化冲突及现有只读 FHS 能力均有明确说明；Android 中继技能目录展示为 `skills`，规范路径 `/_skills` 保持不变。\n- 本机状态区分隧道连接与操作结果；结构化配置编辑在提交锁内复核完整版本，避免陈旧片段写回。FHS 只读读取继续使用实时授权路径；服务日志读取要求私密普通文件。增加既有 TLS 信任边界回归门禁。\n- 中英文 SPEC 与迁移指南区分当前功能、只读预览和未来自选发布前缀设计。本文不新增远程写入/执行接口、权限扩大、自动迁移、自动授权或设备控制。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.16；Manager 0.2.27（39）；配套 Publisher 0.30.16.1（21）。实际安装及更新由通过门禁的正式发布资产决定。\n\n## English\n\n- Native-style four-page local Android/Magisk workbench: Home, Connections, Plugins and Settings; existing local management, approval and login flows are preserved.\n- Installed reviewed presets show authoritative configuration switches and supported typed settings; manifest version, source and runtime readiness are distinct. Omarchy uses matching configuration vocabulary.\n- Optional file-first example preserves existing configuration. Device-relative paths, JSON Pointer, canonical conflicts and negotiated read-only FHS are documented; Android displays the existing relay catalog as `skills` without changing `/_skills`.\n- Local status separates tunnel connectivity from request outcomes. Structured config edits revalidate the complete revision under the commit lock; FHS reads remain on the live authorization path and local service logs require private regular files. Existing TLS trust fixtures join normal CI.\n- Bilingual SPEC and migration notes separate current behavior, read-only preview and proposed user-chosen publication prefixes. No automatic migration, new remote write/execution surface, grants or device controls are introduced.\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.16; Manager 0.2.27 (39); Publisher 0.30.16.1 (21). Normal release gates and verified assets determine update availability.\n\nSource provenance: reviewed stable v0.30.15 commit `3accf63561c92eb53907b89666c123e00bcf0772` and reviewed integration `c7ccd7bec5cd6aa8db97d171631de533782e9ada`.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.16",
+        "body": "# SSMCP v0.30.18\n\n## 中文\n\n- 发布前缀新增**本机预演**：`ssmcp config layout-migrate TARGET --dry-run --prefix /work`，只针对直接本机路径声明给出候选显示名称。拒绝重复、重叠、歧义或保留前缀，修订号绑定所选前缀与原配置快照。它不读取资源文件、不验证注册身份、不检查服务器占用、不写配置、不发布别名；实际迁移和旧路径停用仍未启用。旧配置、路径和授权保持原样。\n- CLI 帮助保留原有 `Usage: ssmcp` 首行合同，随后展示日常命令；中英文 README 说明主配置文件及片段目录，SPEC 明确插件来源、变量、Shell 职责分离与跨中继文件分享均按当前功能或未来规划分别描述。未新增远程操作接口或权限。\n- Android Manager 使用已有协议协商快照提示旧版或未知版本；协议不兼容时停止该操作。Omarchy 插件详情复用统一的次要文字样式，保留既有操作。\n- 正式发布流程仅缓存公开 Cargo 下载，保留完整测试、重新编译、制品与安装验收；命中与否不影响发布门禁。既有跨平台原生 smoke 同时加入日常 Linux CI；未削弱任何断言。0.30.17 候选未发布，保留原签名标签。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.18；Manager 0.2.29（41）；配套 Publisher 0.30.18.1（23）。\n\n## English\n\n- **Local-only prefix rehearsal:** `ssmcp config layout-migrate TARGET --dry-run --prefix /work` proposes display names for direct native path declarations. It rejects duplicate, overlapping, ambiguous or reserved paths and binds the selected prefix to the snapshot revision. It neither opens resource files, verifies registered identities, checks server occupancy, writes configuration, nor publishes aliases. Actual migration and retirement of legacy paths are not enabled. Existing configuration, paths and authorization stay unchanged.\n- CLI help preserves its existing `Usage: ssmcp` first-line contract, followed by everyday commands; bilingual README explains configuration locations. SPEC distinguishes current behavior from proposed plugin sources, variables, shell separation and cross-relay file sharing. No new remote operation interface or grant is added.\n- Android Manager explains old or unknown peer versions using existing handshake state and stops incompatible operations. Omarchy plugin details share consistent secondary text formatting; existing controls remain intact.\n- Release workflow caches public Cargo downloads only; complete tests, rebuilds, artifact verification and installer gates remain required whether or not a cache is hit. The existing portable native smoke now runs in ordinary Linux CI as well, with every assertion retained. The unpublished 0.30.17 candidate retains its immutable signed tag.\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.18; Manager 0.2.29 (41); Publisher 0.30.18.1 (23).\n\nSource provenance: stable v0.30.16 `c27248635c45ceebab14606de5a7c35f5395c0e1`; reviewed next candidate `ed2dc7b605f096e11fa2c7bd1af11b4334e536da`, plus the usage-first help correction `596494ce586ad5e476a63b851225b34794b85d40`.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.18",
         "immutable": true,
-        "name": "SSMCP v0.30.16",
+        "name": "SSMCP v0.30.18",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -21797,19 +21801,19 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.16",
-          "versionCode": "3016"
+          "version": "v0.30.18",
+          "versionCode": "3018"
         },
-        "publishedAt": "2026-12-24T08:31:48Z",
-        "releaseId": 495830504,
-        "tag": "v0.30.16",
-        "tagCommit": "c27248635c45ceebab14606de5a7c35f5395c0e1",
-        "version": "v0.30.16",
-        "versionCode": 3016
+        "publishedAt": "2026-12-24T11:09:27Z",
+        "releaseId": 496000595,
+        "tag": "v0.30.18",
+        "tagCommit": "64138b13f922036cc73460b536d6cda29f6a56ec",
+        "version": "v0.30.18",
+        "versionCode": 3018
       },
       "stars": {
-        "count": 25,
-        "fetchedAt": "2026-12-24T06:42:21.805Z",
+        "count": 26,
+        "fetchedAt": "2026-12-24T11:09:07.767Z",
         "fullName": "LIghtJUNction/ssmcp",
         "repositoryId": 1459020791,
         "verified": "self"
@@ -23270,8 +23274,8 @@
         "versionCode": 102100
       },
       "stars": {
-        "count": 39,
-        "fetchedAt": "2026-12-23T05:03:50.382Z",
+        "count": 40,
+        "fetchedAt": "2026-12-24T11:09:07.767Z",
         "fullName": "VD171/VD-dropbear",
         "repositoryId": 1456819764,
         "verified": "self"
