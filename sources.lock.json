@@ -20920,17 +20920,78 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-24T02:59:49.612Z",
-        "lastSuccessAt": "2026-12-24T02:59:49.612Z",
+        "lastAttemptAt": "2026-12-24T03:01:35.438Z",
+        "lastSuccessAt": "2026-12-24T03:01:35.438Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
       "maxStableVersionCode": 3012,
-      "maxVersionCode": 3012,
-      "prerelease": null,
+      "maxVersionCode": 3013,
+      "prerelease": {
+        "asset": {
+          "digest": "sha256:0a1a027f97face59b815eff60de628889d878c85d9452494742b45c1999c7ece",
+          "id": 931977487,
+          "name": "ssmcp-magisk-arm64.zip",
+          "sha256": "0a1a027f97face59b815eff60de628889d878c85d9452494742b45c1999c7ece",
+          "size": 6661485,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.13/ssmcp-magisk-arm64.zip"
+        },
+        "body": "# SSMCP v0.30.13\n\n## 中文\n- 新增接收端独立工具调用计数支持（#261）。默认关闭；仅兼容的 standalone Meter 和接收端同时显式启用时记录已接受的外部 MCP 调用次数，不代表执行成功，内部子调用不重复计数。不修改权限、字节流量计费或旧配置，历史调用不估算。\n- Linux 式虚拟路径新增显式、只读的 FHS 预览协议（#265）：在接收端显式启用相应配置并完成协商后，可进行受授权的目录浏览、元数据及有限文件读取。默认保持旧版布局；写入、执行和其他完整新版布局能力不在此次预览范围内。\n- Omarchy 管理器保留统一插件与资源管理更新（#259）；现有设备、挂载和权限配置不自动改动。\n- 新增可选 Android UNIX 下载运行时（#263）：独立 ARM64 Companion 提供 curl、aria2c 与 CA 证书；需显式安装启用，保留旧版基础环境及原有权限。已完成实际 ARM64 TLS 测试。\n- 核心/Magisk 0.30.13、Android Manager 0.2.24 (36)、非 Root Companion 0.30.13.1 (18) 候选同源构建；实际发布资产及哈希验证后更新对应 feed。新版通知界面 (#262) 不包含在此范围。\n\n## English\n- Added independently gated receiver-side tool-call admission statistics (#261). Disabled by default. A compatible standalone Meter and receiver must both explicitly enable counting. Counts represent accepted external MCP requests, not successful executions; internal calls do not add counts. Existing permissions, byte billing, and configurations remain unchanged; historical calls are not estimated.\n- Added an explicitly negotiated read-only Linux-style FHS preview (#265). When the receiver's relevant flags are enabled, authorized directory listing, metadata, and bounded file reads can use the preview. Default legacy layout stays unchanged; modifying/executing operations and full FHS layout are outside this preview.\n- Includes the Omarchy resource and plugin management updates (#259), preserving existing devices, mounts, and permissions.\n- Added the optional Android UNIX download runtime (#263): a separately installed ARM64 companion provides curl, aria2c, and CA certificates. Explicit installation and activation are required; the legacy base environment and existing permissions are preserved. Tested on actual ARM64 with TLS.\n- Candidate versions: core/Magisk 0.30.13, Android Manager 0.2.24 (36), non-root Companion 0.30.13.1 (18), built from the same source. Feed updates follow actual artifact and hash verification. The unverified native notification UI (#262) is excluded.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.13",
+        "immutable": true,
+        "name": "SSMCP v0.30.13",
+        "prerelease": true,
+        "prop": {
+          "author": "LIghtJUNction",
+          "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+          "id": "ssmcp",
+          "metamodule": "false",
+          "name": "SSMCP",
+          "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+          "version": "v0.30.13",
+          "versionCode": "3013"
+        },
+        "publishedAt": "2026-12-24T03:00:31Z",
+        "releaseId": 495549206,
+        "tag": "v0.30.13",
+        "tagCommit": "7f9be7ee8a354decc3a29115bc13e36f832fee2e",
+        "version": "v0.30.13",
+        "versionCode": 3013
+      },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:0a1a027f97face59b815eff60de628889d878c85d9452494742b45c1999c7ece",
+            "id": 931977487,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "0a1a027f97face59b815eff60de628889d878c85d9452494742b45c1999c7ece",
+            "size": 6661485,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.13/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP v0.30.13\n\n## 中文\n- 新增接收端独立工具调用计数支持（#261）。默认关闭；仅兼容的 standalone Meter 和接收端同时显式启用时记录已接受的外部 MCP 调用次数，不代表执行成功，内部子调用不重复计数。不修改权限、字节流量计费或旧配置，历史调用不估算。\n- Linux 式虚拟路径新增显式、只读的 FHS 预览协议（#265）：在接收端显式启用相应配置并完成协商后，可进行受授权的目录浏览、元数据及有限文件读取。默认保持旧版布局；写入、执行和其他完整新版布局能力不在此次预览范围内。\n- Omarchy 管理器保留统一插件与资源管理更新（#259）；现有设备、挂载和权限配置不自动改动。\n- 新增可选 Android UNIX 下载运行时（#263）：独立 ARM64 Companion 提供 curl、aria2c 与 CA 证书；需显式安装启用，保留旧版基础环境及原有权限。已完成实际 ARM64 TLS 测试。\n- 核心/Magisk 0.30.13、Android Manager 0.2.24 (36)、非 Root Companion 0.30.13.1 (18) 候选同源构建；实际发布资产及哈希验证后更新对应 feed。新版通知界面 (#262) 不包含在此范围。\n\n## English\n- Added independently gated receiver-side tool-call admission statistics (#261). Disabled by default. A compatible standalone Meter and receiver must both explicitly enable counting. Counts represent accepted external MCP requests, not successful executions; internal calls do not add counts. Existing permissions, byte billing, and configurations remain unchanged; historical calls are not estimated.\n- Added an explicitly negotiated read-only Linux-style FHS preview (#265). When the receiver's relevant flags are enabled, authorized directory listing, metadata, and bounded file reads can use the preview. Default legacy layout stays unchanged; modifying/executing operations and full FHS layout are outside this preview.\n- Includes the Omarchy resource and plugin management updates (#259), preserving existing devices, mounts, and permissions.\n- Added the optional Android UNIX download runtime (#263): a separately installed ARM64 companion provides curl, aria2c, and CA certificates. Explicit installation and activation are required; the legacy base environment and existing permissions are preserved. Tested on actual ARM64 with TLS.\n- Candidate versions: core/Magisk 0.30.13, Android Manager 0.2.24 (36), non-root Companion 0.30.13.1 (18), built from the same source. Feed updates follow actual artifact and hash verification. The unverified native notification UI (#262) is excluded.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.13",
+          "immutable": true,
+          "name": "SSMCP v0.30.13",
+          "prerelease": true,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.30.13",
+            "versionCode": "3013"
+          },
+          "publishedAt": "2026-12-24T03:00:31Z",
+          "releaseId": 495549206,
+          "tag": "v0.30.13",
+          "tagCommit": "7f9be7ee8a354decc3a29115bc13e36f832fee2e",
+          "version": "v0.30.13",
+          "versionCode": 3013
+        },
         {
           "asset": {
             "digest": "sha256:78d245a1b277eda7a1657ca5cabb33db3f26e55f409f669588f3d693e1955399",
@@ -21209,37 +21270,6 @@
           "tagCommit": "855a34b901fa16f98705e55e7d72c220eff4cc9e",
           "version": "v0.30.0",
           "versionCode": 3000
-        },
-        {
-          "asset": {
-            "digest": "sha256:9cf6c2af0d39fe1c0dbd3fb7ebb17836a507bc2e59791650989c5296a29236e5",
-            "id": 913503042,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "9cf6c2af0d39fe1c0dbd3fb7ebb17836a507bc2e59791650989c5296a29236e5",
-            "size": 6358318,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.2/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.29.1 — verified native updates\n\n- Both `ssmcp update` and `ssmcpd update` now stage and validate official releases before replacing a manually installed native executable.\n- Check a candidate with `--check`, pin a version with `--version`, or restore the previous executable without a download with `--rollback`.\n- Per-component locking prevents concurrent replacement; unchanged binaries preserve the rollback; implicit downgrades are rejected.\n- Running processes keep their loaded image. Updating the executable does not stop services or modify configuration, credentials, or trust. Restart separately to activate a new image; active session migration across a receiver restart is not included.\n- The POSIX and PowerShell installers now accept the receiver component, as well as the default client.\n- Android continues to use the complete Magisk/KernelSU module. Package-manager installations should continue using the package manager.\n\n[CLI update guide](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.md#native-updates) · [中文指南](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.zh-CN.md#原生程序更新)\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.29.2",
-          "immutable": true,
-          "name": "SSMCP v0.29.2 · Verified native updates",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "❌ Stopped",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.29.2",
-            "versionCode": "2902"
-          },
-          "publishedAt": "2026-12-21T01:58:17Z",
-          "releaseId": 490600356,
-          "tag": "v0.29.2",
-          "tagCommit": "c563156176c9fd4babcf518f35f317aa6a8ac860",
-          "version": "v0.29.2",
-          "versionCode": 2902
         }
       ],
       "repositoryId": 1459020791,
@@ -21734,6 +21764,10 @@
         },
         "495500746": {
           "checkedAt": "2026-12-24T02:01:53.615Z",
+          "ok": true
+        },
+        "495549206": {
+          "checkedAt": "2026-12-24T03:01:35.438Z",
           "ok": true
         }
       },
