@@ -25231,17 +25231,47 @@
       "fullName": "XiaoTong6666/zygisk-sui",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-24T10:15:02.660Z",
-        "lastSuccessAt": "2026-12-24T10:15:02.660Z",
+        "lastAttemptAt": "2026-12-24T11:18:37.607Z",
+        "lastSuccessAt": "2026-12-24T11:18:37.607Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisk-sui",
       "installationId": 170178853,
-      "maxStableVersionCode": 618,
-      "maxVersionCode": 618,
+      "maxStableVersionCode": 619,
+      "maxVersionCode": 619,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:873ccf685d4bcc82e5da1852231f7f6f518e66be8b351bf71fd844e4fb80f667",
+            "id": 934070435,
+            "name": "Sui-v13.5.4.3_619-51e13db-release.zip",
+            "sha256": "873ccf685d4bcc82e5da1852231f7f6f518e66be8b351bf71fd844e4fb80f667",
+            "size": 1706887,
+            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v619-51e13db/Sui-v13.5.4.3_619-51e13db-release.zip"
+          },
+          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (619-51e13db-release)`\n- **VersionCode:** `619`\n- **Commit:** [`51e13db`](https://github.com/XiaoTong6666/Sui/commit/51e13dbea5aececfb824d76fd7c2d95f2c9e9968)\n- **Build time:** `3m 16s`\n- **SHA256:** `873ccf685d4bcc82e5da1852231f7f6f518e66be8b351bf71fd844e4fb80f667`\n\n## Message\n\n```text\nbuild(deps): bump core from 1.19.1 to 1.20.0 (#169)\n\n* build(deps): bump core from 1.19.1 to 1.20.0\n\nBumps `core` from 1.19.1 to 1.20.0.\n\nUpdates `androidx.core:core` from 1.19.1 to 1.20.0\n\nUpdates `androidx.core:core-ktx` from 1.19.1 to 1.20.0\n\n---\nupdated-dependencies:\n- dependency-name: androidx.core:core\n  dependency-version: 1.20.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n- dependency-name: androidx.core:core-ktx\n  dependency-version: 1.20.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\n\n* fix(ui): preserve api 23 with androidx core 1.20.0\n\nmeow\n\n* fix(module): preserve api 23 with androidx core 1.20.0\n\nmeow\n\n---------\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: XiaoTong6666 <xiaotong6666666666@gmail.com>\n```\n",
+          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v619-51e13db",
+          "immutable": true,
+          "name": "v13.5.4.3 (619-51e13db-release)",
+          "prerelease": false,
+          "prop": {
+            "author": "Sui Contributors",
+            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
+            "id": "zygisk-sui",
+            "name": "Zygisk - Sui",
+            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
+            "version": "v13.5.4.3 (619-51e13db-release)",
+            "versionCode": "619"
+          },
+          "publishedAt": "2026-12-24T11:18:05Z",
+          "releaseId": 496011166,
+          "tag": "v619-51e13db",
+          "tagCommit": "cd38e7e93e4d5b6d3b7cd15fac44353051bf81a9",
+          "version": "v13.5.4.3 (619-51e13db-release)",
+          "versionCode": 619
+        },
         {
           "asset": {
             "digest": "sha256:cc0e39148fbb414cfa37366edae8b5c5fedff570bd7131655dc12d841c08f41e",
@@ -25511,36 +25541,6 @@
           "tagCommit": "3a471b01f5d9731a78ed7f981fdd27c3f897ca05",
           "version": "v13.5.4.3 (606-d6fb8b5-release)",
           "versionCode": 606
-        },
-        {
-          "asset": {
-            "digest": "sha256:63edbeb7c8b9fc74c14dab6254a25788941916639f57c20debcee76cf5c207ad",
-            "id": 875430444,
-            "name": "Sui-v13.5.4.3_605-9e74267-release.zip",
-            "sha256": "63edbeb7c8b9fc74c14dab6254a25788941916639f57c20debcee76cf5c207ad",
-            "size": 1608779,
-            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v605-9e74267/Sui-v13.5.4.3_605-9e74267-release.zip"
-          },
-          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (605-9e74267-release)`\n- **VersionCode:** `605`\n- **Commit:** [`9e74267`](https://github.com/XiaoTong6666/Sui/commit/9e74267e5581c80250ab484d376a7b76bfddfe13)\n- **Build time:** `2m 52s`\n- **SHA256:** `63edbeb7c8b9fc74c14dab6254a25788941916639f57c20debcee76cf5c207ad`\n\n## Message\n\n```text\nfix(server): handle PackageManager queries across Android versions, Meow\n\n修复软重启后 Sui 应用列表查询可能复用失效 PackageManager Binder 的问题，回退查询直接从 ServiceManager 获取当前服务\n\n```\n",
-          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v605-9e74267",
-          "immutable": true,
-          "name": "v13.5.4.3 (605-9e74267-release)",
-          "prerelease": false,
-          "prop": {
-            "author": "Sui Contributors",
-            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
-            "id": "zygisk-sui",
-            "name": "Zygisk - Sui",
-            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-            "version": "v13.5.4.3 (605-9e74267-release)",
-            "versionCode": "605"
-          },
-          "publishedAt": "2026-12-13T16:39:53Z",
-          "releaseId": 480601300,
-          "tag": "v605-9e74267",
-          "tagCommit": "f44b1717fa70305f4f1477a82077aa5214851bf5",
-          "version": "v13.5.4.3 (605-9e74267-release)",
-          "versionCode": 605
         }
       ],
       "repositoryId": 1415623276,
@@ -25736,21 +25736,25 @@
         "495940923": {
           "checkedAt": "2026-12-24T10:15:02.660Z",
           "ok": true
+        },
+        "496011166": {
+          "checkedAt": "2026-12-24T11:18:37.607Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:cc0e39148fbb414cfa37366edae8b5c5fedff570bd7131655dc12d841c08f41e",
-          "id": 933777213,
-          "name": "Sui-v13.5.4.3_618-0a0e9a7-release.zip",
-          "sha256": "cc0e39148fbb414cfa37366edae8b5c5fedff570bd7131655dc12d841c08f41e",
-          "size": 1704455,
-          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v618-0a0e9a7/Sui-v13.5.4.3_618-0a0e9a7-release.zip"
+          "digest": "sha256:873ccf685d4bcc82e5da1852231f7f6f518e66be8b351bf71fd844e4fb80f667",
+          "id": 934070435,
+          "name": "Sui-v13.5.4.3_619-51e13db-release.zip",
+          "sha256": "873ccf685d4bcc82e5da1852231f7f6f518e66be8b351bf71fd844e4fb80f667",
+          "size": 1706887,
+          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v619-51e13db/Sui-v13.5.4.3_619-51e13db-release.zip"
         },
-        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (618-0a0e9a7-release)`\n- **VersionCode:** `618`\n- **Commit:** [`0a0e9a7`](https://github.com/XiaoTong6666/Sui/commit/0a0e9a7144165ccd3a3b5dd5c9170cb985ee263e)\n- **Build time:** `2m 02s`\n- **SHA256:** `cc0e39148fbb414cfa37366edae8b5c5fedff570bd7131655dc12d841c08f41e`\n\n## Message\n\n```text\nfeat(management): Drive runtime adb root switching from the UI, Meow\n\n保存ADB Root配置后，服务还需要一点时间才能确认是否生效，旋转屏幕或离开管理页时也要继续等这次操作的结果喵（轻轻摇尾巴）\n\n把等待回调和状态更新交给应用级的AdbRootController，切换开关和更换后端共用同一套结果处理逻辑，在主线程更新菜单状态，并丢弃操作前发起的过期查询喵\n\n菜单去掉仅下次开机生效的选项，只在服务确认后勾选始终启用或关闭，暂时无法确认时两项都不勾选喵\n每次操作只提示一次结果，旧服务需要重启时再提醒用户，单独保存后端偏好时只提示已保存喵（耳朵轻轻动了动）\n\nMaterial菜单只给可用的选项绑定点击监听，避免切换期间误触禁用项把菜单关掉喵\n过滤应用列表时也会先记下这次的搜索词，避免遍历到一半又读到已经清空的查询值喵\n\n```\n",
-        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v618-0a0e9a7",
+        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (619-51e13db-release)`\n- **VersionCode:** `619`\n- **Commit:** [`51e13db`](https://github.com/XiaoTong6666/Sui/commit/51e13dbea5aececfb824d76fd7c2d95f2c9e9968)\n- **Build time:** `3m 16s`\n- **SHA256:** `873ccf685d4bcc82e5da1852231f7f6f518e66be8b351bf71fd844e4fb80f667`\n\n## Message\n\n```text\nbuild(deps): bump core from 1.19.1 to 1.20.0 (#169)\n\n* build(deps): bump core from 1.19.1 to 1.20.0\n\nBumps `core` from 1.19.1 to 1.20.0.\n\nUpdates `androidx.core:core` from 1.19.1 to 1.20.0\n\nUpdates `androidx.core:core-ktx` from 1.19.1 to 1.20.0\n\n---\nupdated-dependencies:\n- dependency-name: androidx.core:core\n  dependency-version: 1.20.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n- dependency-name: androidx.core:core-ktx\n  dependency-version: 1.20.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\n\n* fix(ui): preserve api 23 with androidx core 1.20.0\n\nmeow\n\n* fix(module): preserve api 23 with androidx core 1.20.0\n\nmeow\n\n---------\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: XiaoTong6666 <xiaotong6666666666@gmail.com>\n```\n",
+        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v619-51e13db",
         "immutable": true,
-        "name": "v13.5.4.3 (618-0a0e9a7-release)",
+        "name": "v13.5.4.3 (619-51e13db-release)",
         "prerelease": false,
         "prop": {
           "author": "Sui Contributors",
@@ -25758,15 +25762,15 @@
           "id": "zygisk-sui",
           "name": "Zygisk - Sui",
           "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-          "version": "v13.5.4.3 (618-0a0e9a7-release)",
-          "versionCode": "618"
+          "version": "v13.5.4.3 (619-51e13db-release)",
+          "versionCode": "619"
         },
-        "publishedAt": "2026-12-24T10:14:03Z",
-        "releaseId": 495940923,
-        "tag": "v618-0a0e9a7",
-        "tagCommit": "1bcddfeea11e96e9ec2c99415ed4d6764621b8c5",
-        "version": "v13.5.4.3 (618-0a0e9a7-release)",
-        "versionCode": 618
+        "publishedAt": "2026-12-24T11:18:05Z",
+        "releaseId": 496011166,
+        "tag": "v619-51e13db",
+        "tagCommit": "cd38e7e93e4d5b6d3b7cd15fac44353051bf81a9",
+        "version": "v13.5.4.3 (619-51e13db-release)",
+        "versionCode": 619
       },
       "stars": {
         "count": 34,
