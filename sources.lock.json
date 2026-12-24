@@ -6112,8 +6112,8 @@
         "versionCode": 22
       },
       "stars": {
-        "count": 225,
-        "fetchedAt": "2026-12-23T02:10:34.222Z",
+        "count": 228,
+        "fetchedAt": "2026-12-24T02:21:36.816Z",
         "fullName": "ahmed-alnassif/ReSuSFS",
         "repositoryId": 1352101411,
         "verified": "self"
@@ -7408,17 +7408,46 @@
       "fullName": "lihenggui/ADBlocker",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T21:17:56.793Z",
-        "lastSuccessAt": "2026-12-23T21:17:56.793Z",
+        "lastAttemptAt": "2026-12-24T02:21:36.816Z",
+        "lastSuccessAt": "2026-12-24T02:21:36.816Z",
         "message": null,
         "status": "ok"
       },
       "id": "adblocker",
       "installationId": 183938023,
-      "maxStableVersionCode": 25,
-      "maxVersionCode": 25,
+      "maxStableVersionCode": 26,
+      "maxVersionCode": 26,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:8b769159e82ccae452f460c06756aea5e91a22a3cc5797d3fdc0b7d46f80a0bd",
+            "id": 931811729,
+            "name": "adblocker-v0.1.25.apk.zip",
+            "sha256": "8b769159e82ccae452f460c06756aea5e91a22a3cc5797d3fdc0b7d46f80a0bd",
+            "size": 24500174,
+            "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.25/adblocker-v0.1.25.apk.zip"
+          },
+          "body": "## What's Changed\n* Fix VPN connections that hang and DNS queries that skip filtering by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/203\n* Update Rust and Android dependencies by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/204\n* Keep filtering through short resource shortages by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/206\n* Parse each request's URL once by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/207\n* Explain a failed lookup in the device check by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/208\n* Keep the app responsive with many apps and rules by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/209\n* Speed up the VPN with many connections and end the ones an app resets by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/205\n* Color only the visible lines of the rule editor by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/210\n* Keep a failed backup restore recoverable by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/211\n* Report what a command could not read or undo by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/212\n* Make the blocking checks of the data layer main-safe by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/213\n* Import names instead of writing them out in full by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/214\n* Check the shell scripts and the fuzz targets in CI by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/215\n* Bring the Russian README up to date by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/216\n* Correct outdated names in the documentation by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/217\n* Write the README for people new to the app by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/218\n* Give the filter rules their own page by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/219\n* Summarize the security page in plain words by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/220\n* Keep what is saved for apps that cannot be listed by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/221\n* Survive a power cut after the first start by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/222\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/223\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.24...v0.1.25",
+          "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.25",
+          "immutable": true,
+          "name": "v0.1.25",
+          "prerelease": false,
+          "prop": {
+            "author": "Mercury Li",
+            "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
+            "id": "adblocker",
+            "name": "ADBlocker",
+            "version": "v0.1.25",
+            "versionCode": "26"
+          },
+          "publishedAt": "2026-12-24T02:21:10Z",
+          "releaseId": 495517027,
+          "tag": "v0.1.25",
+          "tagCommit": "e78fca55969fa0d619ba4dae73cad7b84e8518e6",
+          "version": "v0.1.25",
+          "versionCode": 26
+        },
         {
           "asset": {
             "digest": "sha256:d735deca95c0a27ee5c6ed5cb0912433ea159b169ca93c47dda31ab59f960bb4",
@@ -7808,36 +7837,40 @@
         "489453503": {
           "checkedAt": "2026-12-19T21:12:36.946Z",
           "ok": true
+        },
+        "495517027": {
+          "checkedAt": "2026-12-24T02:21:36.816Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:d735deca95c0a27ee5c6ed5cb0912433ea159b169ca93c47dda31ab59f960bb4",
-          "id": 907731824,
-          "name": "adblocker-v0.1.24.apk.zip",
-          "sha256": "d735deca95c0a27ee5c6ed5cb0912433ea159b169ca93c47dda31ab59f960bb4",
-          "size": 24416106,
-          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.24/adblocker-v0.1.24.apk.zip"
+          "digest": "sha256:8b769159e82ccae452f460c06756aea5e91a22a3cc5797d3fdc0b7d46f80a0bd",
+          "id": 931811729,
+          "name": "adblocker-v0.1.25.apk.zip",
+          "sha256": "8b769159e82ccae452f460c06756aea5e91a22a3cc5797d3fdc0b7d46f80a0bd",
+          "size": 24500174,
+          "url": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.25/adblocker-v0.1.25.apk.zip"
         },
-        "body": "## What's Changed\n* Rewrite DNS-over-HTTPS queries in place inside decrypted connections by @My-Responsitories in https://github.com/lihenggui/ADBlocker/pull/171\n* Use xt_bpf maps for root-mode packet and DNS capture by @My-Responsitories in https://github.com/lihenggui/ADBlocker/pull/173\n* Harden DoH filtering and xt_bpf fallback edge cases by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/181\n* Update Russian translation and add Russian README/SECURITY by @tommynok in https://github.com/lihenggui/ADBlocker/pull/184\n* Improve filters subscriptions, exclusions inspection, and activity app filtering by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/185\n* Make pause and resume respond immediately without redundant app reloads by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/186\n\n## New Contributors\n* @tommynok made their first contribution in https://github.com/lihenggui/ADBlocker/pull/184\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.23...v0.1.24",
-        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.24",
+        "body": "## What's Changed\n* Fix VPN connections that hang and DNS queries that skip filtering by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/203\n* Update Rust and Android dependencies by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/204\n* Keep filtering through short resource shortages by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/206\n* Parse each request's URL once by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/207\n* Explain a failed lookup in the device check by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/208\n* Keep the app responsive with many apps and rules by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/209\n* Speed up the VPN with many connections and end the ones an app resets by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/205\n* Color only the visible lines of the rule editor by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/210\n* Keep a failed backup restore recoverable by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/211\n* Report what a command could not read or undo by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/212\n* Make the blocking checks of the data layer main-safe by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/213\n* Import names instead of writing them out in full by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/214\n* Check the shell scripts and the fuzz targets in CI by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/215\n* Bring the Russian README up to date by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/216\n* Correct outdated names in the documentation by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/217\n* Write the README for people new to the app by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/218\n* Give the filter rules their own page by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/219\n* Summarize the security page in plain words by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/220\n* Keep what is saved for apps that cannot be listed by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/221\n* Survive a power cut after the first start by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/222\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/223\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.24...v0.1.25",
+        "htmlUrl": "https://github.com/lihenggui/ADBlocker/releases/tag/v0.1.25",
         "immutable": true,
-        "name": "v0.1.24",
+        "name": "v0.1.25",
         "prerelease": false,
         "prop": {
           "author": "Mercury Li",
           "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS.",
           "id": "adblocker",
           "name": "ADBlocker",
-          "version": "v0.1.24",
-          "versionCode": "25"
+          "version": "v0.1.25",
+          "versionCode": "26"
         },
-        "publishedAt": "2026-12-19T21:12:16Z",
-        "releaseId": 489453503,
-        "tag": "v0.1.24",
-        "tagCommit": "d27b2279b4222e8fd5d096a915471900705e07d3",
-        "version": "v0.1.24",
-        "versionCode": 25
+        "publishedAt": "2026-12-24T02:21:10Z",
+        "releaseId": 495517027,
+        "tag": "v0.1.25",
+        "tagCommit": "e78fca55969fa0d619ba4dae73cad7b84e8518e6",
+        "version": "v0.1.25",
+        "versionCode": 26
       },
       "stars": {
         "count": 75,
@@ -17799,8 +17832,8 @@
         "versionCode": 875
       },
       "stars": {
-        "count": 876,
-        "fetchedAt": "2026-12-23T02:10:34.222Z",
+        "count": 880,
+        "fetchedAt": "2026-12-24T02:21:36.816Z",
         "fullName": "maxsteeel/nomount",
         "repositoryId": 1128821046,
         "verified": "self"
@@ -18550,8 +18583,8 @@
         "versionCode": 4100
       },
       "stars": {
-        "count": 4357,
-        "fetchedAt": "2026-12-23T02:10:34.222Z",
+        "count": 4365,
+        "fetchedAt": "2026-12-24T02:21:36.816Z",
         "fullName": "KOWX712/PlayIntegrityFix",
         "repositoryId": 908441330,
         "verified": "self"
