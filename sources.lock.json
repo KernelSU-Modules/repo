@@ -10739,8 +10739,8 @@
         "versionCode": 12
       },
       "stars": {
-        "count": 23,
-        "fetchedAt": "2026-12-16T15:48:38.978Z",
+        "count": 24,
+        "fetchedAt": "2026-12-24T11:27:09.190Z",
         "fullName": "mazemingw/coloros-wifi-sense",
         "repositoryId": 1449425812,
         "verified": "self"
@@ -25798,17 +25798,47 @@
       "fullName": "XiaoTong6666/zygisk_fusehide",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-21T09:46:15.076Z",
-        "lastSuccessAt": "2026-12-21T09:46:15.076Z",
+        "lastAttemptAt": "2026-12-24T11:27:09.190Z",
+        "lastSuccessAt": "2026-12-24T11:27:09.190Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisk_fusehide",
       "installationId": 170178853,
-      "maxStableVersionCode": 243,
-      "maxVersionCode": 243,
+      "maxStableVersionCode": 244,
+      "maxVersionCode": 244,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:27a751e605beb5482dc98bd84c171d038e2f34617c387a01a28638cb5f9270fb",
+            "id": 934109097,
+            "name": "FuseHide-1.244_244-b28f6cd-release.zip",
+            "sha256": "27a751e605beb5482dc98bd84c171d038e2f34617c387a01a28638cb5f9270fb",
+            "size": 6464881,
+            "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v244-b28f6cd/FuseHide-1.244_244-b28f6cd-release.zip"
+          },
+          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.244`\n- **VersionCode:** `244`\n- **Commit:** [`b28f6cd`](https://github.com/XiaoTong6666/FuseHide/commit/b28f6cd9afbff3ba14b1ecf00bc18ad48c7dbef2)\n- **Build time:** `8m 05s`\n- **SHA256:** `27a751e605beb5482dc98bd84c171d038e2f34617c387a01a28638cb5f9270fb`\n\n## Message\n\n```text\nbuild(app): compress release dex and native libraries with Zopfli, Meow\n\nEnable legacy packaging for release dex and JNI libraries. Recompress deflated entries with zipalign before signing the shared APK and module archive. Keep debug packaging unchanged.\n\n```\n",
+          "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v244-b28f6cd",
+          "immutable": true,
+          "name": "1.244",
+          "prerelease": false,
+          "prop": {
+            "author": "XiaoTong",
+            "description": "Hide /sdcard paths per-UID in the MediaProvider FUSE daemon via Zygisk",
+            "id": "zygisk_fusehide",
+            "name": "Zygisk - FuseHide",
+            "updateJson": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/pages/fusehide_zygisk.json",
+            "version": "1.244 (244-b28f6cd-release)",
+            "versionCode": "244"
+          },
+          "publishedAt": "2026-12-24T11:26:45Z",
+          "releaseId": 496020159,
+          "tag": "v244-b28f6cd",
+          "tagCommit": "46ebba66752b9adc05284e48f99ada911fd28c83",
+          "version": "1.244 (244-b28f6cd-release)",
+          "versionCode": 244
+        },
         {
           "asset": {
             "digest": "sha256:a6a7031f29693b604444bf816e58049aaf563f596d75f1978fa00dd047a22938",
@@ -26078,36 +26108,6 @@
           "tagCommit": "fae5502cef598cb2f9aaa8badadc4639542b7823",
           "version": "1.235 (235-ebdaeb1-release)",
           "versionCode": 235
-        },
-        {
-          "asset": {
-            "digest": "sha256:643cd21ae470a4ca4216df302534415e995adabe23ee1cc3440786b414bcb77c",
-            "id": 812088658,
-            "name": "FuseHide-1.234_234-c215bff-release.zip",
-            "sha256": "643cd21ae470a4ca4216df302534415e995adabe23ee1cc3440786b414bcb77c",
-            "size": 7969306,
-            "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v234-c215bff/FuseHide-1.234_234-c215bff-release.zip"
-          },
-          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.234`\n- **VersionCode:** `234`\n- **Commit:** [`c215bff`](https://github.com/XiaoTong6666/FuseHide/commit/c215bff74678d2ddf3161eef9c617de7e81ca8d8)\n- **Build time:** `4m 20s`\n- **SHA256:** `643cd21ae470a4ca4216df302534415e995adabe23ee1cc3440786b414bcb77c`\n\n## Message\n\n```text\nrefactor(logging): unify Java and native logcat output, Meow\n\n```\n",
-          "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v234-c215bff",
-          "immutable": true,
-          "name": "1.234",
-          "prerelease": false,
-          "prop": {
-            "author": "XiaoTong",
-            "description": "Hide /sdcard paths per-UID in the MediaProvider FUSE daemon via Zygisk",
-            "id": "zygisk_fusehide",
-            "name": "Zygisk - FuseHide",
-            "updateJson": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/pages/fusehide_zygisk.json",
-            "version": "1.234 (234-c215bff-release)",
-            "versionCode": "234"
-          },
-          "publishedAt": "2026-11-30T09:52:52Z",
-          "releaseId": 463171604,
-          "tag": "v234-c215bff",
-          "tagCommit": "63f1c8c01d031cbdec9204d66e058ed2c672bd2e",
-          "version": "1.234 (234-c215bff-release)",
-          "versionCode": 234
         }
       ],
       "repositoryId": 1417162951,
@@ -26317,21 +26317,25 @@
         "490983526": {
           "checkedAt": "2026-12-21T09:46:15.076Z",
           "ok": true
+        },
+        "496020159": {
+          "checkedAt": "2026-12-24T11:27:09.190Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:a6a7031f29693b604444bf816e58049aaf563f596d75f1978fa00dd047a22938",
-          "id": 915094409,
-          "name": "FuseHide-1.243_243-a2bb50c-release.zip",
-          "sha256": "a6a7031f29693b604444bf816e58049aaf563f596d75f1978fa00dd047a22938",
-          "size": 12801393,
-          "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v243-a2bb50c/FuseHide-1.243_243-a2bb50c-release.zip"
+          "digest": "sha256:27a751e605beb5482dc98bd84c171d038e2f34617c387a01a28638cb5f9270fb",
+          "id": 934109097,
+          "name": "FuseHide-1.244_244-b28f6cd-release.zip",
+          "sha256": "27a751e605beb5482dc98bd84c171d038e2f34617c387a01a28638cb5f9270fb",
+          "size": 6464881,
+          "url": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v244-b28f6cd/FuseHide-1.244_244-b28f6cd-release.zip"
         },
-        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.243`\n- **VersionCode:** `243`\n- **Commit:** [`a2bb50c`](https://github.com/XiaoTong6666/FuseHide/commit/a2bb50cfede7a8e28812e9dc0d68d65600187226)\n- **Build time:** `6m 47s`\n- **SHA256:** `a6a7031f29693b604444bf816e58049aaf563f596d75f1978fa00dd047a22938`\n\n## Message\n\n```text\nbuild(deps): update uihelper and shrink debug APKs, Meow\n\n```\n",
-        "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v243-a2bb50c",
+        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/FuseHide) 构建产物喵\n\n- **Version:** `1.244`\n- **VersionCode:** `244`\n- **Commit:** [`b28f6cd`](https://github.com/XiaoTong6666/FuseHide/commit/b28f6cd9afbff3ba14b1ecf00bc18ad48c7dbef2)\n- **Build time:** `8m 05s`\n- **SHA256:** `27a751e605beb5482dc98bd84c171d038e2f34617c387a01a28638cb5f9270fb`\n\n## Message\n\n```text\nbuild(app): compress release dex and native libraries with Zopfli, Meow\n\nEnable legacy packaging for release dex and JNI libraries. Recompress deflated entries with zipalign before signing the shared APK and module archive. Keep debug packaging unchanged.\n\n```\n",
+        "htmlUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/tag/v244-b28f6cd",
         "immutable": true,
-        "name": "1.243",
+        "name": "1.244",
         "prerelease": false,
         "prop": {
           "author": "XiaoTong",
@@ -26339,15 +26343,15 @@
           "id": "zygisk_fusehide",
           "name": "Zygisk - FuseHide",
           "updateJson": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/pages/fusehide_zygisk.json",
-          "version": "1.243 (243-a2bb50c-release)",
-          "versionCode": "243"
+          "version": "1.244 (244-b28f6cd-release)",
+          "versionCode": "244"
         },
-        "publishedAt": "2026-12-21T09:44:20Z",
-        "releaseId": 490983526,
-        "tag": "v243-a2bb50c",
-        "tagCommit": "8818eaac6d1f3cdd70ad63813212b5fa1af652e8",
-        "version": "1.243 (243-a2bb50c-release)",
-        "versionCode": 243
+        "publishedAt": "2026-12-24T11:26:45Z",
+        "releaseId": 496020159,
+        "tag": "v244-b28f6cd",
+        "tagCommit": "46ebba66752b9adc05284e48f99ada911fd28c83",
+        "version": "1.244 (244-b28f6cd-release)",
+        "versionCode": 244
       },
       "stars": {
         "count": 54,
