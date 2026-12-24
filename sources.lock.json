@@ -20882,46 +20882,16 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-24T00:09:34.138Z",
-        "lastSuccessAt": "2026-12-24T00:09:34.138Z",
+        "lastAttemptAt": "2026-12-24T00:11:21.184Z",
+        "lastSuccessAt": "2026-12-24T00:11:21.184Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 3009,
+      "maxStableVersionCode": 3011,
       "maxVersionCode": 3011,
-      "prerelease": {
-        "asset": {
-          "digest": "sha256:8effcfc3fe3e1931c8665ab40b72e8b5ceed57f400a362f5a122223a4c6b0e75",
-          "id": 931268850,
-          "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "8effcfc3fe3e1931c8665ab40b72e8b5ceed57f400a362f5a122223a4c6b0e75",
-          "size": 6633461,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.11/ssmcp-magisk-arm64.zip"
-        },
-        "body": "# SSMCP v0.30.11\n\n## 中文\n- 修复 Windows 原生发布门禁中的真实中继测试清理竞态（#241）：显式等待测试连接释放资源。v0.30.10 候选未通过双 Windows 门禁，保持原标签且未发布，本版本重新进行全部平台验收。\n- 新增受授权云沙箱文件上传助手（#238）：标准库 Python 流式上传、源文件校验、明确目标和完成回执，使用既有 HTTPS 传输票据及访问权限；断线按确认偏移恢复，默认保留已有文件。\n- 新增有界结构化文件批处理（#240）：一次调用按顺序返回独立文件操作结果，保留逐项权限/账号会话和既有文件安全检查；遇错误、审批、超时或输出上限停止，保留已完成操作的真实结果。\n- 中英文贡献说明与问题/PR 模板帮助贡献者提供可复现证据。\n- 核心与 Magisk 0.30.11、Android Manager 0.2.22 (34)、非 Root Companion 0.30.11.1 (16) 同步构建；保留上一版设备流量统计和配置。\n\n## English\n- Fix the actual Windows-native relay test cleanup race (#241) by joining the test connections before scratch cleanup. The v0.30.10 candidate failed both Windows gates and was never published; its source tag is preserved while this version undergoes all platform gates anew.\n- Authorized cloud-sandbox file upload helper (#238): Python standard-library streaming, explicit destination, integrity checks and completion receipts using existing authenticated HTTPS transfer tickets; interrupted transfer resumes the acknowledged offset, with existing destination files preserved by default.\n- Bounded structured file batches (#240): ordered per-file operation receipts preserve per-operation authorization, account/session isolation and existing file safeguards. Errors, approval requirements, timeouts and output limits stop subsequent operations, with actual earlier outcomes retained.\n- Bilingual contribution guidance, issue and PR templates support reproducible contributions.\n- Core and Magisk 0.30.11, Android Manager 0.2.22 (34), and non-root Companion 0.30.11.1 (16) are rebuilt together; device traffic metering and existing configuration remain supported.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.11",
-        "immutable": true,
-        "name": "SSMCP v0.30.11",
-        "prerelease": true,
-        "prop": {
-          "author": "LIghtJUNction",
-          "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
-          "id": "ssmcp",
-          "metamodule": "false",
-          "name": "SSMCP",
-          "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.11",
-          "versionCode": "3011"
-        },
-        "publishedAt": "2026-12-24T00:09:10Z",
-        "releaseId": 495409674,
-        "tag": "v0.30.11",
-        "tagCommit": "f09f8384ab1bc7dfb21ab3200950bd58799c8fb5",
-        "version": "v0.30.11",
-        "versionCode": 3011
-      },
+      "prerelease": null,
       "releases": [
         {
           "asset": {
@@ -20936,7 +20906,7 @@
           "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.11",
           "immutable": true,
           "name": "SSMCP v0.30.11",
-          "prerelease": true,
+          "prerelease": false,
           "prop": {
             "author": "LIghtJUNction",
             "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
@@ -21727,17 +21697,17 @@
       },
       "stable": {
         "asset": {
-          "digest": "sha256:11237128bc448eae3766ced32287d606b87a246ae3c908cf8c0ee50c3765e78e",
-          "id": 930759699,
+          "digest": "sha256:8effcfc3fe3e1931c8665ab40b72e8b5ceed57f400a362f5a122223a4c6b0e75",
+          "id": 931268850,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "11237128bc448eae3766ced32287d606b87a246ae3c908cf8c0ee50c3765e78e",
-          "size": 6621988,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.9/ssmcp-magisk-arm64.zip"
+          "sha256": "8effcfc3fe3e1931c8665ab40b72e8b5ceed57f400a362f5a122223a4c6b0e75",
+          "size": 6633461,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.11/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.30.9\n\n## 中文\n\n- Android Manager 0.2.20（32）新增本机模块流量统计：本机中继传输有效负载当月总量、上传/下载以及各配置连接标签，支持中英文、UTC 自然月和时间戳。\n- 计数基于发布端实际中继 WebSocket 二进制负载（压缩后），账号配额、运营商流量、TLS/WS控制、握手与直连 LAN 分开。\n- 私有持久化有界、原子检查点、独占写锁与正常停止限时补存；时间断层独立隔离，时钟校正/存储延迟/旧模块通过受限或不可用状态明确提示。\n- 核心 0.30.9 与普通模式发布端 0.30.9.1（14）同步构建；本机统计目前仅适用于 Root 模块发布端。\n\n## English\n\n- Android Manager 0.2.20 (32) provides month-to-date device-local relay binary payload totals, upload/download and configured connection labels in the local Root module screen, with UTC dates and bilingual labels.\n- Counts measured publisher relay WebSocket binary payload after compression, separately from account quotas, carrier data, TLS/control/handshake overhead and direct LAN.\n- Bounded private atomic checkpoints, exclusive writer lock and bounded shutdown flush; clock gaps are quarantined, and clock corrections, storage staleness and older modules are shown honestly.\n- Core 0.30.9 and non-root publisher 0.30.9.1 (14) are rebuilt together. The local traffic view currently covers the Root module publisher only.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.9",
+        "body": "# SSMCP v0.30.11\n\n## 中文\n- 修复 Windows 原生发布门禁中的真实中继测试清理竞态（#241）：显式等待测试连接释放资源。v0.30.10 候选未通过双 Windows 门禁，保持原标签且未发布，本版本重新进行全部平台验收。\n- 新增受授权云沙箱文件上传助手（#238）：标准库 Python 流式上传、源文件校验、明确目标和完成回执，使用既有 HTTPS 传输票据及访问权限；断线按确认偏移恢复，默认保留已有文件。\n- 新增有界结构化文件批处理（#240）：一次调用按顺序返回独立文件操作结果，保留逐项权限/账号会话和既有文件安全检查；遇错误、审批、超时或输出上限停止，保留已完成操作的真实结果。\n- 中英文贡献说明与问题/PR 模板帮助贡献者提供可复现证据。\n- 核心与 Magisk 0.30.11、Android Manager 0.2.22 (34)、非 Root Companion 0.30.11.1 (16) 同步构建；保留上一版设备流量统计和配置。\n\n## English\n- Fix the actual Windows-native relay test cleanup race (#241) by joining the test connections before scratch cleanup. The v0.30.10 candidate failed both Windows gates and was never published; its source tag is preserved while this version undergoes all platform gates anew.\n- Authorized cloud-sandbox file upload helper (#238): Python standard-library streaming, explicit destination, integrity checks and completion receipts using existing authenticated HTTPS transfer tickets; interrupted transfer resumes the acknowledged offset, with existing destination files preserved by default.\n- Bounded structured file batches (#240): ordered per-file operation receipts preserve per-operation authorization, account/session isolation and existing file safeguards. Errors, approval requirements, timeouts and output limits stop subsequent operations, with actual earlier outcomes retained.\n- Bilingual contribution guidance, issue and PR templates support reproducible contributions.\n- Core and Magisk 0.30.11, Android Manager 0.2.22 (34), and non-root Companion 0.30.11.1 (16) are rebuilt together; device traffic metering and existing configuration remain supported.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.11",
         "immutable": true,
-        "name": "SSMCP v0.30.9",
+        "name": "SSMCP v0.30.11",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -21746,15 +21716,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.9",
-          "versionCode": "3009"
+          "version": "v0.30.11",
+          "versionCode": "3011"
         },
-        "publishedAt": "2026-12-23T22:13:23Z",
-        "releaseId": 495302554,
-        "tag": "v0.30.9",
-        "tagCommit": "4feb350720bebb809b4feaefbb8687cdda49b34e",
-        "version": "v0.30.9",
-        "versionCode": 3009
+        "publishedAt": "2026-12-24T00:09:10Z",
+        "releaseId": 495409674,
+        "tag": "v0.30.11",
+        "tagCommit": "f09f8384ab1bc7dfb21ab3200950bd58799c8fb5",
+        "version": "v0.30.11",
+        "versionCode": 3011
       },
       "stars": {
         "count": 22,
@@ -27012,8 +26982,8 @@
         "versionCode": 552
       },
       "stars": {
-        "count": 140,
-        "fetchedAt": "2026-12-22T13:56:40.479Z",
+        "count": 139,
+        "fetchedAt": "2026-12-24T00:11:21.184Z",
         "fullName": "VeryBaaad/ZNNext",
         "repositoryId": 1348255159,
         "verified": "self"
