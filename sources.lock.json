@@ -12459,8 +12459,8 @@
         "versionCode": 109
       },
       "stars": {
-        "count": 1,
-        "fetchedAt": "2026-11-16T12:15:03.847Z",
+        "count": 2,
+        "fetchedAt": "2026-12-25T18:17:24.775Z",
         "fullName": "gohj99/galaxy_watch_nfc_provide",
         "repositoryId": 1457795971,
         "verified": "self"
@@ -12584,8 +12584,8 @@
         "versionCode": 10003
       },
       "stars": {
-        "count": 3,
-        "fetchedAt": "2026-11-22T02:12:05.308Z",
+        "count": 4,
+        "fetchedAt": "2026-12-25T18:17:24.775Z",
         "fullName": "kingsznhone/genshin-bootanimation",
         "repositoryId": 1443473635,
         "verified": "self"
@@ -16111,17 +16111,48 @@
       "fullName": "ahsaboy/magisk-netbird",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-24T17:02:17.005Z",
-        "lastSuccessAt": "2026-12-24T17:02:17.005Z",
+        "lastAttemptAt": "2026-12-25T18:17:24.775Z",
+        "lastSuccessAt": "2026-12-25T18:17:24.775Z",
         "message": null,
         "status": "ok"
       },
       "id": "magisk-netbird",
       "installationId": 171209105,
-      "maxStableVersionCode": 10509,
-      "maxVersionCode": 10509,
+      "maxStableVersionCode": 10510,
+      "maxVersionCode": 10510,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:9367f772b5c254c8e79907b13b8dc3f5a56411e0243c458ad6fc56a39011a3f1",
+            "id": 942057472,
+            "name": "magisk-netbird-10510-v1.5.10-0.85.2.zip",
+            "sha256": "9367f772b5c254c8e79907b13b8dc3f5a56411e0243c458ad6fc56a39011a3f1",
+            "size": 3801132,
+            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.10/magisk-netbird-10510-v1.5.10-0.85.2.zip"
+          },
+          "body": "## v1.5.10 — NetBird v0.85.2\n- Fixed v1.5.9 automation regressions: screen duration tokens are isolated per rule, duration conditions work as levels under all-match for later peer events, range + screen state triggers on state changes inside the window, stale peer snapshots rebuild a baseline after gaps/reboots, per-rule range state handles re-enabling/new rules/restarts, unknown screen reads preserve elapsed time, and rule edits/toggles reset per-rule timers.\n- Extended schedule tolerances for long screen durations, stopped any-match schedules from hiding lower-priority peer/screen events inside their tolerance window, added a timeout to dumpsys reads, and broadened window fallback matching.\n- 修复 v1.5.9 自动化回归：屏幕时长 token 按规则隔离，全部满足模式下持续时间作为状态条件支持后续 Peer 事件，时间范围 + 屏幕状态支持窗口内状态变化触发；过期 Peer 快照在间隔/重启后重建基准，时间范围状态按规则保存以支持重新启用/新建规则/重启，屏幕读取未知时保留已累计时长，规则编辑与启停会重置对应计时。\n- 为长时间屏幕条件扩展日程容忍窗口，修复任一满足模式在容忍窗口内屏蔽低优先级 Peer/屏幕事件的问题；dumpsys 读取增加超时并放宽 window 回退匹配。\n",
+          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.10",
+          "immutable": true,
+          "name": "v1.5.10",
+          "prerelease": false,
+          "prop": {
+            "author": "ahsaboy",
+            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
+            "id": "magisk-netbird",
+            "minMagisk": "20400",
+            "name": "Magisk NetBird",
+            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
+            "version": "v1.5.10-0.85.2",
+            "versionCode": "10510"
+          },
+          "publishedAt": "2026-12-25T18:17:04Z",
+          "releaseId": 497596242,
+          "tag": "v1.5.10",
+          "tagCommit": "829d902c5166e742f869cb7370dba76d034c4a89",
+          "version": "v1.5.10-0.85.2",
+          "versionCode": 10510
+        },
         {
           "asset": {
             "digest": "sha256:68ead5bb10935386a7c62014a7794b087971687e775f5cb2cf940667325228a5",
@@ -16400,37 +16431,6 @@
           "tagCommit": "20d9d60d9a017eaa20373119061366b363407cd5",
           "version": "v1.5.1-0.83.2",
           "versionCode": 10501
-        },
-        {
-          "asset": {
-            "digest": "sha256:56f9bdb3b14052b0edb331d003161957abd188753a64fb109f4a35a3557abab1",
-            "id": 770194062,
-            "name": "magisk-netbird-10500-v1.5.0-0.83.1.zip",
-            "sha256": "56f9bdb3b14052b0edb331d003161957abd188753a64fb109f4a35a3557abab1",
-            "size": 49143265,
-            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.0/magisk-netbird-10500-v1.5.0-0.83.1.zip"
-          },
-          "body": "## v1.5.0 — NetBird v0.83.1\n- Added opt-in Android DNS interception for the default network, with a WebUI switch and `netbird.service dns on|off|status|check`. The bundled helper sends peer, custom-zone, and match-domain queries to NetBird, and falls back to the original resolver for names NetBird does not own. DNS interception remains off by default. ([PR #4](https://github.com/ahsaboy/magisk-netbird/pull/4))\n- Added IPv4/IPv6 DNS handling, VPN-aware routing, health-based fallback, and ownership-tracked firewall cleanup. Encrypted DNS and non-default networks remain outside the interception scope. ([PR #4](https://github.com/ahsaboy/magisk-netbird/pull/4))\n- Updated the bundled official NetBird client to v0.83.1 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- 新增默认关闭的 Android DNS 接管功能，可通过 WebUI 开关或 `netbird.service dns on|off|status|check` 控制。随包提供的 helper 会将 Peer、自定义区域和匹配域名查询交给 NetBird；NetBird 不负责的名称则回退到原解析器。([PR #4](https://github.com/ahsaboy/magisk-netbird/pull/4))\n- 新增 IPv4/IPv6 DNS 处理、兼顾 VPN 的路由、健康检查回退及按归属清理防火墙规则；加密 DNS 和非默认网络不在接管范围内。([PR #4](https://github.com/ahsaboy/magisk-netbird/pull/4))\n- 更新官方 NetBird 客户端至 v0.83.1，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。\n",
-          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.0",
-          "immutable": true,
-          "name": "v1.5.0",
-          "prerelease": false,
-          "prop": {
-            "author": "ahsaboy",
-            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
-            "id": "magisk-netbird",
-            "minMagisk": "20400",
-            "name": "Magisk NetBird",
-            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-            "version": "v1.5.0-0.83.1",
-            "versionCode": "10500"
-          },
-          "publishedAt": "2026-11-20T02:54:16Z",
-          "releaseId": 452210626,
-          "tag": "v1.5.0",
-          "tagCommit": "03ee01371d4a28f3cc6ecfadccc5ca2d8b373710",
-          "version": "v1.5.0-0.83.1",
-          "versionCode": 10500
         }
       ],
       "repositoryId": 1274372941,
@@ -16586,21 +16586,25 @@
         "496388249": {
           "checkedAt": "2026-12-24T17:02:17.005Z",
           "ok": true
+        },
+        "497596242": {
+          "checkedAt": "2026-12-25T18:17:24.775Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:68ead5bb10935386a7c62014a7794b087971687e775f5cb2cf940667325228a5",
-          "id": 935703323,
-          "name": "magisk-netbird-10509-v1.5.9-0.85.2.zip",
-          "sha256": "68ead5bb10935386a7c62014a7794b087971687e775f5cb2cf940667325228a5",
-          "size": 3799982,
-          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.9/magisk-netbird-10509-v1.5.9-0.85.2.zip"
+          "digest": "sha256:9367f772b5c254c8e79907b13b8dc3f5a56411e0243c458ad6fc56a39011a3f1",
+          "id": 942057472,
+          "name": "magisk-netbird-10510-v1.5.10-0.85.2.zip",
+          "sha256": "9367f772b5c254c8e79907b13b8dc3f5a56411e0243c458ad6fc56a39011a3f1",
+          "size": 3801132,
+          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.10/magisk-netbird-10510-v1.5.10-0.85.2.zip"
         },
-        "body": "## v1.5.9 — NetBird v0.85.2\n- Added screen-state automation conditions (screen on/off and sustained duration) plus time-range conditions that support crossing midnight. Screen detection falls back through dumpsys power, window policy and deviceidle; rules are evaluated by priority (time → screen → peer) and only query lower-priority sources when needed, with screen durations accumulated only inside their time window.\n- Updated the WebUI automation editor with time-range and screen controls, duration units and clearer hints.\n- 自动化新增熄屏/亮屏及持续时长条件，并新增支持跨午夜的时间范围条件；屏幕检测按 dumpsys power → window policy → deviceidle 回退。规则按“时间 → 屏幕 → Peer”优先级短路评估、按需查询，屏幕持续时长仅在时间窗内累计。\n- WebUI 自动化编辑器新增时间范围与屏幕条件控件、时长单位和提示。\n",
-        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.9",
+        "body": "## v1.5.10 — NetBird v0.85.2\n- Fixed v1.5.9 automation regressions: screen duration tokens are isolated per rule, duration conditions work as levels under all-match for later peer events, range + screen state triggers on state changes inside the window, stale peer snapshots rebuild a baseline after gaps/reboots, per-rule range state handles re-enabling/new rules/restarts, unknown screen reads preserve elapsed time, and rule edits/toggles reset per-rule timers.\n- Extended schedule tolerances for long screen durations, stopped any-match schedules from hiding lower-priority peer/screen events inside their tolerance window, added a timeout to dumpsys reads, and broadened window fallback matching.\n- 修复 v1.5.9 自动化回归：屏幕时长 token 按规则隔离，全部满足模式下持续时间作为状态条件支持后续 Peer 事件，时间范围 + 屏幕状态支持窗口内状态变化触发；过期 Peer 快照在间隔/重启后重建基准，时间范围状态按规则保存以支持重新启用/新建规则/重启，屏幕读取未知时保留已累计时长，规则编辑与启停会重置对应计时。\n- 为长时间屏幕条件扩展日程容忍窗口，修复任一满足模式在容忍窗口内屏蔽低优先级 Peer/屏幕事件的问题；dumpsys 读取增加超时并放宽 window 回退匹配。\n",
+        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.10",
         "immutable": true,
-        "name": "v1.5.9",
+        "name": "v1.5.10",
         "prerelease": false,
         "prop": {
           "author": "ahsaboy",
@@ -16609,15 +16613,15 @@
           "minMagisk": "20400",
           "name": "Magisk NetBird",
           "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-          "version": "v1.5.9-0.85.2",
-          "versionCode": "10509"
+          "version": "v1.5.10-0.85.2",
+          "versionCode": "10510"
         },
-        "publishedAt": "2026-12-24T17:01:55Z",
-        "releaseId": 496388249,
-        "tag": "v1.5.9",
-        "tagCommit": "6793aeeb2fdf69408a9dbb8a98f32c6ff271ae57",
-        "version": "v1.5.9-0.85.2",
-        "versionCode": 10509
+        "publishedAt": "2026-12-25T18:17:04Z",
+        "releaseId": 497596242,
+        "tag": "v1.5.10",
+        "tagCommit": "829d902c5166e742f869cb7370dba76d034c4a89",
+        "version": "v1.5.10-0.85.2",
+        "versionCode": 10510
       },
       "stars": {
         "count": 14,
@@ -22150,8 +22154,8 @@
         "versionCode": 3029
       },
       "stars": {
-        "count": 26,
-        "fetchedAt": "2026-12-24T11:09:07.767Z",
+        "count": 28,
+        "fetchedAt": "2026-12-25T18:17:24.775Z",
         "fullName": "LIghtJUNction/ssmcp",
         "repositoryId": 1459020791,
         "verified": "self"
