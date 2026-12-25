@@ -17624,17 +17624,47 @@
       "fullName": "NetProxy-Project/NetProxy-KernelSU",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-25T15:48:34.527Z",
-        "lastSuccessAt": "2026-12-25T15:48:34.527Z",
+        "lastAttemptAt": "2026-12-25T17:06:24.600Z",
+        "lastSuccessAt": "2026-12-25T17:06:24.600Z",
         "message": null,
         "status": "ok"
       },
       "id": "netproxy",
       "installationId": 196395584,
-      "maxStableVersionCode": 1294,
-      "maxVersionCode": 1294,
+      "maxStableVersionCode": 1297,
+      "maxVersionCode": 1297,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:ebd50a139a4d7d4def999a465fbed987f3aef5ed7aadb6ff260b398ebecba6d6",
+            "id": 941743819,
+            "name": "netproxy-1297-v9.1.2.zip",
+            "sha256": "ebd50a139a4d7d4def999a465fbed987f3aef5ed7aadb6ff260b398ebecba6d6",
+            "size": 25387789,
+            "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.1.2/netproxy-1297-v9.1.2.zip"
+          },
+          "body": "## 版本 9.1.2\n\n### Windows 安装\n\n- 修复首次安装 NetProxy 时，MSI 安装程序可能报错 `2613` 并提前退出的问题。此前遇到此错误的用户可直接运行 9.1.2 安装包重试。\n\n### Android 联网\n\n- 修复部分 ColorOS 16 设备将系统默认限制误判为手动设置，导致 Google Play 无法联网的问题。支持 Google Play 服务与 Google 服务框架共享 UID 的设备，以及主用户的应用分身。\n- ColorOS 16 和 17 在 KernelSU 软重启或系统重新施加联网限制后，后台会自动复查并解除已识别的 Google 联网限制，保留用户手动设置。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/a0ba29dc6217a1cf70be0862d78ee093a327cb7b)\n\nSHA-256: `ebd50a139a4d7d4def999a465fbed987f3aef5ed7aadb6ff260b398ebecba6d6`\n",
+          "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.1.2",
+          "immutable": true,
+          "name": "v9.1.2",
+          "prerelease": false,
+          "prop": {
+            "author": "Fanju",
+            "description": "基于 sing-box 内核的透明代理工具",
+            "id": "netproxy",
+            "name": "NetProxy",
+            "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
+            "version": "v9.1.2",
+            "versionCode": "1297"
+          },
+          "publishedAt": "2026-12-25T17:06:03Z",
+          "releaseId": 497537134,
+          "tag": "v9.1.2",
+          "tagCommit": "4ff53c1931c5e17d98a7f675aa0bf5c4b6e48c14",
+          "version": "v9.1.2",
+          "versionCode": 1297
+        },
         {
           "asset": {
             "digest": "sha256:f82aac99ef9c9bb39a200ac24db76ffcd542478ddd6e5a21bceb6827e4a72be7",
@@ -17853,21 +17883,25 @@
         "497470781": {
           "checkedAt": "2026-12-25T15:48:34.527Z",
           "ok": true
+        },
+        "497537134": {
+          "checkedAt": "2026-12-25T17:06:24.600Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:f82aac99ef9c9bb39a200ac24db76ffcd542478ddd6e5a21bceb6827e4a72be7",
-          "id": 941401854,
-          "name": "netproxy-1294-v9.1.1.zip",
-          "sha256": "f82aac99ef9c9bb39a200ac24db76ffcd542478ddd6e5a21bceb6827e4a72be7",
-          "size": 25386829,
-          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.1.1/netproxy-1294-v9.1.1.zip"
+          "digest": "sha256:ebd50a139a4d7d4def999a465fbed987f3aef5ed7aadb6ff260b398ebecba6d6",
+          "id": 941743819,
+          "name": "netproxy-1297-v9.1.2.zip",
+          "sha256": "ebd50a139a4d7d4def999a465fbed987f3aef5ed7aadb6ff260b398ebecba6d6",
+          "size": 25387789,
+          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.1.2/netproxy-1297-v9.1.2.zip"
         },
-        "body": "## 版本 9.1.1\n\n### 安装与更新\n\n- Windows 修复应用内更新下载完成后无法打开安装器、权限不足导致安装回滚的问题。修复覆盖升级后缺少运行库文件、首次打开触发系统修复的问题。\n- Android 在独立任务中打开模块安装器，避免更新管理器时安装页面一并关闭。\n- 简化 Android 和 Windows 安装提示。KernelSU 模块分发失败不再影响 GitHub 正式版发布。\n\n### 管理器与设备统计\n\n- 「请求」页的空状态在搜索框下方的内容区居中，统一并收紧各页面列表底部的留白。\n- [设备统计](https://www.netproxy.store/statistics)统一展示 Android、Windows 和 Linux 数据。新增应用代理开关状态，细分核心启动失败原因，不上传应用名单或错误原文。详见[隐私政策](https://www.netproxy.store/privacy)。\n\n### 升级说明\n\n从 9.1.0 升级时，若应用内更新失败，请从[发布页](https://github.com/NetProxy-Project/NetProxy/releases/tag/v9.1.1)下载对应安装包直接覆盖安装，**无需卸载或清除数据**。Windows 运行 MSI 并确认管理员授权；Android 在 KernelSU、APatch 或 Magisk 中安装模块 ZIP。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/6ac206d5aaae6fcd5ffc2c82d42fab1904af625e)\n\nSHA-256: `f82aac99ef9c9bb39a200ac24db76ffcd542478ddd6e5a21bceb6827e4a72be7`\n",
-        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.1.1",
+        "body": "## 版本 9.1.2\n\n### Windows 安装\n\n- 修复首次安装 NetProxy 时，MSI 安装程序可能报错 `2613` 并提前退出的问题。此前遇到此错误的用户可直接运行 9.1.2 安装包重试。\n\n### Android 联网\n\n- 修复部分 ColorOS 16 设备将系统默认限制误判为手动设置，导致 Google Play 无法联网的问题。支持 Google Play 服务与 Google 服务框架共享 UID 的设备，以及主用户的应用分身。\n- ColorOS 16 和 17 在 KernelSU 软重启或系统重新施加联网限制后，后台会自动复查并解除已识别的 Google 联网限制，保留用户手动设置。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/a0ba29dc6217a1cf70be0862d78ee093a327cb7b)\n\nSHA-256: `ebd50a139a4d7d4def999a465fbed987f3aef5ed7aadb6ff260b398ebecba6d6`\n",
+        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.1.2",
         "immutable": true,
-        "name": "v9.1.1",
+        "name": "v9.1.2",
         "prerelease": false,
         "prop": {
           "author": "Fanju",
@@ -17875,19 +17909,19 @@
           "id": "netproxy",
           "name": "NetProxy",
           "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
-          "version": "v9.1.1",
-          "versionCode": "1294"
+          "version": "v9.1.2",
+          "versionCode": "1297"
         },
-        "publishedAt": "2026-12-25T15:48:10Z",
-        "releaseId": 497470781,
-        "tag": "v9.1.1",
+        "publishedAt": "2026-12-25T17:06:03Z",
+        "releaseId": 497537134,
+        "tag": "v9.1.2",
         "tagCommit": "4ff53c1931c5e17d98a7f675aa0bf5c4b6e48c14",
-        "version": "v9.1.1",
-        "versionCode": 1294
+        "version": "v9.1.2",
+        "versionCode": 1297
       },
       "stars": {
-        "count": 1586,
-        "fetchedAt": "2026-12-25T06:58:45.826Z",
+        "count": 1587,
+        "fetchedAt": "2026-12-25T17:06:24.600Z",
         "fullName": "NetProxy-Project/NetProxy",
         "repositoryId": 981411467,
         "requested": "NetProxy-Project/NetProxy",
