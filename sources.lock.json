@@ -8278,13 +8278,13 @@
       "content": {
         "blobs": {
           "README.md": "027b58b6add133e8d91560c4636b004eff068f7a",
-          "module.yaml": "bb806e84d1d9e9bcaeb334cce50c72a4ef8c7e5c"
+          "module.yaml": "ed531ebf820d560366ee6a456c5e431d38787ee9"
         },
-        "commit": "1e9fbf92dd968a0641de61732df55eff869a4e1d",
-        "fetchedAt": "2026-12-25T14:09:29.403Z",
+        "commit": "ee8812db0b4e93471958d555b6f10ea14764c06f",
+        "fetchedAt": "2026-12-25T14:18:40.678Z",
         "files": {
           "README.md": "258f6496f3f719d37e5f1ee17ae5dbba85399cc93559e56244157cd209837c3c",
-          "module.yaml": "5af89772ab37f7ac915e1b8961c1ea84c6f5c3f402d5f2a5f0b8e1b891183bce"
+          "module.yaml": "429b36b21445f00c3459ebfd17dd1b6ec4cccd59c65ca2428367eb192f56e073"
         },
         "manifestPath": "module.yaml",
         "ref": "master"
@@ -8292,20 +8292,83 @@
       "fullName": "LSPosed/AltDusB",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-25T14:09:29.403Z",
-        "lastSuccessAt": "2026-12-25T14:09:29.403Z",
+        "lastAttemptAt": "2026-12-25T14:18:40.678Z",
+        "lastSuccessAt": "2026-12-25T14:18:40.678Z",
         "message": null,
         "status": "ok"
       },
       "id": "altdusb",
       "installationId": 170198192,
-      "maxStableVersionCode": null,
-      "maxVersionCode": null,
+      "maxStableVersionCode": 39,
+      "maxVersionCode": 39,
       "prerelease": null,
-      "releases": [],
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:934254a1c21eb4b9285bd600f79c148fcb36f0bdc34f0e8cb3ff6181c5e92c5a",
+            "id": 940995938,
+            "name": "AltDusB-v0.4.1-arm64.zip",
+            "sha256": "934254a1c21eb4b9285bd600f79c148fcb36f0bdc34f0e8cb3ff6181c5e92c5a",
+            "size": 1569983,
+            "url": "https://github.com/LSPosed/AltDusB/releases/download/v0.4.1/AltDusB-v0.4.1-arm64.zip"
+          },
+          "body": "AltDusB brings optional USB rescue to KernelSU alongside TCP, vsock and Unix socket connections.\n\n- Choose **Off**, **Boot only** or **Always** for USB in the WebUI. USB is off by default.\n- Pair once over TCP to use an authorized computer offline. USB supports shell, PTY, file sync and localabstract forwarding for WebView and Chrome DevTools.\n- Keep SELinux enforcing. A dedicated relay handles connections to application sockets without granting ordinary shells new permissions.\n\n### Installation\n\nAndroid 11 or later, ARM64 and KernelSU 3.2.5 or later are required. Install the module ZIP in KernelSU Manager. If you used the original `altdb` module, disable it first and pair again under `altdusb`. Upgrading an existing AltDusB installation keeps its settings and paired hosts.\n\nUSB uses ADB AUTH without transport encryption. Use a trusted cable and host. Availability depends on vendor USB support. Sessions can disconnect while Android takes control of USB, so reconnect after enumeration.\n\n[Setup and troubleshooting](https://github.com/LSPosed/AltDusB#quick-start-tcp)\n\n**ZIP SHA-256**\n\n`934254a1c21eb4b9285bd600f79c148fcb36f0bdc34f0e8cb3ff6181c5e92c5a`\n",
+          "htmlUrl": "https://github.com/LSPosed/AltDusB/releases/tag/v0.4.1",
+          "immutable": true,
+          "name": "AltDusB v0.4.1",
+          "prerelease": false,
+          "prop": {
+            "author": "Nullptr, yujincheng08",
+            "description": "ADB over TCP, vsock, or Unix sockets with optional USB rescue",
+            "id": "altdusb",
+            "name": "AltDusB",
+            "version": "v0.4.1",
+            "versionCode": "39"
+          },
+          "publishedAt": "2026-12-25T14:18:15Z",
+          "releaseId": 497394493,
+          "tag": "v0.4.1",
+          "tagCommit": "ee8812db0b4e93471958d555b6f10ea14764c06f",
+          "version": "v0.4.1",
+          "versionCode": 39
+        }
+      ],
       "repositoryId": 1503348206,
-      "seen": {},
-      "stable": null,
+      "seen": {
+        "497394493": {
+          "checkedAt": "2026-12-25T14:18:40.678Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:934254a1c21eb4b9285bd600f79c148fcb36f0bdc34f0e8cb3ff6181c5e92c5a",
+          "id": 940995938,
+          "name": "AltDusB-v0.4.1-arm64.zip",
+          "sha256": "934254a1c21eb4b9285bd600f79c148fcb36f0bdc34f0e8cb3ff6181c5e92c5a",
+          "size": 1569983,
+          "url": "https://github.com/LSPosed/AltDusB/releases/download/v0.4.1/AltDusB-v0.4.1-arm64.zip"
+        },
+        "body": "AltDusB brings optional USB rescue to KernelSU alongside TCP, vsock and Unix socket connections.\n\n- Choose **Off**, **Boot only** or **Always** for USB in the WebUI. USB is off by default.\n- Pair once over TCP to use an authorized computer offline. USB supports shell, PTY, file sync and localabstract forwarding for WebView and Chrome DevTools.\n- Keep SELinux enforcing. A dedicated relay handles connections to application sockets without granting ordinary shells new permissions.\n\n### Installation\n\nAndroid 11 or later, ARM64 and KernelSU 3.2.5 or later are required. Install the module ZIP in KernelSU Manager. If you used the original `altdb` module, disable it first and pair again under `altdusb`. Upgrading an existing AltDusB installation keeps its settings and paired hosts.\n\nUSB uses ADB AUTH without transport encryption. Use a trusted cable and host. Availability depends on vendor USB support. Sessions can disconnect while Android takes control of USB, so reconnect after enumeration.\n\n[Setup and troubleshooting](https://github.com/LSPosed/AltDusB#quick-start-tcp)\n\n**ZIP SHA-256**\n\n`934254a1c21eb4b9285bd600f79c148fcb36f0bdc34f0e8cb3ff6181c5e92c5a`\n",
+        "htmlUrl": "https://github.com/LSPosed/AltDusB/releases/tag/v0.4.1",
+        "immutable": true,
+        "name": "AltDusB v0.4.1",
+        "prerelease": false,
+        "prop": {
+          "author": "Nullptr, yujincheng08",
+          "description": "ADB over TCP, vsock, or Unix sockets with optional USB rescue",
+          "id": "altdusb",
+          "name": "AltDusB",
+          "version": "v0.4.1",
+          "versionCode": "39"
+        },
+        "publishedAt": "2026-12-25T14:18:15Z",
+        "releaseId": 497394493,
+        "tag": "v0.4.1",
+        "tagCommit": "ee8812db0b4e93471958d555b6f10ea14764c06f",
+        "version": "v0.4.1",
+        "versionCode": 39
+      },
       "stars": {
         "count": 215,
         "fetchedAt": "2026-12-25T14:09:29.403Z",
@@ -16012,8 +16075,8 @@
         "versionCode": 255
       },
       "stars": {
-        "count": 111,
-        "fetchedAt": "2026-12-24T14:18:20.100Z",
+        "count": 112,
+        "fetchedAt": "2026-12-25T14:18:40.678Z",
         "fullName": "vincentng295/Magic_V2Ray",
         "repositoryId": 1256102852,
         "verified": "self"
