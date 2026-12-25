@@ -3075,13 +3075,13 @@
     "Clear_Rubbish": {
       "content": {
         "blobs": {
-          "MODULE_DESCRIPTION.md": "23cf660b2c158d850652e36cd7d1a1b348492dc2",
+          "MODULE_DESCRIPTION.md": "f18f71ec85158e8e8368768519883c519c2d803e",
           "module.yaml": "1784e0893fe8679fc7471ee4a07e0c5bc64a923b"
         },
-        "commit": "fe092fe52905a81d613e83cc270e9798a248a709",
-        "fetchedAt": "2026-12-23T19:34:40.521Z",
+        "commit": "810b0838c38dd230698d48bc6e5163f74e4069c3",
+        "fetchedAt": "2026-12-25T02:28:40.492Z",
         "files": {
-          "MODULE_DESCRIPTION.md": "8a8a20a6c004a34ed59909c3e598f278c7856e6eed2156f0d63f1ab878c5179e",
+          "MODULE_DESCRIPTION.md": "41a4bafca24c41f1145c0daa946fa7fe6d981a027160861075d335f967f9f2ad",
           "module.yaml": "f276a7f9a058634f677d33cda0093b134e8a179c868cc740d96bfa65b9fd5ab3"
         },
         "manifestPath": "module.yaml",
@@ -3090,8 +3090,8 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-24T02:28:21.718Z",
-        "lastSuccessAt": "2026-12-24T02:28:21.718Z",
+        "lastAttemptAt": "2026-12-25T02:28:40.492Z",
+        "lastSuccessAt": "2026-12-25T02:28:40.492Z",
         "message": null,
         "status": "ok"
       },
@@ -3529,8 +3529,8 @@
         "versionCode": 5007
       },
       "stars": {
-        "count": 43,
-        "fetchedAt": "2026-12-24T02:28:21.718Z",
+        "count": 42,
+        "fetchedAt": "2026-12-25T02:28:40.492Z",
         "fullName": "yunyu614/AutoPurge-Pro",
         "repositoryId": 1442603685,
         "verified": "self"
@@ -25295,17 +25295,47 @@
       "fullName": "XiaoTong6666/zygisk-sui",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-25T02:24:04.303Z",
-        "lastSuccessAt": "2026-12-25T02:24:04.303Z",
+        "lastAttemptAt": "2026-12-25T02:28:40.492Z",
+        "lastSuccessAt": "2026-12-25T02:28:40.492Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisk-sui",
       "installationId": 170178853,
-      "maxStableVersionCode": 619,
-      "maxVersionCode": 619,
+      "maxStableVersionCode": 620,
+      "maxVersionCode": 620,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:2a73959c6daf2d9a972805aa575f022144979b750696c8614c0529162f4f20fb",
+            "id": 938039169,
+            "name": "Sui-v13.5.4.3_620-7e28ed4-release.zip",
+            "sha256": "2a73959c6daf2d9a972805aa575f022144979b750696c8614c0529162f4f20fb",
+            "size": 1712683,
+            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v620-7e28ed4/Sui-v13.5.4.3_620-7e28ed4-release.zip"
+          },
+          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (620-7e28ed4-release)`\n- **VersionCode:** `620`\n- **Commit:** [`7e28ed4`](https://github.com/XiaoTong6666/Sui/commit/7e28ed4dfdb06790dbee0ea11d179bd950f8884d)\n- **Build time:** `2m 05s`\n- **SHA256:** `2a73959c6daf2d9a972805aa575f022144979b750696c8614c0529162f4f20fb`\n\n## Message\n\n```text\nrefactor(storage): Consolidate Sui configuration and runtime files, Meow\n\n从旧版升级后请完整冷重启一次，热更新和软重启都无法保证旧进程退出并重新生成运行状态喵（认真地竖起耳朵）\n\n原本一次设置变更要分别写入好几个标记，Supervisor可能读到不同批次的开关和请求号喵 现在由root server把ADB Root开关、后端、请求号和KernelSU no-escape一起写进/data/adb/sui/settings.conf，同一次更新共用一份快照，临时文件同步到磁盘后再原子替换，Supervisor和shell子进程只读，Native和Java都能识别LF、CRLF和CR换行喵\n\n首次迁移按已发布版本的enable_adb_root、enable_adb_root_injection和ksu_no_escape标记恢复开关，已开启时生成新请求号，旧请求和回执都不沿用，新配置写入成功才清理旧标记喵 文件格式损坏时用默认设置重建，遇到I/O读取异常则保留原文件，查询暂用默认值并拒绝基于这次读取保存修改喵（小心地收好旧配置）\n\nsui_main探测到KernelSU不支持no-escape时通过启动参数通知root server关闭该选项，写回失败只记录警告，继续启动服务喵 Supervisor读不到有效配置时跳过本轮协调，确认ADB Root关闭且请求仍匹配后清理seclabel喵\n\nSystemUI和Settings的身份信息合并到/data/adb/sui/packages，Installer写入临时文件并回读校验后再原子替换喵 Supervisor定期检查磁盘文件，发现缺失、损坏或身份不一致时停止两个server并安排重建，保留上次确认的身份用于比较，重建失败就等待重试，正常后台刷新期间仍可用有效缓存拉起服务喵\n\n每次启动前清理旧的sui_shell运行目录，生成随机路径并通过参数交给root server，省去shell_dir_name喵 root server先给授权快照的临时文件设置0644权限再原子替换，避免shell收到通知时还读不了文件喵 shell server先注册FileObserver再读sui_uids.txt，核对切换编号、每行授权和末尾记录数后才替换内存快照，这样也能分清合法的空授权和被截断的文件喵（轻轻摇了摇尾巴）\n\n保留uid_configs表结构，把快捷方式Token迁入新增的metadata表，已有的非空Token优先，只有记录缺失或值为空时才补写，回读成功才缓存并删除旧文件，拿不到Token时跳过快捷方式创建，数据库损坏重建后原Token也会丢失喵\n\n日志采集器把PID写进持有的logcat.lock，启动时清理旧logcat.pid和shell_dir_name，旧固定运行目录清理成功或确认不存在后才删除install_boot_id喵 示例脚本post-install.example.sh随模块发布，用户自己的post-install.sh仍放在数据目录喵（收好工具）\n\n```\n",
+          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v620-7e28ed4",
+          "immutable": true,
+          "name": "v13.5.4.3 (620-7e28ed4-release)",
+          "prerelease": false,
+          "prop": {
+            "author": "Sui Contributors",
+            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
+            "id": "zygisk-sui",
+            "name": "Zygisk - Sui",
+            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
+            "version": "v13.5.4.3 (620-7e28ed4-release)",
+            "versionCode": "620"
+          },
+          "publishedAt": "2026-12-25T02:28:17Z",
+          "releaseId": 496844208,
+          "tag": "v620-7e28ed4",
+          "tagCommit": "a34716de9a53fe4547dc4fbe192140646c30a3a0",
+          "version": "v13.5.4.3 (620-7e28ed4-release)",
+          "versionCode": 620
+        },
         {
           "asset": {
             "digest": "sha256:873ccf685d4bcc82e5da1852231f7f6f518e66be8b351bf71fd844e4fb80f667",
@@ -25575,36 +25605,6 @@
           "tagCommit": "b2e3f30d29a69c3772e583dc0f6e7959e483946e",
           "version": "v13.5.4.3 (607-d550a7b-release)",
           "versionCode": 607
-        },
-        {
-          "asset": {
-            "digest": "sha256:536083476b773d2a533e598e68d78b4c70ac127c40c4c9da11465c0ded399b3e",
-            "id": 875611214,
-            "name": "Sui-v13.5.4.3_606-d6fb8b5-release.zip",
-            "sha256": "536083476b773d2a533e598e68d78b4c70ac127c40c4c9da11465c0ded399b3e",
-            "size": 1607468,
-            "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v606-d6fb8b5/Sui-v13.5.4.3_606-d6fb8b5-release.zip"
-          },
-          "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (606-d6fb8b5-release)`\n- **VersionCode:** `606`\n- **Commit:** [`d6fb8b5`](https://github.com/XiaoTong6666/Sui/commit/d6fb8b57bebaae74428bb814e388c69b4af35d6c)\n- **Build time:** `2m 36s`\n- **SHA256:** `536083476b773d2a533e598e68d78b4c70ac127c40c4c9da11465c0ded399b3e`\n\n## Message\n\n```text\nfix(server): upgrade HiddenApi and retain package service fallback, Meow\n\n升级 HiddenApi compat/stub 到 JitPack 1b018df，适配 Android 17 的 PackageManager 和 UserManager 接口。\n\n将 compileSdk 提升到 37.2，满足新依赖的 AAR 元数据要求，保持 targetSdk 与最低系统版本不变。\n\n保留通过 ServiceManager 重新获取 PackageManager Binder 的回退逻辑，避免失效 Binder 被误判为应用列表为空。\n\n```\n",
-          "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v606-d6fb8b5",
-          "immutable": true,
-          "name": "v13.5.4.3 (606-d6fb8b5-release)",
-          "prerelease": false,
-          "prop": {
-            "author": "Sui Contributors",
-            "description": "Fork by XiaoTong.\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
-            "id": "zygisk-sui",
-            "name": "Zygisk - Sui",
-            "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-            "version": "v13.5.4.3 (606-d6fb8b5-release)",
-            "versionCode": "606"
-          },
-          "publishedAt": "2026-12-13T17:27:32Z",
-          "releaseId": 480640208,
-          "tag": "v606-d6fb8b5",
-          "tagCommit": "3a471b01f5d9731a78ed7f981fdd27c3f897ca05",
-          "version": "v13.5.4.3 (606-d6fb8b5-release)",
-          "versionCode": 606
         }
       ],
       "repositoryId": 1415623276,
@@ -25804,21 +25804,25 @@
         "496011166": {
           "checkedAt": "2026-12-24T11:18:37.607Z",
           "ok": true
+        },
+        "496844208": {
+          "checkedAt": "2026-12-25T02:28:40.492Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:873ccf685d4bcc82e5da1852231f7f6f518e66be8b351bf71fd844e4fb80f667",
-          "id": 934070435,
-          "name": "Sui-v13.5.4.3_619-51e13db-release.zip",
-          "sha256": "873ccf685d4bcc82e5da1852231f7f6f518e66be8b351bf71fd844e4fb80f667",
-          "size": 1706887,
-          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v619-51e13db/Sui-v13.5.4.3_619-51e13db-release.zip"
+          "digest": "sha256:2a73959c6daf2d9a972805aa575f022144979b750696c8614c0529162f4f20fb",
+          "id": 938039169,
+          "name": "Sui-v13.5.4.3_620-7e28ed4-release.zip",
+          "sha256": "2a73959c6daf2d9a972805aa575f022144979b750696c8614c0529162f4f20fb",
+          "size": 1712683,
+          "url": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v620-7e28ed4/Sui-v13.5.4.3_620-7e28ed4-release.zip"
         },
-        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (619-51e13db-release)`\n- **VersionCode:** `619`\n- **Commit:** [`51e13db`](https://github.com/XiaoTong6666/Sui/commit/51e13dbea5aececfb824d76fd7c2d95f2c9e9968)\n- **Build time:** `3m 16s`\n- **SHA256:** `873ccf685d4bcc82e5da1852231f7f6f518e66be8b351bf71fd844e4fb80f667`\n\n## Message\n\n```text\nbuild(deps): bump core from 1.19.1 to 1.20.0 (#169)\n\n* build(deps): bump core from 1.19.1 to 1.20.0\n\nBumps `core` from 1.19.1 to 1.20.0.\n\nUpdates `androidx.core:core` from 1.19.1 to 1.20.0\n\nUpdates `androidx.core:core-ktx` from 1.19.1 to 1.20.0\n\n---\nupdated-dependencies:\n- dependency-name: androidx.core:core\n  dependency-version: 1.20.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n- dependency-name: androidx.core:core-ktx\n  dependency-version: 1.20.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\n\n* fix(ui): preserve api 23 with androidx core 1.20.0\n\nmeow\n\n* fix(module): preserve api 23 with androidx core 1.20.0\n\nmeow\n\n---------\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: XiaoTong6666 <xiaotong6666666666@gmail.com>\n```\n",
-        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v619-51e13db",
+        "body": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (620-7e28ed4-release)`\n- **VersionCode:** `620`\n- **Commit:** [`7e28ed4`](https://github.com/XiaoTong6666/Sui/commit/7e28ed4dfdb06790dbee0ea11d179bd950f8884d)\n- **Build time:** `2m 05s`\n- **SHA256:** `2a73959c6daf2d9a972805aa575f022144979b750696c8614c0529162f4f20fb`\n\n## Message\n\n```text\nrefactor(storage): Consolidate Sui configuration and runtime files, Meow\n\n从旧版升级后请完整冷重启一次，热更新和软重启都无法保证旧进程退出并重新生成运行状态喵（认真地竖起耳朵）\n\n原本一次设置变更要分别写入好几个标记，Supervisor可能读到不同批次的开关和请求号喵 现在由root server把ADB Root开关、后端、请求号和KernelSU no-escape一起写进/data/adb/sui/settings.conf，同一次更新共用一份快照，临时文件同步到磁盘后再原子替换，Supervisor和shell子进程只读，Native和Java都能识别LF、CRLF和CR换行喵\n\n首次迁移按已发布版本的enable_adb_root、enable_adb_root_injection和ksu_no_escape标记恢复开关，已开启时生成新请求号，旧请求和回执都不沿用，新配置写入成功才清理旧标记喵 文件格式损坏时用默认设置重建，遇到I/O读取异常则保留原文件，查询暂用默认值并拒绝基于这次读取保存修改喵（小心地收好旧配置）\n\nsui_main探测到KernelSU不支持no-escape时通过启动参数通知root server关闭该选项，写回失败只记录警告，继续启动服务喵 Supervisor读不到有效配置时跳过本轮协调，确认ADB Root关闭且请求仍匹配后清理seclabel喵\n\nSystemUI和Settings的身份信息合并到/data/adb/sui/packages，Installer写入临时文件并回读校验后再原子替换喵 Supervisor定期检查磁盘文件，发现缺失、损坏或身份不一致时停止两个server并安排重建，保留上次确认的身份用于比较，重建失败就等待重试，正常后台刷新期间仍可用有效缓存拉起服务喵\n\n每次启动前清理旧的sui_shell运行目录，生成随机路径并通过参数交给root server，省去shell_dir_name喵 root server先给授权快照的临时文件设置0644权限再原子替换，避免shell收到通知时还读不了文件喵 shell server先注册FileObserver再读sui_uids.txt，核对切换编号、每行授权和末尾记录数后才替换内存快照，这样也能分清合法的空授权和被截断的文件喵（轻轻摇了摇尾巴）\n\n保留uid_configs表结构，把快捷方式Token迁入新增的metadata表，已有的非空Token优先，只有记录缺失或值为空时才补写，回读成功才缓存并删除旧文件，拿不到Token时跳过快捷方式创建，数据库损坏重建后原Token也会丢失喵\n\n日志采集器把PID写进持有的logcat.lock，启动时清理旧logcat.pid和shell_dir_name，旧固定运行目录清理成功或确认不存在后才删除install_boot_id喵 示例脚本post-install.example.sh随模块发布，用户自己的post-install.sh仍放在数据目录喵（收好工具）\n\n```\n",
+        "htmlUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/tag/v620-7e28ed4",
         "immutable": true,
-        "name": "v13.5.4.3 (619-51e13db-release)",
+        "name": "v13.5.4.3 (620-7e28ed4-release)",
         "prerelease": false,
         "prop": {
           "author": "Sui Contributors",
@@ -25826,15 +25830,15 @@
           "id": "zygisk-sui",
           "name": "Zygisk - Sui",
           "updateJson": "https://xiaotong6666.github.io/Sui/sui_zygisk.json",
-          "version": "v13.5.4.3 (619-51e13db-release)",
-          "versionCode": "619"
+          "version": "v13.5.4.3 (620-7e28ed4-release)",
+          "versionCode": "620"
         },
-        "publishedAt": "2026-12-24T11:18:05Z",
-        "releaseId": 496011166,
-        "tag": "v619-51e13db",
-        "tagCommit": "cd38e7e93e4d5b6d3b7cd15fac44353051bf81a9",
-        "version": "v13.5.4.3 (619-51e13db-release)",
-        "versionCode": 619
+        "publishedAt": "2026-12-25T02:28:17Z",
+        "releaseId": 496844208,
+        "tag": "v620-7e28ed4",
+        "tagCommit": "a34716de9a53fe4547dc4fbe192140646c30a3a0",
+        "version": "v13.5.4.3 (620-7e28ed4-release)",
+        "versionCode": 620
       },
       "stars": {
         "count": 34,
