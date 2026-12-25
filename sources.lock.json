@@ -6194,7 +6194,7 @@
     "SvcHub": {
       "content": {
         "blobs": {
-          "README.md": "5f7f4584b36580f19b81e7d583a6a817dea7f673",
+          "README.md": "1d555b2ff10411a491296cd4ac02588129c2e8e8",
           "docs/public/images/01-status.png": "2db2f05ab06ba53069ef91e0ae101cc5515f18fa",
           "docs/public/images/02-config.png": "8550997a80aea0acf12c5659b39fbd8eb7567d93",
           "docs/public/images/03-settings.png": "1188171e0c5abbd0ba4e3765fccdfc39c37ab5eb",
@@ -6205,10 +6205,10 @@
           "docs/public/images/thanks_star.gif": "fbba3e9e13bac3ee9a967fe7a07a92d73ff913be",
           "module.yaml": "4ec0ff71bec35fa7abfbdc5558ed0ecc8c56ed8e"
         },
-        "commit": "6c84e3d751e2857a0679dbc92cc695f9ee05512c",
-        "fetchedAt": "2026-12-23T13:11:07.656Z",
+        "commit": "57a99aeb65b63f4f382af436b99d709815b9615f",
+        "fetchedAt": "2026-12-25T08:18:41.016Z",
         "files": {
-          "README.md": "ca314435d7cb866640129f69937434d40205ba4dea10366f09bb44e9db92efe6",
+          "README.md": "eb9279a0ce57da850b140ff296e51921a20bfe8cea12c140d7b87a710d4c13ab",
           "docs/public/images/01-status.png": "94c580b56d04443c025bc93a820c4a242e5805743831946b30cd55d7f40a3b73",
           "docs/public/images/02-config.png": "04acd90c7456679204a357cc8cdf46b9c7e77be407f887b4fb68653c217f51b4",
           "docs/public/images/03-settings.png": "faf057f9fd4a8274346cbf9afcbf0cbb8f210c81797e44a5308d17cd5d51255e",
@@ -6225,17 +6225,47 @@
       "fullName": "LimpidMo/SvcHub",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T13:11:07.656Z",
-        "lastSuccessAt": "2026-12-23T13:11:07.656Z",
-        "message": "stable-fallback: the stable release (versionCode 16) was deleted or marked as prerelease; listing the older v1.5.2 (versionCode 15) until a release with a versionCode above 16 is published.",
+        "lastAttemptAt": "2026-12-25T08:18:41.016Z",
+        "lastSuccessAt": "2026-12-25T08:18:41.016Z",
+        "message": null,
         "status": "ok"
       },
       "id": "SvcHub",
       "installationId": 170178615,
-      "maxStableVersionCode": 16,
-      "maxVersionCode": 16,
+      "maxStableVersionCode": 17,
+      "maxVersionCode": 17,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:3d66f7ed9546670ff0b1dc2ba429fc68730041a2efdaf932513d6a65d3609315",
+            "id": 939436278,
+            "name": "SvcHub-17-1.6.1.zip",
+            "sha256": "3d66f7ed9546670ff0b1dc2ba429fc68730041a2efdaf932513d6a65d3609315",
+            "size": 200013,
+            "url": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.1/SvcHub-17-1.6.1.zip"
+          },
+          "body": "## [1.6.1] - 2026-12-25\n\n### Added\n\n- 新增搜索，可按名称、端口\n- 服务配置支持备注，展开服务时展示备注与命令内容\n- 新增页面显示设置，可隐藏 Termux 服务、命令与启停功能入口和显示服务数统计等\n\n### Changed\n\n- 配置格式优化，旧配置格式自动迁移\n- 优化页面数据读取逻辑，优化加载速度\n- 资源下载弹窗与首页优先显示本地缓存列表，静默获取资源清单有差异则更新缓存\n\n### Fixed\n\n- 修复服务配置命令无法存储管道符问题，优化命令存储\n- 修复资源下载页面卡顿，优化缓存列表的加载逻辑\n\n",
+          "htmlUrl": "https://github.com/LimpidMo/SvcHub/releases/tag/v1.6.1",
+          "immutable": true,
+          "name": "SvcHub v1.6.1",
+          "prerelease": false,
+          "prop": {
+            "author": "LimpidMo",
+            "description": "开机自启和保活 Termux 服务与二进制服务，支持多种启停策略、服务资源下载/更新和 WebUI 聚合管理",
+            "id": "SvcHub",
+            "name": "SvcHub",
+            "updateJson": "https://v6.gh-proxy.org/https://github.com/LimpidMo/SvcHub/releases/latest/download/update.json",
+            "version": "1.6.1",
+            "versionCode": "17"
+          },
+          "publishedAt": "2026-12-25T08:18:15Z",
+          "releaseId": 497098946,
+          "tag": "v1.6.1",
+          "tagCommit": "57a99aeb65b63f4f382af436b99d709815b9615f",
+          "version": "1.6.1",
+          "versionCode": 17
+        },
         {
           "asset": {
             "digest": "sha256:8b10d9a4f47d9788a269394d3dfb6fba3b955210d364da328df21a51e2372018",
@@ -6568,37 +6598,41 @@
           "code": "version-not-newer",
           "message": "versionCode 16 must exceed the highest stable versionCode (16).",
           "ok": false
+        },
+        "497098946": {
+          "checkedAt": "2026-12-25T08:18:41.016Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:8b10d9a4f47d9788a269394d3dfb6fba3b955210d364da328df21a51e2372018",
-          "id": 884613397,
-          "name": "SvcHub-15-1.5.2.zip",
-          "sha256": "8b10d9a4f47d9788a269394d3dfb6fba3b955210d364da328df21a51e2372018",
-          "size": 175529,
-          "url": "https://github.com/LimpidMo/SvcHub/releases/download/v1.5.2/SvcHub-15-1.5.2.zip"
+          "digest": "sha256:3d66f7ed9546670ff0b1dc2ba429fc68730041a2efdaf932513d6a65d3609315",
+          "id": 939436278,
+          "name": "SvcHub-17-1.6.1.zip",
+          "sha256": "3d66f7ed9546670ff0b1dc2ba429fc68730041a2efdaf932513d6a65d3609315",
+          "size": 200013,
+          "url": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.1/SvcHub-17-1.6.1.zip"
         },
-        "body": "## [1.5.2] - 2026-12-15\n### Added\n\n- 服务项支持关联并编辑配置文件：\n  - 编辑服务时从 Termux files（默认进入 home，可访问 usr 等目录）或服务目录选择文本文件\n  - 配置页与状态页（服务未启动时）均可修改保存配置文件。编辑器带行号、不换行横向滚动、搜索替换和跳转到行\n- 二进制更新配置支持排序：点击排序按钮后上下调整条目顺序\n\n### Changed\n\n- 界面优化\n  - 导航栏改为底部悬浮，图标与文字并排，下滑隐藏上滑回显，保留左右滑动切换界面\n  - 界面文字按钮改为线性图标按钮\n- 二进制更新配置导入合并为「识别并导入」单按钮：仅追加未配置的新条目，已有条目保持不动\n- 管理器 Action 执行时立即巡检一轮， Action 状态摘要信息优化输出：运行中的服务按 PID | RAM | CPU | UPTIME 输出具体值\n\n",
-        "htmlUrl": "https://github.com/LimpidMo/SvcHub/releases/tag/v1.5.2",
+        "body": "## [1.6.1] - 2026-12-25\n\n### Added\n\n- 新增搜索，可按名称、端口\n- 服务配置支持备注，展开服务时展示备注与命令内容\n- 新增页面显示设置，可隐藏 Termux 服务、命令与启停功能入口和显示服务数统计等\n\n### Changed\n\n- 配置格式优化，旧配置格式自动迁移\n- 优化页面数据读取逻辑，优化加载速度\n- 资源下载弹窗与首页优先显示本地缓存列表，静默获取资源清单有差异则更新缓存\n\n### Fixed\n\n- 修复服务配置命令无法存储管道符问题，优化命令存储\n- 修复资源下载页面卡顿，优化缓存列表的加载逻辑\n\n",
+        "htmlUrl": "https://github.com/LimpidMo/SvcHub/releases/tag/v1.6.1",
         "immutable": true,
-        "name": "SvcHub v1.5.2",
+        "name": "SvcHub v1.6.1",
         "prerelease": false,
         "prop": {
           "author": "LimpidMo",
-          "description": "开机自启和保活 Termux 服务与二进制服务，并提供定时/亮屏/ WIFI 启停服务和 WebUI 聚合管理",
+          "description": "开机自启和保活 Termux 服务与二进制服务，支持多种启停策略、服务资源下载/更新和 WebUI 聚合管理",
           "id": "SvcHub",
           "name": "SvcHub",
-          "updateJson": "https://github.com/LimpidMo/SvcHub/releases/latest/download/update.json",
-          "version": "1.5.2",
-          "versionCode": "15"
+          "updateJson": "https://v6.gh-proxy.org/https://github.com/LimpidMo/SvcHub/releases/latest/download/update.json",
+          "version": "1.6.1",
+          "versionCode": "17"
         },
-        "publishedAt": "2026-12-15T10:41:33Z",
-        "releaseId": 483056572,
-        "tag": "v1.5.2",
-        "tagCommit": "11f7e9c590f849bb51a9f72fafc868665126c5b2",
-        "version": "1.5.2",
-        "versionCode": 15
+        "publishedAt": "2026-12-25T08:18:15Z",
+        "releaseId": 497098946,
+        "tag": "v1.6.1",
+        "tagCommit": "57a99aeb65b63f4f382af436b99d709815b9615f",
+        "version": "1.6.1",
+        "versionCode": 17
       },
       "stars": {
         "count": 57,
