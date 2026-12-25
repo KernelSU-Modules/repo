@@ -16485,15 +16485,15 @@
         "blobs": {
           ".github/logo.png": "69a5399b0353886699c2ac24136ccc024acb891d",
           "README.md": "31bf751ad789c85679450580a90b8299dde84715",
-          "module.yaml": "e8aa44dd3b8f0584742886f4abcb776e765fc6bc",
+          "module.yaml": "7409790c493a0e3fab01469b4b89519212d4b5fe",
           "webui/public/mirageforge-logo.svg": "0a4386b301c4ff1c5050db5911a0b5b4f82459e5"
         },
-        "commit": "cf1d683fb7920bc62481ddccc1ece7c51fd94d44",
-        "fetchedAt": "2026-12-06T02:39:07.862Z",
+        "commit": "c46aeb272a2e743f7db737e21c11c84fb421a2a6",
+        "fetchedAt": "2026-12-25T10:56:34.731Z",
         "files": {
           ".github/logo.png": "bf87da9eba197fa767a10921920d77d783fb3dc6f1b46513975f5ea6defa1f2d",
           "README.md": "9c8f94002b66c034f09d70e25558d830007a670d7eb0440be1bbde145d874df4",
-          "module.yaml": "e84f417a435685063136750153b739ff81119024da473a63b074a8bcc7701c7f",
+          "module.yaml": "bf78edc1f94cdf9d0f7b24c336db4c793d2b506b6c586f8e9bef1b9db45db6d6",
           "webui/public/mirageforge-logo.svg": "9fe580c17fdffb567bb6233c5c3efe53a25505884d8be962f98416f576d3ba52"
         },
         "manifestPath": "module.yaml",
@@ -16502,8 +16502,8 @@
       "fullName": "jjh138792/MirageForge",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-25T05:29:37.641Z",
-        "lastSuccessAt": "2026-12-25T05:29:37.641Z",
+        "lastAttemptAt": "2026-12-25T10:56:34.731Z",
+        "lastSuccessAt": "2026-12-25T10:56:34.731Z",
         "message": null,
         "status": "ok"
       },
@@ -17144,6 +17144,13 @@
         },
         "496971032": {
           "checkedAt": "2026-12-25T05:29:37.641Z",
+          "code": "version-not-newer",
+          "ignored": true,
+          "message": "versionCode 1400 must exceed the highest overall versionCode (1400).",
+          "ok": false
+        },
+        "497229488": {
+          "checkedAt": "2026-12-25T10:56:34.731Z",
           "code": "version-not-newer",
           "ignored": true,
           "message": "versionCode 1400 must exceed the highest overall versionCode (1400).",
