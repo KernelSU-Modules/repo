@@ -20314,8 +20314,8 @@
         "versionCode": 110600702
       },
       "stars": {
-        "count": 71,
-        "fetchedAt": "2026-12-24T02:01:53.615Z",
+        "count": 72,
+        "fetchedAt": "2026-12-25T02:12:57.003Z",
         "fullName": "KyuubiRan/Shellscaled",
         "repositoryId": 1435874117,
         "verified": "self"
@@ -20960,17 +20960,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-25T01:17:01.217Z",
-        "lastSuccessAt": "2026-12-25T01:17:01.217Z",
+        "lastAttemptAt": "2026-12-25T02:12:57.003Z",
+        "lastSuccessAt": "2026-12-25T02:12:57.003Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 3027,
-      "maxVersionCode": 3027,
+      "maxStableVersionCode": 3029,
+      "maxVersionCode": 3029,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:c35c1c1c18edd525e6713332cf6167dde981366c9d1c68cf62e913623c0b2700",
+            "id": 937970897,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "c35c1c1c18edd525e6713332cf6167dde981366c9d1c68cf62e913623c0b2700",
+            "size": 6671147,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.29/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP v0.30.29\n\n## 中文\n\n- **修复 ARM64 `background-multi` 启动竞态**：合入 `tests/background-multi.py` 的 `CountingProxy.stable_count()` 稳定窗口调整（`0.6s → 1.5s`，总超时 `6s → 10s`，提交 `d2443374`），消除 ARM64 发布流水线反复命中的 `(9, 10)` 竞态。\n- **包含 v0.30.28 全部改进**：Magisk 看门狗 `supervisor_alive()` + `publisher_alive()` 双活检测、`status.json`/`service.log` 符号链接防护与持续 `partial` 120s 宽限期自愈（`8e41d481`），`receive-file` 外网 HTTPS 瞬时重试测试修复（`78dc0c50`），以及独立 `agent-hub` wasmcp 插件合约草案（`8a726497`）。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.29（versionCode 3029）。\n\n## English\n\n- **Fixed ARM64 `background-multi` startup race**: Includes the widened `CountingProxy.stable_count()` settle window (`0.6s → 1.5s`, timeout `6s → 10s`, commit `d2443374`) to eliminate the recurring `(9, 10)` race on ARM64 release builds.\n- **Includes all v0.30.28 improvements**: Magisk watchdog dual liveness (`supervisor_alive()` + `publisher_alive()`), symlink guards and rotation for `status.json`/`service.log`, sustained `partial` 120s grace-period self-healing (`8e41d481`), transient HTTPS retry hardening in `receive-file` tests (`78dc0c50`), and the standalone `agent-hub` wasmcp plugin contract draft (`8a726497`).\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.29 (versionCode 3029).\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.29",
+          "immutable": true,
+          "name": "SSMCP v0.30.29",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.30.29",
+            "versionCode": "3029"
+          },
+          "publishedAt": "2026-12-25T02:12:33Z",
+          "releaseId": 496832915,
+          "tag": "v0.30.29",
+          "tagCommit": "ec42c39c8bbab57b95972cdc24af7837fd9fbf9a",
+          "version": "v0.30.29",
+          "versionCode": 3029
+        },
         {
           "asset": {
             "digest": "sha256:b569c59a787a77a58a043a1eb92712cca4d59155995f7c2ca100a04fadb11645",
@@ -21249,37 +21280,6 @@
           "tagCommit": "f09f8384ab1bc7dfb21ab3200950bd58799c8fb5",
           "version": "v0.30.11",
           "versionCode": 3011
-        },
-        {
-          "asset": {
-            "digest": "sha256:11237128bc448eae3766ced32287d606b87a246ae3c908cf8c0ee50c3765e78e",
-            "id": 930759699,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "11237128bc448eae3766ced32287d606b87a246ae3c908cf8c0ee50c3765e78e",
-            "size": 6621988,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.9/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.30.9\n\n## 中文\n\n- Android Manager 0.2.20（32）新增本机模块流量统计：本机中继传输有效负载当月总量、上传/下载以及各配置连接标签，支持中英文、UTC 自然月和时间戳。\n- 计数基于发布端实际中继 WebSocket 二进制负载（压缩后），账号配额、运营商流量、TLS/WS控制、握手与直连 LAN 分开。\n- 私有持久化有界、原子检查点、独占写锁与正常停止限时补存；时间断层独立隔离，时钟校正/存储延迟/旧模块通过受限或不可用状态明确提示。\n- 核心 0.30.9 与普通模式发布端 0.30.9.1（14）同步构建；本机统计目前仅适用于 Root 模块发布端。\n\n## English\n\n- Android Manager 0.2.20 (32) provides month-to-date device-local relay binary payload totals, upload/download and configured connection labels in the local Root module screen, with UTC dates and bilingual labels.\n- Counts measured publisher relay WebSocket binary payload after compression, separately from account quotas, carrier data, TLS/control/handshake overhead and direct LAN.\n- Bounded private atomic checkpoints, exclusive writer lock and bounded shutdown flush; clock gaps are quarantined, and clock corrections, storage staleness and older modules are shown honestly.\n- Core 0.30.9 and non-root publisher 0.30.9.1 (14) are rebuilt together. The local traffic view currently covers the Root module publisher only.\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.9",
-          "immutable": true,
-          "name": "SSMCP v0.30.9",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.30.9",
-            "versionCode": "3009"
-          },
-          "publishedAt": "2026-12-23T22:13:23Z",
-          "releaseId": 495302554,
-          "tag": "v0.30.9",
-          "tagCommit": "4feb350720bebb809b4feaefbb8687cdda49b34e",
-          "version": "v0.30.9",
-          "versionCode": 3009
         }
       ],
       "repositoryId": 1459020791,
@@ -21803,21 +21803,25 @@
         "496793556": {
           "checkedAt": "2026-12-25T01:17:01.217Z",
           "ok": true
+        },
+        "496832915": {
+          "checkedAt": "2026-12-25T02:12:57.003Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:b569c59a787a77a58a043a1eb92712cca4d59155995f7c2ca100a04fadb11645",
-          "id": 937746977,
+          "digest": "sha256:c35c1c1c18edd525e6713332cf6167dde981366c9d1c68cf62e913623c0b2700",
+          "id": 937970897,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "b569c59a787a77a58a043a1eb92712cca4d59155995f7c2ca100a04fadb11645",
-          "size": 6670945,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.27/ssmcp-magisk-arm64.zip"
+          "sha256": "c35c1c1c18edd525e6713332cf6167dde981366c9d1c68cf62e913623c0b2700",
+          "size": 6671147,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.29/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.30.27\n\n## 中文\n\n- **修复多中继后台测试竞态**：合并 `tests/background-multi.py` 代理连接稳定等待窗口放宽修复（`f8f271d1`），消除 ARM64 发布流水线 `Exercise freshly built native binaries` 的 `(9, 10)` 竞态。\n- **集中化 `rustls` ring provider 与 Clippy 清理**：统一初始化入口并清除跨模块 Clippy 告警（`d42eca0f`）。\n- **包含 v0.30.26 全部变更**：Magisk 独立看门狗脚本 `packaging/magisk/src/ssmcp/watchdog.sh`、HTTP 挂载配置校验及文档同步。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.27（versionCode 3027）。\n\n## English\n\n- **Fixed multi-relay background test race**: Includes the widened proxy connection settle window in `tests/background-multi.py` (`f8f271d1`) to resolve the `(9, 10)` race in ARM64 release verification.\n- **Centralized `rustls` ring provider and Clippy cleanup**: Consolidated provider initialization and resolved Clippy warnings across client/proxy/tunnel modules (`d42eca0f`).\n- **Includes all v0.30.26 changes**: Standalone Magisk `watchdog.sh`, HTTP mount config validation, and documentation updates.\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.27 (versionCode 3027).\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.27",
+        "body": "# SSMCP v0.30.29\n\n## 中文\n\n- **修复 ARM64 `background-multi` 启动竞态**：合入 `tests/background-multi.py` 的 `CountingProxy.stable_count()` 稳定窗口调整（`0.6s → 1.5s`，总超时 `6s → 10s`，提交 `d2443374`），消除 ARM64 发布流水线反复命中的 `(9, 10)` 竞态。\n- **包含 v0.30.28 全部改进**：Magisk 看门狗 `supervisor_alive()` + `publisher_alive()` 双活检测、`status.json`/`service.log` 符号链接防护与持续 `partial` 120s 宽限期自愈（`8e41d481`），`receive-file` 外网 HTTPS 瞬时重试测试修复（`78dc0c50`），以及独立 `agent-hub` wasmcp 插件合约草案（`8a726497`）。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.29（versionCode 3029）。\n\n## English\n\n- **Fixed ARM64 `background-multi` startup race**: Includes the widened `CountingProxy.stable_count()` settle window (`0.6s → 1.5s`, timeout `6s → 10s`, commit `d2443374`) to eliminate the recurring `(9, 10)` race on ARM64 release builds.\n- **Includes all v0.30.28 improvements**: Magisk watchdog dual liveness (`supervisor_alive()` + `publisher_alive()`), symlink guards and rotation for `status.json`/`service.log`, sustained `partial` 120s grace-period self-healing (`8e41d481`), transient HTTPS retry hardening in `receive-file` tests (`78dc0c50`), and the standalone `agent-hub` wasmcp plugin contract draft (`8a726497`).\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.29 (versionCode 3029).\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.29",
         "immutable": true,
-        "name": "SSMCP v0.30.27",
+        "name": "SSMCP v0.30.29",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -21826,15 +21830,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.27",
-          "versionCode": "3027"
+          "version": "v0.30.29",
+          "versionCode": "3029"
         },
-        "publishedAt": "2026-12-25T01:16:55Z",
-        "releaseId": 496793556,
-        "tag": "v0.30.27",
-        "tagCommit": "327c2380aa25a44394551605642bad66bcb3a831",
-        "version": "v0.30.27",
-        "versionCode": 3027
+        "publishedAt": "2026-12-25T02:12:33Z",
+        "releaseId": 496832915,
+        "tag": "v0.30.29",
+        "tagCommit": "ec42c39c8bbab57b95972cdc24af7837fd9fbf9a",
+        "version": "v0.30.29",
+        "versionCode": 3029
       },
       "stars": {
         "count": 26,
