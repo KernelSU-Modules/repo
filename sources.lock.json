@@ -2737,8 +2737,8 @@
         "versionCode": 44
       },
       "stars": {
-        "count": 48,
-        "fetchedAt": "2026-12-24T12:59:59.403Z",
+        "count": 51,
+        "fetchedAt": "2026-12-25T13:21:09.313Z",
         "fullName": "f1owkang/CRecordEvolution",
         "repositoryId": 678049636,
         "verified": "self"
@@ -4432,8 +4432,8 @@
         "versionCode": 67
       },
       "stars": {
-        "count": 39,
-        "fetchedAt": "2026-12-23T02:10:34.222Z",
+        "count": 40,
+        "fetchedAt": "2026-12-25T13:21:09.313Z",
         "fullName": "starlifezzz/Logd_Disabler_ColorOS16",
         "repositoryId": 1214139400,
         "verified": "self"
@@ -17499,14 +17499,14 @@
     "netproxy": {
       "content": {
         "blobs": {
-          ".github/kernelsu/README.md": "67776c5cc10f49da7c3019f8181aa01f00bc4329",
+          ".github/kernelsu/README.md": "d48d3f8b3af5ab826fdf839abf46ced661b9d9af",
           ".github/kernelsu/icon.png": "254e22882aebd2be8cc7fb43add4c500edaf8bf9",
           "module.yaml": "d17f3f7fc209af5f50a1347399ea28bb3d049a1f"
         },
-        "commit": "f07fb563d9e3f199a2f1a621d4f67a656a679341",
-        "fetchedAt": "2026-12-23T06:36:46.988Z",
+        "commit": "4ff53c1931c5e17d98a7f675aa0bf5c4b6e48c14",
+        "fetchedAt": "2026-12-25T13:21:09.313Z",
         "files": {
-          ".github/kernelsu/README.md": "373f9d4229424cb3fad0663b7d3a8d692723a832505e81ec469622090bfdf042",
+          ".github/kernelsu/README.md": "ee514bd7cd47df71703127a8cd5eaf3dd5398b1136e389ed10acb8a818f7af4a",
           ".github/kernelsu/icon.png": "4bef947f9024d913659019df00d0345166417ee42c06e16877adc7899f4874c0",
           "module.yaml": "76689468b539aca5ac3c83d9e8384735c3a6874338abb6bb6ba26e288b755164"
         },
@@ -17516,17 +17516,47 @@
       "fullName": "NetProxy-Project/NetProxy-KernelSU",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T06:36:46.988Z",
-        "lastSuccessAt": "2026-12-23T06:36:46.988Z",
+        "lastAttemptAt": "2026-12-25T13:21:09.313Z",
+        "lastSuccessAt": "2026-12-25T13:21:09.313Z",
         "message": null,
         "status": "ok"
       },
       "id": "netproxy",
       "installationId": 196395584,
-      "maxStableVersionCode": 1234,
-      "maxVersionCode": 1234,
+      "maxStableVersionCode": 1286,
+      "maxVersionCode": 1286,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:f00833d58a3c0c801140fe8bd52794d8d49db546cba3a01930d1bd4cb4de7624",
+            "id": 940736287,
+            "name": "netproxy-1286-v9.1.0.zip",
+            "sha256": "f00833d58a3c0c801140fe8bd52794d8d49db546cba3a01930d1bd4cb4de7624",
+            "size": 25390495,
+            "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.1.0/netproxy-1286-v9.1.0.zip"
+          },
+          "body": "## 版本 9.1.0\n\n### 请求与流量统计\n\n- Android、Windows、Linux 和 Web 面板新增「设置 → 网络活动」。在「请求」中搜索活动或已关闭的连接，查看匹配规则、出站和代理链，支持断开单条或全部活动连接。\n- 「流量统计」支持按日、周、月查看用量，按应用、域名或节点查看排行。默认开启，记录仅保存在运行后台的设备上，保留当月及前两个月。可在右上角菜单关闭统计或清空记录。\n\n### 平台与入站\n\n- Windows 和 Linux 新增应用代理黑白名单、进程分流和 Wi-Fi 网络匹配。支持显示应用图标，Windows 可搜索已保存的 Wi-Fi。\n- Linux 新增 RPM 安装包和实验性 eBPF 入站，默认仍为 TUN。Android 和 Linux 可在入站设置中开启或关闭 TUN 自动重定向。\n- Windows 安装器支持中文，修复覆盖更新时误报需要重启的问题。窗口标题栏和边框跟随主题，Linux 支持拖动顶栏空白区域。\n- 移除系统托盘。关闭窗口即退出管理器，后台和代理继续运行。\n\n### 安装与更新\n\n- 三个平台更新时自动保留数据。修复 Android 保留数据升级时卡在配置校验的问题，模块包文件名新增 `_android_arm64.zip` 后缀。\n- 「设置 → 服务与更新」集中管理开机自启、客户端连接和服务端 API，支持单独恢复配置或清除全部数据。**清除全部数据会删除节点和订阅，重置管理地址和密钥，并断开远程连接。**\n- 支持选择正式版或测试版通道。原生管理器下载并校验安装包后交给系统安装；Android 尝试调用 KernelSU、APatch 或 Magisk，跳转失败时可手动安装下载目录中的 ZIP。Web 面板提供发布页入口。\n\n### 日常体验\n\n- 代理页优先显示内核已有延迟，嵌套策略组共享测速结果，跳过拦截出站。\n- 加快 Web 首屏加载，减少仪表盘流量图的动画开销。修复部分设备不显示内网 IP、快速双击资源卡片闪退的问题。\n- 优化 JSON 编辑器补全提示，长按全选和 Ctrl+A 均保留当前阅读位置。\n\n### 升级说明\n\n- 从 9.0.0 可直接升级，建议先[备份配置和资源](https://www.netproxy.store/guide/maintenance)。三端统一使用 sing-box `v1.15.0-beta.6-reF1nd`，支持 Tailscale，不包含独立 WireGuard 端点。使用该端点的自定义配置请先调整。\n- 自动迁移路由解析字段 `match_only` → `route_only` 和 eBPF 共享入站字段 `default_interface` → `allow_default_upstream_interface`。已有 `route` 缺少 `find_process` 时补为 `true`，保留显式设置的 `false`。\n- 全新安装或重置主配置时，三端的 Service API 和 Clash API 默认密钥统一为 `NETPROXY`。保留配置升级不会替换已有密钥。\n- 请同步更新管理器与后台。第三方客户端将 `/android/apps` 和 `/android/icons/{key}` 改为 `/apps` 和 `/apps/icons/{key}`，使用 `identifier` 匹配应用。详见 [API 文档](https://www.netproxy.store/api/)。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/4c1b94d5e6c857a7990b9e1d667deae6226ed8de)\n\nSHA-256: `f00833d58a3c0c801140fe8bd52794d8d49db546cba3a01930d1bd4cb4de7624`\n",
+          "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.1.0",
+          "immutable": true,
+          "name": "v9.1.0",
+          "prerelease": false,
+          "prop": {
+            "author": "Fanju",
+            "description": "基于 sing-box 内核的透明代理工具",
+            "id": "netproxy",
+            "name": "NetProxy",
+            "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
+            "version": "v9.1.0",
+            "versionCode": "1286"
+          },
+          "publishedAt": "2026-12-25T13:20:42Z",
+          "releaseId": 497345549,
+          "tag": "v9.1.0",
+          "tagCommit": "4ff53c1931c5e17d98a7f675aa0bf5c4b6e48c14",
+          "version": "v9.1.0",
+          "versionCode": 1286
+        },
         {
           "asset": {
             "digest": "sha256:8807c57250a38b0c8bce2e50af251d2a6695a757f3df2beaf4e9ca644cf48374",
@@ -17677,21 +17707,25 @@
         "492908819": {
           "checkedAt": "2026-12-23T06:36:46.988Z",
           "ok": true
+        },
+        "497345549": {
+          "checkedAt": "2026-12-25T13:21:09.313Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:8807c57250a38b0c8bce2e50af251d2a6695a757f3df2beaf4e9ca644cf48374",
-          "id": 921842699,
-          "name": "netproxy-1234-v9.0.0.zip",
-          "sha256": "8807c57250a38b0c8bce2e50af251d2a6695a757f3df2beaf4e9ca644cf48374",
-          "size": 24250772,
-          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.0.0/netproxy-1234-v9.0.0.zip"
+          "digest": "sha256:f00833d58a3c0c801140fe8bd52794d8d49db546cba3a01930d1bd4cb4de7624",
+          "id": 940736287,
+          "name": "netproxy-1286-v9.1.0.zip",
+          "sha256": "f00833d58a3c0c801140fe8bd52794d8d49db546cba3a01930d1bd4cb4de7624",
+          "size": 25390495,
+          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.1.0/netproxy-1286-v9.1.0.zip"
         },
-        "body": "## 版本 9.0.0\n\n### 桌面端\n\n- 新增 Windows 11 x64 和 Linux x64 支持，分别提供 MSI 与 Debian / Ubuntu DEB 安装包。后台由 Windows 服务或 systemd 管理，桌面端使用 TUN；支持开机自启、系统托盘驻留，关闭管理器不会停止代理。\n- Windows 与 Linux 安装时可选择保留数据、重置配置并保留节点订阅，或全新安装清除数据。\n\n### 管理器与 Web\n\n- 管理器从 Android 扩展至 Windows 和 Linux；四端共用页面与主要业务逻辑，并按平台提供对应能力。桌面端不提供 eBPF、分应用代理和 Wi-Fi 策略。\n- 新增在线 Web 面板，并支持 KernelSU 模块内置 WebUI。面板直接连接设备 API；首次连接填写 API 地址和密钥，验证后保存。\n- 共享界面适配宽屏布局，统一资源详情和 JSON 编辑体验。\n\n### 模块与 API\n\n- 使用 `netproxyd` 统一管理三端后台、内核生命周期、配置和数据目录。Android 模块安装支持保留数据、仅保留节点与订阅、全新安装，并可选择是否安装管理器。\n- 管理 API 支持三端和 Web 客户端，提供 REST、SSE 与 OpenAPI 文档。API 设置统一保存在 `config/netproxy.json`；默认监听 `127.0.0.1:9090`，默认密钥为 `NETPROXY`，默认允许任意网页来源。\n- 默认入站关闭 IPv6 流量接管；这不影响 sing-box 本身使用 IPv6。设备统计扩展到桌面端，官方构建默认开启，详见[隐私政策](https://www.netproxy.store/privacy)。\n\n### 升级说明\n\n- 从 V8 或 V9 预发布版升级需要[全新安装](https://www.netproxy.store/guide/installation)。请先备份节点和订阅，再按对应平台说明移除旧版并安装 V9；V9 不迁移旧版本配置。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/937d2088618d10ca2a4c1506ff01f29a5713b833)\n\nSHA-256: `8807c57250a38b0c8bce2e50af251d2a6695a757f3df2beaf4e9ca644cf48374`\n",
-        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.0.0",
+        "body": "## 版本 9.1.0\n\n### 请求与流量统计\n\n- Android、Windows、Linux 和 Web 面板新增「设置 → 网络活动」。在「请求」中搜索活动或已关闭的连接，查看匹配规则、出站和代理链，支持断开单条或全部活动连接。\n- 「流量统计」支持按日、周、月查看用量，按应用、域名或节点查看排行。默认开启，记录仅保存在运行后台的设备上，保留当月及前两个月。可在右上角菜单关闭统计或清空记录。\n\n### 平台与入站\n\n- Windows 和 Linux 新增应用代理黑白名单、进程分流和 Wi-Fi 网络匹配。支持显示应用图标，Windows 可搜索已保存的 Wi-Fi。\n- Linux 新增 RPM 安装包和实验性 eBPF 入站，默认仍为 TUN。Android 和 Linux 可在入站设置中开启或关闭 TUN 自动重定向。\n- Windows 安装器支持中文，修复覆盖更新时误报需要重启的问题。窗口标题栏和边框跟随主题，Linux 支持拖动顶栏空白区域。\n- 移除系统托盘。关闭窗口即退出管理器，后台和代理继续运行。\n\n### 安装与更新\n\n- 三个平台更新时自动保留数据。修复 Android 保留数据升级时卡在配置校验的问题，模块包文件名新增 `_android_arm64.zip` 后缀。\n- 「设置 → 服务与更新」集中管理开机自启、客户端连接和服务端 API，支持单独恢复配置或清除全部数据。**清除全部数据会删除节点和订阅，重置管理地址和密钥，并断开远程连接。**\n- 支持选择正式版或测试版通道。原生管理器下载并校验安装包后交给系统安装；Android 尝试调用 KernelSU、APatch 或 Magisk，跳转失败时可手动安装下载目录中的 ZIP。Web 面板提供发布页入口。\n\n### 日常体验\n\n- 代理页优先显示内核已有延迟，嵌套策略组共享测速结果，跳过拦截出站。\n- 加快 Web 首屏加载，减少仪表盘流量图的动画开销。修复部分设备不显示内网 IP、快速双击资源卡片闪退的问题。\n- 优化 JSON 编辑器补全提示，长按全选和 Ctrl+A 均保留当前阅读位置。\n\n### 升级说明\n\n- 从 9.0.0 可直接升级，建议先[备份配置和资源](https://www.netproxy.store/guide/maintenance)。三端统一使用 sing-box `v1.15.0-beta.6-reF1nd`，支持 Tailscale，不包含独立 WireGuard 端点。使用该端点的自定义配置请先调整。\n- 自动迁移路由解析字段 `match_only` → `route_only` 和 eBPF 共享入站字段 `default_interface` → `allow_default_upstream_interface`。已有 `route` 缺少 `find_process` 时补为 `true`，保留显式设置的 `false`。\n- 全新安装或重置主配置时，三端的 Service API 和 Clash API 默认密钥统一为 `NETPROXY`。保留配置升级不会替换已有密钥。\n- 请同步更新管理器与后台。第三方客户端将 `/android/apps` 和 `/android/icons/{key}` 改为 `/apps` 和 `/apps/icons/{key}`，使用 `identifier` 匹配应用。详见 [API 文档](https://www.netproxy.store/api/)。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/4c1b94d5e6c857a7990b9e1d667deae6226ed8de)\n\nSHA-256: `f00833d58a3c0c801140fe8bd52794d8d49db546cba3a01930d1bd4cb4de7624`\n",
+        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.1.0",
         "immutable": true,
-        "name": "v9.0.0",
+        "name": "v9.1.0",
         "prerelease": false,
         "prop": {
           "author": "Fanju",
@@ -17699,15 +17733,15 @@
           "id": "netproxy",
           "name": "NetProxy",
           "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
-          "version": "v9.0.0",
-          "versionCode": "1234"
+          "version": "v9.1.0",
+          "versionCode": "1286"
         },
-        "publishedAt": "2026-12-22T13:40:53Z",
-        "releaseId": 492908819,
-        "tag": "v9.0.0",
-        "tagCommit": "f07fb563d9e3f199a2f1a621d4f67a656a679341",
-        "version": "v9.0.0",
-        "versionCode": 1234
+        "publishedAt": "2026-12-25T13:20:42Z",
+        "releaseId": 497345549,
+        "tag": "v9.1.0",
+        "tagCommit": "4ff53c1931c5e17d98a7f675aa0bf5c4b6e48c14",
+        "version": "v9.1.0",
+        "versionCode": 1286
       },
       "stars": {
         "count": 1586,
