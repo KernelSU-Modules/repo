@@ -1018,14 +1018,14 @@
     "COPG": {
       "content": {
         "blobs": {
-          "README.md": "0fc5978fd74ec4f80bd5a0dd50347faef02ceda2",
+          "README.md": "2be20814ec28ba3a00e89cf454c4df69c5060769",
           "module.yaml": "65c97353e48968b9871bca6f9725e725a3968f8e",
           "webroot/icon.png": "5519173a9f787695f892487d2cc1d7a51eccf8c3"
         },
-        "commit": "84770b6b79bbe4bc5a32ecbc509d4d0e0dd49c1f",
-        "fetchedAt": "2026-12-23T21:17:56.793Z",
+        "commit": "d4c28d9c226dcca55b69b576d6c8b5119e73aa73",
+        "fetchedAt": "2026-12-25T12:08:49.839Z",
         "files": {
-          "README.md": "e6256d546c9d9190a9eb8a8e869d6d92819caa50967b85094665ad18dde7762b",
+          "README.md": "33f892a8ba64f1fa5bb4a4dbe83592c27d85d4f3ee10a690d7b3f330355ce692",
           "module.yaml": "8b8a5dc946de9df87dc6dc62b320e4a1ef8c1bb64e4f1a17dbcdf0ea61c46f90",
           "webroot/icon.png": "4b6804c0f27f12f59c55c566835f2bbffd16dfab66f8415cc175bc5a09ad2e9b"
         },
@@ -1035,17 +1035,50 @@
       "fullName": "AlirezaParsi/COPG",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-23T21:17:56.793Z",
-        "lastSuccessAt": "2026-12-23T21:17:56.793Z",
+        "lastAttemptAt": "2026-12-25T12:08:49.839Z",
+        "lastSuccessAt": "2026-12-25T12:08:49.839Z",
         "message": null,
         "status": "ok"
       },
       "id": "COPG",
       "installationId": 174213522,
-      "maxStableVersionCode": 796,
-      "maxVersionCode": 796,
+      "maxStableVersionCode": 797,
+      "maxVersionCode": 797,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:7b2268ac3d4021186eb449ce7c42810186207141586db5858f1a207b58bc980c",
+            "id": 940426072,
+            "name": "COPG-v7.9.7.zip",
+            "sha256": "7b2268ac3d4021186eb449ce7c42810186207141586db5858f1a207b58bc980c",
+            "size": 12133128,
+            "url": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.7/COPG-v7.9.7.zip"
+          },
+          "body": "## COPG v7.9.7\n\n*The install window now tells you what you are really installing, modded apps stay after a reboot, and phones that got stuck at boot with COPG start again.*\n\n### New\n*   **Installer Details** (global, FREE). When you install, update or uninstall an app, the system window now shows the package name, the old and new version, if it is an upgrade, a downgrade or a reinstall, if the signature matches the installed app, which app started the install, SDK versions, size, file path and user. Green is good, red is a warning. Tap the option to choose which lines you want. Works with the standard Android installer, and with the China versions of HyperOS and ColorOS when you install or update. Other installers may show nothing. No reboot needed. Thanks to InstallerPlus for the idea.\n*   **File Dates.** Some apps recognise your phone by the dates of its system files, even after you clear their data or reinstall them. This gives the app different dates. PRO, behind the \"use at your own risk\" warning.\n*   **New banner.**\n\n### Fixes\n*   **Install Patches: modded apps stay after a reboot.** Before, Android could delete them at the next start. With Allow downgrade on, an older version of a system app, for example your launcher, stays too.\n*   **Phone stuck at boot.** On ROMs with broken DRM, often ports, the phone could hang while starting after COPG was installed.\n*   **Per-app proxy and v2rayNG.** Saving something in COPG could cut a running v2rayNG tunnel in TPROXY mode.\n*   **PRO license.** If your phone's date was once far in the future, a valid license could stay expired.\n\n---\n---\n**Build Date**: 2026-12-25 12:08:13 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)\n",
+          "htmlUrl": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.9.7",
+          "immutable": true,
+          "name": "COPG v7.9.7",
+          "prerelease": false,
+          "prop": {
+            "author": "AlirezaParsi",
+            "banner": "banner.png",
+            "description": "Advanced Android Customization & Spoofing. Website: https://vendors.copg.my",
+            "id": "COPG",
+            "minMagisk": "20.4",
+            "name": "✨ COPG SPOOF ✨",
+            "support": "https://t.me/theaosp",
+            "updateJson": "https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/JSON/update.json",
+            "version": "7.9.7",
+            "versionCode": "797"
+          },
+          "publishedAt": "2026-12-25T12:08:27Z",
+          "releaseId": 497285688,
+          "tag": "v7.9.7",
+          "tagCommit": "84770b6b79bbe4bc5a32ecbc509d4d0e0dd49c1f",
+          "version": "7.9.7",
+          "versionCode": 797
+        },
         {
           "asset": {
             "digest": "sha256:8da08d541d4f539c0d8c063ea05efddb2c2b4d8933ef33f449632da3cf2f41cd",
@@ -1563,40 +1596,44 @@
         "495244843": {
           "checkedAt": "2026-12-23T21:17:56.793Z",
           "ok": true
+        },
+        "497285688": {
+          "checkedAt": "2026-12-25T12:08:49.839Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:8da08d541d4f539c0d8c063ea05efddb2c2b4d8933ef33f449632da3cf2f41cd",
-          "id": 930507257,
-          "name": "COPG-v7.9.6.zip",
-          "sha256": "8da08d541d4f539c0d8c063ea05efddb2c2b4d8933ef33f449632da3cf2f41cd",
-          "size": 12389592,
-          "url": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.6/COPG-v7.9.6.zip"
+          "digest": "sha256:7b2268ac3d4021186eb449ce7c42810186207141586db5858f1a207b58bc980c",
+          "id": 940426072,
+          "name": "COPG-v7.9.7.zip",
+          "sha256": "7b2268ac3d4021186eb449ce7c42810186207141586db5858f1a207b58bc980c",
+          "size": 12133128,
+          "url": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.7/COPG-v7.9.7.zip"
         },
-        "body": "## COPG v7.9.6\n\n*Important update if you are on v7.9.5: many options did nothing in that version. This one fixes them, makes proxies entered by name work, and lets apps see your spoofed phone's name.*\n\n### Fixes\n*   **Options that did nothing in v7.9.5 work again.** This affected most System-Server Spoofs and several per-app options, for example screenshot unlock, Keep Overlay Windows, CorePatch and the in-app VPN hide. Device profiles, props, CPU and GPU were not affected. Reboot once after updating.\n*   **Per-app proxy: a proxy entered by name works.** Before, only a proxy entered as an IP address could connect on many phones.\n*   **Tweaks** (Do Not Disturb, auto-brightness, keep screen on, stop logging). Saving in the WebUI could crash the service behind them, and it now uses less power.\n*   **Uninstalling COPG** puts your own brightness, screen timeout, Do Not Disturb and DPI back first.\n*   **Canvas fingerprint.** A randomized seed was ignored. If you already have one, open that app and save it once after updating.\n\n### New\n*   **Phone name.** Apps on a device profile now see that phone's name instead of yours, both the device name and the Bluetooth name. The Bluetooth name needs System-Server Spoofs on. Apps on the Random profile still see your real Bluetooth name. FREE.\n*   **Spoof templates can keep exact IDs.** When you save a template you can now keep that app's IDs, instead of each app getting its own. Apps that share IDs can be linked to each other.\n\n---\n---\n**Build Date**: 2026-12-23 21:17:24 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)\n",
-        "htmlUrl": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.9.6",
+        "body": "## COPG v7.9.7\n\n*The install window now tells you what you are really installing, modded apps stay after a reboot, and phones that got stuck at boot with COPG start again.*\n\n### New\n*   **Installer Details** (global, FREE). When you install, update or uninstall an app, the system window now shows the package name, the old and new version, if it is an upgrade, a downgrade or a reinstall, if the signature matches the installed app, which app started the install, SDK versions, size, file path and user. Green is good, red is a warning. Tap the option to choose which lines you want. Works with the standard Android installer, and with the China versions of HyperOS and ColorOS when you install or update. Other installers may show nothing. No reboot needed. Thanks to InstallerPlus for the idea.\n*   **File Dates.** Some apps recognise your phone by the dates of its system files, even after you clear their data or reinstall them. This gives the app different dates. PRO, behind the \"use at your own risk\" warning.\n*   **New banner.**\n\n### Fixes\n*   **Install Patches: modded apps stay after a reboot.** Before, Android could delete them at the next start. With Allow downgrade on, an older version of a system app, for example your launcher, stays too.\n*   **Phone stuck at boot.** On ROMs with broken DRM, often ports, the phone could hang while starting after COPG was installed.\n*   **Per-app proxy and v2rayNG.** Saving something in COPG could cut a running v2rayNG tunnel in TPROXY mode.\n*   **PRO license.** If your phone's date was once far in the future, a valid license could stay expired.\n\n---\n---\n**Build Date**: 2026-12-25 12:08:13 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)\n",
+        "htmlUrl": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.9.7",
         "immutable": true,
-        "name": "COPG v7.9.6",
+        "name": "COPG v7.9.7",
         "prerelease": false,
         "prop": {
           "author": "AlirezaParsi",
           "banner": "banner.png",
-          "description": "Spoof your device for games/apps to unlock new features. Website: https://vendors.copg.my",
+          "description": "Advanced Android Customization & Spoofing. Website: https://vendors.copg.my",
           "id": "COPG",
           "minMagisk": "20.4",
           "name": "✨ COPG SPOOF ✨",
           "support": "https://t.me/theaosp",
           "updateJson": "https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/JSON/update.json",
-          "version": "7.9.6",
-          "versionCode": "796"
+          "version": "7.9.7",
+          "versionCode": "797"
         },
-        "publishedAt": "2026-12-23T21:17:27Z",
-        "releaseId": 495244843,
-        "tag": "v7.9.6",
-        "tagCommit": "a1fb5a1be28a9833ee25d403667c636f7171c441",
-        "version": "7.9.6",
-        "versionCode": 796
+        "publishedAt": "2026-12-25T12:08:27Z",
+        "releaseId": 497285688,
+        "tag": "v7.9.7",
+        "tagCommit": "84770b6b79bbe4bc5a32ecbc509d4d0e0dd49c1f",
+        "version": "7.9.7",
+        "versionCode": 797
       },
       "stars": {
         "count": 460,
