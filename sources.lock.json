@@ -4158,17 +4158,17 @@
           ".github/screenshot.png": "17ad3f569b15a306950120227f9f9766333b431d",
           ".github/sponsor/alipay.jpg": "6e2af242768ebf88ca948a2f9fd2d573cd197c6e",
           ".github/sponsor/wechat.png": "33bcdd45c8811dff22b7fd034aeaa4b7c436557c",
-          "README.md": "9945219452629e2b9ec34b66e8dad6d00e2f751c",
+          "README.md": "2c37bae7db713a8d0ff749758a25d1079a2f5a25",
           "module.yaml": "31ff875977813da51283fb8b6c6ef6ce399e0a41"
         },
-        "commit": "68055989764fb30d63a1a5d6d3ea293ba1664a75",
-        "fetchedAt": "2026-12-13T12:29:30.583Z",
+        "commit": "48879d2083a069c960405130b2685ccdfe43fcf9",
+        "fetchedAt": "2026-12-26T08:35:26.682Z",
         "files": {
           ".github/screenshot-boot.png": "f7f771266a493c509e00b5acc63e1ba68655f3ff1de6e06703e81d023f0ff9e4",
           ".github/screenshot.png": "d297b0dcaa7acc6dae1bfdd565e882d7c5e9d61401c628ccbe20eaa4fd67876d",
           ".github/sponsor/alipay.jpg": "0e3d7cca49ce06d3d3bbfec5e7983507f03e28c322dd0aae9e97182da10c5954",
           ".github/sponsor/wechat.png": "0966113dc6b3e7e5bcc046f87860f92e9edafca2cf0233bfb017edda1529cbc0",
-          "README.md": "ea493c6a0e51cb1e853b15ca9be87493c9d700a2db6228f8c054304c6fc4ebb8",
+          "README.md": "61b40a35d90cd7c15a82fdb474066c4e38663a6762fe818c70213f430f3d2116",
           "module.yaml": "99c8a1f91275a73066bd7cbd16c45823186d5158beee52e94851f896169712b3"
         },
         "manifestPath": "module.yaml",
@@ -4177,17 +4177,48 @@
       "fullName": "starlifezzz/Logd_Disabler_ColorOS16",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-13T12:29:30.583Z",
-        "lastSuccessAt": "2026-12-13T12:29:30.583Z",
+        "lastAttemptAt": "2026-12-26T08:35:26.682Z",
+        "lastSuccessAt": "2026-12-26T08:35:26.682Z",
         "message": null,
         "status": "ok"
       },
       "id": "Logd_Disabler_ColorOS16",
       "installationId": 177777871,
-      "maxStableVersionCode": 67,
-      "maxVersionCode": 67,
+      "maxStableVersionCode": 70,
+      "maxVersionCode": 70,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:f41460e89233816b159a3c00c683710966a9a5883018848dac2d5adec23242a9",
+            "id": 945352171,
+            "name": "Logd_Disabler_ColorOS16-70-v2.3.39.zip",
+            "sha256": "f41460e89233816b159a3c00c683710966a9a5883018848dac2d5adec23242a9",
+            "size": 678561,
+            "url": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/download/v2.3.39/Logd_Disabler_ColorOS16-70-v2.3.39.zip"
+          },
+          "body": "**Full Changelog**: https://github.com/starlifezzz/Logd_Disabler_ColorOS16/compare/v2.3.36...v2.3.39",
+          "htmlUrl": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/tag/v2.3.39",
+          "immutable": true,
+          "name": "v2.3.39",
+          "prerelease": false,
+          "prop": {
+            "author": "zhangchongjie",
+            "description": "基于Web UI的ColorOS系统优化模块（v2.3.39：兼容临时 root（late-load）；修复软重启重放挂载风暴；修复自动禁用后手动重新启用仍被再次禁用）",
+            "id": "Logd_Disabler_ColorOS16",
+            "name": "ColorOS 优化",
+            "updateJson": "https://raw.githubusercontent.com/starlifezzz/Logd_Disabler_ColorOS16/main/update.json",
+            "version": "v2.3.39",
+            "versionCode": "70",
+            "webui": "true"
+          },
+          "publishedAt": "2026-12-26T08:34:52Z",
+          "releaseId": 498203175,
+          "tag": "v2.3.39",
+          "tagCommit": "138ca0de7ad71feefd2ca0717cd7b5ad5a0c9cc6",
+          "version": "v2.3.39",
+          "versionCode": 70
+        },
         {
           "asset": {
             "digest": "sha256:629c10ed82bf59db06cdd2b03a14055e347b357afef9c78a5a94d147da6eda77",
@@ -4403,38 +4434,42 @@
         "480356440": {
           "checkedAt": "2026-12-13T11:51:20.291Z",
           "ok": true
+        },
+        "498203175": {
+          "checkedAt": "2026-12-26T08:35:26.682Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:629c10ed82bf59db06cdd2b03a14055e347b357afef9c78a5a94d147da6eda77",
-          "id": 874395056,
-          "name": "Logd_Disabler_ColorOS16-67-v2.3.36.zip",
-          "sha256": "629c10ed82bf59db06cdd2b03a14055e347b357afef9c78a5a94d147da6eda77",
-          "size": 668508,
-          "url": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/download/v2.3.36/Logd_Disabler_ColorOS16-67-v2.3.36.zip"
+          "digest": "sha256:f41460e89233816b159a3c00c683710966a9a5883018848dac2d5adec23242a9",
+          "id": 945352171,
+          "name": "Logd_Disabler_ColorOS16-70-v2.3.39.zip",
+          "sha256": "f41460e89233816b159a3c00c683710966a9a5883018848dac2d5adec23242a9",
+          "size": 678561,
+          "url": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/download/v2.3.39/Logd_Disabler_ColorOS16-70-v2.3.39.zip"
         },
-        "body": "**Full Changelog**: https://github.com/starlifezzz/Logd_Disabler_ColorOS16/compare/v2.3.33...v2.3.36",
-        "htmlUrl": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/tag/v2.3.36",
+        "body": "**Full Changelog**: https://github.com/starlifezzz/Logd_Disabler_ColorOS16/compare/v2.3.36...v2.3.39",
+        "htmlUrl": "https://github.com/starlifezzz/Logd_Disabler_ColorOS16/releases/tag/v2.3.39",
         "immutable": true,
-        "name": "v2.3.36",
+        "name": "v2.3.39",
         "prerelease": false,
         "prop": {
           "author": "zhangchongjie",
-          "description": "基于Web UI的ColorOS系统优化模块（v2.3.36：去温控改为中和 Oplus 档位表，温度门槛放宽到 gear9）",
+          "description": "基于Web UI的ColorOS系统优化模块（v2.3.39：兼容临时 root（late-load）；修复软重启重放挂载风暴；修复自动禁用后手动重新启用仍被再次禁用）",
           "id": "Logd_Disabler_ColorOS16",
           "name": "ColorOS 优化",
           "updateJson": "https://raw.githubusercontent.com/starlifezzz/Logd_Disabler_ColorOS16/main/update.json",
-          "version": "v2.3.36",
-          "versionCode": "67",
+          "version": "v2.3.39",
+          "versionCode": "70",
           "webui": "true"
         },
-        "publishedAt": "2026-12-13T11:50:46Z",
-        "releaseId": 480356440,
-        "tag": "v2.3.36",
-        "tagCommit": "d00c02a69e17e9b983db0dd5144c9045815e5953",
-        "version": "v2.3.36",
-        "versionCode": 67
+        "publishedAt": "2026-12-26T08:34:52Z",
+        "releaseId": 498203175,
+        "tag": "v2.3.39",
+        "tagCommit": "138ca0de7ad71feefd2ca0717cd7b5ad5a0c9cc6",
+        "version": "v2.3.39",
+        "versionCode": 70
       },
       "stars": {
         "count": 40,
@@ -8276,8 +8311,8 @@
         "versionCode": 35
       },
       "stars": {
-        "count": 154,
-        "fetchedAt": "2026-12-25T08:16:07.515Z",
+        "count": 155,
+        "fetchedAt": "2026-12-26T08:35:26.682Z",
         "fullName": "Dr-TSNG/altdb",
         "repositoryId": 1368146952,
         "verified": "self"
