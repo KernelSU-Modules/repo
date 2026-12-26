@@ -21393,17 +21393,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-26T12:10:20.688Z",
-        "lastSuccessAt": "2026-12-26T12:10:20.688Z",
+        "lastAttemptAt": "2026-12-26T12:28:49.286Z",
+        "lastSuccessAt": "2026-12-26T12:28:49.286Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 3046,
-      "maxVersionCode": 3046,
+      "maxStableVersionCode": 3047,
+      "maxVersionCode": 3047,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:8d77a036bbdaebc80f950081e91eb82570d3c0693bcb74229dadcef1aef2ef39",
+            "id": 946339518,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "8d77a036bbdaebc80f950081e91eb82570d3c0693bcb74229dadcef1aef2ef39",
+            "size": 6729100,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.47/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP v0.30.47\n\n- Widened relay `PUBLISHER_RECONNECT_GRACE` from 30s to 120s so transient network/proxy/TUN reconnects do not prematurely drop active root sessions with HTTP 404.\n- Capped non-conflict publisher reconnect backoff (`retry_delay`) at 15s (2s -> 4s -> 8s -> 15s) while keeping the 120s HTTP 409 conflict backoff unchanged.\n- Checked `live(entry)` inside `Sessions::contains()` so expired catalog sessions are not treated as active during routing.\n- 将中继 `PUBLISHER_RECONNECT_GRACE` 从 30 秒放宽至 120 秒，并将非冲突重连退避上限从 30 秒降至 15 秒（HTTP 409 仍为 120 秒）；同时在 `Sessions::contains()` 中增加存活检查，减少因瞬时断连或过期会话误判导致的 `MCP session with server terminated`。\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.47",
+          "immutable": true,
+          "name": "v0.30.47",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.30.47",
+            "versionCode": "3047"
+          },
+          "publishedAt": "2026-12-26T12:28:40Z",
+          "releaseId": 498388990,
+          "tag": "v0.30.47",
+          "tagCommit": "04114ef6b40e96181a443f25d5301a4a661c8f14",
+          "version": "v0.30.47",
+          "versionCode": 3047
+        },
         {
           "asset": {
             "digest": "sha256:78b443cdae1d72d2465064e388099b628372ce14baf36eb4a7055afae789394c",
@@ -21682,37 +21713,6 @@
           "tagCommit": "c27248635c45ceebab14606de5a7c35f5395c0e1",
           "version": "v0.30.16",
           "versionCode": 3016
-        },
-        {
-          "asset": {
-            "digest": "sha256:ce4048483a4a2199f8334f50014996e9aa724d0bce850440d3d6787f28c6a1c8",
-            "id": 932841662,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "ce4048483a4a2199f8334f50014996e9aa724d0bce850440d3d6787f28c6a1c8",
-            "size": 6662795,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.15/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.30.15\n\n## 中文\n\n本版以正式 v0.30.14 的已审查发行树为基础，独立纳入本机 Android/Magisk WebUI 的视觉改进。服务状态卡、深浅主题、无衬线排版、图标与圆角分组、更大的触摸区域；底部首页、中继、插件、设置快捷导航保留现有页面内容，授权、确认、错误和配置编辑仍在原流程中。中英文与跟随系统主题沿用既有设置机制，不引入远程访问、权限、命令或新设备行为。\n\n统一版本：CLI/服务端/Magisk v0.30.15；Manager 0.2.26（38）；配套 Publisher 0.30.15.1（20）。Manager 和 Publisher 的新版本值仅用于本次完整发行的一致性，未新增其功能。实际更新源须由通过正式门禁后的发行资产提供。没有新增挂载权限或自动迁移。\n\n## English\n\nThis isolated visual-only release builds on the reviewed v0.30.14 release tree. The local Android/Magisk menu now has a system-style status card, light/dark neutral surfaces, sans-serif typography, icons and larger touch targets. Home, Relays, Plugins and Settings shortcuts retain existing page content and approval, confirmation, error and editing workflows. Existing Chinese/English and system theme settings are preserved; no new remote access, privileges, commands or device behavior are introduced.\n\nAligned versions: CLI/server/Magisk v0.30.15, Manager 0.2.26 (38), Publisher 0.30.15.1 (20). The companion version increments are release metadata only; new functionality is limited to the local menu. Published assets and the normal release gates determine update availability.\n\nSource provenance: v0.30.14 reviewed release commit `98cf67f7690d9ab304a699a9ec62b1a096b24919`, plus independently reviewed local-menu commit `7d0f652ae5306d4da876a0eb2eb9839cfce1cb17` and release metadata. Other rolling-main changes are outside this release.\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.15",
-          "immutable": true,
-          "name": "SSMCP v0.30.15",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.30.15",
-            "versionCode": "3015"
-          },
-          "publishedAt": "2026-12-24T06:42:31Z",
-          "releaseId": 495728503,
-          "tag": "v0.30.15",
-          "tagCommit": "3accf63561c92eb53907b89666c123e00bcf0772",
-          "version": "v0.30.15",
-          "versionCode": 3015
         }
       ],
       "repositoryId": 1459020791,
@@ -22256,21 +22256,25 @@
         "498372892": {
           "checkedAt": "2026-12-26T12:10:20.688Z",
           "ok": true
+        },
+        "498388990": {
+          "checkedAt": "2026-12-26T12:28:49.286Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:78b443cdae1d72d2465064e388099b628372ce14baf36eb4a7055afae789394c",
-          "id": 946258790,
+          "digest": "sha256:8d77a036bbdaebc80f950081e91eb82570d3c0693bcb74229dadcef1aef2ef39",
+          "id": 946339518,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "78b443cdae1d72d2465064e388099b628372ce14baf36eb4a7055afae789394c",
-          "size": 6729101,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.46/ssmcp-magisk-arm64.zip"
+          "sha256": "8d77a036bbdaebc80f950081e91eb82570d3c0693bcb74229dadcef1aef2ef39",
+          "size": 6729100,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.47/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.30.46\n\n- Added automatic interface fallback in `tunnel_connect` on Linux: when a pinned `tunnel_connect.interface` disappears or becomes unreachable (`ENODEV`, `ENETDOWN`, `ENETUNREACH`, `EHOSTUNREACH`), SSMCP automatically falls back to the lowest-metric active non-virtual default-route uplink (skipping TUN/bridge devices such as `Mihomo`/`tun*`/`docker*`) and finally to the default route so switching networks, Wi-Fi interface renames (`wlan0` -> `wlan1`), proxy node changes, or TUN toggles self-heal without stalling.\n- 修复 Linux 上 `tunnel_connect.interface` 绑定网卡消失或不可达（如 `wlan0` 变为 `wlan1`、切换网络或开关 TUN 导致 `No such device (os error 19)`）时无限重连的问题：自动回退到当前最低跃点且处于 UP 状态的非虚拟物理上行网卡（跳过 `Mihomo`/`tun*`/`docker*` 等），必要时再回退至默认路由与重新解析地址，实现自动自愈。\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.46",
+        "body": "# SSMCP v0.30.47\n\n- Widened relay `PUBLISHER_RECONNECT_GRACE` from 30s to 120s so transient network/proxy/TUN reconnects do not prematurely drop active root sessions with HTTP 404.\n- Capped non-conflict publisher reconnect backoff (`retry_delay`) at 15s (2s -> 4s -> 8s -> 15s) while keeping the 120s HTTP 409 conflict backoff unchanged.\n- Checked `live(entry)` inside `Sessions::contains()` so expired catalog sessions are not treated as active during routing.\n- 将中继 `PUBLISHER_RECONNECT_GRACE` 从 30 秒放宽至 120 秒，并将非冲突重连退避上限从 30 秒降至 15 秒（HTTP 409 仍为 120 秒）；同时在 `Sessions::contains()` 中增加存活检查，减少因瞬时断连或过期会话误判导致的 `MCP session with server terminated`。\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.47",
         "immutable": true,
-        "name": "v0.30.46",
+        "name": "v0.30.47",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -22279,15 +22283,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.46",
-          "versionCode": "3046"
+          "version": "v0.30.47",
+          "versionCode": "3047"
         },
-        "publishedAt": "2026-12-26T12:10:10Z",
-        "releaseId": 498372892,
-        "tag": "v0.30.46",
-        "tagCommit": "02e8860b0e20c12b88e15f969bd378251bc7c6b3",
-        "version": "v0.30.46",
-        "versionCode": 3046
+        "publishedAt": "2026-12-26T12:28:40Z",
+        "releaseId": 498388990,
+        "tag": "v0.30.47",
+        "tagCommit": "04114ef6b40e96181a443f25d5301a4a661c8f14",
+        "version": "v0.30.47",
+        "versionCode": 3047
       },
       "stars": {
         "count": 32,
