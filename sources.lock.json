@@ -4447,14 +4447,14 @@
     "MagicNet": {
       "content": {
         "blobs": {
-          "README.md": "caf5a8695dcd6db16906106d46b68db62a4189cb",
+          "README.md": "671444619d208c5ae74d5f63ee7de073d4e06697",
           "icon.png": "926257fcbd9316dcfe7844695071347395680fdb",
           "module.yaml": "f465bff455fc03751f2fff8d8f00b082127c0d5d"
         },
-        "commit": "19ed80be27591c323f362ec5c50dd6fe19241c1e",
-        "fetchedAt": "2026-12-25T10:10:38.282Z",
+        "commit": "a8559d773dae6b2a881f2766cc62aca51be01192",
+        "fetchedAt": "2026-12-26T00:10:49.481Z",
         "files": {
-          "README.md": "5dd3eebce22e38a94d015df9bfcc67aad3a391e2393c09ff1c061384b8001319",
+          "README.md": "f66c12ef45ae0144bcf24401a56517f05653960dab3df8093a2ff1196724ac9d",
           "icon.png": "3c34d4d23d484c3b39b56cec30a58911cb3cb01c090fb054883aa3b0dea6bf1e",
           "module.yaml": "5f9e544c585e35d408fc6484cbe95e0d74faaf923f1cb8cb2fa322da48177a48"
         },
@@ -4464,8 +4464,8 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-25T10:10:38.282Z",
-        "lastSuccessAt": "2026-12-25T10:10:38.282Z",
+        "lastAttemptAt": "2026-12-26T00:10:49.481Z",
+        "lastSuccessAt": "2026-12-26T00:10:49.481Z",
         "message": null,
         "status": "ok"
       },
@@ -20637,13 +20637,13 @@
     "sidewire": {
       "content": {
         "blobs": {
-          "README.md": "c604dac2ff1714d71b53bde15494ce8e762b3180",
+          "README.md": "734a5aa1d8ddd6bbf5b8213d10a1262434eb2b86",
           "module.yaml": "9ce18950e6cae1ae5792b61e67f042a8e78ec422"
         },
-        "commit": "a209c8a128373c6b3f9d57bdcde4af8ee98b3f49",
-        "fetchedAt": "2026-11-28T15:35:39.179Z",
+        "commit": "255712d22223cf5b4d3b3873df829fde10e6a653",
+        "fetchedAt": "2026-12-26T00:10:49.481Z",
         "files": {
-          "README.md": "7438f4b4d92e4fa91c3c16b75da01664124039bb3ce50f75bde904a153703523",
+          "README.md": "704c0d1fd7306d8162133dc4cece85319316a486b1a1fc7e9c7a6c6898af8273",
           "module.yaml": "07dff387aa3c3fe60ba1d79975ba635372e945af3dad398ffa22865e233b7c83"
         },
         "manifestPath": "module.yaml",
@@ -20652,17 +20652,47 @@
       "fullName": "mzggr0914/sidewire",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-01T08:31:20.476Z",
-        "lastSuccessAt": "2026-12-01T08:31:20.476Z",
+        "lastAttemptAt": "2026-12-26T00:10:49.481Z",
+        "lastSuccessAt": "2026-12-26T00:10:49.481Z",
         "message": null,
         "status": "ok"
       },
       "id": "sidewire",
       "installationId": 173815563,
-      "maxStableVersionCode": 38,
-      "maxVersionCode": 38,
+      "maxStableVersionCode": 39,
+      "maxVersionCode": 39,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:10ecf82bfc7562a0ed0863b03cfacd16c9caffa262cbde9c36384ee2ca34fde9",
+            "id": 943474651,
+            "name": "SideWire-KernelSU-v1.3.0-arm64.zip",
+            "sha256": "10ecf82bfc7562a0ed0863b03cfacd16c9caffa262cbde9c36384ee2ca34fde9",
+            "size": 1257861,
+            "url": "https://github.com/mzggr0914/sidewire/releases/download/v1.3.0/SideWire-KernelSU-v1.3.0-arm64.zip"
+          },
+          "body": "## What's new\n\n- Press Tab in the Windows shell editor to complete paths containing spaces and shell metacharacters. If you start a quoted path, a unique match closes the quote. For directories, the cursor stays inside it so you can keep typing.\n- See progress, speed and estimated time remaining for `push`, `pull` and APK uploads. `push --all` shows each device separately. Use `--no-progress` to hide the display.\n- Keep the previous file intact if a transfer stops before completion. SideWire stages each regular file in the destination directory and replaces it on success.\n- Removing a paired PC in the WebUI closes its active secure sessions and tunnels. Running `sidewire unpair` on the desktop also disconnects the selected device from the running server.\n- Updated dependencies include Snow 0.10.3, Postcard 1.2.0 and D8 9.6.3.\n\n## Upgrading from v1.2.1\n\nUpdate both the KernelSU module and the desktop CLI, then restart any running `sidewire server`. The wire protocol remains at `1.4`.\n\nFile transfers need write access to the destination directory and enough free space for the incoming file. SideWire refuses to replace symbolic links and special files.\n\nThe supported device baseline is ARM64 Android 12 (API 31) or later with KernelSU v3.3.0 (32601) or later. Hot install is optional and available in official KernelSU v3.3.2 and later.\n\n[Full changelog](https://github.com/mzggr0914/sidewire/compare/v1.2.1...v1.3.0) · [한국어 사용법](https://github.com/mzggr0914/sidewire/blob/v1.3.0/README.ko.md)",
+          "htmlUrl": "https://github.com/mzggr0914/sidewire/releases/tag/v1.3.0",
+          "immutable": true,
+          "name": "SideWire v1.3.0",
+          "prerelease": false,
+          "prop": {
+            "author": "SideWire contributors",
+            "description": "Secure native Android bridge with PTY, clipboard, file transfer, multi-device control, app tools, and TCP forwarding.",
+            "id": "sidewire",
+            "name": "SideWire",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/sidewire/update.json",
+            "version": "1.3.0",
+            "versionCode": "39"
+          },
+          "publishedAt": "2026-12-26T00:10:23Z",
+          "releaseId": 497856354,
+          "tag": "v1.3.0",
+          "tagCommit": "255712d22223cf5b4d3b3873df829fde10e6a653",
+          "version": "1.3.0",
+          "versionCode": 39
+        },
         {
           "asset": {
             "digest": "sha256:84ac75e842fc09c20206d7324d16b3612d66539f3a6952864d67e0d69a947c1f",
@@ -20971,21 +21001,25 @@
         "464471741": {
           "checkedAt": "2026-12-01T08:30:07.042Z",
           "ok": true
+        },
+        "497856354": {
+          "checkedAt": "2026-12-26T00:10:49.481Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:84ac75e842fc09c20206d7324d16b3612d66539f3a6952864d67e0d69a947c1f",
-          "id": 816479648,
-          "name": "SideWire-KernelSU-v1.2.1-arm64.zip",
-          "sha256": "84ac75e842fc09c20206d7324d16b3612d66539f3a6952864d67e0d69a947c1f",
-          "size": 1212709,
-          "url": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.1/SideWire-KernelSU-v1.2.1-arm64.zip"
+          "digest": "sha256:10ecf82bfc7562a0ed0863b03cfacd16c9caffa262cbde9c36384ee2ca34fde9",
+          "id": 943474651,
+          "name": "SideWire-KernelSU-v1.3.0-arm64.zip",
+          "sha256": "10ecf82bfc7562a0ed0863b03cfacd16c9caffa262cbde9c36384ee2ca34fde9",
+          "size": 1257861,
+          "url": "https://github.com/mzggr0914/sidewire/releases/download/v1.3.0/SideWire-KernelSU-v1.3.0-arm64.zip"
         },
-        "body": "## What's new\r\n\r\n- Install or update SideWire without rebooting on KernelSU builds with Hot install support. The WebUI is available immediately. An update restarts an already running daemon, and installations honor the Autostart setting.\n- Start Android shell PTY sessions in `/data/local/tmp` for the shell identity and `/` for root.\r\n\r\nThis release uses wire protocol `1.4`.\r\n\r\n[Full changelog](https://github.com/mzggr0914/sidewire/compare/v1.2.0...v1.2.1)\r\n",
-        "htmlUrl": "https://github.com/mzggr0914/sidewire/releases/tag/v1.2.1",
+        "body": "## What's new\n\n- Press Tab in the Windows shell editor to complete paths containing spaces and shell metacharacters. If you start a quoted path, a unique match closes the quote. For directories, the cursor stays inside it so you can keep typing.\n- See progress, speed and estimated time remaining for `push`, `pull` and APK uploads. `push --all` shows each device separately. Use `--no-progress` to hide the display.\n- Keep the previous file intact if a transfer stops before completion. SideWire stages each regular file in the destination directory and replaces it on success.\n- Removing a paired PC in the WebUI closes its active secure sessions and tunnels. Running `sidewire unpair` on the desktop also disconnects the selected device from the running server.\n- Updated dependencies include Snow 0.10.3, Postcard 1.2.0 and D8 9.6.3.\n\n## Upgrading from v1.2.1\n\nUpdate both the KernelSU module and the desktop CLI, then restart any running `sidewire server`. The wire protocol remains at `1.4`.\n\nFile transfers need write access to the destination directory and enough free space for the incoming file. SideWire refuses to replace symbolic links and special files.\n\nThe supported device baseline is ARM64 Android 12 (API 31) or later with KernelSU v3.3.0 (32601) or later. Hot install is optional and available in official KernelSU v3.3.2 and later.\n\n[Full changelog](https://github.com/mzggr0914/sidewire/compare/v1.2.1...v1.3.0) · [한국어 사용법](https://github.com/mzggr0914/sidewire/blob/v1.3.0/README.ko.md)",
+        "htmlUrl": "https://github.com/mzggr0914/sidewire/releases/tag/v1.3.0",
         "immutable": true,
-        "name": "SideWire v1.2.1",
+        "name": "SideWire v1.3.0",
         "prerelease": false,
         "prop": {
           "author": "SideWire contributors",
@@ -20993,15 +21027,15 @@
           "id": "sidewire",
           "name": "SideWire",
           "updateJson": "https://modules.kernelsu.org/api/v1/modules/sidewire/update.json",
-          "version": "1.2.1",
-          "versionCode": "38"
+          "version": "1.3.0",
+          "versionCode": "39"
         },
-        "publishedAt": "2026-12-01T08:29:41Z",
-        "releaseId": 464471741,
-        "tag": "v1.2.1",
-        "tagCommit": "07a68705c9bb863d95f19f01109ef07b9221a998",
-        "version": "1.2.1",
-        "versionCode": 38
+        "publishedAt": "2026-12-26T00:10:23Z",
+        "releaseId": 497856354,
+        "tag": "v1.3.0",
+        "tagCommit": "255712d22223cf5b4d3b3873df829fde10e6a653",
+        "version": "1.3.0",
+        "versionCode": 39
       },
       "stars": {
         "count": 53,
