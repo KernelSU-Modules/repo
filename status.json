@@ -2023,19 +2023,25 @@
     "tosya": {
       "contentCommit": "0b00ad7b411918aecd6f44334cfbdc8bf3f96e57",
       "fullName": "Rouyashiki/Tosya",
-      "health": "ok",
+      "health": "error",
       "installation": "present",
       "lastSuccessAt": null,
       "maxVersionCode": null,
-      "message": null,
+      "message": "release-none: The repository has no published release yet.",
       "repositoryId": 1500497138,
       "request": {
-        "checkedAt": "2026-12-24T21:14:17.671Z",
+        "checkedAt": "2026-12-26T14:11:19.257Z",
         "commit": "0b00ad7b411918aecd6f44334cfbdc8bf3f96e57",
-        "issues": [],
-        "latestTag": "ci-51667693454",
-        "ok": true,
-        "releaseId": 496615518,
+        "issues": [
+          {
+            "code": "release-none",
+            "message": "The repository has no published release yet.",
+            "severity": "error"
+          }
+        ],
+        "latestTag": null,
+        "ok": false,
+        "releaseId": null,
         "repositoryId": 1500497138,
         "submissionId": "dut8dgst3b"
       },
