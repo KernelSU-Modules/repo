@@ -1018,15 +1018,15 @@
     "COPG": {
       "content": {
         "blobs": {
-          "README.md": "2be20814ec28ba3a00e89cf454c4df69c5060769",
-          "module.yaml": "65c97353e48968b9871bca6f9725e725a3968f8e",
+          "README.md": "7fc1dbb7ff4f9a8185ced21b4577da29bc45f20d",
+          "module.yaml": "4a79738221ca0c760bd073e3d2c1afc62bad81be",
           "webroot/icon.png": "5519173a9f787695f892487d2cc1d7a51eccf8c3"
         },
-        "commit": "d4c28d9c226dcca55b69b576d6c8b5119e73aa73",
-        "fetchedAt": "2026-12-25T12:08:49.839Z",
+        "commit": "dfaa4484087b74e8ab5a82ce9472fc8f0f1b030a",
+        "fetchedAt": "2026-12-26T21:01:54.095Z",
         "files": {
-          "README.md": "33f892a8ba64f1fa5bb4a4dbe83592c27d85d4f3ee10a690d7b3f330355ce692",
-          "module.yaml": "8b8a5dc946de9df87dc6dc62b320e4a1ef8c1bb64e4f1a17dbcdf0ea61c46f90",
+          "README.md": "7cb47a1638e37c22a49270dd72a4eee352c5930a16c1c04aa724ccf6fe5de46e",
+          "module.yaml": "24d5b4f781143d07cb901db20e9829f26077ab01dcb546ab209b30452624795e",
           "webroot/icon.png": "4b6804c0f27f12f59c55c566835f2bbffd16dfab66f8415cc175bc5a09ad2e9b"
         },
         "manifestPath": "module.yaml",
@@ -1035,8 +1035,8 @@
       "fullName": "AlirezaParsi/COPG",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-25T12:08:49.839Z",
-        "lastSuccessAt": "2026-12-25T12:08:49.839Z",
+        "lastAttemptAt": "2026-12-26T21:01:54.095Z",
+        "lastSuccessAt": "2026-12-26T21:01:54.095Z",
         "message": null,
         "status": "ok"
       },
@@ -1636,8 +1636,8 @@
         "versionCode": 797
       },
       "stars": {
-        "count": 461,
-        "fetchedAt": "2026-12-26T07:02:53.804Z",
+        "count": 460,
+        "fetchedAt": "2026-12-26T21:01:54.095Z",
         "fullName": "AlirezaParsi/COPG",
         "repositoryId": 950100740,
         "verified": "self"
@@ -8300,8 +8300,8 @@
         "versionCode": 27
       },
       "stars": {
-        "count": 82,
-        "fetchedAt": "2026-12-25T21:00:49.444Z",
+        "count": 84,
+        "fetchedAt": "2026-12-26T21:01:54.095Z",
         "fullName": "lihenggui/ADBlocker",
         "repositoryId": 1468163221,
         "verified": "self"
@@ -10201,8 +10201,8 @@
         "versionCode": 25
       },
       "stars": {
-        "count": 41,
-        "fetchedAt": "2026-12-25T21:00:49.444Z",
+        "count": 42,
+        "fetchedAt": "2026-12-26T21:01:54.095Z",
         "fullName": "lihenggui/bigbrother",
         "repositoryId": 1459530172,
         "verified": "self"
@@ -21702,17 +21702,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-26T12:28:49.286Z",
-        "lastSuccessAt": "2026-12-26T12:28:49.286Z",
+        "lastAttemptAt": "2026-12-26T21:01:54.095Z",
+        "lastSuccessAt": "2026-12-26T21:01:54.095Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 3047,
-      "maxVersionCode": 3047,
+      "maxStableVersionCode": 3067,
+      "maxVersionCode": 3067,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:e8bb012c430a97366124e91ec9c124495279f505227674f6dbe438aa677c465e",
+            "id": 948604111,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "e8bb012c430a97366124e91ec9c124495279f505227674f6dbe438aa677c465e",
+            "size": 7657551,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.67/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP 0.30.67\n\n- Remove dead `server/discover -> 400` branch in `ReconnectUpstream` (`tests/https-tunnel.py`).\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.67",
+          "immutable": true,
+          "name": "v0.30.67",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.30.67",
+            "versionCode": "3067"
+          },
+          "publishedAt": "2026-12-26T21:01:43Z",
+          "releaseId": 498855518,
+          "tag": "v0.30.67",
+          "tagCommit": "5cc1f368f3a1bd01757c33932f8f81fd1c30efc8",
+          "version": "v0.30.67",
+          "versionCode": 3067
+        },
         {
           "asset": {
             "digest": "sha256:8d77a036bbdaebc80f950081e91eb82570d3c0693bcb74229dadcef1aef2ef39",
@@ -21991,37 +22022,6 @@
           "tagCommit": "64138b13f922036cc73460b536d6cda29f6a56ec",
           "version": "v0.30.18",
           "versionCode": 3018
-        },
-        {
-          "asset": {
-            "digest": "sha256:4ef5eba5c302fb0cbd325722b17c81042631ac892da558f5801599527bc32a38",
-            "id": 933306002,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "4ef5eba5c302fb0cbd325722b17c81042631ac892da558f5801599527bc32a38",
-            "size": 6672565,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.16/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.30.16\n\n## 中文\n\n- 本机 Android/Magisk 工作台采用真实四页导航：首页、连接、插件和设置；连接状态与登录请求独立呈现，配置及日志沿用原有本地操作。\n- 插件目录区分清单、来源、配置启用及实际运行状态。已安装预设使用审核确认后的启用/禁用开关和受支持的类型化设置；Omarchy 面板同步配置状态及清单来源术语。\n- 文件优先配置是可选示例，不覆盖旧配置，不自动迁移目录。设备相对路径、JSON Pointer、规范化冲突及现有只读 FHS 能力均有明确说明；Android 中继技能目录展示为 `skills`，规范路径 `/_skills` 保持不变。\n- 本机状态区分隧道连接与操作结果；结构化配置编辑在提交锁内复核完整版本，避免陈旧片段写回。FHS 只读读取继续使用实时授权路径；服务日志读取要求私密普通文件。增加既有 TLS 信任边界回归门禁。\n- 中英文 SPEC 与迁移指南区分当前功能、只读预览和未来自选发布前缀设计。本文不新增远程写入/执行接口、权限扩大、自动迁移、自动授权或设备控制。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.16；Manager 0.2.27（39）；配套 Publisher 0.30.16.1（21）。实际安装及更新由通过门禁的正式发布资产决定。\n\n## English\n\n- Native-style four-page local Android/Magisk workbench: Home, Connections, Plugins and Settings; existing local management, approval and login flows are preserved.\n- Installed reviewed presets show authoritative configuration switches and supported typed settings; manifest version, source and runtime readiness are distinct. Omarchy uses matching configuration vocabulary.\n- Optional file-first example preserves existing configuration. Device-relative paths, JSON Pointer, canonical conflicts and negotiated read-only FHS are documented; Android displays the existing relay catalog as `skills` without changing `/_skills`.\n- Local status separates tunnel connectivity from request outcomes. Structured config edits revalidate the complete revision under the commit lock; FHS reads remain on the live authorization path and local service logs require private regular files. Existing TLS trust fixtures join normal CI.\n- Bilingual SPEC and migration notes separate current behavior, read-only preview and proposed user-chosen publication prefixes. No automatic migration, new remote write/execution surface, grants or device controls are introduced.\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.16; Manager 0.2.27 (39); Publisher 0.30.16.1 (21). Normal release gates and verified assets determine update availability.\n\nSource provenance: reviewed stable v0.30.15 commit `3accf63561c92eb53907b89666c123e00bcf0772` and reviewed integration `c7ccd7bec5cd6aa8db97d171631de533782e9ada`.\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.16",
-          "immutable": true,
-          "name": "SSMCP v0.30.16",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.30.16",
-            "versionCode": "3016"
-          },
-          "publishedAt": "2026-12-24T08:31:48Z",
-          "releaseId": 495830504,
-          "tag": "v0.30.16",
-          "tagCommit": "c27248635c45ceebab14606de5a7c35f5395c0e1",
-          "version": "v0.30.16",
-          "versionCode": 3016
         }
       ],
       "repositoryId": 1459020791,
@@ -22569,21 +22569,25 @@
         "498388990": {
           "checkedAt": "2026-12-26T12:28:49.286Z",
           "ok": true
+        },
+        "498855518": {
+          "checkedAt": "2026-12-26T21:01:54.095Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:8d77a036bbdaebc80f950081e91eb82570d3c0693bcb74229dadcef1aef2ef39",
-          "id": 946339518,
+          "digest": "sha256:e8bb012c430a97366124e91ec9c124495279f505227674f6dbe438aa677c465e",
+          "id": 948604111,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "8d77a036bbdaebc80f950081e91eb82570d3c0693bcb74229dadcef1aef2ef39",
-          "size": 6729100,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.47/ssmcp-magisk-arm64.zip"
+          "sha256": "e8bb012c430a97366124e91ec9c124495279f505227674f6dbe438aa677c465e",
+          "size": 7657551,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.67/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP v0.30.47\n\n- Widened relay `PUBLISHER_RECONNECT_GRACE` from 30s to 120s so transient network/proxy/TUN reconnects do not prematurely drop active root sessions with HTTP 404.\n- Capped non-conflict publisher reconnect backoff (`retry_delay`) at 15s (2s -> 4s -> 8s -> 15s) while keeping the 120s HTTP 409 conflict backoff unchanged.\n- Checked `live(entry)` inside `Sessions::contains()` so expired catalog sessions are not treated as active during routing.\n- 将中继 `PUBLISHER_RECONNECT_GRACE` 从 30 秒放宽至 120 秒，并将非冲突重连退避上限从 30 秒降至 15 秒（HTTP 409 仍为 120 秒）；同时在 `Sessions::contains()` 中增加存活检查，减少因瞬时断连或过期会话误判导致的 `MCP session with server terminated`。\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.47",
+        "body": "# SSMCP 0.30.67\n\n- Remove dead `server/discover -> 400` branch in `ReconnectUpstream` (`tests/https-tunnel.py`).\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.67",
         "immutable": true,
-        "name": "v0.30.47",
+        "name": "v0.30.67",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -22592,15 +22596,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.47",
-          "versionCode": "3047"
+          "version": "v0.30.67",
+          "versionCode": "3067"
         },
-        "publishedAt": "2026-12-26T12:28:40Z",
-        "releaseId": 498388990,
-        "tag": "v0.30.47",
-        "tagCommit": "04114ef6b40e96181a443f25d5301a4a661c8f14",
-        "version": "v0.30.47",
-        "versionCode": 3047
+        "publishedAt": "2026-12-26T21:01:43Z",
+        "releaseId": 498855518,
+        "tag": "v0.30.67",
+        "tagCommit": "5cc1f368f3a1bd01757c33932f8f81fd1c30efc8",
+        "version": "v0.30.67",
+        "versionCode": 3067
       },
       "stars": {
         "count": 32,
@@ -23093,8 +23097,8 @@
         "versionCode": 10
       },
       "stars": {
-        "count": 45,
-        "fetchedAt": "2026-12-22T10:58:23.814Z",
+        "count": 46,
+        "fetchedAt": "2026-12-26T21:01:54.095Z",
         "fullName": "LeanxModulostk/UnityFix",
         "repositoryId": 586814977,
         "verified": "self"
