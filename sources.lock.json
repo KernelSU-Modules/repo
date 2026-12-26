@@ -15463,15 +15463,15 @@
       "content": {
         "blobs": {
           "app/src/main/res/drawable-nodpi/module_icon.png": "a3eff87a00382701a545ffaea10da5e404a8165c",
-          "docs/README.md": "a8d991666ab5765555b24c5010217300a5236e6f",
+          "docs/README.md": "156ecd07639a599612e67fba59b095b33cf9f259",
           "docs/images/screenshot_1.jpg": "018e3409a1ab13707443fec9de8731923ad40950",
           "module.yaml": "8671b25a5347da8061432d9c1d3447c56fdc18e5"
         },
-        "commit": "932da0d979f028dc7ddc8185046f3afa2ce7b0b6",
-        "fetchedAt": "2026-12-23T09:33:41.364Z",
+        "commit": "3d473d46ac12489d8df7d8e9963ef25be2e939e0",
+        "fetchedAt": "2026-12-26T09:50:22.236Z",
         "files": {
           "app/src/main/res/drawable-nodpi/module_icon.png": "807cc18fde6f9e5f2c82628fd31867bbccaa5ba12dc0bd7345fb335483266ff9",
-          "docs/README.md": "0e87cdd757c01c779c059d6cc75e0e9690073f61b97a9350cfcbbe41355f4dfd",
+          "docs/README.md": "5dee397b37dd084c8e9206a80cedf539adbadf034dc087d9cf403eda7f870716",
           "docs/images/screenshot_1.jpg": "5dcc076b0ad0fda2846b6974acad2c9e4a14734c68836bce9da379078e0ec4a9",
           "module.yaml": "b97cae2c6716dd7fcb3199b9ca22376cc08312f2b27c3f3cc54d475424db6751"
         },
@@ -15481,17 +15481,48 @@
       "fullName": "vincentng295/Magic_V2Ray",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-24T03:53:35.729Z",
-        "lastSuccessAt": "2026-12-24T03:53:35.729Z",
+        "lastAttemptAt": "2026-12-26T09:50:22.236Z",
+        "lastSuccessAt": "2026-12-26T09:50:22.236Z",
         "message": null,
         "status": "ok"
       },
       "id": "magic_v2ray",
       "installationId": 184380681,
-      "maxStableVersionCode": 255,
-      "maxVersionCode": 255,
+      "maxStableVersionCode": 257,
+      "maxVersionCode": 257,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:c1706642d1d0438af197f50cb7c6520e883cf5ffd4a6582fc0d4ad4c07e8e8df",
+            "id": 945661045,
+            "name": "magic_v2ray-v8.1-stub.zip",
+            "sha256": "c1706642d1d0438af197f50cb7c6520e883cf5ffd4a6582fc0d4ad4c07e8e8df",
+            "size": 3449,
+            "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1/magic_v2ray-v8.1-stub.zip"
+          },
+          "body": "# Magic V2Ray v8.1 Release Notes\n\n## New\n\n- **Linux server version (amd64 / arm64).** Run Magic V2Ray as a systemd service and manage it from a browser.\n  - `install.sh` installs, updates and uninstalls it; the `mv2` command shows the status and panel addresses and sets a custom user name and password (`mv2 help` lists everything).\n  - Password-protected panel, with optional HTTPS (`--tls`) or local-only access (`--local`). The default is plain HTTP on all interfaces, so use one of these options or a VPN on untrusted networks.\n  - Connections to the server stay outside the tunnel.\n- **Remember me** on the remote WebUI login page. It saves the user name and password in that browser, so use it only on your own device.\n\n## Windows & Linux\n\n- System DNS servers are discovered automatically.\n- **Upstream network interface** can be selected. On Linux, tethering through the proxy can also be turned off.\n- With IPv6 disabled, IPv6 traffic is now dropped by the TUN.\n- Android-only settings are hidden.\n- The app version is shown correctly.\n\n## Improvements\n\n- Direct routing connects to the original IP when the domain was only sniffed from it.\n- Direct and Proxy DNS servers are now used for app queries and routing lookups only; outbound server names are left to the outbound DNS servers.\n- Node and category menus open in a centered, scrollable overlay.\n- Section headers stay visible while scrolling, with Save / Apply buttons moved into them. Exclude Apps controls moved there too.\n\n## Fixes\n\n- With the remote WebUI enabled, hotspot clients' traffic to the same port on other servers no longer bypasses the proxy.\n- TPROXY engine: the remote WebUI bypass no longer catches Xray's replies to apps when a server uses the same port.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
+          "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1",
+          "immutable": true,
+          "name": "v8.1",
+          "prerelease": false,
+          "prop": {
+            "author": "HuskyDG @vincentng295",
+            "debug": "0",
+            "description": "Installer stub: tap Action to download and install the Magic V2Ray app, which then installs the module.",
+            "id": "magic_v2ray",
+            "name": "Magic V2Ray",
+            "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
+            "version": "v8.1",
+            "versionCode": "257"
+          },
+          "publishedAt": "2026-12-26T09:50:13Z",
+          "releaseId": 498260813,
+          "tag": "v8.1",
+          "tagCommit": "3d473d46ac12489d8df7d8e9963ef25be2e939e0",
+          "version": "v8.1",
+          "versionCode": 257
+        },
         {
           "asset": {
             "digest": "sha256:86983d416477246797dc77fb1013a043cb80752d08a419c3b6d1bea3922b56bc",
@@ -15770,37 +15801,6 @@
           "tagCommit": "64173ae33f7c96701b12950217769e1075d6453a",
           "version": "v5.0",
           "versionCode": 215
-        },
-        {
-          "asset": {
-            "digest": "sha256:6fa701222baf03d13f176383307114a4ee73ff4c02f06802a35af5a72d010aa9",
-            "id": 790491638,
-            "name": "magic_v2ray-v4.0-stub.zip",
-            "sha256": "6fa701222baf03d13f176383307114a4ee73ff4c02f06802a35af5a72d010aa9",
-            "size": 3292,
-            "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v4.0/magic_v2ray-v4.0-stub.zip"
-          },
-          "body": "# Magic V2Ray v4.0 Release Notes\n\n### Highlights\n\n- **Hotspot sharing without Shizuku**: share your proxy over hotspot using Wireless debugging (ADB) pairing and a built-in `app_process` helper.\n- **Multi-hop proxy chains**: build chains of 2-16 hops.\n- **In-app updates**: download, verify and install new APKs directly from the app.\n- **External API level 2**: permission-gated node access for other apps.\n\n### Added\n\n- **ADB-based hotspot sharing (no Shizuku required)**\n  - Wireless debugging pairing and an `app_process` helper, with ADB status and pairing controls in the Web UI and notification-based pairing.\n  - Optional persistent ADB TCP mode that reconnects without re-pairing after the first wireless ADB connection. It can be disabled in settings, and a warning is shown that the port is reachable on networks the phone joins.\n  - Configurable ADB TCP port: random or custom, persisted, validated from 1024 to 65535, and used for reconnections. The current port is shown on the pairing screen.\n  - Localized setup, status and TCP-mode guidance.\n- **Multi-hop proxy chains**\n  - Create and configure chains with 2-16 hops, including dynamic hop selection and Xray outbound routing.\n  - Duplicate nodes are allowed in a chain.\n  - Legacy two-hop chain URIs are still supported.\n  - Updated chain display, log export and plaintext checks for hop lists.\n- **In-app APK update installation**\n  - Downloads and verifies update APKs securely, then installs them through `PackageInstaller`.\n  - Handles install permissions and shows progress in the Web UI.\n  - Update info is now fetched without cache.\n- **External API level 2**\n  - Permission-gated node access: anonymous or full access, granted by user consent.\n  - New provider methods for listing nodes and getting the active node, plus access management.\n  - `connect` now supports direct, chained and node-ID URIs.\n  - Added an English API guide documenting level 2 node access and special connect URIs.\n- **Happy Eyeballs (RFC 8305)** for proxy and direct `freedom` outbounds, with interleaved address families and bounded concurrent connection attempts.\n- **More ALPN and TLS fingerprint presets**: common choices added, custom ALPN values are preserved when editing, and MASQUE ALPN defaults to `h3`.\n- **WebView navigation**: Android Back now dismisses the active modal and revisits previous tabs before sending the app to the background.\n\n### Changed\n\n- **Native HTTP bridge**: WebUI requests, downloads and probes no longer use shell-based `curl`. SOCKS routing is preserved, request limits and redirect schemes are enforced, and insecure TLS stays opt-in per subscription.\n- **Native subscription updater**: the shell-based hourly updater is replaced by a stoppable native worker that downloads, decodes, caches and publishes changed subscriptions for the WebUI. Legacy updater processes are cleaned up, and host tests cover decoding, hashing and update behavior.\n- **Geo-IP lookup** now queries `api.ip.sb` and `ipwho.is` in parallel, normalizes the responses, prefers the first complete result and keeps a valid partial result as a fallback.\n- **MASQUE URI handling** synced with v2rayNG.\n- **Documentation**: translated READMEs and API guides moved into locale directories. All README translations now explain that KernelSU ZIP downloads are installers, not APKs, and link to the Releases page for APK downloads.\n\n### Fixed\n\n- **Hotspot Binder handoff reliability**: the helper Binder is delivered through a synchronous `ContentProvider` call with broadcast fallbacks, and `adb shell` reads are bounded so detached helpers can no longer leave startup waiting indefinitely.\n- **ROM-specific provider call signatures**: the correct `IContentProvider.call` overload is selected (preferring `AttributionSource`, falling back to the one with the most parameters) to avoid the deprecated Android 12 variant that forwards an invalid authority. The reflected method is logged, and plausible authority argument positions are tried.\n- **Hotspot broadcasts** are now sent through `IActivityManager` first, with `Context` as a fallback, because bare `app_process` callers may lack an application thread and broadcasts could fail or be dropped.\n- **Wireless debugging connections**: the TLS connect port is discovered through system properties and mDNS before falling back to library discovery. Early shell stream closure is tolerated, while replies indicating an unexpected shell UID are still rejected.\n- **ADB pairing flow**: refreshed pairing screen and notifications with localized strings and status feedback. mDNS service resolution is serialized for Android versions that allow only one resolve request at a time.\n- **System DNS leaks for local hosts**: reserved local names are excluded from system DNS queries, and dial probes resolve using configured or known local addresses, falling back to loopback.\n\n### Notes\n\n- Hotspot sharing via ADB requires Wireless debugging (Android 11+).\n- KernelSU ZIP downloads are installers, not APKs. Download the APK from the repository Releases page.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)\n",
-          "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v4.0",
-          "immutable": true,
-          "name": "v4.0",
-          "prerelease": false,
-          "prop": {
-            "author": "HuskyDG @vincentng295",
-            "debug": "0",
-            "description": "Installer stub: tap Action to download and install the Magic V2Ray app, which then installs the module.",
-            "id": "magic_v2ray",
-            "name": "Magic V2Ray",
-            "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
-            "version": "v4.0",
-            "versionCode": "213"
-          },
-          "publishedAt": "2026-11-25T07:13:14Z",
-          "releaseId": 457765182,
-          "tag": "v4.0",
-          "tagCommit": "5f729d782518fe3b649ac387e22edf5453df3de8",
-          "version": "v4.0",
-          "versionCode": 213
         }
       ],
       "repositoryId": 1256102852,
@@ -16090,21 +16090,25 @@
         "495589485": {
           "checkedAt": "2026-12-24T03:50:48.594Z",
           "ok": true
+        },
+        "498260813": {
+          "checkedAt": "2026-12-26T09:50:22.236Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:86983d416477246797dc77fb1013a043cb80752d08a419c3b6d1bea3922b56bc",
-          "id": 932172901,
-          "name": "magic_v2ray-v8.0.1-stub.zip",
-          "sha256": "86983d416477246797dc77fb1013a043cb80752d08a419c3b6d1bea3922b56bc",
-          "size": 3448,
-          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.0.1/magic_v2ray-v8.0.1-stub.zip"
+          "digest": "sha256:c1706642d1d0438af197f50cb7c6520e883cf5ffd4a6582fc0d4ad4c07e8e8df",
+          "id": 945661045,
+          "name": "magic_v2ray-v8.1-stub.zip",
+          "sha256": "c1706642d1d0438af197f50cb7c6520e883cf5ffd4a6582fc0d4ad4c07e8e8df",
+          "size": 3449,
+          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1/magic_v2ray-v8.1-stub.zip"
         },
-        "body": "# Magic V2Ray v8.0.1 Release Notes\n\nPatches for Magic V2Ray v8.0:\n\n- **Better block IPv6 when VpnService disables IPv6**, don't add route for IPv6 addresses.\n- **New `drop` outbound and routing target.** A `freedom` outbound whose firewall blocks everything silently (`delay: 0`, no reply, no log), available in the routing rule editor next to proxy / direct / block.\n\n# Magic V2Ray v8.0 Release Notes\n\nBuilt on Xray-core v26.12.22\n\n## New\n\n- **TPROXY root engine (experimental).** Root mode can now use the kernel's `xt_TPROXY` instead of a TUN device or eBPF. Xray receives the traffic on a `dokodemo-door` inbound, so every routing and DNS rule works unchanged. Select it with **Root engine = TPROXY**; `tun` remains the default.\n  - Hotspot clients are intercepted only on detected AP / USB / Bluetooth-PAN interfaces, and the rules follow handovers between networks.\n  - ICMP echo is answered on the device, also for hotspot clients, on whatever interface the hotspot is running on (including `wlan0`).\n  - Bypassed subnets of the upstream interface (all of its addresses, IPv4 and IPv6) go out directly.\n- **SNI spoofing.** Send a fake SNI before the real TLS handshake, with settings for the spoof domain, method, packet count and TTL.\n  - Methods: `low-ttl` and the new **`decoy222`** (by pattNG). The TTL can be left empty and is measured automatically.\n  - **Auto Spoof SNI:** a TLS node that connects to a domain other than its SNI sends that domain as the decoy SNI.\n  - An empty spoof domain is pre-filled with the server's hostname (never an IP address).\n  - Fragmentation moved from the deprecated sockopt to a TCP final mask, with a configurable maximum split count. Fragment stays on together with spoofing, except with `decoy222`.\n- **DNS-over-TLS** support.\n- **Built-in DNS presets:** Auto (from the device time zone), Global, China, Russia and Iran. A preset replaces the foreign / direct DNS settings only when the config is generated, so your own values are kept. **Country-aware routing presets** are available the same way, also from the routing reset dialog.\n- **TCP Fast Open** option for proxy outbounds.\n- **Failover strategy for policy groups:** members are tried in the order you set.\n- **Drag to reorder nodes** (long-press a node). The order is kept when subscriptions reload.\n- **Hourly subscription updates in non-root mode.**\n- **FakeDNS maps survive Xray restarts.** The fake IP to domain mappings are kept across restarts of Xray, so a fake IP that an app still has cached keeps resolving to the same domain. The mappings are cleared when the service itself restarts.\n\n## Improvements\n\n- **No internet means no route for Xray.** When no physical network exists, Xray's sockets fail at once instead of leaking into a VPN or a stale routing table.\n- **Subscriptions with the same hostname are kept separate**, and routing targets are identified by subscription and node IDs instead of by name.\n- **`process` rules no longer depend on `routeOnly`.**\n- **Blackhole outbounds replaced** by `freedom` outbounds with a firewall block, since `blackhole` is deprecated in Xray.\n- **DNS:** results are preserved when a lookup times out, and the probe config pins the DNS results of outbound domains.\n- Sniffing used by FakeDNS stays enabled even when sniffing is turned off.\n- Restoring a backup is now synchronous.\n- The WebUI behaves like an installed app.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
-        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.0.1",
+        "body": "# Magic V2Ray v8.1 Release Notes\n\n## New\n\n- **Linux server version (amd64 / arm64).** Run Magic V2Ray as a systemd service and manage it from a browser.\n  - `install.sh` installs, updates and uninstalls it; the `mv2` command shows the status and panel addresses and sets a custom user name and password (`mv2 help` lists everything).\n  - Password-protected panel, with optional HTTPS (`--tls`) or local-only access (`--local`). The default is plain HTTP on all interfaces, so use one of these options or a VPN on untrusted networks.\n  - Connections to the server stay outside the tunnel.\n- **Remember me** on the remote WebUI login page. It saves the user name and password in that browser, so use it only on your own device.\n\n## Windows & Linux\n\n- System DNS servers are discovered automatically.\n- **Upstream network interface** can be selected. On Linux, tethering through the proxy can also be turned off.\n- With IPv6 disabled, IPv6 traffic is now dropped by the TUN.\n- Android-only settings are hidden.\n- The app version is shown correctly.\n\n## Improvements\n\n- Direct routing connects to the original IP when the domain was only sniffed from it.\n- Direct and Proxy DNS servers are now used for app queries and routing lookups only; outbound server names are left to the outbound DNS servers.\n- Node and category menus open in a centered, scrollable overlay.\n- Section headers stay visible while scrolling, with Save / Apply buttons moved into them. Exclude Apps controls moved there too.\n\n## Fixes\n\n- With the remote WebUI enabled, hotspot clients' traffic to the same port on other servers no longer bypasses the proxy.\n- TPROXY engine: the remote WebUI bypass no longer catches Xray's replies to apps when a server uses the same port.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
+        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1",
         "immutable": true,
-        "name": "v8.0.1",
+        "name": "v8.1",
         "prerelease": false,
         "prop": {
           "author": "HuskyDG @vincentng295",
@@ -16113,15 +16117,15 @@
           "id": "magic_v2ray",
           "name": "Magic V2Ray",
           "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
-          "version": "v8.0.1",
-          "versionCode": "255"
+          "version": "v8.1",
+          "versionCode": "257"
         },
-        "publishedAt": "2026-12-24T03:50:30Z",
-        "releaseId": 495589485,
-        "tag": "v8.0.1",
-        "tagCommit": "bc2b12f4ec2a60f83e89922877c4afb698e9fa15",
-        "version": "v8.0.1",
-        "versionCode": 255
+        "publishedAt": "2026-12-26T09:50:13Z",
+        "releaseId": 498260813,
+        "tag": "v8.1",
+        "tagCommit": "3d473d46ac12489d8df7d8e9963ef25be2e939e0",
+        "version": "v8.1",
+        "versionCode": 257
       },
       "stars": {
         "count": 112,
@@ -21369,14 +21373,14 @@
       "content": {
         "blobs": {
           "module.yaml": "edeb35f45de682994b3584aafcbbac1a44ca12f9",
-          "packaging/magisk/README.md": "a259ebdf58d595463da222a88a7c831de4734095",
+          "packaging/magisk/README.md": "227d321431ac59353871af8d024fe933a5dd93c6",
           "website/ssmcp-icon.png": "3521f39a0ae0f74bf3d9bb3328345b6b720ad6b2"
         },
-        "commit": "e8f3d10e99799978d101045396073a4b51cdbd6c",
-        "fetchedAt": "2026-12-24T18:35:47.582Z",
+        "commit": "d3e254eff4c23f55fc98fbd4bce9771806209fe9",
+        "fetchedAt": "2026-12-26T09:50:22.236Z",
         "files": {
           "module.yaml": "d24e2b003438c5b16bad1277f6109b326794829b8bb86188366bc2453ff07c2b",
-          "packaging/magisk/README.md": "23a8eabfebb2d6467ca0fc576444f57394e7bffd4df1feb0b1f0eb667d5b3ff9",
+          "packaging/magisk/README.md": "f98d4546e6f78d91f272d978099758aabf9d54fd0d4731f8f4455c7cbf7add5b",
           "website/ssmcp-icon.png": "59b4ddecefe95b234b6ba5d5a7b3dfa10b1843173abcc6bcd3688e6a06af5252"
         },
         "manifestPath": "module.yaml",
@@ -21385,8 +21389,8 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-26T02:49:41.232Z",
-        "lastSuccessAt": "2026-12-26T02:49:41.232Z",
+        "lastAttemptAt": "2026-12-26T09:50:22.236Z",
+        "lastSuccessAt": "2026-12-26T09:50:22.236Z",
         "message": null,
         "status": "ok"
       },
@@ -22274,8 +22278,8 @@
         "versionCode": 3039
       },
       "stars": {
-        "count": 29,
-        "fetchedAt": "2026-12-26T00:52:36.967Z",
+        "count": 31,
+        "fetchedAt": "2026-12-26T09:50:22.236Z",
         "fullName": "LIghtJUNction/ssmcp",
         "repositoryId": 1459020791,
         "verified": "self"
@@ -28096,8 +28100,8 @@
         "versionCode": 880
       },
       "stars": {
-        "count": 11758,
-        "fetchedAt": "2026-12-25T08:59:56.048Z",
+        "count": 11787,
+        "fetchedAt": "2026-12-26T09:50:22.236Z",
         "fullName": "Dr-TSNG/ZygiskNext",
         "repositoryId": 594330628,
         "verified": "self"
