@@ -1636,8 +1636,8 @@
         "versionCode": 797
       },
       "stars": {
-        "count": 460,
-        "fetchedAt": "2026-12-25T06:58:45.826Z",
+        "count": 461,
+        "fetchedAt": "2026-12-26T07:02:53.804Z",
         "fullName": "AlirezaParsi/COPG",
         "repositoryId": 950100740,
         "verified": "self"
@@ -9464,17 +9464,47 @@
       "fullName": "lihenggui/bigbrother",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-24T21:37:07.610Z",
-        "lastSuccessAt": "2026-12-24T21:37:07.610Z",
+        "lastAttemptAt": "2026-12-26T07:02:53.804Z",
+        "lastSuccessAt": "2026-12-26T07:02:53.804Z",
         "message": null,
         "status": "ok"
       },
       "id": "big_brother",
       "installationId": 183938023,
-      "maxStableVersionCode": 24,
-      "maxVersionCode": 24,
+      "maxStableVersionCode": 25,
+      "maxVersionCode": 25,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:f5d16c2a4b3a11143d10b87f5c87d2ccef9a5872c9c4ec902ea25340809f2fc8",
+            "id": 945003611,
+            "name": "big_brother-v0.7.7.apk.zip",
+            "sha256": "f5d16c2a4b3a11143d10b87f5c87d2ccef9a5872c9c4ec902ea25340809f2fc8",
+            "size": 12164272,
+            "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.7/big_brother-v0.7.7.apk.zip"
+          },
+          "body": "## What's Changed\n* Probe opens at do_sys_openat2 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/356\n* Release v0.7.7 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/357\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.6...v0.7.7",
+          "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.7.7",
+          "immutable": true,
+          "name": "v0.7.7",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon.png",
+            "author": "Mercury Li",
+            "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
+            "id": "big_brother",
+            "name": "Big Brother",
+            "version": "v0.7.7",
+            "versionCode": "25"
+          },
+          "publishedAt": "2026-12-26T07:02:34Z",
+          "releaseId": 498138164,
+          "tag": "v0.7.7",
+          "tagCommit": "2a7b848b81298176f3a4073d2a2b3029ae758ae1",
+          "version": "v0.7.7",
+          "versionCode": 25
+        },
         {
           "asset": {
             "digest": "sha256:e544389e9c931d2e2fda7e8409cd51ceda73a99ba27ce17d331648e31f918c7f",
@@ -9743,35 +9773,6 @@
           "tagCommit": "8dba40c360c9ba31c5189db3e5036647b88719f5",
           "version": "v0.6.2",
           "versionCode": 16
-        },
-        {
-          "asset": {
-            "digest": "sha256:63c4c1accd9f917581cbd07d90be29db6a70ba62456245f709eb9c547186c26f",
-            "id": 820135090,
-            "name": "big_brother-v0.6.1.apk.zip",
-            "sha256": "63c4c1accd9f917581cbd07d90be29db6a70ba62456245f709eb9c547186c26f",
-            "size": 9933931,
-            "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.1/big_brother-v0.6.1.apk.zip"
-          },
-          "body": "## What's Changed\n* Split Jail control plane into sandbox.db and bound telemetry with FIFO eviction by @lihenggui in https://github.com/lihenggui/bigbrother/pull/229\n* Release v0.6.1 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/230\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.6.0...v0.6.1",
-          "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.6.1",
-          "immutable": true,
-          "name": "v0.6.1",
-          "prerelease": false,
-          "prop": {
-            "author": "Mercury Li",
-            "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
-            "id": "big_brother",
-            "name": "Big Brother",
-            "version": "v0.6.1",
-            "versionCode": "15"
-          },
-          "publishedAt": "2026-12-02T01:45:40Z",
-          "releaseId": 465700106,
-          "tag": "v0.6.1",
-          "tagCommit": "6c7ac2a2bf947372a64e9ae6721084a10696092f",
-          "version": "v0.6.1",
-          "versionCode": 15
         }
       ],
       "repositoryId": 1459530172,
@@ -9855,21 +9856,25 @@
         "496633790": {
           "checkedAt": "2026-12-24T21:37:07.610Z",
           "ok": true
+        },
+        "498138164": {
+          "checkedAt": "2026-12-26T07:02:53.804Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:e544389e9c931d2e2fda7e8409cd51ceda73a99ba27ce17d331648e31f918c7f",
-          "id": 936886207,
-          "name": "big_brother-v0.7.6.apk.zip",
-          "sha256": "e544389e9c931d2e2fda7e8409cd51ceda73a99ba27ce17d331648e31f918c7f",
-          "size": 12167900,
-          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.6/big_brother-v0.7.6.apk.zip"
+          "digest": "sha256:f5d16c2a4b3a11143d10b87f5c87d2ccef9a5872c9c4ec902ea25340809f2fc8",
+          "id": 945003611,
+          "name": "big_brother-v0.7.7.apk.zip",
+          "sha256": "f5d16c2a4b3a11143d10b87f5c87d2ccef9a5872c9c4ec902ea25340809f2fc8",
+          "size": 12164272,
+          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.7/big_brother-v0.7.7.apk.zip"
         },
-        "body": "## What's Changed\n* Reorganize the documentation for readers by @lihenggui in https://github.com/lihenggui/bigbrother/pull/348\n* Tighten the wording of the user and security documents by @lihenggui in https://github.com/lihenggui/bigbrother/pull/349\n* Check how long starts are held on phones only by @lihenggui in https://github.com/lihenggui/bigbrother/pull/350\n* Load the packet filter's program where netd may run it by @lihenggui in https://github.com/lihenggui/bigbrother/pull/353\n* Release v0.7.6 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/354\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.5...v0.7.6",
-        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.7.6",
+        "body": "## What's Changed\n* Probe opens at do_sys_openat2 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/356\n* Release v0.7.7 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/357\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.6...v0.7.7",
+        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.7.7",
         "immutable": true,
-        "name": "v0.7.6",
+        "name": "v0.7.7",
         "prerelease": false,
         "prop": {
           "actionIcon": "icon.png",
@@ -9877,15 +9882,15 @@
           "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
           "id": "big_brother",
           "name": "Big Brother",
-          "version": "v0.7.6",
-          "versionCode": "24"
+          "version": "v0.7.7",
+          "versionCode": "25"
         },
-        "publishedAt": "2026-12-24T21:37:00Z",
-        "releaseId": 496633790,
-        "tag": "v0.7.6",
-        "tagCommit": "b1bf1dabc86b3386c82aeaf8c8999ba71b56a71c",
-        "version": "v0.7.6",
-        "versionCode": 24
+        "publishedAt": "2026-12-26T07:02:34Z",
+        "releaseId": 498138164,
+        "tag": "v0.7.7",
+        "tagCommit": "2a7b848b81298176f3a4073d2a2b3029ae758ae1",
+        "version": "v0.7.7",
+        "versionCode": 25
       },
       "stars": {
         "count": 41,
@@ -27253,8 +27258,8 @@
         "versionCode": 7982
       },
       "stars": {
-        "count": 26345,
-        "fetchedAt": "2026-12-25T06:58:45.826Z",
+        "count": 26383,
+        "fetchedAt": "2026-12-26T07:02:53.804Z",
         "fullName": "LSPosed/LSPosed",
         "repositoryId": 320785435,
         "verified": "self"
