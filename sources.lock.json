@@ -21706,17 +21706,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-26T21:01:54.095Z",
-        "lastSuccessAt": "2026-12-26T21:01:54.095Z",
+        "lastAttemptAt": "2026-12-26T23:39:44.674Z",
+        "lastSuccessAt": "2026-12-26T23:39:44.674Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 3067,
-      "maxVersionCode": 3067,
+      "maxStableVersionCode": 3069,
+      "maxVersionCode": 3069,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:681c46e0b000e8c9e93f551a642ea6caf707eb11b242e17ebccfbb8198c5bc1d",
+            "id": 949231361,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "681c46e0b000e8c9e93f551a642ea6caf707eb11b242e17ebccfbb8198c5bc1d",
+            "size": 7658563,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.69/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP 0.30.69\n\n- Update `tests/https-tunnel.py` `verify_modern` assertion for dual-mode `supportedVersions` (`2026-07-28`, `2025-11-25`, `2025-06-18`, `2025-03-26`).\n- Update `tests/omarchy-plugins.mjs` to match the simplified `packaging/omarchy/Backend.js` (`backend` and `config`).\n- Cut a clean dual-mode release restoring legacy `2025-xx` compatibility alongside stateless `2026-07-28` on both relays.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.69",
+          "immutable": true,
+          "name": "v0.30.69",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.30.69",
+            "versionCode": "3069"
+          },
+          "publishedAt": "2026-12-26T23:39:40Z",
+          "releaseId": 498979135,
+          "tag": "v0.30.69",
+          "tagCommit": "302df5cf021c0919717ca8c0abfdbec0bb6124f2",
+          "version": "v0.30.69",
+          "versionCode": 3069
+        },
         {
           "asset": {
             "digest": "sha256:e8bb012c430a97366124e91ec9c124495279f505227674f6dbe438aa677c465e",
@@ -21995,37 +22026,6 @@
           "tagCommit": "fc81ffdf8e978d7ecfa3d3839d56a597fd25472e",
           "version": "v0.30.25",
           "versionCode": 3025
-        },
-        {
-          "asset": {
-            "digest": "sha256:b149c945501a5d3e61ff9d6acec9fedf4912517fc82ccf14a77522cc65f559a6",
-            "id": 934028642,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "b149c945501a5d3e61ff9d6acec9fedf4912517fc82ccf14a77522cc65f559a6",
-            "size": 6676180,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.18/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.30.18\n\n## 中文\n\n- 发布前缀新增**本机预演**：`ssmcp config layout-migrate TARGET --dry-run --prefix /work`，只针对直接本机路径声明给出候选显示名称。拒绝重复、重叠、歧义或保留前缀，修订号绑定所选前缀与原配置快照。它不读取资源文件、不验证注册身份、不检查服务器占用、不写配置、不发布别名；实际迁移和旧路径停用仍未启用。旧配置、路径和授权保持原样。\n- CLI 帮助保留原有 `Usage: ssmcp` 首行合同，随后展示日常命令；中英文 README 说明主配置文件及片段目录，SPEC 明确插件来源、变量、Shell 职责分离与跨中继文件分享均按当前功能或未来规划分别描述。未新增远程操作接口或权限。\n- Android Manager 使用已有协议协商快照提示旧版或未知版本；协议不兼容时停止该操作。Omarchy 插件详情复用统一的次要文字样式，保留既有操作。\n- 正式发布流程仅缓存公开 Cargo 下载，保留完整测试、重新编译、制品与安装验收；命中与否不影响发布门禁。既有跨平台原生 smoke 同时加入日常 Linux CI；未削弱任何断言。0.30.17 候选未发布，保留原签名标签。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.18；Manager 0.2.29（41）；配套 Publisher 0.30.18.1（23）。\n\n## English\n\n- **Local-only prefix rehearsal:** `ssmcp config layout-migrate TARGET --dry-run --prefix /work` proposes display names for direct native path declarations. It rejects duplicate, overlapping, ambiguous or reserved paths and binds the selected prefix to the snapshot revision. It neither opens resource files, verifies registered identities, checks server occupancy, writes configuration, nor publishes aliases. Actual migration and retirement of legacy paths are not enabled. Existing configuration, paths and authorization stay unchanged.\n- CLI help preserves its existing `Usage: ssmcp` first-line contract, followed by everyday commands; bilingual README explains configuration locations. SPEC distinguishes current behavior from proposed plugin sources, variables, shell separation and cross-relay file sharing. No new remote operation interface or grant is added.\n- Android Manager explains old or unknown peer versions using existing handshake state and stops incompatible operations. Omarchy plugin details share consistent secondary text formatting; existing controls remain intact.\n- Release workflow caches public Cargo downloads only; complete tests, rebuilds, artifact verification and installer gates remain required whether or not a cache is hit. The existing portable native smoke now runs in ordinary Linux CI as well, with every assertion retained. The unpublished 0.30.17 candidate retains its immutable signed tag.\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.18; Manager 0.2.29 (41); Publisher 0.30.18.1 (23).\n\nSource provenance: stable v0.30.16 `c27248635c45ceebab14606de5a7c35f5395c0e1`; reviewed next candidate `ed2dc7b605f096e11fa2c7bd1af11b4334e536da`, plus the usage-first help correction `596494ce586ad5e476a63b851225b34794b85d40`.\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.18",
-          "immutable": true,
-          "name": "SSMCP v0.30.18",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.30.18",
-            "versionCode": "3018"
-          },
-          "publishedAt": "2026-12-24T11:09:27Z",
-          "releaseId": 496000595,
-          "tag": "v0.30.18",
-          "tagCommit": "64138b13f922036cc73460b536d6cda29f6a56ec",
-          "version": "v0.30.18",
-          "versionCode": 3018
         }
       ],
       "repositoryId": 1459020791,
@@ -22577,21 +22577,25 @@
         "498855518": {
           "checkedAt": "2026-12-26T21:01:54.095Z",
           "ok": true
+        },
+        "498979135": {
+          "checkedAt": "2026-12-26T23:39:44.674Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:e8bb012c430a97366124e91ec9c124495279f505227674f6dbe438aa677c465e",
-          "id": 948604111,
+          "digest": "sha256:681c46e0b000e8c9e93f551a642ea6caf707eb11b242e17ebccfbb8198c5bc1d",
+          "id": 949231361,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "e8bb012c430a97366124e91ec9c124495279f505227674f6dbe438aa677c465e",
-          "size": 7657551,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.67/ssmcp-magisk-arm64.zip"
+          "sha256": "681c46e0b000e8c9e93f551a642ea6caf707eb11b242e17ebccfbb8198c5bc1d",
+          "size": 7658563,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.69/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP 0.30.67\n\n- Remove dead `server/discover -> 400` branch in `ReconnectUpstream` (`tests/https-tunnel.py`).\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.67",
+        "body": "# SSMCP 0.30.69\n\n- Update `tests/https-tunnel.py` `verify_modern` assertion for dual-mode `supportedVersions` (`2026-07-28`, `2025-11-25`, `2025-06-18`, `2025-03-26`).\n- Update `tests/omarchy-plugins.mjs` to match the simplified `packaging/omarchy/Backend.js` (`backend` and `config`).\n- Cut a clean dual-mode release restoring legacy `2025-xx` compatibility alongside stateless `2026-07-28` on both relays.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.69",
         "immutable": true,
-        "name": "v0.30.67",
+        "name": "v0.30.69",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -22600,15 +22604,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.67",
-          "versionCode": "3067"
+          "version": "v0.30.69",
+          "versionCode": "3069"
         },
-        "publishedAt": "2026-12-26T21:01:43Z",
-        "releaseId": 498855518,
-        "tag": "v0.30.67",
-        "tagCommit": "5cc1f368f3a1bd01757c33932f8f81fd1c30efc8",
-        "version": "v0.30.67",
-        "versionCode": 3067
+        "publishedAt": "2026-12-26T23:39:40Z",
+        "releaseId": 498979135,
+        "tag": "v0.30.69",
+        "tagCommit": "302df5cf021c0919717ca8c0abfdbec0bb6124f2",
+        "version": "v0.30.69",
+        "versionCode": 3069
       },
       "stars": {
         "count": 32,
@@ -26078,8 +26082,8 @@
         "versionCode": 10242
       },
       "stars": {
-        "count": 237,
-        "fetchedAt": "2026-12-25T23:22:05.279Z",
+        "count": 240,
+        "fetchedAt": "2026-12-26T23:39:44.674Z",
         "fullName": "Rouyashiki/YukiZygisk",
         "repositoryId": 1297024368,
         "verified": "self"
