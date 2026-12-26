@@ -1025,21 +1025,27 @@
       }
     },
     "hot_install_helper": {
-      "contentCommit": "550e67a72d57599147a583cf948c5a7118b95422",
+      "contentCommit": "01a3b8006a4e0085ea5042cc45fb3f660a4680ca",
       "fullName": "qiqi66013-spec/SSQ-HotInstall",
-      "health": "ok",
+      "health": "error",
       "installation": "present",
       "lastSuccessAt": null,
       "maxVersionCode": null,
-      "message": null,
+      "message": "manifest-yaml: YAML error: Unexpected scalar at node end",
       "repositoryId": 1501052752,
       "request": {
-        "checkedAt": "2026-12-26T00:33:27.141Z",
-        "commit": "550e67a72d57599147a583cf948c5a7118b95422",
-        "issues": [],
-        "latestTag": "hotinstall-v2.8",
-        "ok": true,
-        "releaseId": 497873269,
+        "checkedAt": "2026-12-26T00:40:32.572Z",
+        "commit": "01a3b8006a4e0085ea5042cc45fb3f660a4680ca",
+        "issues": [
+          {
+            "code": "manifest-yaml",
+            "message": "YAML error: Unexpected scalar at node end",
+            "severity": "error"
+          }
+        ],
+        "latestTag": "hotinstall-v2.8.1",
+        "ok": false,
+        "releaseId": 497878312,
         "repositoryId": 1501052752,
         "submissionId": "sk70pvlaa1"
       },
@@ -1977,7 +1983,7 @@
       }
     },
     "tgproxy": {
-      "contentCommit": "85d0ea732158cb9bbb37b4cb9283021970c319da",
+      "contentCommit": "7eeaaf1661d58ab389d0b0df981b1a0d75880c06",
       "fullName": "qiqi66013-spec/ClickFloat",
       "health": "ok",
       "installation": "present",
@@ -1986,8 +1992,8 @@
       "message": null,
       "repositoryId": 1455148573,
       "request": {
-        "checkedAt": "2026-12-26T00:33:27.141Z",
-        "commit": "85d0ea732158cb9bbb37b4cb9283021970c319da",
+        "checkedAt": "2026-12-26T00:40:32.572Z",
+        "commit": "7eeaaf1661d58ab389d0b0df981b1a0d75880c06",
         "issues": [],
         "latestTag": "v5.9.10-ebpf",
         "ok": true,
