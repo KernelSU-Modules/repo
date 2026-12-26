@@ -3686,6 +3686,271 @@
         "verified": "owner"
       }
     },
+    "HyperUnlocked": {
+      "content": {
+        "blobs": {
+          "README.md": "c10a17f36ac6eacff79d056b4345371c2bcbffe1",
+          "banner/icon.png": "a2fae58df8d19e2ac5209358867ce8ac507f3924",
+          "module.yaml": "9164ddd204dd4d208d7ca752962da57e27002060"
+        },
+        "commit": "cec73a281ebca9b52badbbe15f8847b240e725b5",
+        "fetchedAt": "2026-12-26T12:38:50.559Z",
+        "files": {
+          "README.md": "5e578cb700e8d07542400e9845753df424a3c19830f3e82e3012e8b2deb03053",
+          "banner/icon.png": "a27a4a14a8abe521305800720beb7a0c4da800cdecc2bd29ca613b27f0cc347c",
+          "module.yaml": "aa7c48e7a8501e11a2a5721116c3cd83eb0fb03dc616c49fa08ee953c57b6536"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "ukriu/HyperUnlocked",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-26T12:38:50.559Z",
+        "lastSuccessAt": "2026-12-26T12:38:50.559Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "HyperUnlocked",
+      "installationId": 171812863,
+      "maxStableVersionCode": 240,
+      "maxVersionCode": 240,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:7c8b5fe5aa5b4ffdbdf6b5904a89a5b02d5b358bcc99ef906d41a987a552e02a",
+            "id": 946354136,
+            "name": "HyperUnlocked.zip",
+            "sha256": "7c8b5fe5aa5b4ffdbdf6b5904a89a5b02d5b358bcc99ef906d41a987a552e02a",
+            "size": 80353,
+            "url": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.4.0/HyperUnlocked.zip"
+          },
+          "body": "## HyperUnlocked\nA Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.\n\n---\n\n# Changelog:\n### v.2.4.0\n- Add support for bionic material.\n- Add support for glass types in HOS4.\n- Add support for new prop migration in HOS4.\n- **Note:** HyperOS 4 has moved and made the previous deviceLevelList implementation obsolete. This version of the module only has one toggle for level 3 which is baked into high-end mode. So the device level list switcher in the WebUI will not function for HyperOS 4 properly. I simply don't have the time or the motivation to implement full functionality for the option for HyperOS 4, espically since most users use it at the maximum anyway. **So it will stay at the maximum setting if high-end mode is enabled,** until the next update.",
+          "htmlUrl": "https://github.com/ukriu/HyperUnlocked/releases/tag/v2.4.0",
+          "immutable": true,
+          "name": "Release v2.4.0",
+          "prerelease": false,
+          "prop": {
+            "author": "ukriu",
+            "banner": "https://raw.githubusercontent.com/ukriu/HyperUnlocked/refs/heads/main/banner/HyperUnlockedBanner.png",
+            "description": "Unlock high-end Xiaomi features on all of your Xiaomi devices!",
+            "id": "HyperUnlocked",
+            "name": "HyperUnlocked",
+            "updateJson": "https://raw.githubusercontent.com/ukriu/HyperUnlocked/main/update.json",
+            "version": "v2.4.0",
+            "versionCode": "240"
+          },
+          "publishedAt": "2026-12-26T12:32:29Z",
+          "releaseId": 498391468,
+          "tag": "v2.4.0",
+          "tagCommit": "cec73a281ebca9b52badbbe15f8847b240e725b5",
+          "version": "v2.4.0",
+          "versionCode": 240
+        }
+      ],
+      "repositoryId": 934032610,
+      "seen": {
+        "200858340": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "201888273": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "203288509": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "212707165": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "219122614": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "220789432": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "220801367": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "222134788": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "222262449": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "222551964": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "223489726": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "226872455": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "232924785": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "243473670": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "253916948": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "264515897": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "266194504": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "283863012": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "298648424": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "299338977": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "317968989": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "318358284": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "342074363": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "391950569": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "394819705": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "413075839": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "498391468": {
+          "checkedAt": "2026-12-26T12:38:50.559Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:7c8b5fe5aa5b4ffdbdf6b5904a89a5b02d5b358bcc99ef906d41a987a552e02a",
+          "id": 946354136,
+          "name": "HyperUnlocked.zip",
+          "sha256": "7c8b5fe5aa5b4ffdbdf6b5904a89a5b02d5b358bcc99ef906d41a987a552e02a",
+          "size": 80353,
+          "url": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.4.0/HyperUnlocked.zip"
+        },
+        "body": "## HyperUnlocked\nA Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.\n\n---\n\n# Changelog:\n### v.2.4.0\n- Add support for bionic material.\n- Add support for glass types in HOS4.\n- Add support for new prop migration in HOS4.\n- **Note:** HyperOS 4 has moved and made the previous deviceLevelList implementation obsolete. This version of the module only has one toggle for level 3 which is baked into high-end mode. So the device level list switcher in the WebUI will not function for HyperOS 4 properly. I simply don't have the time or the motivation to implement full functionality for the option for HyperOS 4, espically since most users use it at the maximum anyway. **So it will stay at the maximum setting if high-end mode is enabled,** until the next update.",
+        "htmlUrl": "https://github.com/ukriu/HyperUnlocked/releases/tag/v2.4.0",
+        "immutable": true,
+        "name": "Release v2.4.0",
+        "prerelease": false,
+        "prop": {
+          "author": "ukriu",
+          "banner": "https://raw.githubusercontent.com/ukriu/HyperUnlocked/refs/heads/main/banner/HyperUnlockedBanner.png",
+          "description": "Unlock high-end Xiaomi features on all of your Xiaomi devices!",
+          "id": "HyperUnlocked",
+          "name": "HyperUnlocked",
+          "updateJson": "https://raw.githubusercontent.com/ukriu/HyperUnlocked/main/update.json",
+          "version": "v2.4.0",
+          "versionCode": "240"
+        },
+        "publishedAt": "2026-12-26T12:32:29Z",
+        "releaseId": 498391468,
+        "tag": "v2.4.0",
+        "tagCommit": "cec73a281ebca9b52badbbe15f8847b240e725b5",
+        "version": "v2.4.0",
+        "versionCode": 240
+      },
+      "stars": {
+        "count": 310,
+        "fetchedAt": "2026-12-26T12:38:50.559Z",
+        "fullName": "ukriu/HyperUnlocked",
+        "repositoryId": 934032610,
+        "verified": "self"
+      }
+    },
     "KernelSU-Tuner": {
       "content": {
         "blobs": {
