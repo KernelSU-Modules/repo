@@ -2248,17 +2248,47 @@
       "fullName": "f1owkang/CRecordEvolution",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-16T05:07:23.227Z",
-        "lastSuccessAt": "2026-12-16T05:07:23.227Z",
+        "lastAttemptAt": "2026-12-27T15:33:34.778Z",
+        "lastSuccessAt": "2026-12-27T15:33:34.778Z",
         "message": null,
         "status": "ok"
       },
       "id": "CRecordEvolution",
       "installationId": 170323968,
-      "maxStableVersionCode": 44,
-      "maxVersionCode": 44,
+      "maxStableVersionCode": 45,
+      "maxVersionCode": 45,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:998b077119ebf86afa3cb6d2bf4a1546305bcd29c770a742f13d76f1393bf318",
+            "id": 952973394,
+            "name": "CRecordEvolution-45-1.4.5.zip",
+            "sha256": "998b077119ebf86afa3cb6d2bf4a1546305bcd29c770a742f13d76f1393bf318",
+            "size": 3463918,
+            "url": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.5/CRecordEvolution-45-1.4.5.zip"
+          },
+          "body": "- chore(release): 升级至 1.4.5，曲线页多轨与电芯手动设置\n- fix(webui): 补齐设备自检下拉在折叠分组里的留白\n- fix(webui): 概览走势改为叠加显示避免首读高度抖动\n- fix(webui): 会话曲线按真实时间定位并修正读数精度\n- fix(webui): 窄屏记录卡与横屏会话布局对齐\n- fix(webui): 趋势图轴字号按实际宽度补偿并填充默认读数\n- feat(webui): 概览主卡增加容量走势并修正实时读数去重\n- fix(webui): 历史查询失败时隐藏旧记录与摘要\n- fix(tooling): 体积检查统计全部交付资源\n- fix(installer): 按键确认按真实时钟超时并忽略重复事件\n- fix(battery): 电量计末段缺测改用全程积分并拒收非正容量\n- docs: 同步多轨曲线页结构与刻度约定\n- feat(webui): 会话曲线改为单张多轨图并吸顶检查器\n- docs: 同步双风格界面、体积上限与电芯配置约定\n- feat(webui): 设置页加入电芯数与电压口径手动设置\n- feat(battery): 拆分电芯拓扑依据并支持分别恢复自动识别\n- chore(tooling): 升级 Vite 至 7.3.8\n- docs(webui): 更新双语 README 界面截图\n\n`CRecordEvolution_ML-45-1.4.5.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
+          "htmlUrl": "https://github.com/f1owkang/CRecordEvolution/releases/tag/v1.4.5",
+          "immutable": true,
+          "name": "CRecord Evolution v1.4.5",
+          "prerelease": false,
+          "prop": {
+            "author": "f1owkang、hcnk3HrzQe",
+            "description": "电池健康与容量实时写入模块描述｜Battery health & capacity live in the module description",
+            "id": "CRecordEvolution",
+            "name": "CRecord Evolution",
+            "updateJson": "https://raw.githubusercontent.com/f1owkang/CRecordEvolution/main/update.json",
+            "version": "1.4.5",
+            "versionCode": "45"
+          },
+          "publishedAt": "2026-12-27T15:33:19Z",
+          "releaseId": 499702579,
+          "tag": "v1.4.5",
+          "tagCommit": "8ac91b7501519189a9ad3a483d48b330c8d0f69e",
+          "version": "1.4.5",
+          "versionCode": 45
+        },
         {
           "asset": {
             "digest": "sha256:6c3a9ea7ebe7fbf50d650184d6c32ed81a5340c78c58cdbe9048a138b7289fe9",
@@ -2704,21 +2734,25 @@
         "484293234": {
           "checkedAt": "2026-12-16T05:07:23.227Z",
           "ok": true
+        },
+        "499702579": {
+          "checkedAt": "2026-12-27T15:33:34.778Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:6c3a9ea7ebe7fbf50d650184d6c32ed81a5340c78c58cdbe9048a138b7289fe9",
-          "id": 888770219,
-          "name": "CRecordEvolution-44-1.4.4.zip",
-          "sha256": "6c3a9ea7ebe7fbf50d650184d6c32ed81a5340c78c58cdbe9048a138b7289fe9",
-          "size": 3455977,
-          "url": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.4/CRecordEvolution-44-1.4.4.zip"
+          "digest": "sha256:998b077119ebf86afa3cb6d2bf4a1546305bcd29c770a742f13d76f1393bf318",
+          "id": 952973394,
+          "name": "CRecordEvolution-45-1.4.5.zip",
+          "sha256": "998b077119ebf86afa3cb6d2bf4a1546305bcd29c770a742f13d76f1393bf318",
+          "size": 3463918,
+          "url": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.5/CRecordEvolution-45-1.4.5.zip"
         },
-        "body": "- chore(release): 升级至 1.4.4，HyperOS 风格仍在迭代中\n- fix(battery): 补全真我 GT7 Pro 物理双电芯识别并修正容量分歧误报\n- docs(webui): 补充贡献者与关于页第三方组件\n- feat(webui): 为澎湃悬浮底栏加入玻璃背景与跟手指示器\n- fix(webui): 为窄屏健康档案图注预留两行空间\n- test(battery): 回归单芯电压下的双电芯手动设置\n- fix(webui): 改用悬浮式澎湃底栏并验证手势区\n- feat(webui): 按需加载双风格界面并统一读数表格\n- fix(webui): 恢复四页触摸横滑切换\n- fix(tooling): 更新选择器解析依赖修复安全告警\n- fix(webui): 修正窄屏筛选与会话曲线布局\n- fix(webui): 按记录标识加载详情并缩小历史查询\n- fix(battery): 统一会话结算事务与查询快照\n- fix(battery): 兼容 battery_cycle 循环次数节点 (#19)\n- fix(webui): 窄屏趋势读数行按固定行高兜住英文换行\n- refactor(webui): 清理未引用的样式变量与文案键\n- fix(battery): 电池技术按内核 ABI 归一并修正字体生效\n- fix(webui): 按 Material 3 规范校正排版、颜色与图表\n- docs: 写入 Material 3 界面规范与卡片表面层级\n- fix(webui): 关闭底栏 elevation 消除手势条区域的阴影分层\n- fix(webui): 修正底栏滑动、展开卡圆角与采样曲线弹层\n- docs: 同步 Material 3 界面与设计约定\n- feat(webui): 落地 Material 3 设计改造\n- add(webui): 抽出 Material 组件封装与共享页面模型\n- fix(webui): 同步会话按钮英文冒烟断言\n- fix(webui): 稳定窄屏会话入口旁的读数布局\n- fix(webui): 补齐查看对应会话的按钮样式\n- feat(webui): 支持输入自定义强调色色号\n- fix(webui): 用虚线连接短间隔的放电采样缺口\n- fix(battery): 记录放电样本的逐点温度\n- perf(installer): 加快升级前的旧采集器检查\n- fix(webui): 修复移动视口与底栏错位\n- fix(webui): 改善跨平台首读占位尺寸\n- docs(webui): 同步诊断与历史读数说明\n- perf(webui): 减少首次取数时的布局跳动\n- feat(battery): 支持按需观测电源轨能耗\n- fix(webui): 显示健康档案最新实测估算\n- fix(webui): 区分会话缺测与实测零值\n- fix(installer): 确认旧采集器停止后再迁移\n- fix(battery): 将暂停息屏状态归入 AOD\n- fix(battery): 在诊断中列出各字段读取节点\n- ci(webui): 将离线产物体积上限调至 64 KiB\n- docs(webui): 同步四页功能与维护说明\n- feat(webui): 区分健康走势与概览实时状态\n- feat(webui): 展开历史记录时预览五项采样\n- feat(webui): 联动横滑导航并扩展外观设置\n- feat(battery): 输出设备与电池型号信息\n- fix(battery): 换入前关闭 SQLite 独占连接\n- docs(battery): 同步数据验收与宿主行为约定\n- chore(stats): 增加设备隔离的容量估算回放\n- fix(webui): 防止导出重发并标记未确认回执\n- fix(stats): 修正趋势自相关并暂停寿命预测\n- fix(webui): 隔离换电池后的健康证据\n- fix(webui): 按原始样本汇总屏幕能量和缺口\n- fix(calib): 限定中段校准的档案与样本范围\n- fix(battery): 原子结算放电并隔离旧档案写入\n- fix(installer): 升级备份失败时恢复旧采集器\n- fix(battery): 保护数据库快照与恢复回滚\n- docs(webui): 更新双语界面展示图\n\n`CRecordEvolution_ML-44-1.4.4.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
-        "htmlUrl": "https://github.com/f1owkang/CRecordEvolution/releases/tag/v1.4.4",
+        "body": "- chore(release): 升级至 1.4.5，曲线页多轨与电芯手动设置\n- fix(webui): 补齐设备自检下拉在折叠分组里的留白\n- fix(webui): 概览走势改为叠加显示避免首读高度抖动\n- fix(webui): 会话曲线按真实时间定位并修正读数精度\n- fix(webui): 窄屏记录卡与横屏会话布局对齐\n- fix(webui): 趋势图轴字号按实际宽度补偿并填充默认读数\n- feat(webui): 概览主卡增加容量走势并修正实时读数去重\n- fix(webui): 历史查询失败时隐藏旧记录与摘要\n- fix(tooling): 体积检查统计全部交付资源\n- fix(installer): 按键确认按真实时钟超时并忽略重复事件\n- fix(battery): 电量计末段缺测改用全程积分并拒收非正容量\n- docs: 同步多轨曲线页结构与刻度约定\n- feat(webui): 会话曲线改为单张多轨图并吸顶检查器\n- docs: 同步双风格界面、体积上限与电芯配置约定\n- feat(webui): 设置页加入电芯数与电压口径手动设置\n- feat(battery): 拆分电芯拓扑依据并支持分别恢复自动识别\n- chore(tooling): 升级 Vite 至 7.3.8\n- docs(webui): 更新双语 README 界面截图\n\n`CRecordEvolution_ML-45-1.4.5.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
+        "htmlUrl": "https://github.com/f1owkang/CRecordEvolution/releases/tag/v1.4.5",
         "immutable": true,
-        "name": "CRecord Evolution v1.4.4",
+        "name": "CRecord Evolution v1.4.5",
         "prerelease": false,
         "prop": {
           "author": "f1owkang、hcnk3HrzQe",
@@ -2726,15 +2760,15 @@
           "id": "CRecordEvolution",
           "name": "CRecord Evolution",
           "updateJson": "https://raw.githubusercontent.com/f1owkang/CRecordEvolution/main/update.json",
-          "version": "1.4.4",
-          "versionCode": "44"
+          "version": "1.4.5",
+          "versionCode": "45"
         },
-        "publishedAt": "2026-12-16T05:07:03Z",
-        "releaseId": 484293234,
-        "tag": "v1.4.4",
-        "tagCommit": "5423e53e9dc5050020c857c443f6779073f88270",
-        "version": "1.4.4",
-        "versionCode": 44
+        "publishedAt": "2026-12-27T15:33:19Z",
+        "releaseId": 499702579,
+        "tag": "v1.4.5",
+        "tagCommit": "8ac91b7501519189a9ad3a483d48b330c8d0f69e",
+        "version": "1.4.5",
+        "versionCode": 45
       },
       "stars": {
         "count": 55,
