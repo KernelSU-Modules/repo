@@ -16480,17 +16480,48 @@
       "fullName": "ahsaboy/magisk-netbird",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-25T18:17:24.775Z",
-        "lastSuccessAt": "2026-12-25T18:17:24.775Z",
+        "lastAttemptAt": "2026-12-27T07:47:40.553Z",
+        "lastSuccessAt": "2026-12-27T07:47:40.553Z",
         "message": null,
         "status": "ok"
       },
       "id": "magisk-netbird",
       "installationId": 171209105,
-      "maxStableVersionCode": 10510,
-      "maxVersionCode": 10510,
+      "maxStableVersionCode": 10511,
+      "maxVersionCode": 10511,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:a384b8452cd7d56541865bd8e28f8ebf8e9d285a09ebeacbcc2657254cf28ef6",
+            "id": 951003188,
+            "name": "magisk-netbird-10511-v1.5.11-0.85.2.zip",
+            "sha256": "a384b8452cd7d56541865bd8e28f8ebf8e9d285a09ebeacbcc2657254cf28ef6",
+            "size": 3801214,
+            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.11/magisk-netbird-10511-v1.5.11-0.85.2.zip"
+          },
+          "body": "## v1.5.11 — NetBird v0.85.2\n- Skipped automation results (already connected/disconnected, or daemon not running) are now written to the execution history without sending a system notification; the notification reminder hint reflects that skipped results stay silent.\n- 自动化“已跳过”结果（已连接/已断开/守护进程未运行）现在只写入执行记录，不再发送系统通知；同步更新通知提醒提示文案。\n",
+          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.11",
+          "immutable": true,
+          "name": "v1.5.11",
+          "prerelease": false,
+          "prop": {
+            "author": "ahsaboy",
+            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
+            "id": "magisk-netbird",
+            "minMagisk": "20400",
+            "name": "Magisk NetBird",
+            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
+            "version": "v1.5.11-0.85.2",
+            "versionCode": "10511"
+          },
+          "publishedAt": "2026-12-27T07:47:19Z",
+          "releaseId": 499302511,
+          "tag": "v1.5.11",
+          "tagCommit": "af2c1e179ffdb456ebb5e31c7aa618fccd7be22b",
+          "version": "v1.5.11-0.85.2",
+          "versionCode": 10511
+        },
         {
           "asset": {
             "digest": "sha256:9367f772b5c254c8e79907b13b8dc3f5a56411e0243c458ad6fc56a39011a3f1",
@@ -16769,37 +16800,6 @@
           "tagCommit": "43cf7aba221a136bb10d18cfb78a82cd85b21efc",
           "version": "v1.5.2-0.85.0",
           "versionCode": 10502
-        },
-        {
-          "asset": {
-            "digest": "sha256:8798b02bd709036b88926273d2db0078445ecf70efc7574dd22217ecccaa2c82",
-            "id": 799145121,
-            "name": "magisk-netbird-10501-v1.5.1-0.83.2.zip",
-            "sha256": "8798b02bd709036b88926273d2db0078445ecf70efc7574dd22217ecccaa2c82",
-            "size": 49144002,
-            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.1/magisk-netbird-10501-v1.5.1-0.83.2.zip"
-          },
-          "body": "## v1.5.1 — NetBird v0.83.2\n- Fixed an Android DNS lifecycle race where Toybox `tr` could spin at 100% CPU if the helper exited while its `/proc/<pid>/cmdline` was being checked; stream the read through `cat` so errors become EOF and cleanup can proceed. ([PR #5](https://github.com/ahsaboy/magisk-netbird/pull/5))\n- Made settings PATH setup idempotent, preventing repeated sourcing from duplicating the module and `/system/bin` entries. ([PR #5](https://github.com/ahsaboy/magisk-netbird/pull/5))\n- Updated the official NetBird client to v0.83.2 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums. The client now falls back to the system hostname when the device name is empty.\n- 修复 Android DNS 生命周期竞态：helper 退出时检查 `/proc/<pid>/cmdline` 可能导致 Toybox `tr` 占满单核；改为通过 `cat` 读取，使读取错误转为 EOF，避免阻塞清理。([PR #5](https://github.com/ahsaboy/magisk-netbird/pull/5))\n- 将 settings.sh 中的 PATH 初始化改为幂等，避免重复 source 时反复追加模块路径和 `/system/bin`。([PR #5](https://github.com/ahsaboy/magisk-netbird/pull/5))\n- 更新官方 NetBird 客户端至 v0.83.2，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。该版本在设备名为空时回退使用系统主机名。\n",
-          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.1",
-          "immutable": true,
-          "name": "v1.5.1",
-          "prerelease": false,
-          "prop": {
-            "author": "ahsaboy",
-            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
-            "id": "magisk-netbird",
-            "minMagisk": "20400",
-            "name": "Magisk NetBird",
-            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-            "version": "v1.5.1-0.83.2",
-            "versionCode": "10501"
-          },
-          "publishedAt": "2026-11-27T05:40:55Z",
-          "releaseId": 460209149,
-          "tag": "v1.5.1",
-          "tagCommit": "20d9d60d9a017eaa20373119061366b363407cd5",
-          "version": "v1.5.1-0.83.2",
-          "versionCode": 10501
         }
       ],
       "repositoryId": 1274372941,
@@ -16959,21 +16959,25 @@
         "497596242": {
           "checkedAt": "2026-12-25T18:17:24.775Z",
           "ok": true
+        },
+        "499302511": {
+          "checkedAt": "2026-12-27T07:47:40.553Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:9367f772b5c254c8e79907b13b8dc3f5a56411e0243c458ad6fc56a39011a3f1",
-          "id": 942057472,
-          "name": "magisk-netbird-10510-v1.5.10-0.85.2.zip",
-          "sha256": "9367f772b5c254c8e79907b13b8dc3f5a56411e0243c458ad6fc56a39011a3f1",
-          "size": 3801132,
-          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.10/magisk-netbird-10510-v1.5.10-0.85.2.zip"
+          "digest": "sha256:a384b8452cd7d56541865bd8e28f8ebf8e9d285a09ebeacbcc2657254cf28ef6",
+          "id": 951003188,
+          "name": "magisk-netbird-10511-v1.5.11-0.85.2.zip",
+          "sha256": "a384b8452cd7d56541865bd8e28f8ebf8e9d285a09ebeacbcc2657254cf28ef6",
+          "size": 3801214,
+          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.11/magisk-netbird-10511-v1.5.11-0.85.2.zip"
         },
-        "body": "## v1.5.10 — NetBird v0.85.2\n- Fixed v1.5.9 automation regressions: screen duration tokens are isolated per rule, duration conditions work as levels under all-match for later peer events, range + screen state triggers on state changes inside the window, stale peer snapshots rebuild a baseline after gaps/reboots, per-rule range state handles re-enabling/new rules/restarts, unknown screen reads preserve elapsed time, and rule edits/toggles reset per-rule timers.\n- Extended schedule tolerances for long screen durations, stopped any-match schedules from hiding lower-priority peer/screen events inside their tolerance window, added a timeout to dumpsys reads, and broadened window fallback matching.\n- 修复 v1.5.9 自动化回归：屏幕时长 token 按规则隔离，全部满足模式下持续时间作为状态条件支持后续 Peer 事件，时间范围 + 屏幕状态支持窗口内状态变化触发；过期 Peer 快照在间隔/重启后重建基准，时间范围状态按规则保存以支持重新启用/新建规则/重启，屏幕读取未知时保留已累计时长，规则编辑与启停会重置对应计时。\n- 为长时间屏幕条件扩展日程容忍窗口，修复任一满足模式在容忍窗口内屏蔽低优先级 Peer/屏幕事件的问题；dumpsys 读取增加超时并放宽 window 回退匹配。\n",
-        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.10",
+        "body": "## v1.5.11 — NetBird v0.85.2\n- Skipped automation results (already connected/disconnected, or daemon not running) are now written to the execution history without sending a system notification; the notification reminder hint reflects that skipped results stay silent.\n- 自动化“已跳过”结果（已连接/已断开/守护进程未运行）现在只写入执行记录，不再发送系统通知；同步更新通知提醒提示文案。\n",
+        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.11",
         "immutable": true,
-        "name": "v1.5.10",
+        "name": "v1.5.11",
         "prerelease": false,
         "prop": {
           "author": "ahsaboy",
@@ -16982,15 +16986,15 @@
           "minMagisk": "20400",
           "name": "Magisk NetBird",
           "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-          "version": "v1.5.10-0.85.2",
-          "versionCode": "10510"
+          "version": "v1.5.11-0.85.2",
+          "versionCode": "10511"
         },
-        "publishedAt": "2026-12-25T18:17:04Z",
-        "releaseId": 497596242,
-        "tag": "v1.5.10",
-        "tagCommit": "829d902c5166e742f869cb7370dba76d034c4a89",
-        "version": "v1.5.10-0.85.2",
-        "versionCode": 10510
+        "publishedAt": "2026-12-27T07:47:19Z",
+        "releaseId": 499302511,
+        "tag": "v1.5.11",
+        "tagCommit": "af2c1e179ffdb456ebb5e31c7aa618fccd7be22b",
+        "version": "v1.5.11-0.85.2",
+        "versionCode": 10511
       },
       "stars": {
         "count": 14,
@@ -26739,8 +26743,8 @@
         "versionCode": 620
       },
       "stars": {
-        "count": 35,
-        "fetchedAt": "2026-12-25T21:00:49.444Z",
+        "count": 36,
+        "fetchedAt": "2026-12-27T07:47:40.553Z",
         "fullName": "XiaoTong6666/zygisk-sui",
         "repositoryId": 1415623276,
         "verified": "self"
