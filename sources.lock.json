@@ -18011,17 +18011,47 @@
       "fullName": "NetProxy-Project/NetProxy-KernelSU",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-26T06:33:57.044Z",
-        "lastSuccessAt": "2026-12-26T06:33:57.044Z",
+        "lastAttemptAt": "2026-12-27T02:54:34.345Z",
+        "lastSuccessAt": "2026-12-27T02:54:34.345Z",
         "message": null,
         "status": "ok"
       },
       "id": "netproxy",
       "installationId": 196395584,
-      "maxStableVersionCode": 1308,
-      "maxVersionCode": 1308,
+      "maxStableVersionCode": 1312,
+      "maxVersionCode": 1312,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:ac55777a563a2c3df578e1a527710a7a393abd8030ffca25ce1d47e63b4e2c27",
+            "id": 949955661,
+            "name": "netproxy-1312-v9.2.1.zip",
+            "sha256": "ac55777a563a2c3df578e1a527710a7a393abd8030ffca25ce1d47e63b4e2c27",
+            "size": 25463920,
+            "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.1/netproxy-1312-v9.2.1.zip"
+          },
+          "body": "## 版本 9.2.1\n\n### Lite 版与本机 Web 面板\n\n- Android、Windows 和 Linux 新增 [Lite 版](https://www.netproxy.store/guide/installation)，不附带原生管理器，后台服务和 sing-box 内核与完整版相同。两个版本都可通过本机浏览器管理，无需访问在线面板。\n- 从 9.2.0 可直接覆盖升级，保留配置、节点和订阅。Android 切换至 Lite 版时，不会卸载已安装的管理器。\n\n### 设置与 DNS\n\n- 「入站设置」移回「设置」页，位于「代理配置」首项。应用名单仍在「入站设置 → 应用代理」中管理。\n- 在「设置 → 高级配置 → [DNS 解析策略](https://www.netproxy.store/config/singbox#dns-解析策略)」中，可选择仅使用 IPv4 或 IPv6、优先使用其中一种，或使用内核默认策略。此设置不改变入站接管范围。\n- **全新安装或重置主配置时，DNS 解析策略由「IPv4 优先」改为「仅 IPv4」。覆盖升级保留原有策略。**\n\n### 诊断\n\n- 诊断包新增 `manifest.json`，记录平台、架构、版本、构建号、导出时间和省略条目数。导出的配置中，Tailscale 设备名称已脱敏。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/f5163a3aa42e812ddaf91b44477fe845e4c99b24)\n\nSHA-256: `ac55777a563a2c3df578e1a527710a7a393abd8030ffca25ce1d47e63b4e2c27`\n",
+          "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.2.1",
+          "immutable": true,
+          "name": "v9.2.1",
+          "prerelease": false,
+          "prop": {
+            "author": "Fanju",
+            "description": "基于 sing-box 内核的透明代理工具",
+            "id": "netproxy",
+            "name": "NetProxy",
+            "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
+            "version": "v9.2.1",
+            "versionCode": "1312"
+          },
+          "publishedAt": "2026-12-27T02:54:12Z",
+          "releaseId": 499112598,
+          "tag": "v9.2.1",
+          "tagCommit": "4ff53c1931c5e17d98a7f675aa0bf5c4b6e48c14",
+          "version": "v9.2.1",
+          "versionCode": 1312
+        },
         {
           "asset": {
             "digest": "sha256:479bee490b4bdba7ca3e94de7758aeaa69ced2576c40f2840c554768736461c8",
@@ -18308,21 +18338,25 @@
         "498119236": {
           "checkedAt": "2026-12-26T06:33:57.044Z",
           "ok": true
+        },
+        "499112598": {
+          "checkedAt": "2026-12-27T02:54:34.345Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:479bee490b4bdba7ca3e94de7758aeaa69ced2576c40f2840c554768736461c8",
-          "id": 944901581,
-          "name": "netproxy-1308-v9.2.0.zip",
-          "sha256": "479bee490b4bdba7ca3e94de7758aeaa69ced2576c40f2840c554768736461c8",
-          "size": 25453661,
-          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.0/netproxy-1308-v9.2.0.zip"
+          "digest": "sha256:ac55777a563a2c3df578e1a527710a7a393abd8030ffca25ce1d47e63b4e2c27",
+          "id": 949955661,
+          "name": "netproxy-1312-v9.2.1.zip",
+          "sha256": "ac55777a563a2c3df578e1a527710a7a393abd8030ffca25ce1d47e63b4e2c27",
+          "size": 25463920,
+          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.1/netproxy-1312-v9.2.1.zip"
         },
-        "body": "## 版本 9.2.0\n\n### Tailscale 组网\n\n- 在「设置 → 高级配置 → [Tailscale](https://www.netproxy.store/guide/tailscale)」中，可通过浏览器或认证密钥登录，设置设备名称，查看同一网络中的设备并复制 IP 或 MagicDNS 名称。关闭组网会保留登录状态。\n- 开启「接收子网路由」后，可通过其他设备访问已获批准的子网。此选项默认关闭，不会修改手动设置的 TUN 绕过规则。\n\n### 流量统计与设置\n\n- 点击[流量统计](https://www.netproxy.store/guide/activity)排行中的应用、域名或节点，可查看所选时段的上传、下载、代理和直连流量，以及另外两个维度的关联排行。例如，点开节点就能看到哪些应用在使用它、访问了哪些域名。\n- 「入站设置」和「内核配置」移至「设置 → 高级配置」。应用名单在「高级配置 → 入站设置 → 应用代理」中管理。\n\n### 桌面端\n\n- Windows 和 Linux 可复用当前内核的策略组测速结果。应用代理列表显示实际匹配的可执行文件名，修复部分 Linux 应用缺少图标的问题。\n- Linux 的「网络匹配」支持搜索 NetworkManager 保存的 Wi-Fi 名称。无法读取时仍可手动输入。\n\n### 安装与升级\n\n- Android 先校验配置，再安装管理器，避免校验失败时只更新了管理器。缩短模块热更新等待时间。\n- Windows 减少覆盖安装时的文件占用冲突。Windows 和 Linux 仅在确认升级前代理正在运行时自动恢复，避免误启代理。\n- **从 9.1.x 可直接覆盖升级，保留配置、节点和订阅。** 桌面端旧版未记录代理开关状态，升级后如需使用代理，请在仪表盘手动开启。开机自启设置不变。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/f4cef30fb925ed498eb3534f27df69789de8b81d)\n\nSHA-256: `479bee490b4bdba7ca3e94de7758aeaa69ced2576c40f2840c554768736461c8`\n",
-        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.2.0",
+        "body": "## 版本 9.2.1\n\n### Lite 版与本机 Web 面板\n\n- Android、Windows 和 Linux 新增 [Lite 版](https://www.netproxy.store/guide/installation)，不附带原生管理器，后台服务和 sing-box 内核与完整版相同。两个版本都可通过本机浏览器管理，无需访问在线面板。\n- 从 9.2.0 可直接覆盖升级，保留配置、节点和订阅。Android 切换至 Lite 版时，不会卸载已安装的管理器。\n\n### 设置与 DNS\n\n- 「入站设置」移回「设置」页，位于「代理配置」首项。应用名单仍在「入站设置 → 应用代理」中管理。\n- 在「设置 → 高级配置 → [DNS 解析策略](https://www.netproxy.store/config/singbox#dns-解析策略)」中，可选择仅使用 IPv4 或 IPv6、优先使用其中一种，或使用内核默认策略。此设置不改变入站接管范围。\n- **全新安装或重置主配置时，DNS 解析策略由「IPv4 优先」改为「仅 IPv4」。覆盖升级保留原有策略。**\n\n### 诊断\n\n- 诊断包新增 `manifest.json`，记录平台、架构、版本、构建号、导出时间和省略条目数。导出的配置中，Tailscale 设备名称已脱敏。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/f5163a3aa42e812ddaf91b44477fe845e4c99b24)\n\nSHA-256: `ac55777a563a2c3df578e1a527710a7a393abd8030ffca25ce1d47e63b4e2c27`\n",
+        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.2.1",
         "immutable": true,
-        "name": "v9.2.0",
+        "name": "v9.2.1",
         "prerelease": false,
         "prop": {
           "author": "Fanju",
@@ -18330,19 +18364,19 @@
           "id": "netproxy",
           "name": "NetProxy",
           "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
-          "version": "v9.2.0",
-          "versionCode": "1308"
+          "version": "v9.2.1",
+          "versionCode": "1312"
         },
-        "publishedAt": "2026-12-26T06:33:27Z",
-        "releaseId": 498119236,
-        "tag": "v9.2.0",
+        "publishedAt": "2026-12-27T02:54:12Z",
+        "releaseId": 499112598,
+        "tag": "v9.2.1",
         "tagCommit": "4ff53c1931c5e17d98a7f675aa0bf5c4b6e48c14",
-        "version": "v9.2.0",
-        "versionCode": 1308
+        "version": "v9.2.1",
+        "versionCode": 1312
       },
       "stars": {
-        "count": 1588,
-        "fetchedAt": "2026-12-26T06:33:57.044Z",
+        "count": 1592,
+        "fetchedAt": "2026-12-27T02:54:34.345Z",
         "fullName": "NetProxy-Project/NetProxy",
         "repositoryId": 981411467,
         "requested": "NetProxy-Project/NetProxy",
