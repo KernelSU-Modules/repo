@@ -21810,17 +21810,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-26T23:39:44.674Z",
-        "lastSuccessAt": "2026-12-26T23:39:44.674Z",
+        "lastAttemptAt": "2026-12-27T13:53:26.363Z",
+        "lastSuccessAt": "2026-12-27T13:53:26.363Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 3069,
-      "maxVersionCode": 3069,
+      "maxStableVersionCode": 3072,
+      "maxVersionCode": 3072,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:a4c164cbe59f62b1e1b3446368d4570a1e5c5f29e1505bb4165fe43926d4fd64",
+            "id": 952506193,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "a4c164cbe59f62b1e1b3446368d4570a1e5c5f29e1505bb4165fe43926d4fd64",
+            "size": 7655361,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.72/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP 0.30.72\n\n- Include the inline fast-path completion wait on transfer start and resume (`src/tunnel/server/transfer/jobs.rs`, `src/tunnel/server/transfer/jobs/receive.rs`).\n- Update `tests/device-transfer.py` interruption-and-resume test to use incompressible payload bytes and launch `transfer` concurrently so mid-transfer progress is observed before `INLINE_WAIT` completes on fast Linux loopback hosts.\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.72",
+          "immutable": true,
+          "name": "v0.30.72",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.30.72",
+            "versionCode": "3072"
+          },
+          "publishedAt": "2026-12-27T13:53:12Z",
+          "releaseId": 499605684,
+          "tag": "v0.30.72",
+          "tagCommit": "6f147b01faf5e4960e60aec615aa42848bb5a115",
+          "version": "v0.30.72",
+          "versionCode": 3072
+        },
         {
           "asset": {
             "digest": "sha256:681c46e0b000e8c9e93f551a642ea6caf707eb11b242e17ebccfbb8198c5bc1d",
@@ -22099,37 +22130,6 @@
           "tagCommit": "327c2380aa25a44394551605642bad66bcb3a831",
           "version": "v0.30.27",
           "versionCode": 3027
-        },
-        {
-          "asset": {
-            "digest": "sha256:971092c7e10f8289e9a5a1626403a2b42e51b6b19edaac87adba3fa1aee15142",
-            "id": 936724994,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "971092c7e10f8289e9a5a1626403a2b42e51b6b19edaac87adba3fa1aee15142",
-            "size": 6656352,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.25/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.30.25\n\n## 中文\n\n- **彻底移除云端上下文与内置虚拟手册**：移除托管中继云端上下文（`cloud.rs`、虚拟 `/AGENTS.md`、`/SKILLS.md`、`/_skills`、`/_users/me/AGENTS.md`、`/_hosts/DEVICE/AGENTS.md` 与 MCP `instructions` 注入）及本地静态手册拦截，根目录仅展示用户实际挂载的资源，且允许用户自由挂载自己的 `AGENTS.md` / `SKILLS.md`。\n- **最新配置规范与兼容告警**：支持顶层及主机级最小 `prefix = \"/<device>\"`（或 `prefix = \"${HOSTNAME}\"`）配置字段，替换已弃用的 `publisher_name`；`--check-config` 及运行时输出结构化兼容告警与迁移截止版本（`v0.32.0` / `2027-03-31`）。移除已废弃的 FHS/虚拟布局路径约定。\n- **服务端可配置顶层工具注册表**：将 `shell`、`receive_file`、`wait_event` 顶层 MCP 工具解耦至可配置工具注册表，支持独立启用、重命名、描述覆写与 root-only 策略控制；内置 `wait_event` 事件监听工具。\n- **性能与连接稳定性提升**：提升服务端与客户端隧道、保活及 CLI 并发上限；服务端启用 `TCP_NODELAY`、快速跳过失效连接池并周期性回收空闲映射；复用 LZ4 压缩缓冲区与去重编码器；客户端空闲隧道重连加入抖动（jitter）以降低同步重连尖峰；发布端冲突退避保护。\n- **共享界面与 Android/Magisk 优化**：共享 Web UI 对齐四栏布局并将 Files 标签重命名为 Resources；增强 Android/Magisk 插件界面（KernelSU 元数据、挂载路径、配置编辑）；`ssmcp-android` 独立拆分至 `LIghtJUNction/ssmcp-android` 仓库；升级至 Rust 1.101.0 工具链。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.25（versionCode 3025）。\n\n## English\n\n- **Removed cloud context and built-in virtual manuals**: Removed relay cloud context (`cloud.rs`, virtual `/AGENTS.md`, `/SKILLS.md`, `/_skills`, `/_users/me/AGENTS.md`, `/_hosts/DEVICE/AGENTS.md`, and injected MCP `instructions`) as well as built-in static guide interception. Roots now expose only mounted resources and users are free to mount their own `AGENTS.md` / `SKILLS.md`.\n- **Latest configuration specification and compatibility warnings**: Added minimal top-level and per-host `prefix = \"/<device>\"` (or `prefix = \"${HOSTNAME}\"`) configuration replacing deprecated `publisher_name`, with structured compatibility warnings and sunset metadata (`v0.32.0` / `2027-03-31`). Removed obsolete FHS/virtual layout conventions across core, Android, and tests.\n- **Configurable server tool registry**: Decoupled top-level MCP tools (`shell`, `receive_file`, `wait_event`) into a configurable `ToolRegistry` supporting independent enablement, naming, descriptions, and root-only gating; added built-in `wait_event` tool.\n- **Performance and connection reliability**: Raised server/client tunnel, keepalive, and CLI concurrency limits; enabled `TCP_NODELAY`, fast-skip for dead pooled connections, and idle map reaping/shrinking; deduplicated LZ4 frame encoding with `BytesMut` reuse; added reconnect jitter across idle tunnel channels and publisher conflict backoff.\n- **Share UI and Android/Magisk improvements**: Updated share Web UI layout and renamed the Files tab to Resources; enhanced Android/Magisk plugin UI with KernelSU metadata, mount paths, and config editing; extracted `ssmcp-android` to standalone `LIghtJUNction/ssmcp-android`; updated pinned Rust toolchain to 1.101.0.\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.25 (versionCode 3025).\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.25",
-          "immutable": true,
-          "name": "SSMCP v0.30.25",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.30.25",
-            "versionCode": "3025"
-          },
-          "publishedAt": "2026-12-24T20:56:52Z",
-          "releaseId": 496601454,
-          "tag": "v0.30.25",
-          "tagCommit": "fc81ffdf8e978d7ecfa3d3839d56a597fd25472e",
-          "version": "v0.30.25",
-          "versionCode": 3025
         }
       ],
       "repositoryId": 1459020791,
@@ -22685,21 +22685,25 @@
         "498979135": {
           "checkedAt": "2026-12-26T23:39:44.674Z",
           "ok": true
+        },
+        "499605684": {
+          "checkedAt": "2026-12-27T13:53:26.363Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:681c46e0b000e8c9e93f551a642ea6caf707eb11b242e17ebccfbb8198c5bc1d",
-          "id": 949231361,
+          "digest": "sha256:a4c164cbe59f62b1e1b3446368d4570a1e5c5f29e1505bb4165fe43926d4fd64",
+          "id": 952506193,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "681c46e0b000e8c9e93f551a642ea6caf707eb11b242e17ebccfbb8198c5bc1d",
-          "size": 7658563,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.69/ssmcp-magisk-arm64.zip"
+          "sha256": "a4c164cbe59f62b1e1b3446368d4570a1e5c5f29e1505bb4165fe43926d4fd64",
+          "size": 7655361,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.72/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP 0.30.69\n\n- Update `tests/https-tunnel.py` `verify_modern` assertion for dual-mode `supportedVersions` (`2026-07-28`, `2025-11-25`, `2025-06-18`, `2025-03-26`).\n- Update `tests/omarchy-plugins.mjs` to match the simplified `packaging/omarchy/Backend.js` (`backend` and `config`).\n- Cut a clean dual-mode release restoring legacy `2025-xx` compatibility alongside stateless `2026-07-28` on both relays.\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.69",
+        "body": "# SSMCP 0.30.72\n\n- Include the inline fast-path completion wait on transfer start and resume (`src/tunnel/server/transfer/jobs.rs`, `src/tunnel/server/transfer/jobs/receive.rs`).\n- Update `tests/device-transfer.py` interruption-and-resume test to use incompressible payload bytes and launch `transfer` concurrently so mid-transfer progress is observed before `INLINE_WAIT` completes on fast Linux loopback hosts.\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.72",
         "immutable": true,
-        "name": "v0.30.69",
+        "name": "v0.30.72",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -22708,15 +22712,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.69",
-          "versionCode": "3069"
+          "version": "v0.30.72",
+          "versionCode": "3072"
         },
-        "publishedAt": "2026-12-26T23:39:40Z",
-        "releaseId": 498979135,
-        "tag": "v0.30.69",
-        "tagCommit": "302df5cf021c0919717ca8c0abfdbec0bb6124f2",
-        "version": "v0.30.69",
-        "versionCode": 3069
+        "publishedAt": "2026-12-27T13:53:12Z",
+        "releaseId": 499605684,
+        "tag": "v0.30.72",
+        "tagCommit": "6f147b01faf5e4960e60aec615aa42848bb5a115",
+        "version": "v0.30.72",
+        "versionCode": 3072
       },
       "stars": {
         "count": 32,
