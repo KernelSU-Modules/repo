@@ -15794,30 +15794,30 @@
       "fullName": "vincentng295/Magic_V2Ray",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-27T09:55:38.619Z",
-        "lastSuccessAt": "2026-12-27T09:55:38.619Z",
+        "lastAttemptAt": "2026-12-27T09:58:26.404Z",
+        "lastSuccessAt": "2026-12-27T09:58:26.404Z",
         "message": null,
         "status": "ok"
       },
       "id": "magic_v2ray",
       "installationId": 184380681,
-      "maxStableVersionCode": 261,
-      "maxVersionCode": 261,
+      "maxStableVersionCode": 263,
+      "maxVersionCode": 263,
       "prerelease": null,
       "releases": [
         {
           "asset": {
-            "digest": "sha256:59608fee3604e57c7b177af87681543ee16a09a2c3573324c5004cba2d975381",
-            "id": 949657490,
-            "name": "magic_v2ray-v8.1.2-stub.zip",
-            "sha256": "59608fee3604e57c7b177af87681543ee16a09a2c3573324c5004cba2d975381",
-            "size": 3448,
-            "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.2/magic_v2ray-v8.1.2-stub.zip"
+            "digest": "sha256:53c39151ed9997d057898f0374ab528d980660e527ea3bb607aca52166b08325",
+            "id": 951501587,
+            "name": "magic_v2ray-v8.1.3-stub.zip",
+            "sha256": "53c39151ed9997d057898f0374ab528d980660e527ea3bb607aca52166b08325",
+            "size": 3449,
+            "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.3/magic_v2ray-v8.1.3-stub.zip"
           },
-          "body": "# Magic V2Ray v8.1.2 Release Notes\n\nPatches for Magic V2Ray v8.1.1:\n\n- **MUX works again with the new Xray-core format.** It is now set with `settings.multiplex`, for VLESS and VMess only. With XTLS Vision, only UDP is multiplexed. Hand-written JSON configs that still use `\"mux\"` need to be updated.\n- **Apply proxy on (non-root mode).** Xray now keeps running on the unselected network, so its local inbounds stay usable there. The device's traffic still goes out directly. Xray restarts when you switch networks.\n\n# Magic V2Ray v8.1.1 Release Notes\n\n## New\n\n- **Linux server version (amd64 / arm64).** Run Magic V2Ray as a systemd service and manage it from a browser.\n  - `install.sh` installs, updates and uninstalls it; the `mv2` command shows the status and panel addresses and sets a custom user name and password (`mv2 help` lists everything).\n  - Password-protected panel, with optional HTTPS (`--tls`) or local-only access (`--local`). The default is plain HTTP on all interfaces, so use one of these options or a VPN on untrusted networks.\n  - Connections to the server stay outside the tunnel.\n- **Remember me** on the remote WebUI login page. It saves the user name and password in that browser, so use it only on your own device.\n- **IPv6 for hotspot clients (root mode).** With **Advertise IPv6 to apps** and **Allow tether from proxy** on, devices connected to the hotspot also get a decoy IPv6 address while the upstream network has no IPv6. It is withdrawn once real IPv6 is available or routing stops.\n- **Server test popup setting.** A new option in App settings opens the detailed log after testing a category (TCPing, Check HTTP, Check IP). It is off by default, so results now appear only next to each node.\n\n## Windows & Linux\n\n- System DNS servers are discovered automatically.\n- **Upstream network interface** can be selected. On Linux, tethering through the proxy can also be turned off.\n- With IPv6 disabled, IPv6 traffic is now dropped by the TUN.\n- Android-only settings are hidden.\n- The app version is shown correctly.\n\n## Improvements\n\n- Direct routing connects to the original IP when the domain was only sniffed from it.\n- Direct and Proxy DNS servers are now used for app queries and routing lookups only; outbound server names are left to the outbound DNS servers.\n- Node and category menus open in a centered, scrollable overlay.\n- Section headers stay visible while scrolling, with Save / Apply buttons moved into them. Exclude Apps controls moved there too.\n\n## Fixes\n\n- With the remote WebUI enabled, hotspot clients' traffic to the same port on other servers no longer bypasses the proxy.\n- TPROXY engine: the remote WebUI bypass no longer catches Xray's replies to apps when a server uses the same port.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
-          "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.2",
+          "body": "# Magic V2Ray v8.1.3 Release Notes\n\nPatches for Magic V2Ray v8.1.1:\n\n- **SOCKS, HTTP and Shadowsocks nodes start again with the new Xray-core format.** Their settings are now flat (no `settings.servers`), and the hotspot proxy bridge uses the same format. Reselect your node after updating. Hand-written JSON configs that still use `settings.servers` need to be updated.\n- **Hysteria2 `user:pass` links.** The password is no longer dropped.\n- **MUX works again with the new Xray-core format.** It is now set with `settings.multiplex`, for VLESS and VMess only. With XTLS Vision, only UDP is multiplexed. Hand-written JSON configs that still use `\"mux\"` need to be updated.\n- **Apply proxy on (non-root mode).** Xray now keeps running on the unselected network, so its local inbounds stay usable there. The device's traffic still goes out directly. Xray restarts when you switch networks.\n\n# Magic V2Ray v8.1.1 Release Notes\n\n## New\n\n- **Linux server version (amd64 / arm64).** Run Magic V2Ray as a systemd service and manage it from a browser.\n  - `install.sh` installs, updates and uninstalls it; the `mv2` command shows the status and panel addresses and sets a custom user name and password (`mv2 help` lists everything).\n  - Password-protected panel, with optional HTTPS (`--tls`) or local-only access (`--local`). The default is plain HTTP on all interfaces, so use one of these options or a VPN on untrusted networks.\n  - Connections to the server stay outside the tunnel.\n- **Remember me** on the remote WebUI login page. It saves the user name and password in that browser, so use it only on your own device.\n- **IPv6 for hotspot clients (root mode).** With **Advertise IPv6 to apps** and **Allow tether from proxy** on, devices connected to the hotspot also get a decoy IPv6 address while the upstream network has no IPv6. It is withdrawn once real IPv6 is available or routing stops.\n- **Server test popup setting.** A new option in App settings opens the detailed log after testing a category (TCPing, Check HTTP, Check IP). It is off by default, so results now appear only next to each node.\n\n## Windows & Linux\n\n- System DNS servers are discovered automatically.\n- **Upstream network interface** can be selected. On Linux, tethering through the proxy can also be turned off.\n- With IPv6 disabled, IPv6 traffic is now dropped by the TUN.\n- Android-only settings are hidden.\n- The app version is shown correctly.\n\n## Improvements\n\n- Direct routing connects to the original IP when the domain was only sniffed from it.\n- Direct and Proxy DNS servers are now used for app queries and routing lookups only; outbound server names are left to the outbound DNS servers.\n- Node and category menus open in a centered, scrollable overlay.\n- Section headers stay visible while scrolling, with Save / Apply buttons moved into them. Exclude Apps controls moved there too.\n\n## Fixes\n\n- With the remote WebUI enabled, hotspot clients' traffic to the same port on other servers no longer bypasses the proxy.\n- TPROXY engine: the remote WebUI bypass no longer catches Xray's replies to apps when a server uses the same port.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
+          "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.3",
           "immutable": true,
-          "name": "v8.1.2",
+          "name": "v8.1.3",
           "prerelease": false,
           "prop": {
             "author": "HuskyDG @vincentng295",
@@ -15826,15 +15826,15 @@
             "id": "magic_v2ray",
             "name": "Magic V2Ray",
             "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
-            "version": "v8.1.2",
-            "versionCode": "261"
+            "version": "v8.1.3",
+            "versionCode": "263"
           },
-          "publishedAt": "2026-12-27T01:31:35Z",
-          "releaseId": 499057365,
-          "tag": "v8.1.2",
-          "tagCommit": "c47291b71c0285eb9c4057ede77373c93ed66d21",
-          "version": "v8.1.2",
-          "versionCode": 261
+          "publishedAt": "2026-12-27T09:57:55Z",
+          "releaseId": 499401494,
+          "tag": "v8.1.3",
+          "tagCommit": "1968c6a60fc0fcb06730bd30aa935a07f3b32503",
+          "version": "v8.1.3",
+          "versionCode": 263
         },
         {
           "asset": {
@@ -16353,21 +16353,25 @@
         "499057365": {
           "checkedAt": "2026-12-27T01:31:45.946Z",
           "ok": true
+        },
+        "499401494": {
+          "checkedAt": "2026-12-27T09:58:26.404Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:59608fee3604e57c7b177af87681543ee16a09a2c3573324c5004cba2d975381",
-          "id": 949657490,
-          "name": "magic_v2ray-v8.1.2-stub.zip",
-          "sha256": "59608fee3604e57c7b177af87681543ee16a09a2c3573324c5004cba2d975381",
-          "size": 3448,
-          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.2/magic_v2ray-v8.1.2-stub.zip"
+          "digest": "sha256:53c39151ed9997d057898f0374ab528d980660e527ea3bb607aca52166b08325",
+          "id": 951501587,
+          "name": "magic_v2ray-v8.1.3-stub.zip",
+          "sha256": "53c39151ed9997d057898f0374ab528d980660e527ea3bb607aca52166b08325",
+          "size": 3449,
+          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.3/magic_v2ray-v8.1.3-stub.zip"
         },
-        "body": "# Magic V2Ray v8.1.2 Release Notes\n\nPatches for Magic V2Ray v8.1.1:\n\n- **MUX works again with the new Xray-core format.** It is now set with `settings.multiplex`, for VLESS and VMess only. With XTLS Vision, only UDP is multiplexed. Hand-written JSON configs that still use `\"mux\"` need to be updated.\n- **Apply proxy on (non-root mode).** Xray now keeps running on the unselected network, so its local inbounds stay usable there. The device's traffic still goes out directly. Xray restarts when you switch networks.\n\n# Magic V2Ray v8.1.1 Release Notes\n\n## New\n\n- **Linux server version (amd64 / arm64).** Run Magic V2Ray as a systemd service and manage it from a browser.\n  - `install.sh` installs, updates and uninstalls it; the `mv2` command shows the status and panel addresses and sets a custom user name and password (`mv2 help` lists everything).\n  - Password-protected panel, with optional HTTPS (`--tls`) or local-only access (`--local`). The default is plain HTTP on all interfaces, so use one of these options or a VPN on untrusted networks.\n  - Connections to the server stay outside the tunnel.\n- **Remember me** on the remote WebUI login page. It saves the user name and password in that browser, so use it only on your own device.\n- **IPv6 for hotspot clients (root mode).** With **Advertise IPv6 to apps** and **Allow tether from proxy** on, devices connected to the hotspot also get a decoy IPv6 address while the upstream network has no IPv6. It is withdrawn once real IPv6 is available or routing stops.\n- **Server test popup setting.** A new option in App settings opens the detailed log after testing a category (TCPing, Check HTTP, Check IP). It is off by default, so results now appear only next to each node.\n\n## Windows & Linux\n\n- System DNS servers are discovered automatically.\n- **Upstream network interface** can be selected. On Linux, tethering through the proxy can also be turned off.\n- With IPv6 disabled, IPv6 traffic is now dropped by the TUN.\n- Android-only settings are hidden.\n- The app version is shown correctly.\n\n## Improvements\n\n- Direct routing connects to the original IP when the domain was only sniffed from it.\n- Direct and Proxy DNS servers are now used for app queries and routing lookups only; outbound server names are left to the outbound DNS servers.\n- Node and category menus open in a centered, scrollable overlay.\n- Section headers stay visible while scrolling, with Save / Apply buttons moved into them. Exclude Apps controls moved there too.\n\n## Fixes\n\n- With the remote WebUI enabled, hotspot clients' traffic to the same port on other servers no longer bypasses the proxy.\n- TPROXY engine: the remote WebUI bypass no longer catches Xray's replies to apps when a server uses the same port.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
-        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.2",
+        "body": "# Magic V2Ray v8.1.3 Release Notes\n\nPatches for Magic V2Ray v8.1.1:\n\n- **SOCKS, HTTP and Shadowsocks nodes start again with the new Xray-core format.** Their settings are now flat (no `settings.servers`), and the hotspot proxy bridge uses the same format. Reselect your node after updating. Hand-written JSON configs that still use `settings.servers` need to be updated.\n- **Hysteria2 `user:pass` links.** The password is no longer dropped.\n- **MUX works again with the new Xray-core format.** It is now set with `settings.multiplex`, for VLESS and VMess only. With XTLS Vision, only UDP is multiplexed. Hand-written JSON configs that still use `\"mux\"` need to be updated.\n- **Apply proxy on (non-root mode).** Xray now keeps running on the unselected network, so its local inbounds stay usable there. The device's traffic still goes out directly. Xray restarts when you switch networks.\n\n# Magic V2Ray v8.1.1 Release Notes\n\n## New\n\n- **Linux server version (amd64 / arm64).** Run Magic V2Ray as a systemd service and manage it from a browser.\n  - `install.sh` installs, updates and uninstalls it; the `mv2` command shows the status and panel addresses and sets a custom user name and password (`mv2 help` lists everything).\n  - Password-protected panel, with optional HTTPS (`--tls`) or local-only access (`--local`). The default is plain HTTP on all interfaces, so use one of these options or a VPN on untrusted networks.\n  - Connections to the server stay outside the tunnel.\n- **Remember me** on the remote WebUI login page. It saves the user name and password in that browser, so use it only on your own device.\n- **IPv6 for hotspot clients (root mode).** With **Advertise IPv6 to apps** and **Allow tether from proxy** on, devices connected to the hotspot also get a decoy IPv6 address while the upstream network has no IPv6. It is withdrawn once real IPv6 is available or routing stops.\n- **Server test popup setting.** A new option in App settings opens the detailed log after testing a category (TCPing, Check HTTP, Check IP). It is off by default, so results now appear only next to each node.\n\n## Windows & Linux\n\n- System DNS servers are discovered automatically.\n- **Upstream network interface** can be selected. On Linux, tethering through the proxy can also be turned off.\n- With IPv6 disabled, IPv6 traffic is now dropped by the TUN.\n- Android-only settings are hidden.\n- The app version is shown correctly.\n\n## Improvements\n\n- Direct routing connects to the original IP when the domain was only sniffed from it.\n- Direct and Proxy DNS servers are now used for app queries and routing lookups only; outbound server names are left to the outbound DNS servers.\n- Node and category menus open in a centered, scrollable overlay.\n- Section headers stay visible while scrolling, with Save / Apply buttons moved into them. Exclude Apps controls moved there too.\n\n## Fixes\n\n- With the remote WebUI enabled, hotspot clients' traffic to the same port on other servers no longer bypasses the proxy.\n- TPROXY engine: the remote WebUI bypass no longer catches Xray's replies to apps when a server uses the same port.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
+        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.3",
         "immutable": true,
-        "name": "v8.1.2",
+        "name": "v8.1.3",
         "prerelease": false,
         "prop": {
           "author": "HuskyDG @vincentng295",
@@ -16376,15 +16380,15 @@
           "id": "magic_v2ray",
           "name": "Magic V2Ray",
           "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
-          "version": "v8.1.2",
-          "versionCode": "261"
+          "version": "v8.1.3",
+          "versionCode": "263"
         },
-        "publishedAt": "2026-12-27T01:31:35Z",
-        "releaseId": 499057365,
-        "tag": "v8.1.2",
-        "tagCommit": "c47291b71c0285eb9c4057ede77373c93ed66d21",
-        "version": "v8.1.2",
-        "versionCode": 261
+        "publishedAt": "2026-12-27T09:57:55Z",
+        "releaseId": 499401494,
+        "tag": "v8.1.3",
+        "tagCommit": "1968c6a60fc0fcb06730bd30aa935a07f3b32503",
+        "version": "v8.1.3",
+        "versionCode": 263
       },
       "stars": {
         "count": 114,
