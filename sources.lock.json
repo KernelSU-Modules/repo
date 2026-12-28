@@ -8998,28 +8998,28 @@
       "fullName": "AHLLX/AnCLI",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T23:32:13.133Z",
-        "lastSuccessAt": "2026-12-28T23:32:13.133Z",
+        "lastAttemptAt": "2026-12-28T23:38:22.001Z",
+        "lastSuccessAt": "2026-12-28T23:38:22.001Z",
         "message": null,
         "status": "ok"
       },
       "id": "ancli",
       "installationId": 181201921,
       "maxStableVersionCode": 90,
-      "maxVersionCode": 97,
+      "maxVersionCode": 98,
       "prerelease": {
         "asset": {
-          "digest": "sha256:171e3c4bc1336d7f8256e3d8b8e8e6dbaefdd97110ebd6a1a3c9064d5d26cf87",
-          "id": 961516927,
-          "name": "ancli-97-v1.2.685-beta.zip",
-          "sha256": "171e3c4bc1336d7f8256e3d8b8e8e6dbaefdd97110ebd6a1a3c9064d5d26cf87",
-          "size": 1240320,
-          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.685-beta/ancli-97-v1.2.685-beta.zip"
+          "digest": "sha256:6533c45b026bfaab9fc918cb00606ddbc19d5d2912fb7b85afe385ae4c5b5ac2",
+          "id": 961543796,
+          "name": "ancli-98-v1.2.686-beta.zip",
+          "sha256": "6533c45b026bfaab9fc918cb00606ddbc19d5d2912fb7b85afe385ae4c5b5ac2",
+          "size": 1241031,
+          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.686-beta/ancli-98-v1.2.686-beta.zip"
         },
-        "body": "## v1.2.685-beta (2026-12-29)\n\n- 修复 WebUI 设置 → 关于中切换「正式主线 / Beta 预览」通道时出现延迟与回弹的问题：本地缓存上次选择、屏蔽旧 `config --json` 回包覆盖、串行合并快速连点写入，并将分段按钮过渡时长从 `160ms` 缩短至 `80ms`。\n- 补充更新通道切换回归测试，并在 `.webui-preview/README.md` 备注 Windows Chrome 无头模式 500px 最小视口宽度说明。\n",
-        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.685-beta",
+        "body": "## v1.2.686-beta (2026-12-29)\n\n- 修复 WebUI 内点击「下载并安装」后仍等待物理音量键确认导致自动安装超时的问题：WebUI 调用 `ksud module install` 前写入 5 分钟有效且绑定 `versionCode` 的一次性标记 `/data/local/tmp/ancli/.webui_upgrade`，`customize.sh` 读取后立即销毁并自动走安全“保留数据并修补”路径（手动在管理器中刷入仍保留原有音量键交互）。\n",
+        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.686-beta",
         "immutable": true,
-        "name": "v1.2.685-beta",
+        "name": "v1.2.686-beta",
         "prerelease": true,
         "prop": {
           "author": "AHLLX",
@@ -9027,17 +9027,47 @@
           "id": "ancli",
           "name": "AnCLI",
           "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
-          "version": "v1.2.685-beta",
-          "versionCode": "97"
+          "version": "v1.2.686-beta",
+          "versionCode": "98"
         },
-        "publishedAt": "2026-12-28T23:31:48Z",
-        "releaseId": 501616404,
-        "tag": "v1.2.685-beta",
-        "tagCommit": "d2fbe7c7ef6e1d67015d6d1c592fdd941361e9d7",
-        "version": "v1.2.685-beta",
-        "versionCode": 97
+        "publishedAt": "2026-12-28T23:38:02Z",
+        "releaseId": 501621569,
+        "tag": "v1.2.686-beta",
+        "tagCommit": "51b341ae5e0d8fce50a128ebd89d624ec5c86777",
+        "version": "v1.2.686-beta",
+        "versionCode": 98
       },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:6533c45b026bfaab9fc918cb00606ddbc19d5d2912fb7b85afe385ae4c5b5ac2",
+            "id": 961543796,
+            "name": "ancli-98-v1.2.686-beta.zip",
+            "sha256": "6533c45b026bfaab9fc918cb00606ddbc19d5d2912fb7b85afe385ae4c5b5ac2",
+            "size": 1241031,
+            "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.686-beta/ancli-98-v1.2.686-beta.zip"
+          },
+          "body": "## v1.2.686-beta (2026-12-29)\n\n- 修复 WebUI 内点击「下载并安装」后仍等待物理音量键确认导致自动安装超时的问题：WebUI 调用 `ksud module install` 前写入 5 分钟有效且绑定 `versionCode` 的一次性标记 `/data/local/tmp/ancli/.webui_upgrade`，`customize.sh` 读取后立即销毁并自动走安全“保留数据并修补”路径（手动在管理器中刷入仍保留原有音量键交互）。\n",
+          "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.686-beta",
+          "immutable": true,
+          "name": "v1.2.686-beta",
+          "prerelease": true,
+          "prop": {
+            "author": "AHLLX",
+            "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
+            "id": "ancli",
+            "name": "AnCLI",
+            "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
+            "version": "v1.2.686-beta",
+            "versionCode": "98"
+          },
+          "publishedAt": "2026-12-28T23:38:02Z",
+          "releaseId": 501621569,
+          "tag": "v1.2.686-beta",
+          "tagCommit": "51b341ae5e0d8fce50a128ebd89d624ec5c86777",
+          "version": "v1.2.686-beta",
+          "versionCode": 98
+        },
         {
           "asset": {
             "digest": "sha256:171e3c4bc1336d7f8256e3d8b8e8e6dbaefdd97110ebd6a1a3c9064d5d26cf87",
@@ -9307,36 +9337,6 @@
           "tagCommit": "4f3b6bb156bfcbf9b192f1b3a8bd6f26e348fd30",
           "version": "v1.2.675-beta",
           "versionCode": 86
-        },
-        {
-          "asset": {
-            "digest": "sha256:d6458addfcdde925e8ce1194c93f76a218317c4bcd433805a65be2cfa2c4a163",
-            "id": 795838205,
-            "name": "ancli-82-v1.2.671.zip",
-            "sha256": "d6458addfcdde925e8ce1194c93f76a218317c4bcd433805a65be2cfa2c4a163",
-            "size": 1209324,
-            "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.671/ancli-82-v1.2.671.zip"
-          },
-          "body": "## v1.2.671\n\n### 修复网络代理 HTTPS 连通探测、VPN 检测与 WebUI 首启弹窗衔接\n\n- 修复 `install-network.sh` 中 `ancli_detect_vpn()` 因传递完整 `dumpsys connectivity` 文本给 `/bin/printf` 触发 `Argument list too long` 而固定返回 `ANCLI_VPN=unknown` 的问题，改为流式 `awk` 检测。\n- 将 `network-test` 的目标站（含 `google.com`、`cloudflare.com`、`baidu.com`、`qq.com`）连通探测由 ICMP `ping` 升级为经当前有效代理（或直连/VPN）的 HTTPS `curl` 探测，并调整 `container-bootstrap.sh` 先解析代理再探测站点，解决 HTTP 代理与 Fake-IP TUN 环境下 `google.com` 恒判不可达的问题。\n- 修复 WebUI 首次进入时若同时存在未配置的全局记忆状态，`closeWelcomeGuide()` 后不会接续弹出 Agent 全局记忆选择窗，以及首屏聚焦隐藏按钮的问题。\n",
-          "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.671",
-          "immutable": true,
-          "name": "v1.2.671",
-          "prerelease": false,
-          "prop": {
-            "author": "AHLLX",
-            "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
-            "id": "ancli",
-            "name": "AnCLI",
-            "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
-            "version": "v1.2.671",
-            "versionCode": "82"
-          },
-          "publishedAt": "2026-11-26T12:39:44Z",
-          "releaseId": 459396295,
-          "tag": "v1.2.671",
-          "tagCommit": "457320f6c4e9e14f3085dc065524b691852b4c7f",
-          "version": "v1.2.671",
-          "versionCode": 82
         }
       ],
       "repositoryId": 1285638838,
@@ -9517,6 +9517,10 @@
         },
         "501616404": {
           "checkedAt": "2026-12-28T23:32:13.133Z",
+          "ok": true
+        },
+        "501621569": {
+          "checkedAt": "2026-12-28T23:38:22.001Z",
           "ok": true
         }
       },
