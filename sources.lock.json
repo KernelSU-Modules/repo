@@ -8998,28 +8998,28 @@
       "fullName": "AHLLX/AnCLI",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T22:51:52.628Z",
-        "lastSuccessAt": "2026-12-28T22:51:52.628Z",
+        "lastAttemptAt": "2026-12-28T23:21:45.480Z",
+        "lastSuccessAt": "2026-12-28T23:21:45.480Z",
         "message": null,
         "status": "ok"
       },
       "id": "ancli",
       "installationId": 181201921,
       "maxStableVersionCode": 90,
-      "maxVersionCode": 95,
+      "maxVersionCode": 96,
       "prerelease": {
         "asset": {
-          "digest": "sha256:e86e0807dc37b8276f2e291cbf6fc7cfd8fa193fdba6c5b29b21a79fac1bed01",
-          "id": 961340951,
-          "name": "ancli-95-v1.2.683-beta.zip",
-          "sha256": "e86e0807dc37b8276f2e291cbf6fc7cfd8fa193fdba6c5b29b21a79fac1bed01",
-          "size": 1239369,
-          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.683-beta/ancli-95-v1.2.683-beta.zip"
+          "digest": "sha256:fd7b02cd438bf955a7568f3f76042709dd417cc6c3adca3ce91ac47f9765251e",
+          "id": 961472231,
+          "name": "ancli-96-v1.2.684-beta.zip",
+          "sha256": "fd7b02cd438bf955a7568f3f76042709dd417cc6c3adca3ce91ac47f9765251e",
+          "size": 1240090,
+          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.684-beta/ancli-96-v1.2.684-beta.zip"
         },
-        "body": "## v1.2.683-beta (2026-12-29)\n\n- 修复 WebUI 下载模块时附加不支持的参数导致下载立即失败的问题。\n- 自动安装改为读取下载器实际校验的模块更新目录，拒绝共享存储中的同名包和越界路径。\n- 旧版 WebUI 若提示“更新下载参数无效”，请先从 GitHub Release 下载本版 ZIP，在 KernelSU 管理器中保留数据升级。\n",
-        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.683-beta",
+        "body": "## v1.2.684-beta (2026-12-29)\n\n- 优化 WebUI 首屏代理状态展示：复用入口探测返回的地址立即显示，并在后台执行带超时的连通性校验；切回页面或网络恢复时自动重新核验，避免旧请求覆盖新模式或新地址。\n- 统一宿主与容器的系统代理探测：每次启动下载或更新均按 `Active default network` 核对代理（兼容 CRLF 输出），避免旧网络残留在 `dumpsys` 中导致误用；确认无代理时立即清理两份缓存与继承的 HTTP/HTTPS/ALL/npm 代理变量，仅在系统探测不可用时回退至一小时内的缓存。\n- 修复 `install-network.sh` 忽略默认网络、回退继承代理变量及 `network-test` 回写旧缓存的问题；修复 `container status` 与 `module-update.sh` 的重复代理探测及容器配置覆盖一致性。\n- 修复设置面板与语言切换时未验证代理徽章误显为已验证状态的问题，并同步更新 `AGENTS.md` 中的代理缓存说明。\n",
+        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.684-beta",
         "immutable": true,
-        "name": "v1.2.683-beta",
+        "name": "v1.2.684-beta",
         "prerelease": true,
         "prop": {
           "author": "AHLLX",
@@ -9027,17 +9027,47 @@
           "id": "ancli",
           "name": "AnCLI",
           "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
-          "version": "v1.2.683-beta",
-          "versionCode": "95"
+          "version": "v1.2.684-beta",
+          "versionCode": "96"
         },
-        "publishedAt": "2026-12-28T22:51:06Z",
-        "releaseId": 501580156,
-        "tag": "v1.2.683-beta",
-        "tagCommit": "6fdd78ef6136904e4039c64d89a503e66fdf8092",
-        "version": "v1.2.683-beta",
-        "versionCode": 95
+        "publishedAt": "2026-12-28T23:21:15Z",
+        "releaseId": 501607239,
+        "tag": "v1.2.684-beta",
+        "tagCommit": "7083963aac3b2a952bc3fba46d0ead045d101602",
+        "version": "v1.2.684-beta",
+        "versionCode": 96
       },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:fd7b02cd438bf955a7568f3f76042709dd417cc6c3adca3ce91ac47f9765251e",
+            "id": 961472231,
+            "name": "ancli-96-v1.2.684-beta.zip",
+            "sha256": "fd7b02cd438bf955a7568f3f76042709dd417cc6c3adca3ce91ac47f9765251e",
+            "size": 1240090,
+            "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.684-beta/ancli-96-v1.2.684-beta.zip"
+          },
+          "body": "## v1.2.684-beta (2026-12-29)\n\n- 优化 WebUI 首屏代理状态展示：复用入口探测返回的地址立即显示，并在后台执行带超时的连通性校验；切回页面或网络恢复时自动重新核验，避免旧请求覆盖新模式或新地址。\n- 统一宿主与容器的系统代理探测：每次启动下载或更新均按 `Active default network` 核对代理（兼容 CRLF 输出），避免旧网络残留在 `dumpsys` 中导致误用；确认无代理时立即清理两份缓存与继承的 HTTP/HTTPS/ALL/npm 代理变量，仅在系统探测不可用时回退至一小时内的缓存。\n- 修复 `install-network.sh` 忽略默认网络、回退继承代理变量及 `network-test` 回写旧缓存的问题；修复 `container status` 与 `module-update.sh` 的重复代理探测及容器配置覆盖一致性。\n- 修复设置面板与语言切换时未验证代理徽章误显为已验证状态的问题，并同步更新 `AGENTS.md` 中的代理缓存说明。\n",
+          "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.684-beta",
+          "immutable": true,
+          "name": "v1.2.684-beta",
+          "prerelease": true,
+          "prop": {
+            "author": "AHLLX",
+            "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
+            "id": "ancli",
+            "name": "AnCLI",
+            "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
+            "version": "v1.2.684-beta",
+            "versionCode": "96"
+          },
+          "publishedAt": "2026-12-28T23:21:15Z",
+          "releaseId": 501607239,
+          "tag": "v1.2.684-beta",
+          "tagCommit": "7083963aac3b2a952bc3fba46d0ead045d101602",
+          "version": "v1.2.684-beta",
+          "versionCode": 96
+        },
         {
           "asset": {
             "digest": "sha256:e86e0807dc37b8276f2e291cbf6fc7cfd8fa193fdba6c5b29b21a79fac1bed01",
@@ -9449,6 +9479,10 @@
         },
         "501580156": {
           "checkedAt": "2026-12-28T22:51:52.628Z",
+          "ok": true
+        },
+        "501607239": {
+          "checkedAt": "2026-12-28T23:21:45.480Z",
           "ok": true
         }
       },
