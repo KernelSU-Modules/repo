@@ -18694,6 +18694,169 @@
         "verified": "owner"
       }
     },
+    "nextboard": {
+      "content": {
+        "blobs": {
+          "README.md": "925a88009eaa9d64f525d1beba2c2d0e7fb557db",
+          "art/banner.png": "1d881631c214536147b635d2bae1efa0b56bf8a5",
+          "art/logo.png": "9d1fef9ca860810ea775d016813245861bab4498",
+          "art/more/copg.png": "acfbc353d5a24bab8f3b2e809d2b9ab78388bb9d",
+          "art/more/ferret.png": "bb2757923ff11f663a29b6a5e0be2f971fb853b9",
+          "art/screens/edit.png": "7619822973bdeb4f9255ddd8d998b6bc6974bf52",
+          "art/screens/search.png": "a80f6a38ce45393c28be32de805e5801834c77ff",
+          "art/screens/settings.png": "ecf9a972cfa1c207ae836def9a1f6aa2dd07ad70",
+          "art/show/clipboard.png": "63f874f75e88ccd436cabe16ca73791706dbb7d6",
+          "art/show/fonts.png": "0625f411ff8f027917988fa45c99a8176a3c22f3",
+          "art/show/keys.png": "26cac5aa30a7ddd2238a5f8c094ad5e7d97cbbc0",
+          "art/show/look.png": "a8dfd8b2fa4be0523748367a33409e631ba6d1ca",
+          "art/show/scan.png": "b4d86cdc6d89a2a2455b445cef1809315d8ce4ef",
+          "art/show/symbols.png": "5308dbcc5af8cb43178a2c4299ab79d32cf095a5",
+          "art/show/termux.png": "e6654d9e42c214675c5c04e0147b429c6f3356a3",
+          "module.yaml": "3fd205550736a46316fd368129b025baad697459"
+        },
+        "commit": "0bec0b902e72a9bc6082e1f519196cc9fa562222",
+        "fetchedAt": "2026-12-28T06:10:07.790Z",
+        "files": {
+          "README.md": "15426767e436914d62dfe10f3cabae6d6d8eac1928d7285cc3594b0ba145dba4",
+          "art/banner.png": "b0b8d462dfee9e1203f3cf3b37a15c3d79f7aed8fd62825822aa4f9e213a1554",
+          "art/logo.png": "8288a90ce24a72d0c5310ad3308321dbdcf8b760bf54688a3625e22c5e597e5d",
+          "art/more/copg.png": "d5621531ec704df53b4a5246e06d202fc35be1ac25917deb95782af5b2c58fe7",
+          "art/more/ferret.png": "659f208b0563aa0767d12eccbd48833def21459d5e67acbf1d3b1d5bbadda7e4",
+          "art/screens/edit.png": "5f2a6509303bd056db9274589ea880502b67a7852300bd2f55267b0c168d0dfa",
+          "art/screens/search.png": "bdb1b9f7bf6d21fb03841ae904a0203b6f9e88dff261d47523a665caeb3db2bf",
+          "art/screens/settings.png": "b4ebd8b03ae12b93fd77ac560d8fc3bdb39f4d8bae6cea07cc1cffbf2758bed8",
+          "art/show/clipboard.png": "5883517e4b673f21889164a3b02b0d1c06f5294f6422a39fe0bc5da87fe37308",
+          "art/show/fonts.png": "3e624751081c1d274768c374a97c3d5a91380c4e4e496fc9803d971ebacd0c68",
+          "art/show/keys.png": "83e703e51b54d01e4629072a9ffd84a455632cbdc30dec499284d02b98bb2225",
+          "art/show/look.png": "667d4a27d0c7a6193ae1f31836d81a9f053d9b555ac4f522f47a0c3b8ed97330",
+          "art/show/scan.png": "17aa8be0b8ace6f4eb104e482c6871b8662a4a6f7612c8794755e81278949ecf",
+          "art/show/symbols.png": "f3de9e7b4d17aeb7bee9d4b0d620f2f63ed81391a8318e00f31f749379e08392",
+          "art/show/termux.png": "ba65e61317ff85933cb179a9ef195c17a7a8c5c9a6fbb1dac1f416b99353e015",
+          "module.yaml": "1fb1e6c8c7e3ef11b327e2e1a1e7d1357dd3bd689b72cd1d5b1f74ad70efab36"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "AlirezaParsi/NextBoard",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-28T06:10:07.790Z",
+        "lastSuccessAt": "2026-12-28T06:10:07.790Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "nextboard",
+      "installationId": 174213522,
+      "maxStableVersionCode": 49,
+      "maxVersionCode": 49,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d39723dfaab0e92ead7b5c126ecfe6a6db7f7afb0ce56e841c5aadd685aa6298",
+            "id": 955072416,
+            "name": "NextBoard-1.0.4.zip",
+            "sha256": "d39723dfaab0e92ead7b5c126ecfe6a6db7f7afb0ce56e841c5aadd685aa6298",
+            "size": 363273,
+            "url": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.4/NextBoard-1.0.4.zip"
+          },
+          "body": "### New\n* Select all, Cut and Copy on the Edit page work in Termux too. After Select all the next key, clip or paste replaces the whole line, and a backspace empties it, also with several lines in Claude Code. Cut and Copy know what you typed since the last Enter, with suggestions in Termux turned on\n* Ctrl+A can do the same in Termux. It is off, and the settings page tells you what changes before you turn it on\n* Select on the Edit page can be Enter in Termux, for games and menus there. It is off too, turn it on in the settings page\n### Fixed\n* With suggestions in Termux turned on, the bar above the keyboard jumped up and down once whenever Termux opened\n\n",
+          "htmlUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.4",
+          "immutable": true,
+          "name": "NextBoard 1.0.4",
+          "prerelease": false,
+          "prop": {
+            "author": "AlirezaParsi",
+            "banner": "banner.png",
+            "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
+            "id": "nextboard",
+            "name": "NextBoard",
+            "support": "https://github.com/AlirezaParsi/NextBoard/issues",
+            "updateJson": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/update.json",
+            "version": "1.0.4",
+            "versionCode": "49",
+            "webuiIcon": "webroot/icon.png"
+          },
+          "publishedAt": "2026-12-27T23:42:24Z",
+          "releaseId": 500132179,
+          "tag": "v1.0.4",
+          "tagCommit": "5301371734783d9509a3d22b64b40d8012407fb9",
+          "version": "1.0.4",
+          "versionCode": 49
+        }
+      ],
+      "repositoryId": 1512765309,
+      "seen": {
+        "498708428": {
+          "checkedAt": "2026-12-28T06:10:07.790Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "498876628": {
+          "checkedAt": "2026-12-28T06:10:07.790Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "499551262": {
+          "checkedAt": "2026-12-28T06:10:07.790Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "499715054": {
+          "checkedAt": "2026-12-28T06:10:07.790Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "500132179": {
+          "checkedAt": "2026-12-28T06:10:07.790Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:d39723dfaab0e92ead7b5c126ecfe6a6db7f7afb0ce56e841c5aadd685aa6298",
+          "id": 955072416,
+          "name": "NextBoard-1.0.4.zip",
+          "sha256": "d39723dfaab0e92ead7b5c126ecfe6a6db7f7afb0ce56e841c5aadd685aa6298",
+          "size": 363273,
+          "url": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.4/NextBoard-1.0.4.zip"
+        },
+        "body": "### New\n* Select all, Cut and Copy on the Edit page work in Termux too. After Select all the next key, clip or paste replaces the whole line, and a backspace empties it, also with several lines in Claude Code. Cut and Copy know what you typed since the last Enter, with suggestions in Termux turned on\n* Ctrl+A can do the same in Termux. It is off, and the settings page tells you what changes before you turn it on\n* Select on the Edit page can be Enter in Termux, for games and menus there. It is off too, turn it on in the settings page\n### Fixed\n* With suggestions in Termux turned on, the bar above the keyboard jumped up and down once whenever Termux opened\n\n",
+        "htmlUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.4",
+        "immutable": true,
+        "name": "NextBoard 1.0.4",
+        "prerelease": false,
+        "prop": {
+          "author": "AlirezaParsi",
+          "banner": "banner.png",
+          "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
+          "id": "nextboard",
+          "name": "NextBoard",
+          "support": "https://github.com/AlirezaParsi/NextBoard/issues",
+          "updateJson": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/update.json",
+          "version": "1.0.4",
+          "versionCode": "49",
+          "webuiIcon": "webroot/icon.png"
+        },
+        "publishedAt": "2026-12-27T23:42:24Z",
+        "releaseId": 500132179,
+        "tag": "v1.0.4",
+        "tagCommit": "5301371734783d9509a3d22b64b40d8012407fb9",
+        "version": "1.0.4",
+        "versionCode": 49
+      },
+      "stars": {
+        "count": 6,
+        "fetchedAt": "2026-12-28T06:10:07.790Z",
+        "fullName": "AlirezaParsi/NextBoard",
+        "repositoryId": 1512765309,
+        "verified": "self"
+      }
+    },
     "nomount": {
       "content": {
         "blobs": {
