@@ -12896,8 +12896,8 @@
         "versionCode": 172404
       },
       "stars": {
-        "count": 4,
-        "fetchedAt": "2026-12-27T17:05:08.925Z",
+        "count": 5,
+        "fetchedAt": "2026-12-28T17:05:11.069Z",
         "fullName": "ReverserID/KSU_Frida",
         "repositoryId": 1434784462,
         "verified": "self"
@@ -16688,17 +16688,48 @@
       "fullName": "ahsaboy/magisk-netbird",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-27T07:47:40.553Z",
-        "lastSuccessAt": "2026-12-27T07:47:40.553Z",
+        "lastAttemptAt": "2026-12-28T17:05:11.069Z",
+        "lastSuccessAt": "2026-12-28T17:05:11.069Z",
         "message": null,
         "status": "ok"
       },
       "id": "magisk-netbird",
       "installationId": 171209105,
-      "maxStableVersionCode": 10511,
-      "maxVersionCode": 10511,
+      "maxStableVersionCode": 10512,
+      "maxVersionCode": 10512,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:ec909b5819f33efd062eb3a4778a7920bc1d69161c09d65df34251a45795d699",
+            "id": 959747523,
+            "name": "magisk-netbird-10512-v1.5.12-0.85.2.zip",
+            "sha256": "ec909b5819f33efd062eb3a4778a7920bc1d69161c09d65df34251a45795d699",
+            "size": 3804072,
+            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.12/magisk-netbird-10512-v1.5.12-0.85.2.zip"
+          },
+          "body": "## v1.5.12 — NetBird v0.85.2\n- Added battery threshold and power-source automation conditions (`battery<=N`, `battery>=N`, `power:charging`, `power:battery`). Battery/power is queried lazily only when an enabled rule reaches it after higher-priority time/screen gates, reading Linux `power_supply` sysfs first and falling back to `dumpsys battery`; evaluation order is time → screen → battery → peer.\n- Updated the WebUI automation editor with battery/power condition controls, validation and hints.\n- 自动化新增电量阈值与供电状态条件（`battery<=N`、`battery>=N`、`power:charging`、`power:battery`）。仅在启用规则通过时间/屏幕等高优先级条件后才懒查询，优先读取 Linux `power_supply` sysfs，不可用时回退 `dumpsys battery`；按 时间 → 屏幕 → 电量 → Peer 顺序判定。\n- WebUI 自动化编辑器新增电量/供电条件控件、校验与提示。\n",
+          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.12",
+          "immutable": true,
+          "name": "v1.5.12",
+          "prerelease": false,
+          "prop": {
+            "author": "ahsaboy",
+            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
+            "id": "magisk-netbird",
+            "minMagisk": "20400",
+            "name": "Magisk NetBird",
+            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
+            "version": "v1.5.12-0.85.2",
+            "versionCode": "10512"
+          },
+          "publishedAt": "2026-12-28T17:04:42Z",
+          "releaseId": 501193221,
+          "tag": "v1.5.12",
+          "tagCommit": "07704b4f0ed6411ca1a3cf88fbd6455c416c1ba4",
+          "version": "v1.5.12-0.85.2",
+          "versionCode": 10512
+        },
         {
           "asset": {
             "digest": "sha256:a384b8452cd7d56541865bd8e28f8ebf8e9d285a09ebeacbcc2657254cf28ef6",
@@ -16977,37 +17008,6 @@
           "tagCommit": "4f40230085721d9e5d58a91939174dcc260eb3f9",
           "version": "v1.5.3-0.85.1",
           "versionCode": 10503
-        },
-        {
-          "asset": {
-            "digest": "sha256:3a4a48e02f1749d5274a9da786b1a6d863697fbd97da2a4d7451bcff3b7f0805",
-            "id": 859443552,
-            "name": "magisk-netbird-10502-v1.5.2-0.85.0.zip",
-            "sha256": "3a4a48e02f1749d5274a9da786b1a6d863697fbd97da2a4d7451bcff3b7f0805",
-            "size": 50535358,
-            "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.2/magisk-netbird-10502-v1.5.2-0.85.0.zip"
-          },
-          "body": "## v1.5.2 — NetBird v0.85.0\n- Updated the bundled official NetBird client to v0.85.0 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- Carries the upstream client security fixes: a userspace WireGuard buffer could seal a packet for the wrong peer, a malformed STUN response could stop a kernel-mode daemon, and routed IP fragments could bypass the userspace firewall ACLs.\n- DNS interception benefits from the upstream resolver changes: staggered upstream failover, demoted bad upstreams, EDE 18 failover, and host resolvers refreshed after a network change.\n- Removed the unused `NB_CONFIG` export; NetBird v0.84+ no longer reads it and the daemon still receives `--config` explicitly. Upstream v0.84/v0.85 features such as the embedded VNC server and post-quantum ML-KEM stay opt-in and are not exposed by the module.\n- 更新随包官方 NetBird 客户端至 v0.85.0，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。\n- 包含上游客户端安全修复：用户态 WireGuard 缓冲区可能把封包发给错误的 peer、畸形 STUN 响应可终止内核态守护进程、转发的 IP 分片可绕过用户态防火墙 ACL。\n- DNS 接管受益于上游解析器改动：上游错峰故障切换、坏上游降级、EDE 18 故障切换，以及换网后刷新宿主解析器。\n- 移除未使用的 `NB_CONFIG` 导出；NetBird v0.84+ 不再读取该变量，守护进程仍通过 `--config` 显式传入。上游 v0.84/v0.85 的内置 VNC 与后量子 ML-KEM 等能力保持可选，模块不对外暴露。\n",
-          "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.2",
-          "immutable": true,
-          "name": "v1.5.2",
-          "prerelease": false,
-          "prop": {
-            "author": "ahsaboy",
-            "description": "NetBird daemon with mobile KernelSU WebUI controls and structured status.",
-            "id": "magisk-netbird",
-            "minMagisk": "20400",
-            "name": "Magisk NetBird",
-            "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-            "version": "v1.5.2-0.85.0",
-            "versionCode": "10502"
-          },
-          "publishedAt": "2026-12-10T08:39:45Z",
-          "releaseId": 476376703,
-          "tag": "v1.5.2",
-          "tagCommit": "43cf7aba221a136bb10d18cfb78a82cd85b21efc",
-          "version": "v1.5.2-0.85.0",
-          "versionCode": 10502
         }
       ],
       "repositoryId": 1274372941,
@@ -17171,21 +17171,25 @@
         "499302511": {
           "checkedAt": "2026-12-27T07:47:40.553Z",
           "ok": true
+        },
+        "501193221": {
+          "checkedAt": "2026-12-28T17:05:11.069Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:a384b8452cd7d56541865bd8e28f8ebf8e9d285a09ebeacbcc2657254cf28ef6",
-          "id": 951003188,
-          "name": "magisk-netbird-10511-v1.5.11-0.85.2.zip",
-          "sha256": "a384b8452cd7d56541865bd8e28f8ebf8e9d285a09ebeacbcc2657254cf28ef6",
-          "size": 3801214,
-          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.11/magisk-netbird-10511-v1.5.11-0.85.2.zip"
+          "digest": "sha256:ec909b5819f33efd062eb3a4778a7920bc1d69161c09d65df34251a45795d699",
+          "id": 959747523,
+          "name": "magisk-netbird-10512-v1.5.12-0.85.2.zip",
+          "sha256": "ec909b5819f33efd062eb3a4778a7920bc1d69161c09d65df34251a45795d699",
+          "size": 3804072,
+          "url": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.12/magisk-netbird-10512-v1.5.12-0.85.2.zip"
         },
-        "body": "## v1.5.11 — NetBird v0.85.2\n- Skipped automation results (already connected/disconnected, or daemon not running) are now written to the execution history without sending a system notification; the notification reminder hint reflects that skipped results stay silent.\n- 自动化“已跳过”结果（已连接/已断开/守护进程未运行）现在只写入执行记录，不再发送系统通知；同步更新通知提醒提示文案。\n",
-        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.11",
+        "body": "## v1.5.12 — NetBird v0.85.2\n- Added battery threshold and power-source automation conditions (`battery<=N`, `battery>=N`, `power:charging`, `power:battery`). Battery/power is queried lazily only when an enabled rule reaches it after higher-priority time/screen gates, reading Linux `power_supply` sysfs first and falling back to `dumpsys battery`; evaluation order is time → screen → battery → peer.\n- Updated the WebUI automation editor with battery/power condition controls, validation and hints.\n- 自动化新增电量阈值与供电状态条件（`battery<=N`、`battery>=N`、`power:charging`、`power:battery`）。仅在启用规则通过时间/屏幕等高优先级条件后才懒查询，优先读取 Linux `power_supply` sysfs，不可用时回退 `dumpsys battery`；按 时间 → 屏幕 → 电量 → Peer 顺序判定。\n- WebUI 自动化编辑器新增电量/供电条件控件、校验与提示。\n",
+        "htmlUrl": "https://github.com/ahsaboy/magisk-netbird/releases/tag/v1.5.12",
         "immutable": true,
-        "name": "v1.5.11",
+        "name": "v1.5.12",
         "prerelease": false,
         "prop": {
           "author": "ahsaboy",
@@ -17194,15 +17198,15 @@
           "minMagisk": "20400",
           "name": "Magisk NetBird",
           "updateJson": "https://cdn.jsdelivr.net/gh/ahsaboy/magisk-netbird@main/module/updates/update-arm64-v8a.json",
-          "version": "v1.5.11-0.85.2",
-          "versionCode": "10511"
+          "version": "v1.5.12-0.85.2",
+          "versionCode": "10512"
         },
-        "publishedAt": "2026-12-27T07:47:19Z",
-        "releaseId": 499302511,
-        "tag": "v1.5.11",
-        "tagCommit": "af2c1e179ffdb456ebb5e31c7aa618fccd7be22b",
-        "version": "v1.5.11-0.85.2",
-        "versionCode": 10511
+        "publishedAt": "2026-12-28T17:04:42Z",
+        "releaseId": 501193221,
+        "tag": "v1.5.12",
+        "tagCommit": "07704b4f0ed6411ca1a3cf88fbd6455c416c1ba4",
+        "version": "v1.5.12-0.85.2",
+        "versionCode": 10512
       },
       "stars": {
         "count": 14,
