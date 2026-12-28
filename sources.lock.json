@@ -8998,28 +8998,28 @@
       "fullName": "AHLLX/AnCLI",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T23:38:22.001Z",
-        "lastSuccessAt": "2026-12-28T23:38:22.001Z",
+        "lastAttemptAt": "2026-12-28T23:48:03.344Z",
+        "lastSuccessAt": "2026-12-28T23:48:03.344Z",
         "message": null,
         "status": "ok"
       },
       "id": "ancli",
       "installationId": 181201921,
       "maxStableVersionCode": 90,
-      "maxVersionCode": 98,
+      "maxVersionCode": 99,
       "prerelease": {
         "asset": {
-          "digest": "sha256:6533c45b026bfaab9fc918cb00606ddbc19d5d2912fb7b85afe385ae4c5b5ac2",
-          "id": 961543796,
-          "name": "ancli-98-v1.2.686-beta.zip",
-          "sha256": "6533c45b026bfaab9fc918cb00606ddbc19d5d2912fb7b85afe385ae4c5b5ac2",
-          "size": 1241031,
-          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.686-beta/ancli-98-v1.2.686-beta.zip"
+          "digest": "sha256:358b900f35d6da3965aa7c571acc3ae35c4d0c830852051f6ca1aa501e9530e1",
+          "id": 961585648,
+          "name": "ancli-99-v1.2.687-beta.zip",
+          "sha256": "358b900f35d6da3965aa7c571acc3ae35c4d0c830852051f6ca1aa501e9530e1",
+          "size": 1242187,
+          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.687-beta/ancli-99-v1.2.687-beta.zip"
         },
-        "body": "## v1.2.686-beta (2026-12-29)\n\n- 修复 WebUI 内点击「下载并安装」后仍等待物理音量键确认导致自动安装超时的问题：WebUI 调用 `ksud module install` 前写入 5 分钟有效且绑定 `versionCode` 的一次性标记 `/data/local/tmp/ancli/.webui_upgrade`，`customize.sh` 读取后立即销毁并自动走安全“保留数据并修补”路径（手动在管理器中刷入仍保留原有音量键交互）。\n",
-        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.686-beta",
+        "body": "## v1.2.687-beta (2026-12-29)\n\n- 修复 Android 系统 VPN（如 v2rayNG/Clash）连接时 `Active default network` 仍停留在底层 Wi-Fi 导致忽略 VPN `HttpProxy`（如 `127.0.0.1:10808`）的问题：`ancli_env.sh` 与 `install-network.sh` 现优先选用已连接 VPN 的有效 `HttpProxy`（优先匹配 `underlying` 含当前默认网络的 VPN），忽略 `[null]` 占位代理，断开后自动回落当前默认网络。\n- `ancli_env.sh` 在同一次 `dumpsys` 中同步导出 `ANCLI_VPN_STATE`，WebUI 切回或刷新页面时纯 TUN 模式系统 VPN 也可直接显示「VPN 已连接」。\n",
+        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.687-beta",
         "immutable": true,
-        "name": "v1.2.686-beta",
+        "name": "v1.2.687-beta",
         "prerelease": true,
         "prop": {
           "author": "AHLLX",
@@ -9027,17 +9027,47 @@
           "id": "ancli",
           "name": "AnCLI",
           "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
-          "version": "v1.2.686-beta",
-          "versionCode": "98"
+          "version": "v1.2.687-beta",
+          "versionCode": "99"
         },
-        "publishedAt": "2026-12-28T23:38:02Z",
-        "releaseId": 501621569,
-        "tag": "v1.2.686-beta",
-        "tagCommit": "51b341ae5e0d8fce50a128ebd89d624ec5c86777",
-        "version": "v1.2.686-beta",
-        "versionCode": 98
+        "publishedAt": "2026-12-28T23:47:37Z",
+        "releaseId": 501629599,
+        "tag": "v1.2.687-beta",
+        "tagCommit": "b9ee72d162e223ff12c30d555f0f733b8b9493cf",
+        "version": "v1.2.687-beta",
+        "versionCode": 99
       },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:358b900f35d6da3965aa7c571acc3ae35c4d0c830852051f6ca1aa501e9530e1",
+            "id": 961585648,
+            "name": "ancli-99-v1.2.687-beta.zip",
+            "sha256": "358b900f35d6da3965aa7c571acc3ae35c4d0c830852051f6ca1aa501e9530e1",
+            "size": 1242187,
+            "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.687-beta/ancli-99-v1.2.687-beta.zip"
+          },
+          "body": "## v1.2.687-beta (2026-12-29)\n\n- 修复 Android 系统 VPN（如 v2rayNG/Clash）连接时 `Active default network` 仍停留在底层 Wi-Fi 导致忽略 VPN `HttpProxy`（如 `127.0.0.1:10808`）的问题：`ancli_env.sh` 与 `install-network.sh` 现优先选用已连接 VPN 的有效 `HttpProxy`（优先匹配 `underlying` 含当前默认网络的 VPN），忽略 `[null]` 占位代理，断开后自动回落当前默认网络。\n- `ancli_env.sh` 在同一次 `dumpsys` 中同步导出 `ANCLI_VPN_STATE`，WebUI 切回或刷新页面时纯 TUN 模式系统 VPN 也可直接显示「VPN 已连接」。\n",
+          "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.687-beta",
+          "immutable": true,
+          "name": "v1.2.687-beta",
+          "prerelease": true,
+          "prop": {
+            "author": "AHLLX",
+            "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
+            "id": "ancli",
+            "name": "AnCLI",
+            "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
+            "version": "v1.2.687-beta",
+            "versionCode": "99"
+          },
+          "publishedAt": "2026-12-28T23:47:37Z",
+          "releaseId": 501629599,
+          "tag": "v1.2.687-beta",
+          "tagCommit": "b9ee72d162e223ff12c30d555f0f733b8b9493cf",
+          "version": "v1.2.687-beta",
+          "versionCode": 99
+        },
         {
           "asset": {
             "digest": "sha256:6533c45b026bfaab9fc918cb00606ddbc19d5d2912fb7b85afe385ae4c5b5ac2",
@@ -9307,36 +9337,6 @@
           "tagCommit": "f5d9e81cdeb7dcb76a73b0e5c8096ae0fe3ad0a5",
           "version": "v1.2.676-beta",
           "versionCode": 87
-        },
-        {
-          "asset": {
-            "digest": "sha256:2f26db3b61b5ce8538c4badd6ada23957841b27531ef02c36e4ffa38ea584533",
-            "id": 817657137,
-            "name": "ancli-86-v1.2.675-beta.zip",
-            "sha256": "2f26db3b61b5ce8538c4badd6ada23957841b27531ef02c36e4ffa38ea584533",
-            "size": 1211243,
-            "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.675-beta/ancli-86-v1.2.675-beta.zip"
-          },
-          "body": "## v1.2.675-beta\n\n### 修复 ARM64 PRoot 静态二进制 PT_TLS 对齐不足问题\n\n- 修复 CI 使用 Android NDK r27 静态链接 `proot` 时 `.tdata` 仅按 8 字节对齐，导致在 Android ARM64 Bionic 上启动即报错 `executable's TLS segment is underaligned: alignment is 8 (skew 0), needs to be at least 64 for ARM64 Bionic` 并以 `134 (Aborted)` 退出的严重问题：在 `scripts/build_proot_ci.sh` 中以 `-fno-emulated-tls -ftls-model=local-exec` 注入 64 字节对齐的真实 ELF TLS 段守卫，并在编译后对 `arm64` 与 `x86_64` `proot` 二进制自动校验 `PT_TLS` `p_align >= 64` 与 `skew == 0`。\n",
-          "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.675-beta",
-          "immutable": true,
-          "name": "v1.2.675-beta",
-          "prerelease": true,
-          "prop": {
-            "author": "AHLLX",
-            "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
-            "id": "ancli",
-            "name": "AnCLI",
-            "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
-            "version": "v1.2.675-beta",
-            "versionCode": "86"
-          },
-          "publishedAt": "2026-12-01T13:58:01Z",
-          "releaseId": 464857246,
-          "tag": "v1.2.675-beta",
-          "tagCommit": "4f3b6bb156bfcbf9b192f1b3a8bd6f26e348fd30",
-          "version": "v1.2.675-beta",
-          "versionCode": 86
         }
       ],
       "repositoryId": 1285638838,
@@ -9521,6 +9521,10 @@
         },
         "501621569": {
           "checkedAt": "2026-12-28T23:38:22.001Z",
+          "ok": true
+        },
+        "501629599": {
+          "checkedAt": "2026-12-28T23:48:03.344Z",
           "ok": true
         }
       },
@@ -22568,17 +22572,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T11:44:50.844Z",
-        "lastSuccessAt": "2026-12-28T11:44:50.844Z",
+        "lastAttemptAt": "2026-12-28T23:48:03.344Z",
+        "lastSuccessAt": "2026-12-28T23:48:03.344Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 3074,
-      "maxVersionCode": 3074,
+      "maxStableVersionCode": 3075,
+      "maxVersionCode": 3075,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:cbcc6178392135115bf36a7792c8daeeabd01dbd0ddf0180318a3875e3118232",
+            "id": 961587026,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "cbcc6178392135115bf36a7792c8daeeabd01dbd0ddf0180318a3875e3118232",
+            "size": 7711708,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.75/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP 0.30.75\n\n- **插件搜索与外部注册表增强**：`ssmcp plugin search` 支持空格分词多词匹配、相关性排序、`--transport` / `--tag` 过滤，以及显式只读外部源 `--registry-file`、`--registry-url`（仅直连 HTTPS）与 `--registry-sha256` 完整性校验。\n- **插件发布与注册表校验工作流**：新增 `ssmcp plugin publish FILE --package`、`--into-registry FILE` 与 `ssmcp plugin validate --registry-file FILE`，支持生成发布审阅包、原子更新本地注册表及整表校验。\n- **服务端 `wasmcp` 插件 CLI 管理**：新增 `ssmcp plugin wasm`（`init` / `validate --check-file` / `snippet` / `publish` / `search` / `inspect`）与 `plugins/wasmcp-registry.json`，覆盖清单校验、`.wasm` SHA-256 核对与 `[[tools.wasm]]` 片段生成。\n- **官方预设扩充**：为 Manifest Schema v1 新增可选 `tags` 字段，并在 `plugins/registry.json` 与官网目录中新增 `mcp-memory`、`mcp-sequential-thinking`、`mcp-fetch`、`mcp-git` 四个官方 MCP 标准预设。\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.75",
+          "immutable": true,
+          "name": "v0.30.75",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.30.75",
+            "versionCode": "3075"
+          },
+          "publishedAt": "2026-12-28T23:48:02Z",
+          "releaseId": 501629879,
+          "tag": "v0.30.75",
+          "tagCommit": "310cca100572abccce6211f3b2248aa241b54bad",
+          "version": "v0.30.75",
+          "versionCode": 3075
+        },
         {
           "asset": {
             "digest": "sha256:3fd8af609589e457ffe95e1ac5db67f08c078edc15d6af8a3c42432320ea355e",
@@ -22857,37 +22892,6 @@
           "tagCommit": "70f09c4a11e68dae1cace73b37783f2adcfa9770",
           "version": "v0.30.39",
           "versionCode": 3039
-        },
-        {
-          "asset": {
-            "digest": "sha256:6a55fbc533165178e6f2d0dff9f507350b43c1a760552d59861b11cead6a50bb",
-            "id": 943639064,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "6a55fbc533165178e6f2d0dff9f507350b43c1a760552d59861b11cead6a50bb",
-            "size": 6716073,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.36/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.30.36\n\n- **Cross-Platform Test Stability**: Ensure local TCP MCP listener tests cleanly await and release all spawned connection tasks and `PublisherProxy` handles before deleting temporary mount directories on Windows, and use short `/tmp` Unix domain socket paths to stay within macOS `SUN_LEN` limits.\n- **Security & Stability (carried from v0.30.35)**: Constant-time secret comparisons across LAN/OAuth/owner-terminal/Android/local-MCP auth, fail-closed single-header checks and 30s header read timeout on `ssmcp serve`, 128-connection concurrency cap with accept-error backoff, 5s per-address TCP connect timeout in `receive_file`, bounded `wait_event` probe timeout, and canonical `/_users/<owner>/<device>/<path>` support in collaboration `probe`.\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.36",
-          "immutable": true,
-          "name": "SSMCP v0.30.36",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.30.36",
-            "versionCode": "3036"
-          },
-          "publishedAt": "2026-12-26T00:52:24Z",
-          "releaseId": 497887850,
-          "tag": "v0.30.36",
-          "tagCommit": "b7441d837d48bb56af61e37c13403af51b38db1f",
-          "version": "v0.30.36",
-          "versionCode": 3036
         }
       ],
       "repositoryId": 1459020791,
@@ -23455,21 +23459,25 @@
         "500787799": {
           "checkedAt": "2026-12-28T11:44:50.844Z",
           "ok": true
+        },
+        "501629879": {
+          "checkedAt": "2026-12-28T23:48:03.344Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:3fd8af609589e457ffe95e1ac5db67f08c078edc15d6af8a3c42432320ea355e",
-          "id": 958131963,
+          "digest": "sha256:cbcc6178392135115bf36a7792c8daeeabd01dbd0ddf0180318a3875e3118232",
+          "id": 961587026,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "3fd8af609589e457ffe95e1ac5db67f08c078edc15d6af8a3c42432320ea355e",
-          "size": 7658418,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.74/ssmcp-magisk-arm64.zip"
+          "sha256": "cbcc6178392135115bf36a7792c8daeeabd01dbd0ddf0180318a3875e3118232",
+          "size": 7711708,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.75/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP 0.30.74\n\n- **MCP 会话稳定性修复**：将 `src/proxy/shell.rs` 的会话空闲回收超时（`IDLE_TIMEOUT`）从 5 分钟对齐至 60 分钟（与中继 `ROOT_SESSION_IDLE` 一致），修复空闲超过 5 分钟后返回 `404` 导致客户端报 `MCP session with server terminated` 的问题。\n- **单用户会话上限与淘汰**：将单用户 `SESSION_LIMIT` 从 `64` 提升至 `256`，达到上限时优先淘汰最久未活跃且未加锁的空闲会话，避免多会话/定时任务并发时直接触发 `503`。\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.74",
+        "body": "# SSMCP 0.30.75\n\n- **插件搜索与外部注册表增强**：`ssmcp plugin search` 支持空格分词多词匹配、相关性排序、`--transport` / `--tag` 过滤，以及显式只读外部源 `--registry-file`、`--registry-url`（仅直连 HTTPS）与 `--registry-sha256` 完整性校验。\n- **插件发布与注册表校验工作流**：新增 `ssmcp plugin publish FILE --package`、`--into-registry FILE` 与 `ssmcp plugin validate --registry-file FILE`，支持生成发布审阅包、原子更新本地注册表及整表校验。\n- **服务端 `wasmcp` 插件 CLI 管理**：新增 `ssmcp plugin wasm`（`init` / `validate --check-file` / `snippet` / `publish` / `search` / `inspect`）与 `plugins/wasmcp-registry.json`，覆盖清单校验、`.wasm` SHA-256 核对与 `[[tools.wasm]]` 片段生成。\n- **官方预设扩充**：为 Manifest Schema v1 新增可选 `tags` 字段，并在 `plugins/registry.json` 与官网目录中新增 `mcp-memory`、`mcp-sequential-thinking`、`mcp-fetch`、`mcp-git` 四个官方 MCP 标准预设。\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.75",
         "immutable": true,
-        "name": "v0.30.74",
+        "name": "v0.30.75",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -23478,15 +23486,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.74",
-          "versionCode": "3074"
+          "version": "v0.30.75",
+          "versionCode": "3075"
         },
-        "publishedAt": "2026-12-28T11:44:26Z",
-        "releaseId": 500787799,
-        "tag": "v0.30.74",
-        "tagCommit": "b96468f103d40b00fdd5088baadc44b95ce0aafb",
-        "version": "v0.30.74",
-        "versionCode": 3074
+        "publishedAt": "2026-12-28T23:48:02Z",
+        "releaseId": 501629879,
+        "tag": "v0.30.75",
+        "tagCommit": "310cca100572abccce6211f3b2248aa241b54bad",
+        "version": "v0.30.75",
+        "versionCode": 3075
       },
       "stars": {
         "count": 32,
