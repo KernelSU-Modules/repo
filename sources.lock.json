@@ -6322,8 +6322,8 @@
         "versionCode": 2026120901
       },
       "stars": {
-        "count": 97,
-        "fetchedAt": "2026-12-26T18:30:31.938Z",
+        "count": 98,
+        "fetchedAt": "2026-12-28T03:47:56.344Z",
         "fullName": "Eikeitsu/QSC-Battery",
         "repositoryId": 1302628725,
         "verified": "self"
@@ -18041,17 +18041,47 @@
       "fullName": "NetProxy-Project/NetProxy-KernelSU",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-27T18:27:19.840Z",
-        "lastSuccessAt": "2026-12-27T18:27:19.840Z",
+        "lastAttemptAt": "2026-12-28T03:47:56.344Z",
+        "lastSuccessAt": "2026-12-28T03:47:56.344Z",
         "message": null,
         "status": "ok"
       },
       "id": "netproxy",
       "installationId": 196395584,
-      "maxStableVersionCode": 1336,
-      "maxVersionCode": 1336,
+      "maxStableVersionCode": 1346,
+      "maxVersionCode": 1346,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:86a69ac1dd794cf6f7e94442f549747e0989398337bff84e935d4813b20fd4ea",
+            "id": 956031663,
+            "name": "netproxy-1346-v9.2.5.zip",
+            "sha256": "86a69ac1dd794cf6f7e94442f549747e0989398337bff84e935d4813b20fd4ea",
+            "size": 24282389,
+            "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.5/netproxy-1346-v9.2.5.zip"
+          },
+          "body": "## 版本 9.2.5\n\n### 节点与入站\n\n- 更新 sing-box 至 `v1.15.0-beta.6-reF1nd.1`。导入 Clash 格式的 AnyTLS 节点时，现可保留 `client-metadata`，并按秒读取空闲会话检查间隔和超时时间。已受影响的节点请在升级后刷新订阅或重新导入原文件。\n- **全新安装或重置入站设置时，TUN 和 eBPF 默认接管 IPv6。覆盖升级保留已有设置。** eBPF 的本机和共享网络均采用此默认值，共享网络仍需手动启用。DNS 解析策略默认仍为「仅 IPv4」。\n\n### 仪表盘与请求\n\n- CPU 占用率随仪表盘首批数据一起显示。实时网速、服务运行时长和订阅是否过期均由被管理设备计算，避免客户端时钟差异影响显示。\n- 修复 Android 和桌面端切换页面后「请求」可能一直加载，以及新请求卡片遮挡顶栏的问题。切回前台等待重连时，详情和「断开连接」按钮保持原样；确认连接关闭后只隐藏按钮。\n- 修复列表变短或跳回顶部后，标题已展开但顶栏按钮仍显示玻璃背景的问题。\n\n### 升级提示\n\n- **使用在线面板或远程管理时，请先将被管理设备升级到 9.2.5。** 服务状态和流量事件改用 `cpu_percent`，移除 `process_cpu_ticks`、`system_cpu_ticks` 和 `cpu_count`。第三方客户端请按[实时事件文档](https://www.netproxy.store/api/events#合并快照)更新。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/9ca806f8be5650061d8a3f49f070732bec446b0f)\n\nSHA-256: `86a69ac1dd794cf6f7e94442f549747e0989398337bff84e935d4813b20fd4ea`\n",
+          "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.2.5",
+          "immutable": true,
+          "name": "v9.2.5",
+          "prerelease": false,
+          "prop": {
+            "author": "Fanju",
+            "description": "基于 sing-box 内核的透明代理工具",
+            "id": "netproxy",
+            "name": "NetProxy",
+            "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
+            "version": "v9.2.5",
+            "versionCode": "1346"
+          },
+          "publishedAt": "2026-12-28T03:47:27Z",
+          "releaseId": 500319506,
+          "tag": "v9.2.5",
+          "tagCommit": "55088067a4ae6a26d49db5cef95179083d356898",
+          "version": "v9.2.5",
+          "versionCode": 1346
+        },
         {
           "asset": {
             "digest": "sha256:28f3a7c43b64832a966bdebbf345decbf7f8be2ca435098c8346f0cc5a90e40b",
@@ -18474,21 +18504,25 @@
         "499869083": {
           "checkedAt": "2026-12-27T18:27:19.840Z",
           "ok": true
+        },
+        "500319506": {
+          "checkedAt": "2026-12-28T03:47:56.344Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:28f3a7c43b64832a966bdebbf345decbf7f8be2ca435098c8346f0cc5a90e40b",
-          "id": 953758568,
-          "name": "netproxy-1336-v9.2.4.zip",
-          "sha256": "28f3a7c43b64832a966bdebbf345decbf7f8be2ca435098c8346f0cc5a90e40b",
-          "size": 24272281,
-          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.4/netproxy-1336-v9.2.4.zip"
+          "digest": "sha256:86a69ac1dd794cf6f7e94442f549747e0989398337bff84e935d4813b20fd4ea",
+          "id": 956031663,
+          "name": "netproxy-1346-v9.2.5.zip",
+          "sha256": "86a69ac1dd794cf6f7e94442f549747e0989398337bff84e935d4813b20fd4ea",
+          "size": 24282389,
+          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.5/netproxy-1346-v9.2.5.zip"
         },
-        "body": "## 版本 9.2.4\n\n### 节点与策略组\n\n- 修复 Hysteria 和 Hysteria2 节点仅填写端口跳跃范围（`server_ports`）时无法导入或保存的问题。无需再额外填写固定端口，节点列表和分享链接也不再显示端口 `0`。\n- 编辑策略组时，一次读取出站、端点和资源配置，减少重复请求。**使用在线面板或远程管理旧版设备时，请先将被管理设备上的 NetProxy 升级到 9.2.4**，旧版后台不支持该读取接口。\n\n### 管理器\n\n- 统一 Android、Windows、Linux 和 Web 面板的错误提示与重试操作。刷新失败时保留已加载的节点和资源，配置冲突时明确提示重新加载是否会丢弃草稿。\n- JSON 编辑器按行列位置列出校验问题，点击可跳转。语法错误提示不再附带原始配置片段。\n\n### 性能与安装\n\n- 减少后台状态查询、实时同步和流量统计的重复计算，降低管理器处理大量连接和编辑大配置时的开销。策略组、资源或请求列表过大时，管理器会自动重新读取完整列表。\n- 优化 Android 模块、Windows 和 Linux 安装包的压缩，精简桌面管理器依赖。修复 Linux 完整版可能额外打入 Lite 安装包的问题。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/40327e8bf90a5ded6c9b44cc7575a606592410ee)\n\nSHA-256: `28f3a7c43b64832a966bdebbf345decbf7f8be2ca435098c8346f0cc5a90e40b`\n",
-        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.2.4",
+        "body": "## 版本 9.2.5\n\n### 节点与入站\n\n- 更新 sing-box 至 `v1.15.0-beta.6-reF1nd.1`。导入 Clash 格式的 AnyTLS 节点时，现可保留 `client-metadata`，并按秒读取空闲会话检查间隔和超时时间。已受影响的节点请在升级后刷新订阅或重新导入原文件。\n- **全新安装或重置入站设置时，TUN 和 eBPF 默认接管 IPv6。覆盖升级保留已有设置。** eBPF 的本机和共享网络均采用此默认值，共享网络仍需手动启用。DNS 解析策略默认仍为「仅 IPv4」。\n\n### 仪表盘与请求\n\n- CPU 占用率随仪表盘首批数据一起显示。实时网速、服务运行时长和订阅是否过期均由被管理设备计算，避免客户端时钟差异影响显示。\n- 修复 Android 和桌面端切换页面后「请求」可能一直加载，以及新请求卡片遮挡顶栏的问题。切回前台等待重连时，详情和「断开连接」按钮保持原样；确认连接关闭后只隐藏按钮。\n- 修复列表变短或跳回顶部后，标题已展开但顶栏按钮仍显示玻璃背景的问题。\n\n### 升级提示\n\n- **使用在线面板或远程管理时，请先将被管理设备升级到 9.2.5。** 服务状态和流量事件改用 `cpu_percent`，移除 `process_cpu_ticks`、`system_cpu_ticks` 和 `cpu_count`。第三方客户端请按[实时事件文档](https://www.netproxy.store/api/events#合并快照)更新。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/9ca806f8be5650061d8a3f49f070732bec446b0f)\n\nSHA-256: `86a69ac1dd794cf6f7e94442f549747e0989398337bff84e935d4813b20fd4ea`\n",
+        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.2.5",
         "immutable": true,
-        "name": "v9.2.4",
+        "name": "v9.2.5",
         "prerelease": false,
         "prop": {
           "author": "Fanju",
@@ -18496,19 +18530,19 @@
           "id": "netproxy",
           "name": "NetProxy",
           "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
-          "version": "v9.2.4",
-          "versionCode": "1336"
+          "version": "v9.2.5",
+          "versionCode": "1346"
         },
-        "publishedAt": "2026-12-27T18:26:56Z",
-        "releaseId": 499869083,
-        "tag": "v9.2.4",
+        "publishedAt": "2026-12-28T03:47:27Z",
+        "releaseId": 500319506,
+        "tag": "v9.2.5",
         "tagCommit": "55088067a4ae6a26d49db5cef95179083d356898",
-        "version": "v9.2.4",
-        "versionCode": 1336
+        "version": "v9.2.5",
+        "versionCode": 1346
       },
       "stars": {
-        "count": 1613,
-        "fetchedAt": "2026-12-27T18:27:19.840Z",
+        "count": 1616,
+        "fetchedAt": "2026-12-28T03:47:56.344Z",
         "fullName": "NetProxy-Project/NetProxy",
         "repositoryId": 981411467,
         "requested": "NetProxy-Project/NetProxy",
