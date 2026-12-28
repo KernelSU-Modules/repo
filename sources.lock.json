@@ -8998,28 +8998,28 @@
       "fullName": "AHLLX/AnCLI",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T23:21:45.480Z",
-        "lastSuccessAt": "2026-12-28T23:21:45.480Z",
+        "lastAttemptAt": "2026-12-28T23:32:13.133Z",
+        "lastSuccessAt": "2026-12-28T23:32:13.133Z",
         "message": null,
         "status": "ok"
       },
       "id": "ancli",
       "installationId": 181201921,
       "maxStableVersionCode": 90,
-      "maxVersionCode": 96,
+      "maxVersionCode": 97,
       "prerelease": {
         "asset": {
-          "digest": "sha256:fd7b02cd438bf955a7568f3f76042709dd417cc6c3adca3ce91ac47f9765251e",
-          "id": 961472231,
-          "name": "ancli-96-v1.2.684-beta.zip",
-          "sha256": "fd7b02cd438bf955a7568f3f76042709dd417cc6c3adca3ce91ac47f9765251e",
-          "size": 1240090,
-          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.684-beta/ancli-96-v1.2.684-beta.zip"
+          "digest": "sha256:171e3c4bc1336d7f8256e3d8b8e8e6dbaefdd97110ebd6a1a3c9064d5d26cf87",
+          "id": 961516927,
+          "name": "ancli-97-v1.2.685-beta.zip",
+          "sha256": "171e3c4bc1336d7f8256e3d8b8e8e6dbaefdd97110ebd6a1a3c9064d5d26cf87",
+          "size": 1240320,
+          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.685-beta/ancli-97-v1.2.685-beta.zip"
         },
-        "body": "## v1.2.684-beta (2026-12-29)\n\n- 优化 WebUI 首屏代理状态展示：复用入口探测返回的地址立即显示，并在后台执行带超时的连通性校验；切回页面或网络恢复时自动重新核验，避免旧请求覆盖新模式或新地址。\n- 统一宿主与容器的系统代理探测：每次启动下载或更新均按 `Active default network` 核对代理（兼容 CRLF 输出），避免旧网络残留在 `dumpsys` 中导致误用；确认无代理时立即清理两份缓存与继承的 HTTP/HTTPS/ALL/npm 代理变量，仅在系统探测不可用时回退至一小时内的缓存。\n- 修复 `install-network.sh` 忽略默认网络、回退继承代理变量及 `network-test` 回写旧缓存的问题；修复 `container status` 与 `module-update.sh` 的重复代理探测及容器配置覆盖一致性。\n- 修复设置面板与语言切换时未验证代理徽章误显为已验证状态的问题，并同步更新 `AGENTS.md` 中的代理缓存说明。\n",
-        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.684-beta",
+        "body": "## v1.2.685-beta (2026-12-29)\n\n- 修复 WebUI 设置 → 关于中切换「正式主线 / Beta 预览」通道时出现延迟与回弹的问题：本地缓存上次选择、屏蔽旧 `config --json` 回包覆盖、串行合并快速连点写入，并将分段按钮过渡时长从 `160ms` 缩短至 `80ms`。\n- 补充更新通道切换回归测试，并在 `.webui-preview/README.md` 备注 Windows Chrome 无头模式 500px 最小视口宽度说明。\n",
+        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.685-beta",
         "immutable": true,
-        "name": "v1.2.684-beta",
+        "name": "v1.2.685-beta",
         "prerelease": true,
         "prop": {
           "author": "AHLLX",
@@ -9027,17 +9027,47 @@
           "id": "ancli",
           "name": "AnCLI",
           "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
-          "version": "v1.2.684-beta",
-          "versionCode": "96"
+          "version": "v1.2.685-beta",
+          "versionCode": "97"
         },
-        "publishedAt": "2026-12-28T23:21:15Z",
-        "releaseId": 501607239,
-        "tag": "v1.2.684-beta",
-        "tagCommit": "7083963aac3b2a952bc3fba46d0ead045d101602",
-        "version": "v1.2.684-beta",
-        "versionCode": 96
+        "publishedAt": "2026-12-28T23:31:48Z",
+        "releaseId": 501616404,
+        "tag": "v1.2.685-beta",
+        "tagCommit": "d2fbe7c7ef6e1d67015d6d1c592fdd941361e9d7",
+        "version": "v1.2.685-beta",
+        "versionCode": 97
       },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:171e3c4bc1336d7f8256e3d8b8e8e6dbaefdd97110ebd6a1a3c9064d5d26cf87",
+            "id": 961516927,
+            "name": "ancli-97-v1.2.685-beta.zip",
+            "sha256": "171e3c4bc1336d7f8256e3d8b8e8e6dbaefdd97110ebd6a1a3c9064d5d26cf87",
+            "size": 1240320,
+            "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.685-beta/ancli-97-v1.2.685-beta.zip"
+          },
+          "body": "## v1.2.685-beta (2026-12-29)\n\n- 修复 WebUI 设置 → 关于中切换「正式主线 / Beta 预览」通道时出现延迟与回弹的问题：本地缓存上次选择、屏蔽旧 `config --json` 回包覆盖、串行合并快速连点写入，并将分段按钮过渡时长从 `160ms` 缩短至 `80ms`。\n- 补充更新通道切换回归测试，并在 `.webui-preview/README.md` 备注 Windows Chrome 无头模式 500px 最小视口宽度说明。\n",
+          "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.685-beta",
+          "immutable": true,
+          "name": "v1.2.685-beta",
+          "prerelease": true,
+          "prop": {
+            "author": "AHLLX",
+            "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
+            "id": "ancli",
+            "name": "AnCLI",
+            "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
+            "version": "v1.2.685-beta",
+            "versionCode": "97"
+          },
+          "publishedAt": "2026-12-28T23:31:48Z",
+          "releaseId": 501616404,
+          "tag": "v1.2.685-beta",
+          "tagCommit": "d2fbe7c7ef6e1d67015d6d1c592fdd941361e9d7",
+          "version": "v1.2.685-beta",
+          "versionCode": 97
+        },
         {
           "asset": {
             "digest": "sha256:fd7b02cd438bf955a7568f3f76042709dd417cc6c3adca3ce91ac47f9765251e",
@@ -9483,6 +9513,10 @@
         },
         "501607239": {
           "checkedAt": "2026-12-28T23:21:45.480Z",
+          "ok": true
+        },
+        "501616404": {
+          "checkedAt": "2026-12-28T23:32:13.133Z",
           "ok": true
         }
       },
