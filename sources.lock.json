@@ -24361,17 +24361,47 @@
       "fullName": "VD171/VD-dropbear",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T18:26:58.644Z",
-        "lastSuccessAt": "2026-12-28T18:26:58.644Z",
+        "lastAttemptAt": "2026-12-28T18:28:38.096Z",
+        "lastSuccessAt": "2026-12-28T18:28:38.096Z",
         "message": null,
         "status": "ok"
       },
       "id": "vddropbear",
       "installationId": 186637840,
-      "maxStableVersionCode": 102100,
-      "maxVersionCode": 102100,
+      "maxStableVersionCode": 102200,
+      "maxVersionCode": 102200,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d16f3f17f1dfc2bcfa543118b4b211808514180a0ec1fa6cde6fc48603437a6c",
+            "id": 960155084,
+            "name": "VD-dropbear-v1.22.zip",
+            "sha256": "d16f3f17f1dfc2bcfa543118b4b211808514180a0ec1fa6cde6fc48603437a6c",
+            "size": 3132071,
+            "url": "https://github.com/VD171/VD-dropbear/releases/download/v1.22/VD-dropbear-v1.22.zip"
+          },
+          "body": "Standalone, fully configurable rooted SSH server for KernelSU, APatch and Magisk, with a WebUI.\n\n**What is new in v1.22**\n\n- `rsync` 3.5.2 and OpenSSH 10.7p1 (`scp`, `sftp-server`), with the security fixes of those releases.\n- The daemon keeps trying at boot until every address is bound (Wi-Fi or tethering that comes up late).\n- The keys, passwords and host key follow the BFU setting instead of seeming to vanish.\n- Restart keeps open SSH sessions, Stop closes all of them.\n- Password login is two to nine times faster, most of all on older phones.\n- A setting the daemon cannot start with is rolled back to the last one that worked.\n- Many WebUI, updater and translation fixes.\n\nFull list: https://github.com/VD171/VD-dropbear/blob/main/CHANGELOG.md\n\n> **An authenticated login defaults to a root shell.** Prefer keys over passwords, bind only to networks you trust, and keep the port off the open Internet.\n\n### Install\nFlash `VD-dropbear-v1.22.zip` in the KernelSU / APatch / Magisk manager (or `ksud module install` / `apd module install`), open its **WebUI** to set the port and add your keys, then reboot.\n\n### Documentation\nFull guide and reference: https://github.com/VD171/VD-dropbear/wiki\n\n### Checksums (sha256)\nThe module zip and the shipped per-ABI SSH binaries.\n\n```\nd16f3f17f1dfc2bcfa543118b4b211808514180a0ec1fa6cde6fc48603437a6c  VD-dropbear-v1.22.zip\n803c3d4432a423c1c1f18bdd37ff60834588fd49bed8943cecc68e6c67dc5f1f  bin/arm64-v8a/dropbearkey\na9d8d054a95733a95afd5aa1325a3e8cf4da37e2bc5253a92873150985b038c0  bin/arm64-v8a/rsync\n2d909db08969a09eef7c018f4b051a877e304954a77df66f878dca6c526e35c7  bin/arm64-v8a/scp\n25af6fb7117f02efcb81ebc048697eab968beb8e531af5a41be4b6abd72a1270  bin/arm64-v8a/sftp-server\nb5b3e042580432acc432ee043205dc5c2cf1f49f6c8f883d02c92cbceb92d9bd  bin/arm64-v8a/vddropbear\n6b7b6bde4ccd34a3c0a500c0aa55d98ca9316f6a1b1917d8a398528f00d390ae  bin/armeabi-v7a/dropbearkey\n21c37836ffc038176f9c1e3e1b8bf9efaacf8e48f36aa7e642695282c176e428  bin/armeabi-v7a/rsync\n20f68b21afa8fdf6d96a846cc71be577d25c8547adcafec9ed504ec78d4e8908  bin/armeabi-v7a/scp\n9380f752eb3bebc2e90547b77f597e623b427ac862fb49776072c156d7379f01  bin/armeabi-v7a/sftp-server\nccf04e631479963f6d7e075e33c0dfb9b6a85e8e0f0daf03e8d2aa8366e1ebc6  bin/armeabi-v7a/vddropbear\nfbb41bb6aeab915e0f89fe08ca27c3f816e7d9035ae20291d29da3c2c6dd1573  bin/x86/dropbearkey\n2d7a7afd21585b6ae5f6ba36ad633f4fd144db4fa7502209bc3b04c89f0dc94d  bin/x86/rsync\n13b99ebff5fbdb025c73acee9d5e25a0db11a174e96baa67ea4cc78db3dbaf80  bin/x86/scp\n02072bd051c9c94f56c51eb5a58f4eedb8b3b7e8ad1f72df2fdf628f6f86c68f  bin/x86/sftp-server\n19d227499e5685192000b47adbf7aa2a2ddec5ce45558d6f207de98dd4674397  bin/x86/vddropbear\necf028346f1451130d514510475d0fcbad3163056b1278f2c060de2af8e1fb05  bin/x86_64/dropbearkey\n2eaef984a1a550f461bce258edc2e3d93883f2b15a0b923e58a22aa873465bc6  bin/x86_64/rsync\n9a310481860ee11d366b4772fef1fbeef898e1e7cfdea24c6da4abc0e4cddd12  bin/x86_64/scp\n3e17b952e5143f8d2764db64528edc4e7142f15e5994b8efbb86ac2a3992b110  bin/x86_64/sftp-server\n91165d122359150de3e5c36f3e4cc734b6d8d1096541fd45a18b9affc402e9fa  bin/x86_64/vddropbear\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-dropbear/releases/tag/v1.22",
+          "immutable": true,
+          "name": "v1.22",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk. Independent of any other module. Port, binds, host keys, authorized keys, passwords, a hidden version banner and BFU/AFU start behaviour are all set from the WebUI. WARNING: logins default to a ROOT shell.",
+            "id": "vddropbear",
+            "name": "VD Dropbear",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-dropbear/main/module/update.json",
+            "version": "v1.22",
+            "versionCode": "102200"
+          },
+          "publishedAt": "2026-12-28T18:28:24Z",
+          "releaseId": 501294270,
+          "tag": "v1.22",
+          "tagCommit": "6ece37aea3cabf90c8771792f77ecdd4c227d640",
+          "version": "v1.22",
+          "versionCode": 102200
+        },
         {
           "asset": {
             "digest": "sha256:2607e9b68134c80151a85da1a23aec73f93deb8329c98cdfa100e7f2d89217b5",
@@ -24702,21 +24732,25 @@
         "493914767": {
           "checkedAt": "2026-12-23T02:35:52.279Z",
           "ok": true
+        },
+        "501294270": {
+          "checkedAt": "2026-12-28T18:28:38.096Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:2607e9b68134c80151a85da1a23aec73f93deb8329c98cdfa100e7f2d89217b5",
-          "id": 925296186,
-          "name": "VD-dropbear-v1.21.zip",
-          "sha256": "2607e9b68134c80151a85da1a23aec73f93deb8329c98cdfa100e7f2d89217b5",
-          "size": 2908660,
-          "url": "https://github.com/VD171/VD-dropbear/releases/download/v1.21/VD-dropbear-v1.21.zip"
+          "digest": "sha256:d16f3f17f1dfc2bcfa543118b4b211808514180a0ec1fa6cde6fc48603437a6c",
+          "id": 960155084,
+          "name": "VD-dropbear-v1.22.zip",
+          "sha256": "d16f3f17f1dfc2bcfa543118b4b211808514180a0ec1fa6cde6fc48603437a6c",
+          "size": 3132071,
+          "url": "https://github.com/VD171/VD-dropbear/releases/download/v1.22/VD-dropbear-v1.22.zip"
         },
-        "body": "Standalone, fully configurable rooted SSH server for KernelSU, APatch and Magisk, with a WebUI.\n\n> **An authenticated login defaults to a root shell.** Prefer keys over passwords, bind only to networks you trust, and keep the port off the open Internet.\n\n### Install\nFlash `VD-dropbear-v1.21.zip` in the KernelSU / APatch / Magisk manager (or `ksud module install` / `apd module install`), open its **WebUI** to set the port and add your keys, then reboot.\n\n### Documentation\nFull guide and reference: https://github.com/VD171/VD-dropbear/wiki\n\n### Checksums (sha256)\nThe module zip and the shipped per-ABI SSH binaries.\n\n```\n2607e9b68134c80151a85da1a23aec73f93deb8329c98cdfa100e7f2d89217b5  VD-dropbear-v1.21.zip\n803c3d4432a423c1c1f18bdd37ff60834588fd49bed8943cecc68e6c67dc5f1f  bin/arm64-v8a/dropbearkey\n8a8f505c17580b8a2f4194865e0f8f093030ac270518bdb9b9f9ee83730da571  bin/arm64-v8a/rsync\nd71dab5dec1ae0d4d65dfaf42fd9bf70b5feb6ad7eb0cd4f605d55b540d7a454  bin/arm64-v8a/scp\n430c6b66e8ed3c7d4d5d53f57c169ecc9bd9b453591c9a89f357886dee9377f1  bin/arm64-v8a/sftp-server\n2c1c234442049a62d3d7736861b3aba1c0c0419554259ff3bead22c7aa7ed4bb  bin/arm64-v8a/vddropbear\n6b7b6bde4ccd34a3c0a500c0aa55d98ca9316f6a1b1917d8a398528f00d390ae  bin/armeabi-v7a/dropbearkey\n77fdfb5b710416794829859c252dd237c117679b4f7e3d5b96eeca2ede3f520c  bin/armeabi-v7a/rsync\ne405795cc056dbc6d7639ee509ae435d0e5d090209e9ec5ea8df386512186094  bin/armeabi-v7a/scp\ncf9f6000383c540935ae758d50c0f6696787da8c1b0a94a5591b26b7608f93fa  bin/armeabi-v7a/sftp-server\nb378011eec78fc30f295588a984a8d190612cdda7c32b48378812629b58166cc  bin/armeabi-v7a/vddropbear\nfbb41bb6aeab915e0f89fe08ca27c3f816e7d9035ae20291d29da3c2c6dd1573  bin/x86/dropbearkey\n3ac746d74b29321c19f1fd7e61001b694f8726c15f2a7b92853fd0dce5c8ca33  bin/x86/rsync\ncbc2771c770680f1b27302ef7ed44fd7aad77491ef9412c56f9e6a1479dcfaf1  bin/x86/scp\naeeca79950810831bc5d1983a50eddb7d9ce013a2db8d7e78cf9e60a32f299b7  bin/x86/sftp-server\nf2b245242ef7e65a72b38807df2f017f8b604f66fccf1738b599a7da656365fd  bin/x86/vddropbear\necf028346f1451130d514510475d0fcbad3163056b1278f2c060de2af8e1fb05  bin/x86_64/dropbearkey\ne92ae8e3eb7e46cd4756b1b864ed78106c75200396d76b03c70fb3bc70e70dd6  bin/x86_64/rsync\n32663ba06f3d111e01b30271b9112669bfa2824e524e38164c7500db32057bd2  bin/x86_64/scp\n6a6611a65a40834f97dbd1c21fba9c158316b093cc984fb7e54b4c10e44939e0  bin/x86_64/sftp-server\n230b6bbc2d2993e0caa3ea1877e77966030dc388cab99b8b8165cef86bbae38b  bin/x86_64/vddropbear\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-dropbear/releases/tag/v1.21",
+        "body": "Standalone, fully configurable rooted SSH server for KernelSU, APatch and Magisk, with a WebUI.\n\n**What is new in v1.22**\n\n- `rsync` 3.5.2 and OpenSSH 10.7p1 (`scp`, `sftp-server`), with the security fixes of those releases.\n- The daemon keeps trying at boot until every address is bound (Wi-Fi or tethering that comes up late).\n- The keys, passwords and host key follow the BFU setting instead of seeming to vanish.\n- Restart keeps open SSH sessions, Stop closes all of them.\n- Password login is two to nine times faster, most of all on older phones.\n- A setting the daemon cannot start with is rolled back to the last one that worked.\n- Many WebUI, updater and translation fixes.\n\nFull list: https://github.com/VD171/VD-dropbear/blob/main/CHANGELOG.md\n\n> **An authenticated login defaults to a root shell.** Prefer keys over passwords, bind only to networks you trust, and keep the port off the open Internet.\n\n### Install\nFlash `VD-dropbear-v1.22.zip` in the KernelSU / APatch / Magisk manager (or `ksud module install` / `apd module install`), open its **WebUI** to set the port and add your keys, then reboot.\n\n### Documentation\nFull guide and reference: https://github.com/VD171/VD-dropbear/wiki\n\n### Checksums (sha256)\nThe module zip and the shipped per-ABI SSH binaries.\n\n```\nd16f3f17f1dfc2bcfa543118b4b211808514180a0ec1fa6cde6fc48603437a6c  VD-dropbear-v1.22.zip\n803c3d4432a423c1c1f18bdd37ff60834588fd49bed8943cecc68e6c67dc5f1f  bin/arm64-v8a/dropbearkey\na9d8d054a95733a95afd5aa1325a3e8cf4da37e2bc5253a92873150985b038c0  bin/arm64-v8a/rsync\n2d909db08969a09eef7c018f4b051a877e304954a77df66f878dca6c526e35c7  bin/arm64-v8a/scp\n25af6fb7117f02efcb81ebc048697eab968beb8e531af5a41be4b6abd72a1270  bin/arm64-v8a/sftp-server\nb5b3e042580432acc432ee043205dc5c2cf1f49f6c8f883d02c92cbceb92d9bd  bin/arm64-v8a/vddropbear\n6b7b6bde4ccd34a3c0a500c0aa55d98ca9316f6a1b1917d8a398528f00d390ae  bin/armeabi-v7a/dropbearkey\n21c37836ffc038176f9c1e3e1b8bf9efaacf8e48f36aa7e642695282c176e428  bin/armeabi-v7a/rsync\n20f68b21afa8fdf6d96a846cc71be577d25c8547adcafec9ed504ec78d4e8908  bin/armeabi-v7a/scp\n9380f752eb3bebc2e90547b77f597e623b427ac862fb49776072c156d7379f01  bin/armeabi-v7a/sftp-server\nccf04e631479963f6d7e075e33c0dfb9b6a85e8e0f0daf03e8d2aa8366e1ebc6  bin/armeabi-v7a/vddropbear\nfbb41bb6aeab915e0f89fe08ca27c3f816e7d9035ae20291d29da3c2c6dd1573  bin/x86/dropbearkey\n2d7a7afd21585b6ae5f6ba36ad633f4fd144db4fa7502209bc3b04c89f0dc94d  bin/x86/rsync\n13b99ebff5fbdb025c73acee9d5e25a0db11a174e96baa67ea4cc78db3dbaf80  bin/x86/scp\n02072bd051c9c94f56c51eb5a58f4eedb8b3b7e8ad1f72df2fdf628f6f86c68f  bin/x86/sftp-server\n19d227499e5685192000b47adbf7aa2a2ddec5ce45558d6f207de98dd4674397  bin/x86/vddropbear\necf028346f1451130d514510475d0fcbad3163056b1278f2c060de2af8e1fb05  bin/x86_64/dropbearkey\n2eaef984a1a550f461bce258edc2e3d93883f2b15a0b923e58a22aa873465bc6  bin/x86_64/rsync\n9a310481860ee11d366b4772fef1fbeef898e1e7cfdea24c6da4abc0e4cddd12  bin/x86_64/scp\n3e17b952e5143f8d2764db64528edc4e7142f15e5994b8efbb86ac2a3992b110  bin/x86_64/sftp-server\n91165d122359150de3e5c36f3e4cc734b6d8d1096541fd45a18b9affc402e9fa  bin/x86_64/vddropbear\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-dropbear/releases/tag/v1.22",
         "immutable": true,
-        "name": "v1.21",
+        "name": "v1.22",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -24724,15 +24758,15 @@
           "id": "vddropbear",
           "name": "VD Dropbear",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-dropbear/main/module/update.json",
-          "version": "v1.21",
-          "versionCode": "102100"
+          "version": "v1.22",
+          "versionCode": "102200"
         },
-        "publishedAt": "2026-12-23T02:35:26Z",
-        "releaseId": 493914767,
-        "tag": "v1.21",
-        "tagCommit": "9d6b8af50a35e9891ade0ac42170792db03bf54c",
-        "version": "v1.21",
-        "versionCode": 102100
+        "publishedAt": "2026-12-28T18:28:24Z",
+        "releaseId": 501294270,
+        "tag": "v1.22",
+        "tagCommit": "6ece37aea3cabf90c8771792f77ecdd4c227d640",
+        "version": "v1.22",
+        "versionCode": 102200
       },
       "stars": {
         "count": 44,
