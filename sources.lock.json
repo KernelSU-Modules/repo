@@ -8994,28 +8994,28 @@
       "fullName": "AHLLX/AnCLI",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-19T11:35:12.332Z",
-        "lastSuccessAt": "2026-12-19T11:35:12.332Z",
+        "lastAttemptAt": "2026-12-28T22:39:28.445Z",
+        "lastSuccessAt": "2026-12-28T22:39:28.445Z",
         "message": null,
         "status": "ok"
       },
       "id": "ancli",
       "installationId": 181201921,
       "maxStableVersionCode": 90,
-      "maxVersionCode": 92,
+      "maxVersionCode": 94,
       "prerelease": {
         "asset": {
-          "digest": "sha256:d47106964e01aa3ae10262e78af4484189fd5a746ebecbf352beb5a811d6fa12",
-          "id": 905711423,
-          "name": "ancli-92-v1.2.680-beta.zip",
-          "sha256": "d47106964e01aa3ae10262e78af4484189fd5a746ebecbf352beb5a811d6fa12",
-          "size": 1238288,
-          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.680-beta/ancli-92-v1.2.680-beta.zip"
+          "digest": "sha256:aea9e904d5e5af2c79df5b1ef62cc25363935f55327d3dca4b6c1e2ba93b1fd9",
+          "id": 961287721,
+          "name": "ancli-94-v1.2.682-beta.zip",
+          "sha256": "aea9e904d5e5af2c79df5b1ef62cc25363935f55327d3dca4b6c1e2ba93b1fd9",
+          "size": 1239381,
+          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.682-beta/ancli-94-v1.2.682-beta.zip"
         },
-        "body": "## v1.2.680-beta\n\n- 修复手机双列和单行应用卡片布局，改善 Pad 双列卡片的正文与操作区排版。\n- 将应用卸载入口收进卡片右上角“更多”菜单。\n- 首次使用指南补充 Codex 等全屏 CLI 画面未刷新时的输入、调整终端尺寸和手动刷新提示。\n",
-        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.680-beta",
+        "body": "## v1.2.682-beta (2026-12-29)\n\n- 调整 WebUI 浅色和深色主题，压缩平板横屏双列卡片，按安装状态分组并按名称排序。\n- 应用和全局任务通知集中到工具栏铃铛，点击应用状态点可查看日志，避免通知撑高整行。\n- 修复恢复历史任务时终端标签渲染异常导致检查更新无法启动的问题，补充回归测试。\n",
+        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.682-beta",
         "immutable": true,
-        "name": "v1.2.680-beta",
+        "name": "v1.2.682-beta",
         "prerelease": true,
         "prop": {
           "author": "AHLLX",
@@ -9023,17 +9023,47 @@
           "id": "ancli",
           "name": "AnCLI",
           "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
-          "version": "v1.2.680-beta",
-          "versionCode": "92"
+          "version": "v1.2.682-beta",
+          "versionCode": "94"
         },
-        "publishedAt": "2026-12-19T11:34:46Z",
-        "releaseId": 489032465,
-        "tag": "v1.2.680-beta",
-        "tagCommit": "0bd2b7677351dbd74ae86125bed10657bff8d8f8",
-        "version": "v1.2.680-beta",
-        "versionCode": 92
+        "publishedAt": "2026-12-28T22:38:46Z",
+        "releaseId": 501568740,
+        "tag": "v1.2.682-beta",
+        "tagCommit": "4b2c73bf6dae80480393736b4308190f6dcb4d2b",
+        "version": "v1.2.682-beta",
+        "versionCode": 94
       },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:aea9e904d5e5af2c79df5b1ef62cc25363935f55327d3dca4b6c1e2ba93b1fd9",
+            "id": 961287721,
+            "name": "ancli-94-v1.2.682-beta.zip",
+            "sha256": "aea9e904d5e5af2c79df5b1ef62cc25363935f55327d3dca4b6c1e2ba93b1fd9",
+            "size": 1239381,
+            "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.682-beta/ancli-94-v1.2.682-beta.zip"
+          },
+          "body": "## v1.2.682-beta (2026-12-29)\n\n- 调整 WebUI 浅色和深色主题，压缩平板横屏双列卡片，按安装状态分组并按名称排序。\n- 应用和全局任务通知集中到工具栏铃铛，点击应用状态点可查看日志，避免通知撑高整行。\n- 修复恢复历史任务时终端标签渲染异常导致检查更新无法启动的问题，补充回归测试。\n",
+          "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.682-beta",
+          "immutable": true,
+          "name": "v1.2.682-beta",
+          "prerelease": true,
+          "prop": {
+            "author": "AHLLX",
+            "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
+            "id": "ancli",
+            "name": "AnCLI",
+            "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
+            "version": "v1.2.682-beta",
+            "versionCode": "94"
+          },
+          "publishedAt": "2026-12-28T22:38:46Z",
+          "releaseId": 501568740,
+          "tag": "v1.2.682-beta",
+          "tagCommit": "4b2c73bf6dae80480393736b4308190f6dcb4d2b",
+          "version": "v1.2.682-beta",
+          "versionCode": 94
+        },
         {
           "asset": {
             "digest": "sha256:d47106964e01aa3ae10262e78af4484189fd5a746ebecbf352beb5a811d6fa12",
@@ -9377,6 +9407,10 @@
         },
         "489032465": {
           "checkedAt": "2026-12-19T11:35:12.332Z",
+          "ok": true
+        },
+        "501568740": {
+          "checkedAt": "2026-12-28T22:39:28.445Z",
           "ok": true
         }
       },
