@@ -8998,28 +8998,28 @@
       "fullName": "AHLLX/AnCLI",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T23:48:03.344Z",
-        "lastSuccessAt": "2026-12-28T23:48:03.344Z",
+        "lastAttemptAt": "2026-12-28T23:53:34.388Z",
+        "lastSuccessAt": "2026-12-28T23:53:34.388Z",
         "message": null,
         "status": "ok"
       },
       "id": "ancli",
       "installationId": 181201921,
       "maxStableVersionCode": 90,
-      "maxVersionCode": 99,
+      "maxVersionCode": 100,
       "prerelease": {
         "asset": {
-          "digest": "sha256:358b900f35d6da3965aa7c571acc3ae35c4d0c830852051f6ca1aa501e9530e1",
-          "id": 961585648,
-          "name": "ancli-99-v1.2.687-beta.zip",
-          "sha256": "358b900f35d6da3965aa7c571acc3ae35c4d0c830852051f6ca1aa501e9530e1",
-          "size": 1242187,
-          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.687-beta/ancli-99-v1.2.687-beta.zip"
+          "digest": "sha256:757ee4203b35e144296517c29852d560b532c51d0467f3d166117150f72c526f",
+          "id": 961607573,
+          "name": "ancli-100-v1.2.688-beta.zip",
+          "sha256": "757ee4203b35e144296517c29852d560b532c51d0467f3d166117150f72c526f",
+          "size": 1242648,
+          "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.688-beta/ancli-100-v1.2.688-beta.zip"
         },
-        "body": "## v1.2.687-beta (2026-12-29)\n\n- 修复 Android 系统 VPN（如 v2rayNG/Clash）连接时 `Active default network` 仍停留在底层 Wi-Fi 导致忽略 VPN `HttpProxy`（如 `127.0.0.1:10808`）的问题：`ancli_env.sh` 与 `install-network.sh` 现优先选用已连接 VPN 的有效 `HttpProxy`（优先匹配 `underlying` 含当前默认网络的 VPN），忽略 `[null]` 占位代理，断开后自动回落当前默认网络。\n- `ancli_env.sh` 在同一次 `dumpsys` 中同步导出 `ANCLI_VPN_STATE`，WebUI 切回或刷新页面时纯 TUN 模式系统 VPN 也可直接显示「VPN 已连接」。\n",
-        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.687-beta",
+        "body": "## v1.2.688-beta (2026-12-29)\n\n- 优化从右上角控制中心/快捷设置直接开关系统 VPN 时的代理刷新体验：前台停留时监听 `focus` 与 `navigator.connection` `change` 事件，并每 `2.5s` 检查一次轻量的 `/proc/net/dev` 网卡列表与 `settings global http_proxy` 指纹（未变化时不调用 `dumpsys` 与 `curl`，切后台立即停止）；仅当实际模式、地址或 VPN 状态变化时才刷新徽章并后台验证。\n",
+        "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.688-beta",
         "immutable": true,
-        "name": "v1.2.687-beta",
+        "name": "v1.2.688-beta",
         "prerelease": true,
         "prop": {
           "author": "AHLLX",
@@ -9027,17 +9027,47 @@
           "id": "ancli",
           "name": "AnCLI",
           "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
-          "version": "v1.2.687-beta",
-          "versionCode": "99"
+          "version": "v1.2.688-beta",
+          "versionCode": "100"
         },
-        "publishedAt": "2026-12-28T23:47:37Z",
-        "releaseId": 501629599,
-        "tag": "v1.2.687-beta",
-        "tagCommit": "b9ee72d162e223ff12c30d555f0f733b8b9493cf",
-        "version": "v1.2.687-beta",
-        "versionCode": 99
+        "publishedAt": "2026-12-28T23:53:10Z",
+        "releaseId": 501634210,
+        "tag": "v1.2.688-beta",
+        "tagCommit": "e451b51a7489ca607c4e492475d70bcb7a6c7c22",
+        "version": "v1.2.688-beta",
+        "versionCode": 100
       },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:757ee4203b35e144296517c29852d560b532c51d0467f3d166117150f72c526f",
+            "id": 961607573,
+            "name": "ancli-100-v1.2.688-beta.zip",
+            "sha256": "757ee4203b35e144296517c29852d560b532c51d0467f3d166117150f72c526f",
+            "size": 1242648,
+            "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.688-beta/ancli-100-v1.2.688-beta.zip"
+          },
+          "body": "## v1.2.688-beta (2026-12-29)\n\n- 优化从右上角控制中心/快捷设置直接开关系统 VPN 时的代理刷新体验：前台停留时监听 `focus` 与 `navigator.connection` `change` 事件，并每 `2.5s` 检查一次轻量的 `/proc/net/dev` 网卡列表与 `settings global http_proxy` 指纹（未变化时不调用 `dumpsys` 与 `curl`，切后台立即停止）；仅当实际模式、地址或 VPN 状态变化时才刷新徽章并后台验证。\n",
+          "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.688-beta",
+          "immutable": true,
+          "name": "v1.2.688-beta",
+          "prerelease": true,
+          "prop": {
+            "author": "AHLLX",
+            "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
+            "id": "ancli",
+            "name": "AnCLI",
+            "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
+            "version": "v1.2.688-beta",
+            "versionCode": "100"
+          },
+          "publishedAt": "2026-12-28T23:53:10Z",
+          "releaseId": 501634210,
+          "tag": "v1.2.688-beta",
+          "tagCommit": "e451b51a7489ca607c4e492475d70bcb7a6c7c22",
+          "version": "v1.2.688-beta",
+          "versionCode": 100
+        },
         {
           "asset": {
             "digest": "sha256:358b900f35d6da3965aa7c571acc3ae35c4d0c830852051f6ca1aa501e9530e1",
@@ -9307,36 +9337,6 @@
           "tagCommit": "050a2c5e317d85d89b727f1ceda6a05921394924",
           "version": "v1.2.678",
           "versionCode": 90
-        },
-        {
-          "asset": {
-            "digest": "sha256:23af06f8acb422ba783523b6ad500ff92a1b105c339df51e511f6d2b093d16f5",
-            "id": 831231201,
-            "name": "ancli-87-v1.2.676-beta.zip",
-            "sha256": "23af06f8acb422ba783523b6ad500ff92a1b105c339df51e511f6d2b093d16f5",
-            "size": 1215742,
-            "url": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.676-beta/ancli-87-v1.2.676-beta.zip"
-          },
-          "body": "## v1.2.676-beta\n\n### 升级 PRoot 至 v5.5.0 修复 glibc 2.39 多线程堆损坏\n\n- 将 `scripts/build_proot_ci.sh` 构建的上游 PRoot 由 `v5.4.0` 升级至 `v5.5.0`（保留 ARM64/ARM `[ 439 ] = PR_faccessat2` 补丁及 `tls_align.c` 64 字节 `PT_TLS` 对齐守卫），补齐 `PR_clone3`（syscall 435）支持：解决 Ubuntu 24.04（`glibc 2.39`）在 Linux 5.15+ 内核下通过 `clone3()` 创建线程时，PRoot 未能识别 `CLONE_VM`/`CLONE_THREAD` 导致子线程复制过期 `Heap` 结构、跨线程 `brk()`/`mremap()` 状态分裂并触发 Node.js / `npm install -g @openai/codex` 崩溃（`malloc(): invalid size (unsorted)` / `double free or corruption (out)` / `SIGSEGV`）的问题。\n",
-          "htmlUrl": "https://github.com/AHLLX/AnCLI/releases/tag/v1.2.676-beta",
-          "immutable": true,
-          "name": "v1.2.676-beta",
-          "prerelease": true,
-          "prop": {
-            "author": "AHLLX",
-            "description": "统一的 Android 命令行与 AI Agent 环境管理器。\nUnified CLI & AI Agent environment manager for Android.",
-            "id": "ancli",
-            "name": "AnCLI",
-            "updateJson": "https://raw.githubusercontent.com/AHLLX/AnCLI/main/update.json",
-            "version": "v1.2.676-beta",
-            "versionCode": "87"
-          },
-          "publishedAt": "2026-12-04T08:34:37Z",
-          "releaseId": 468879853,
-          "tag": "v1.2.676-beta",
-          "tagCommit": "f5d9e81cdeb7dcb76a73b0e5c8096ae0fe3ad0a5",
-          "version": "v1.2.676-beta",
-          "versionCode": 87
         }
       ],
       "repositoryId": 1285638838,
@@ -9525,6 +9525,10 @@
         },
         "501629599": {
           "checkedAt": "2026-12-28T23:48:03.344Z",
+          "ok": true
+        },
+        "501634210": {
+          "checkedAt": "2026-12-28T23:53:34.388Z",
           "ok": true
         }
       },
