@@ -4957,14 +4957,14 @@
     "MagicNet": {
       "content": {
         "blobs": {
-          "README.md": "ef5999eaac9593e6fa74039476741a0ce170bdc3",
+          "README.md": "0fa4e83b5b0a753c7dd9322269a7da6696f7bb68",
           "icon.png": "926257fcbd9316dcfe7844695071347395680fdb",
           "module.yaml": "f465bff455fc03751f2fff8d8f00b082127c0d5d"
         },
-        "commit": "80b950c5078808b9e7cc1a80f2ab795293454f1c",
-        "fetchedAt": "2026-12-28T05:07:32.948Z",
+        "commit": "19acf231410b798fbe5565932724ead330f68d41",
+        "fetchedAt": "2026-12-28T16:52:43.871Z",
         "files": {
-          "README.md": "3f1e49dc24f390b113e539a86358b9edde36b274921eda8e5329f8c3d50ad6ac",
+          "README.md": "84f86acab613ea0bab932fa32e5d0fc72c36115584c83dc956fd7545ce253708",
           "icon.png": "3c34d4d23d484c3b39b56cec30a58911cb3cb01c090fb054883aa3b0dea6bf1e",
           "module.yaml": "5f9e544c585e35d408fc6484cbe95e0d74faaf923f1cb8cb2fa322da48177a48"
         },
@@ -4974,8 +4974,8 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T05:07:32.948Z",
-        "lastSuccessAt": "2026-12-28T05:07:32.948Z",
+        "lastAttemptAt": "2026-12-28T16:52:43.871Z",
+        "lastSuccessAt": "2026-12-28T16:52:43.871Z",
         "message": null,
         "status": "ok"
       },
@@ -5730,8 +5730,8 @@
         "versionCode": 10655
       },
       "stars": {
-        "count": 260,
-        "fetchedAt": "2026-12-27T17:05:08.925Z",
+        "count": 261,
+        "fetchedAt": "2026-12-28T16:52:43.871Z",
         "fullName": "LIghtJUNction/MagicNet",
         "repositoryId": 998453022,
         "verified": "self"
@@ -28455,13 +28455,13 @@
     "zygisknextsu": {
       "content": {
         "blobs": {
-          "README.md": "c531c42104031fe32c6bd3022db626a7b2ed7df9",
+          "README.md": "3ce927e5ffe82df49976a702cbce0ed586ac2a62",
           "module.yaml": "149db9ad714584f3c9ceba08301253169d422695"
         },
-        "commit": "ee9abb95e267415572f7d07164f254ddbf5ad2fa",
-        "fetchedAt": "2026-12-26T14:30:28.350Z",
+        "commit": "8c7fffe2ab8dcd964151f4bff73cbefc85b48eb0",
+        "fetchedAt": "2026-12-28T16:52:43.871Z",
         "files": {
-          "README.md": "fb4d822e1ba246b6f160bcaa1f0271c4b56f62748a3c52c2f931c9f693539a31",
+          "README.md": "ef3b22f905a079cc770c20b28e860f338151de81857fba788cf915fc77e200bc",
           "module.yaml": "71137a0f089d70337b601dfaeb5bdb13954f94228457ba9eb01101cd61dacb7c"
         },
         "manifestPath": "module.yaml",
@@ -28470,17 +28470,47 @@
       "fullName": "VeryBaaad/ZNNext",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-26T14:30:28.350Z",
-        "lastSuccessAt": "2026-12-26T14:30:28.350Z",
+        "lastAttemptAt": "2026-12-28T16:52:43.871Z",
+        "lastSuccessAt": "2026-12-28T16:52:43.871Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisknextsu",
       "installationId": 191972712,
-      "maxStableVersionCode": 568,
-      "maxVersionCode": 568,
+      "maxStableVersionCode": 573,
+      "maxVersionCode": 573,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:97cd9fcb70fb5bb01e91874e333eaa8b6638a1cc45a6d4a249449308182a0edb",
+            "id": 959689771,
+            "name": "ZNNext-v3.3.1-573-8c7fffe-release.zip",
+            "sha256": "97cd9fcb70fb5bb01e91874e333eaa8b6638a1cc45a6d4a249449308182a0edb",
+            "size": 9040739,
+            "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.1/ZNNext-v3.3.1-573-8c7fffe-release.zip"
+          },
+          "body": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.3.0...v3.3.1\n",
+          "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.3.1",
+          "immutable": true,
+          "name": "v3.3.1",
+          "prerelease": false,
+          "prop": {
+            "author": "VeryBaaad",
+            "description": "Standalone Zygisk Next module loader.",
+            "id": "zygisknextsu",
+            "name": "ZNNext",
+            "updateJson": "https://raw.githubusercontent.com/VeryBaaad/ZNNext/refs/heads/update/update.json",
+            "version": "v3.3.1 (573-8c7fffe-release)",
+            "versionCode": "573"
+          },
+          "publishedAt": "2026-12-28T16:52:14Z",
+          "releaseId": 501178308,
+          "tag": "v3.3.1",
+          "tagCommit": "8c7fffe2ab8dcd964151f4bff73cbefc85b48eb0",
+          "version": "v3.3.1 (573-8c7fffe-release)",
+          "versionCode": 573
+        },
         {
           "asset": {
             "digest": "sha256:e39283b075a30e53766c2204e51a3cf2bdbd7f06b2208f3cd3fd7c85cdd54a29",
@@ -28867,21 +28897,25 @@
         "498501621": {
           "checkedAt": "2026-12-26T14:30:28.350Z",
           "ok": true
+        },
+        "501178308": {
+          "checkedAt": "2026-12-28T16:52:43.871Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:e39283b075a30e53766c2204e51a3cf2bdbd7f06b2208f3cd3fd7c85cdd54a29",
-          "id": 946893994,
-          "name": "ZNNext-v3.2.0-568-ee9abb9-release.zip",
-          "sha256": "e39283b075a30e53766c2204e51a3cf2bdbd7f06b2208f3cd3fd7c85cdd54a29",
-          "size": 8502705,
-          "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.2.0/ZNNext-v3.2.0-568-ee9abb9-release.zip"
+          "digest": "sha256:97cd9fcb70fb5bb01e91874e333eaa8b6638a1cc45a6d4a249449308182a0edb",
+          "id": 959689771,
+          "name": "ZNNext-v3.3.1-573-8c7fffe-release.zip",
+          "sha256": "97cd9fcb70fb5bb01e91874e333eaa8b6638a1cc45a6d4a249449308182a0edb",
+          "size": 9040739,
+          "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.1/ZNNext-v3.3.1-573-8c7fffe-release.zip"
         },
-        "body": "## What's Changed\n* feat: znmod by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/312\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.1.2...v3.2.0\n",
-        "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.2.0",
+        "body": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.3.0...v3.3.1\n",
+        "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.3.1",
         "immutable": true,
-        "name": "v3.2.0",
+        "name": "v3.3.1",
         "prerelease": false,
         "prop": {
           "author": "VeryBaaad",
@@ -28889,19 +28923,19 @@
           "id": "zygisknextsu",
           "name": "ZNNext",
           "updateJson": "https://raw.githubusercontent.com/VeryBaaad/ZNNext/refs/heads/update/update.json",
-          "version": "v3.2.0 (568-ee9abb9-release)",
-          "versionCode": "568"
+          "version": "v3.3.1 (573-8c7fffe-release)",
+          "versionCode": "573"
         },
-        "publishedAt": "2026-12-26T14:29:59Z",
-        "releaseId": 498501621,
-        "tag": "v3.2.0",
-        "tagCommit": "ee9abb95e267415572f7d07164f254ddbf5ad2fa",
-        "version": "v3.2.0 (568-ee9abb9-release)",
-        "versionCode": 568
+        "publishedAt": "2026-12-28T16:52:14Z",
+        "releaseId": 501178308,
+        "tag": "v3.3.1",
+        "tagCommit": "8c7fffe2ab8dcd964151f4bff73cbefc85b48eb0",
+        "version": "v3.3.1 (573-8c7fffe-release)",
+        "versionCode": 573
       },
       "stars": {
-        "count": 140,
-        "fetchedAt": "2026-12-27T23:06:13.919Z",
+        "count": 141,
+        "fetchedAt": "2026-12-28T16:52:43.871Z",
         "fullName": "VeryBaaad/ZNNext",
         "repositoryId": 1348255159,
         "verified": "self"
