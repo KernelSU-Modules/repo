@@ -1681,25 +1681,25 @@
     "COPG-VD": {
       "content": {
         "blobs": {
-          "README.md": "a3907a43ea7a6c9f58499e085e1106085c2e28e9",
+          "README.md": "0b5b3f526e252394929ea1eb3fdc5ef8004ce585",
           "docs/screenshots/en/device.png": "4dba4f4f0e1e9650bf430ef43b7b95bdb98b4cbb",
           "docs/screenshots/en/spoofing.png": "ae704a96ae952c52f93c9e78430159530afab014",
           "docs/screenshots/en/system.png": "b51806b6f208e28ad7966211b7e9d4402022ad8a",
           "docs/screenshots/en/tools.png": "bd70116976e50791f2c0527f06554c4a06d96fa7",
           "images/logo-wordmark.png": "a4b1637bb31125ca30427f5e4f7ef2b52b700bd3",
-          "module.yaml": "aa3f5b98552f6d4d8afa48ee076988f3914db026",
+          "module.yaml": "999d1c25d7c8edffde7e81b21e86870c1b4db391",
           "module/webroot/icon.png": "49a308b480838015800e0953844c4430ef44b4e3"
         },
-        "commit": "b14eb4d27537eacb49f746a8bad80e7b7e4401f8",
-        "fetchedAt": "2026-12-23T09:13:47.645Z",
+        "commit": "697eaf4f71cde4a863a4ee5901f20bf78f7641aa",
+        "fetchedAt": "2026-12-28T18:50:23.968Z",
         "files": {
-          "README.md": "7e6dbcd18c9aac0903c66089ffaf02a9fff9a854ca1032e11a4b164e7b047f3a",
+          "README.md": "05bb9bcb4dd73361e84f153ce193d97224d05730de210953ea7f90c0e5a35028",
           "docs/screenshots/en/device.png": "716ae004ae8fff0ab98853abd0423d0f1f2e37dfa57a4106aa463c17fa5227fb",
           "docs/screenshots/en/spoofing.png": "1d3918dca4ad59093a83df07e0306ff456c2516c0970ecf378e78637f240d05f",
           "docs/screenshots/en/system.png": "159d6a366bc9c266b3b64933e472c3d67f16727ee251b0cb52b896fdedff79ed",
           "docs/screenshots/en/tools.png": "30ac32ce4e2d56c01693827f674e13670a7b11e4d404e9a765e2330e55ed9ede",
           "images/logo-wordmark.png": "efdfbe8401288641c110b558a8e4b5444897de6b887e982ee259b4e1cfe2f829",
-          "module.yaml": "c7bd43a5dbb6d8b9e202c1cfdf728203c5b4a78842ae2306beb8ab05c21b96bc",
+          "module.yaml": "ade30602d20cfa5def48a02e362acdc2b69a61edff30d7b326974ea561e1f501",
           "module/webroot/icon.png": "b4bb76883f8eb9e32eab1da0aa60b7616caf0b25deef748bb2a4d7bd843cec3a"
         },
         "manifestPath": "module.yaml",
@@ -1708,17 +1708,49 @@
       "fullName": "VD171/COPG-VD",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T13:51:54.092Z",
-        "lastSuccessAt": "2026-12-28T13:51:54.092Z",
+        "lastAttemptAt": "2026-12-28T18:50:23.968Z",
+        "lastSuccessAt": "2026-12-28T18:50:23.968Z",
         "message": null,
         "status": "ok"
       },
       "id": "COPG-VD",
       "installationId": 186637840,
-      "maxStableVersionCode": 602601,
-      "maxVersionCode": 602601,
+      "maxStableVersionCode": 602700,
+      "maxVersionCode": 602700,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:dcabaf4c7880dfc3535f4dfbd54580bc9fa6cce46db79b0ea1ee9ba47a844e36",
+            "id": 960259803,
+            "name": "COPG-VD-v6.27-vd.zip",
+            "sha256": "dcabaf4c7880dfc3535f4dfbd54580bc9fa6cce46db79b0ea1ee9ba47a844e36",
+            "size": 971654,
+            "url": "https://github.com/VD171/COPG-VD/releases/download/v6.27-vd/COPG-VD-v6.27-vd.zip"
+          },
+          "body": "\n- Fix the boot auto-update and Analyze rejecting valid configurations, including the one shipped with the module: a compact value such as `\"process_overrides\": {}` was reported as a broken file, so the profile silently stopped updating. The check now parses the JSON properly and points at the exact line when something is really wrong.\n- The WebUI can no longer lose your configuration. Every change is applied on top of the file as it is on disk, written atomically, and refused when the file cannot be read, instead of replacing it with an almost empty one.\n- Until the configuration is read, the interface says it is loading (or that it failed) instead of showing an empty profile. Saving the Device tab at that moment could erase the real one.\n- Restoring a backup now checks that the file is a COPG-VD configuration first, and keeps a copy of the one it replaces.\n- Saving the Device tab writes only the fields you changed, so it no longer undoes a profile that was updated in the background.\n- The pending restart notice compares the configuration with the one applied at boot, so interface preferences no longer trigger it.\n- Changing the language, verbose logs or the boot auto-update no longer restarts Google Play.\n- Large logs are exported completely (they could be saved as an empty file), and viewing the live log no longer clears the device log.\n- Unsaved edits in the Device tab survive switching tabs and languages.\n- The interface stays responsive when the root manager does not answer.\n- The whole interface can be used from the keyboard and with a screen reader, with dialogs that keep and return the focus.\n- **Spoof Android version** was rebuilt. **Up to this ROM** now applies a complete version, the same or older, instead of mixing an old SDK with the current version. **Force** works after a reboot and asks for confirmation first. The Device tab shows what each choice would do. The SDK number still never goes above the real one.\n- If the phone softloops or does not finish starting with a changed Android version, the change is undone by itself.\n- Fix the version policy selector, which always showed \"Never\", and the links in the module information window.\n- `sys.oem_unlock_allowed` is now spoofed on devices that create it late in the boot, where it was skipped.\n- A power loss during an update can no longer leave the old library in place while the screen says it is up to date, and a file changed before the restart no longer undoes the whole update.\n- With the update at boot turned off, an update started by hand now finishes on the next boot. Its library used to stay waiting.\n- On phones that also run 32-bit apps, updating the module over the internet left those apps with the old library. Both are updated now. The updater itself is only replaced by installing the zip, so install this version that way once.\n- Files created by the module are no longer writable by other users, and existing ones are corrected at boot.\n- Analyze follows the same version rules as the module.\n- An option changed while an update is running shows that it is waiting to be saved.\n- The result of a tool scrolls into view when it opens below the edge of the screen.\n- Long operations (checking, updating, fetching a profile, listing the apps) no longer freeze the interface while they run.\n- The module updater keeps trying until the network is up after a boot on existing installs too. Before, only fresh installs did.\n- A pending update of the native library is now swapped in before Android starts loading it, so it always takes effect on that same boot.\n- A Pixel profile is updated within its own channel, looked up by its exact build instead of guessed. When the build is not in the list nothing is applied, and Tools says so.\n- A field set for one app in `process_overrides` no longer leaks into the properties of the whole device or confuses the profile updater. Only the profile itself counts there. An override now also covers the sub-processes of its app, the way the scope lists do.\n- The Android version is decided by one rule everywhere: a lowered SDK always takes its `sdk_full` along, numbers with a leading zero are refused, and `android.os.Build`, the property hook and the boot properties can no longer show different versions.\n- The property hook leaves removed fields alone and reports `ro.soc.model` the way the rest of the module does.\n- The boot auto-update no longer rewrites the copy of what this boot applied, so the pending restart notice shows after it changes the profile.\n- Saving the Device tab with nothing changed no longer restarts Google Play, and changing the version policy does not either, since it only applies on the next boot.\n- A link to a section inside the module information window scrolls to it instead of opening a browser.\n- WebUI: after the version guard turns a changed version off, a \"Try again\" button retries the same choice. Picking the option already shown did nothing.\n- WebUI: a profile fetch or update that finishes while the page was paused no longer leaves the screen showing the old profile, and one failed status check no longer reports the whole command as failed.\n- WebUI: saving, typing on while it saves and then undoing the edit now saves the undo. Reloading the configuration keeps what you are typing. The scope switches stay disabled until the configuration was read.\n- Updating the profile no longer deletes properties the ROM is using. The cleanup group removes the ones that name a custom ROM at boot only, everything else is still re-applied right away.\n- Fix a rare corruption of the property memory on KernelSU and APatch, after which nothing could list the system properties until a restart. The memory is now compacted at boot only, and only in the areas where the module deleted something.\n- WebUI: dropdown lists stay within the screen when the phone is in landscape, and dragging past their end no longer closes them.\n- WebUI: when the list of installed apps cannot be read, the app picker says so instead of opening with only the apps already chosen.\n- WebUI: works again on the older WebViews that Android 9 to 11 phones may still have. The dialogs were drawn off the screen, the backup file picker, the README and the licenses did not open, and changing tabs raised an error.\n- WebUI: the backup file search lists the folder once and filters as you type.\n- Nothing is left in `/data/local/tmp`: the installer's headless markers are read once and removed, and the feed signature is checked in the module's private folder.\n- Uninstalling the module also removes what its updater left on the phone (download cache, rollback copies, logs). Your configuration and the updater choices stay.\n- Analyze no longer warns that the fingerprint is missing from the device properties in the scoped modes, where it is delivered to each app and never goes there.\n- Revise the translations in all 21 languages: restore lost accents, fix wrong or inverted meanings, and name each button the way it appears on screen.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.27-vd",
+          "immutable": true,
+          "name": "v6.27-vd",
+          "prerelease": false,
+          "prop": {
+            "author": "fork by VD171",
+            "description": "Spoof your device.",
+            "id": "COPG-VD",
+            "minMagisk": "20.4",
+            "name": "COPG-VD",
+            "support": "https://t.me/Priv8_VD",
+            "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
+            "version": "v6.27-vd",
+            "versionCode": "602700"
+          },
+          "publishedAt": "2026-12-28T18:49:58Z",
+          "releaseId": 501319767,
+          "tag": "v6.27-vd",
+          "tagCommit": "697eaf4f71cde4a863a4ee5901f20bf78f7641aa",
+          "version": "v6.27-vd",
+          "versionCode": 602700
+        },
         {
           "asset": {
             "digest": "sha256:e67a699cdd5973fc1394e7bdd2a94c6468300c8ec3bf00004bacc413ab096c27",
@@ -2207,21 +2239,25 @@
         "494323253": {
           "checkedAt": "2026-12-23T09:31:58.588Z",
           "ok": true
+        },
+        "501319767": {
+          "checkedAt": "2026-12-28T18:50:23.968Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:e67a699cdd5973fc1394e7bdd2a94c6468300c8ec3bf00004bacc413ab096c27",
-          "id": 927057173,
-          "name": "COPG-VD-v6.26.1-vd.zip",
-          "sha256": "e67a699cdd5973fc1394e7bdd2a94c6468300c8ec3bf00004bacc413ab096c27",
-          "size": 927299,
-          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.26.1-vd/COPG-VD-v6.26.1-vd.zip"
+          "digest": "sha256:dcabaf4c7880dfc3535f4dfbd54580bc9fa6cce46db79b0ea1ee9ba47a844e36",
+          "id": 960259803,
+          "name": "COPG-VD-v6.27-vd.zip",
+          "sha256": "dcabaf4c7880dfc3535f4dfbd54580bc9fa6cce46db79b0ea1ee9ba47a844e36",
+          "size": 971654,
+          "url": "https://github.com/VD171/COPG-VD/releases/download/v6.27-vd/COPG-VD-v6.27-vd.zip"
         },
-        "body": "\n- Packaging: the signed update baseline now matches the shipped build, so a fresh install no longer performs a one-time redundant self-update.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.26.1-vd",
+        "body": "\n- Fix the boot auto-update and Analyze rejecting valid configurations, including the one shipped with the module: a compact value such as `\"process_overrides\": {}` was reported as a broken file, so the profile silently stopped updating. The check now parses the JSON properly and points at the exact line when something is really wrong.\n- The WebUI can no longer lose your configuration. Every change is applied on top of the file as it is on disk, written atomically, and refused when the file cannot be read, instead of replacing it with an almost empty one.\n- Until the configuration is read, the interface says it is loading (or that it failed) instead of showing an empty profile. Saving the Device tab at that moment could erase the real one.\n- Restoring a backup now checks that the file is a COPG-VD configuration first, and keeps a copy of the one it replaces.\n- Saving the Device tab writes only the fields you changed, so it no longer undoes a profile that was updated in the background.\n- The pending restart notice compares the configuration with the one applied at boot, so interface preferences no longer trigger it.\n- Changing the language, verbose logs or the boot auto-update no longer restarts Google Play.\n- Large logs are exported completely (they could be saved as an empty file), and viewing the live log no longer clears the device log.\n- Unsaved edits in the Device tab survive switching tabs and languages.\n- The interface stays responsive when the root manager does not answer.\n- The whole interface can be used from the keyboard and with a screen reader, with dialogs that keep and return the focus.\n- **Spoof Android version** was rebuilt. **Up to this ROM** now applies a complete version, the same or older, instead of mixing an old SDK with the current version. **Force** works after a reboot and asks for confirmation first. The Device tab shows what each choice would do. The SDK number still never goes above the real one.\n- If the phone softloops or does not finish starting with a changed Android version, the change is undone by itself.\n- Fix the version policy selector, which always showed \"Never\", and the links in the module information window.\n- `sys.oem_unlock_allowed` is now spoofed on devices that create it late in the boot, where it was skipped.\n- A power loss during an update can no longer leave the old library in place while the screen says it is up to date, and a file changed before the restart no longer undoes the whole update.\n- With the update at boot turned off, an update started by hand now finishes on the next boot. Its library used to stay waiting.\n- On phones that also run 32-bit apps, updating the module over the internet left those apps with the old library. Both are updated now. The updater itself is only replaced by installing the zip, so install this version that way once.\n- Files created by the module are no longer writable by other users, and existing ones are corrected at boot.\n- Analyze follows the same version rules as the module.\n- An option changed while an update is running shows that it is waiting to be saved.\n- The result of a tool scrolls into view when it opens below the edge of the screen.\n- Long operations (checking, updating, fetching a profile, listing the apps) no longer freeze the interface while they run.\n- The module updater keeps trying until the network is up after a boot on existing installs too. Before, only fresh installs did.\n- A pending update of the native library is now swapped in before Android starts loading it, so it always takes effect on that same boot.\n- A Pixel profile is updated within its own channel, looked up by its exact build instead of guessed. When the build is not in the list nothing is applied, and Tools says so.\n- A field set for one app in `process_overrides` no longer leaks into the properties of the whole device or confuses the profile updater. Only the profile itself counts there. An override now also covers the sub-processes of its app, the way the scope lists do.\n- The Android version is decided by one rule everywhere: a lowered SDK always takes its `sdk_full` along, numbers with a leading zero are refused, and `android.os.Build`, the property hook and the boot properties can no longer show different versions.\n- The property hook leaves removed fields alone and reports `ro.soc.model` the way the rest of the module does.\n- The boot auto-update no longer rewrites the copy of what this boot applied, so the pending restart notice shows after it changes the profile.\n- Saving the Device tab with nothing changed no longer restarts Google Play, and changing the version policy does not either, since it only applies on the next boot.\n- A link to a section inside the module information window scrolls to it instead of opening a browser.\n- WebUI: after the version guard turns a changed version off, a \"Try again\" button retries the same choice. Picking the option already shown did nothing.\n- WebUI: a profile fetch or update that finishes while the page was paused no longer leaves the screen showing the old profile, and one failed status check no longer reports the whole command as failed.\n- WebUI: saving, typing on while it saves and then undoing the edit now saves the undo. Reloading the configuration keeps what you are typing. The scope switches stay disabled until the configuration was read.\n- Updating the profile no longer deletes properties the ROM is using. The cleanup group removes the ones that name a custom ROM at boot only, everything else is still re-applied right away.\n- Fix a rare corruption of the property memory on KernelSU and APatch, after which nothing could list the system properties until a restart. The memory is now compacted at boot only, and only in the areas where the module deleted something.\n- WebUI: dropdown lists stay within the screen when the phone is in landscape, and dragging past their end no longer closes them.\n- WebUI: when the list of installed apps cannot be read, the app picker says so instead of opening with only the apps already chosen.\n- WebUI: works again on the older WebViews that Android 9 to 11 phones may still have. The dialogs were drawn off the screen, the backup file picker, the README and the licenses did not open, and changing tabs raised an error.\n- WebUI: the backup file search lists the folder once and filters as you type.\n- Nothing is left in `/data/local/tmp`: the installer's headless markers are read once and removed, and the feed signature is checked in the module's private folder.\n- Uninstalling the module also removes what its updater left on the phone (download cache, rollback copies, logs). Your configuration and the updater choices stay.\n- Analyze no longer warns that the fingerprint is missing from the device properties in the scoped modes, where it is delivered to each app and never goes there.\n- Revise the translations in all 21 languages: restore lost accents, fix wrong or inverted meanings, and name each button the way it appears on screen.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.27-vd",
         "immutable": true,
-        "name": "v6.26.1-vd",
+        "name": "v6.27-vd",
         "prerelease": false,
         "prop": {
           "author": "fork by VD171",
@@ -2231,15 +2267,15 @@
           "name": "COPG-VD",
           "support": "https://t.me/Priv8_VD",
           "updateJson": "https://raw.githubusercontent.com/VD171/COPG-VD/main/module/update.json",
-          "version": "v6.26.1-vd",
-          "versionCode": "602601"
+          "version": "v6.27-vd",
+          "versionCode": "602700"
         },
-        "publishedAt": "2026-12-23T09:31:28Z",
-        "releaseId": 494323253,
-        "tag": "v6.26.1-vd",
-        "tagCommit": "9331ef083e98559010d5a5e5956f318fede9c545",
-        "version": "v6.26.1-vd",
-        "versionCode": 602601
+        "publishedAt": "2026-12-28T18:49:58Z",
+        "releaseId": 501319767,
+        "tag": "v6.27-vd",
+        "tagCommit": "697eaf4f71cde4a863a4ee5901f20bf78f7641aa",
+        "version": "v6.27-vd",
+        "versionCode": 602700
       },
       "stars": {
         "count": 213,
