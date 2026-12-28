@@ -4450,6 +4450,147 @@
         "verified": "self"
       }
     },
+    "LiteFont": {
+      "content": {
+        "blobs": {
+          "README.md": "787d3818082736dabd1dfb08d63351272aa20a3f",
+          "docs/assets/icon.png": "c9c22dae5d5db6fb24393c8a8c0283f3ca2c5265",
+          "docs/assets/webui-config.webp": "5987d3119b9b634d249ce37679c6ac0ab8603c3c",
+          "docs/assets/webui-preview.webp": "02d6e82d09faee571e36f7ada00bee799ce15663",
+          "module.yaml": "eedb37938faa5f70b00d6aa771ef1eb3c79e3b78"
+        },
+        "commit": "81e42c06e72395cbcc09586b5d4e41123707badc",
+        "fetchedAt": "2026-12-28T06:08:31.557Z",
+        "files": {
+          "README.md": "51f0cb2eb1432777a6a70bb92c696c8e42554b2c46ea0973a18ac400b4418fb9",
+          "docs/assets/icon.png": "4b31e50693b6379226e2177f0cf6c5491aa565e7330189cd87505d4afa286ac5",
+          "docs/assets/webui-config.webp": "ebd92a4440dcff8c713bcd7d9ecdd490fff2f82627baed2cfd14f437f14b78a2",
+          "docs/assets/webui-preview.webp": "5b8e1a96cee6d7138c42c008e377d47b533723e557e3125bb036c8ecd3165909",
+          "module.yaml": "02803a2f95fd37b011987695675b8042708e111ee3738bb81a49f481c6beb80b"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "LikeZHY/LiteFont",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-28T06:08:31.557Z",
+        "lastSuccessAt": "2026-12-28T06:08:31.557Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "LiteFont",
+      "installationId": 197248548,
+      "maxStableVersionCode": 106,
+      "maxVersionCode": 106,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d42f9c2199343212818dde735a10e903523404285e79414bade2fe7c159e10cf",
+            "id": 950502570,
+            "name": "LiteFont_v1.0.6.zip",
+            "sha256": "d42f9c2199343212818dde735a10e903523404285e79414bade2fe7c159e10cf",
+            "size": 33131,
+            "url": "https://github.com/LikeZHY/LiteFont/releases/download/v1.0.6/LiteFont_v1.0.6.zip"
+          },
+          "body": "## LiteFont v1.0.6\n\n### 更新内容\n- **移除模块「执行 / Action」按钮**：删除 `action.sh`，去除 KernelSU / Magisk 模块列表卡片上的执行按钮，统一通过 WebUI 进行字体选择、预览与应用操作，界面更清爽。\n- 同步更新 `update.json` 与 `changelog.md`，支持在管理器内直接在线检测并更新。\n\n### 升级说明\n- 已安装 `v1.0.5` 的用户可直接通过 KernelSU / Magisk 的模块更新按钮在线更新，或覆盖刷入 `LiteFont_v1.0.6.zip` 后重启，原有字体与配置会自动继承。\n\n### 校验信息\n- `LiteFont_v1.0.6.zip` SHA256：`d42f9c2199343212818dde735a10e903523404285e79414bade2fe7c159e10cf`",
+          "htmlUrl": "https://github.com/LikeZHY/LiteFont/releases/tag/v1.0.6",
+          "immutable": true,
+          "name": "LiteFont v1.0.6",
+          "prerelease": false,
+          "prop": {
+            "author": "LikeZHY",
+            "description": "极致轻量化的 ColorOS / Android 换字体模块：完整保留主字体不裁剪、NoMount 原子替换、按需最小化修补本机 XML、内置极简 Zygisk 字体预热与 Material You WebUI。",
+            "id": "LiteFont",
+            "name": "LiteFont",
+            "updateJson": "https://raw.githubusercontent.com/LikeZHY/LiteFont/main/update.json",
+            "version": "v1.0.6",
+            "versionCode": "106"
+          },
+          "publishedAt": "2026-12-27T05:28:00Z",
+          "releaseId": 499211450,
+          "tag": "v1.0.6",
+          "tagCommit": "81e42c06e72395cbcc09586b5d4e41123707badc",
+          "version": "v1.0.6",
+          "versionCode": 106
+        }
+      ],
+      "repositoryId": 1509586919,
+      "seen": {
+        "495604941": {
+          "checkedAt": "2026-12-28T06:08:31.557Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "495612608": {
+          "checkedAt": "2026-12-28T06:08:31.557Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "496802454": {
+          "checkedAt": "2026-12-28T06:08:31.557Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "496856873": {
+          "checkedAt": "2026-12-28T06:08:31.557Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "497035415": {
+          "checkedAt": "2026-12-28T06:08:31.557Z",
+          "message": "Not examined: published before the newest eligible release when the module was bound.",
+          "ok": false,
+          "skipped": true
+        },
+        "499211450": {
+          "checkedAt": "2026-12-28T06:08:31.557Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:d42f9c2199343212818dde735a10e903523404285e79414bade2fe7c159e10cf",
+          "id": 950502570,
+          "name": "LiteFont_v1.0.6.zip",
+          "sha256": "d42f9c2199343212818dde735a10e903523404285e79414bade2fe7c159e10cf",
+          "size": 33131,
+          "url": "https://github.com/LikeZHY/LiteFont/releases/download/v1.0.6/LiteFont_v1.0.6.zip"
+        },
+        "body": "## LiteFont v1.0.6\n\n### 更新内容\n- **移除模块「执行 / Action」按钮**：删除 `action.sh`，去除 KernelSU / Magisk 模块列表卡片上的执行按钮，统一通过 WebUI 进行字体选择、预览与应用操作，界面更清爽。\n- 同步更新 `update.json` 与 `changelog.md`，支持在管理器内直接在线检测并更新。\n\n### 升级说明\n- 已安装 `v1.0.5` 的用户可直接通过 KernelSU / Magisk 的模块更新按钮在线更新，或覆盖刷入 `LiteFont_v1.0.6.zip` 后重启，原有字体与配置会自动继承。\n\n### 校验信息\n- `LiteFont_v1.0.6.zip` SHA256：`d42f9c2199343212818dde735a10e903523404285e79414bade2fe7c159e10cf`",
+        "htmlUrl": "https://github.com/LikeZHY/LiteFont/releases/tag/v1.0.6",
+        "immutable": true,
+        "name": "LiteFont v1.0.6",
+        "prerelease": false,
+        "prop": {
+          "author": "LikeZHY",
+          "description": "极致轻量化的 ColorOS / Android 换字体模块：完整保留主字体不裁剪、NoMount 原子替换、按需最小化修补本机 XML、内置极简 Zygisk 字体预热与 Material You WebUI。",
+          "id": "LiteFont",
+          "name": "LiteFont",
+          "updateJson": "https://raw.githubusercontent.com/LikeZHY/LiteFont/main/update.json",
+          "version": "v1.0.6",
+          "versionCode": "106"
+        },
+        "publishedAt": "2026-12-27T05:28:00Z",
+        "releaseId": 499211450,
+        "tag": "v1.0.6",
+        "tagCommit": "81e42c06e72395cbcc09586b5d4e41123707badc",
+        "version": "v1.0.6",
+        "versionCode": 106
+      },
+      "stars": {
+        "count": 4,
+        "fetchedAt": "2026-12-28T06:08:31.557Z",
+        "fullName": "LikeZHY/LiteFont",
+        "repositoryId": 1509586919,
+        "verified": "self"
+      }
+    },
     "Logd_Disabler_ColorOS16": {
       "content": {
         "blobs": {
@@ -12236,8 +12377,8 @@
         "versionCode": 198
       },
       "stars": {
-        "count": 570,
-        "fetchedAt": "2026-12-27T05:28:29.299Z",
+        "count": 571,
+        "fetchedAt": "2026-12-28T06:08:31.557Z",
         "fullName": "eltavine/Duck-ToolBox",
         "repositoryId": 1196357682,
         "verified": "self"
@@ -27922,6 +28063,109 @@
         "fetchedAt": "2026-12-27T13:47:30.922Z",
         "fullName": "LSPosed/LSPosed",
         "repositoryId": 320785435,
+        "verified": "self"
+      }
+    },
+    "zygiskfridafork": {
+      "content": {
+        "blobs": {
+          "README.md": "e0e66d0c1a03e3f23f7e600bf338f2632d8689c8",
+          "module.yaml": "83afb795bd1d8dfcd85ba429dd36b310dff24030"
+        },
+        "commit": "3bc3e7a5d6bcc2cc4bfc045fadbf2a1259cc68c3",
+        "fetchedAt": "2026-12-28T06:08:31.557Z",
+        "files": {
+          "README.md": "17d2804387e05021986c2685699676669467d63f0e61890b6b0b0084b97ecc07",
+          "module.yaml": "2da3f659af2b390b987e9e274d90e88168b541ac9e75654719b2389a8a1c6dfe"
+        },
+        "manifestPath": "module.yaml",
+        "ref": "main"
+      },
+      "fullName": "MoRanYue/ZygiskFridaFork",
+      "health": {
+        "installation": "present",
+        "lastAttemptAt": "2026-12-28T06:08:31.557Z",
+        "lastSuccessAt": "2026-12-28T06:08:31.557Z",
+        "message": null,
+        "status": "ok"
+      },
+      "id": "zygiskfridafork",
+      "installationId": 197931324,
+      "maxStableVersionCode": 1,
+      "maxVersionCode": 1,
+      "prerelease": null,
+      "releases": [
+        {
+          "asset": {
+            "digest": "sha256:39a88cb534d8a57c6502a8c90617d8da01acfb12a0864adce0b1c89b60f37e71",
+            "id": 947903101,
+            "name": "zygiskfridafork-1-0.1.0.zip",
+            "sha256": "39a88cb534d8a57c6502a8c90617d8da01acfb12a0864adce0b1c89b60f37e71",
+            "size": 45357153,
+            "url": "https://github.com/MoRanYue/ZygiskFridaFork/releases/download/v0.1.0/zygiskfridafork-1-0.1.0.zip"
+          },
+          "body": "Initial release of ZygiskFridaFork, a maintained fork of ZygiskFrida.\n\n## Changes\n\n- Updated Frida Gadget to 17.32.3.\n- Updated bundled xDL to 2.4.0.\n- Updated the Zygisk ABI header to API v5.\n- Modernized the Android build to AGP 9.5.3, Gradle 9.9.4, target SDK 37, NDK 28.2.13676358, and a static libc++ runtime.\n- Aligned native libraries for 16 KB page size devices.\n- Removed the obsolete Riru variant.\n- Added KernelSU Modules metadata and immutable release publishing.\n\n## Notes\n\n- KernelSU does not provide Zygisk by itself. Install a Zygisk implementation\n  that supports Zygisk API v5 before enabling this module.\n- Real-device validation on KernelSU is still pending. Please report issues at\n  https://github.com/MoRanYue/ZygiskFridaFork/issues.\n",
+          "htmlUrl": "https://github.com/MoRanYue/ZygiskFridaFork/releases/tag/v0.1.0",
+          "immutable": true,
+          "name": "v0.1.0",
+          "prerelease": false,
+          "prop": {
+            "author": "lico-n, MoRanYue",
+            "description": "Injects frida gadget via zygisk.",
+            "id": "zygiskfridafork",
+            "name": "ZygiskFridaFork",
+            "version": "0.1.0",
+            "versionCode": "1"
+          },
+          "publishedAt": "2026-12-26T18:12:47Z",
+          "releaseId": 498713127,
+          "tag": "v0.1.0",
+          "tagCommit": "9c764d1998ddced9dfb60ebe4b0df620e4ba10bd",
+          "version": "0.1.0",
+          "versionCode": 1
+        }
+      ],
+      "repositoryId": 1512784246,
+      "seen": {
+        "498713127": {
+          "checkedAt": "2026-12-28T06:08:31.557Z",
+          "ok": true
+        }
+      },
+      "stable": {
+        "asset": {
+          "digest": "sha256:39a88cb534d8a57c6502a8c90617d8da01acfb12a0864adce0b1c89b60f37e71",
+          "id": 947903101,
+          "name": "zygiskfridafork-1-0.1.0.zip",
+          "sha256": "39a88cb534d8a57c6502a8c90617d8da01acfb12a0864adce0b1c89b60f37e71",
+          "size": 45357153,
+          "url": "https://github.com/MoRanYue/ZygiskFridaFork/releases/download/v0.1.0/zygiskfridafork-1-0.1.0.zip"
+        },
+        "body": "Initial release of ZygiskFridaFork, a maintained fork of ZygiskFrida.\n\n## Changes\n\n- Updated Frida Gadget to 17.32.3.\n- Updated bundled xDL to 2.4.0.\n- Updated the Zygisk ABI header to API v5.\n- Modernized the Android build to AGP 9.5.3, Gradle 9.9.4, target SDK 37, NDK 28.2.13676358, and a static libc++ runtime.\n- Aligned native libraries for 16 KB page size devices.\n- Removed the obsolete Riru variant.\n- Added KernelSU Modules metadata and immutable release publishing.\n\n## Notes\n\n- KernelSU does not provide Zygisk by itself. Install a Zygisk implementation\n  that supports Zygisk API v5 before enabling this module.\n- Real-device validation on KernelSU is still pending. Please report issues at\n  https://github.com/MoRanYue/ZygiskFridaFork/issues.\n",
+        "htmlUrl": "https://github.com/MoRanYue/ZygiskFridaFork/releases/tag/v0.1.0",
+        "immutable": true,
+        "name": "v0.1.0",
+        "prerelease": false,
+        "prop": {
+          "author": "lico-n, MoRanYue",
+          "description": "Injects frida gadget via zygisk.",
+          "id": "zygiskfridafork",
+          "name": "ZygiskFridaFork",
+          "version": "0.1.0",
+          "versionCode": "1"
+        },
+        "publishedAt": "2026-12-26T18:12:47Z",
+        "releaseId": 498713127,
+        "tag": "v0.1.0",
+        "tagCommit": "9c764d1998ddced9dfb60ebe4b0df620e4ba10bd",
+        "version": "0.1.0",
+        "versionCode": 1
+      },
+      "stars": {
+        "count": 1,
+        "fetchedAt": "2026-12-28T06:08:31.557Z",
+        "fullName": "MoRanYue/ZygiskFridaFork",
+        "repositoryId": 1512784246,
         "verified": "self"
       }
     },
