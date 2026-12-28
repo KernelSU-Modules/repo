@@ -18740,17 +18740,50 @@
       "fullName": "AlirezaParsi/NextBoard",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T06:10:07.790Z",
-        "lastSuccessAt": "2026-12-28T06:10:07.790Z",
+        "lastAttemptAt": "2026-12-28T06:30:36.157Z",
+        "lastSuccessAt": "2026-12-28T06:30:36.157Z",
         "message": null,
         "status": "ok"
       },
       "id": "nextboard",
       "installationId": 174213522,
-      "maxStableVersionCode": 49,
-      "maxVersionCode": 49,
+      "maxStableVersionCode": 51,
+      "maxVersionCode": 51,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:f97b8794b982066a72cf96f29ac8e6f1b84149182d0031d9f485d34fb985c39c",
+            "id": 956677067,
+            "name": "NextBoard-1.0.5.zip",
+            "sha256": "f97b8794b982066a72cf96f29ac8e6f1b84149182d0031d9f485d34fb985c39c",
+            "size": 363586,
+            "url": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.5/NextBoard-1.0.5.zip"
+          },
+          "body": "### Fixed\n* On some phones NextBoard was gone from Gboard after the update to 1.0.4. It is back, with everything you saved\n\n",
+          "htmlUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.5",
+          "immutable": true,
+          "name": "NextBoard 1.0.5",
+          "prerelease": false,
+          "prop": {
+            "author": "AlirezaParsi",
+            "banner": "banner.png",
+            "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
+            "id": "nextboard",
+            "name": "NextBoard",
+            "support": "https://github.com/AlirezaParsi/NextBoard/issues",
+            "updateJson": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/update.json",
+            "version": "1.0.5",
+            "versionCode": "51",
+            "webuiIcon": "webroot/icon.png"
+          },
+          "publishedAt": "2026-12-28T06:29:56Z",
+          "releaseId": 500447085,
+          "tag": "v1.0.5",
+          "tagCommit": "680ba9a8e1bb83bffc7a97fbfc4065ae481724b8",
+          "version": "1.0.5",
+          "versionCode": 51
+        },
         {
           "asset": {
             "digest": "sha256:d39723dfaab0e92ead7b5c126ecfe6a6db7f7afb0ce56e841c5aadd685aa6298",
@@ -18814,21 +18847,25 @@
         "500132179": {
           "checkedAt": "2026-12-28T06:10:07.790Z",
           "ok": true
+        },
+        "500447085": {
+          "checkedAt": "2026-12-28T06:30:36.157Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:d39723dfaab0e92ead7b5c126ecfe6a6db7f7afb0ce56e841c5aadd685aa6298",
-          "id": 955072416,
-          "name": "NextBoard-1.0.4.zip",
-          "sha256": "d39723dfaab0e92ead7b5c126ecfe6a6db7f7afb0ce56e841c5aadd685aa6298",
-          "size": 363273,
-          "url": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.4/NextBoard-1.0.4.zip"
+          "digest": "sha256:f97b8794b982066a72cf96f29ac8e6f1b84149182d0031d9f485d34fb985c39c",
+          "id": 956677067,
+          "name": "NextBoard-1.0.5.zip",
+          "sha256": "f97b8794b982066a72cf96f29ac8e6f1b84149182d0031d9f485d34fb985c39c",
+          "size": 363586,
+          "url": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.5/NextBoard-1.0.5.zip"
         },
-        "body": "### New\n* Select all, Cut and Copy on the Edit page work in Termux too. After Select all the next key, clip or paste replaces the whole line, and a backspace empties it, also with several lines in Claude Code. Cut and Copy know what you typed since the last Enter, with suggestions in Termux turned on\n* Ctrl+A can do the same in Termux. It is off, and the settings page tells you what changes before you turn it on\n* Select on the Edit page can be Enter in Termux, for games and menus there. It is off too, turn it on in the settings page\n### Fixed\n* With suggestions in Termux turned on, the bar above the keyboard jumped up and down once whenever Termux opened\n\n",
-        "htmlUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.4",
+        "body": "### Fixed\n* On some phones NextBoard was gone from Gboard after the update to 1.0.4. It is back, with everything you saved\n\n",
+        "htmlUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.5",
         "immutable": true,
-        "name": "NextBoard 1.0.4",
+        "name": "NextBoard 1.0.5",
         "prerelease": false,
         "prop": {
           "author": "AlirezaParsi",
@@ -18838,20 +18875,20 @@
           "name": "NextBoard",
           "support": "https://github.com/AlirezaParsi/NextBoard/issues",
           "updateJson": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/update.json",
-          "version": "1.0.4",
-          "versionCode": "49",
+          "version": "1.0.5",
+          "versionCode": "51",
           "webuiIcon": "webroot/icon.png"
         },
-        "publishedAt": "2026-12-27T23:42:24Z",
-        "releaseId": 500132179,
-        "tag": "v1.0.4",
-        "tagCommit": "5301371734783d9509a3d22b64b40d8012407fb9",
-        "version": "1.0.4",
-        "versionCode": 49
+        "publishedAt": "2026-12-28T06:29:56Z",
+        "releaseId": 500447085,
+        "tag": "v1.0.5",
+        "tagCommit": "680ba9a8e1bb83bffc7a97fbfc4065ae481724b8",
+        "version": "1.0.5",
+        "versionCode": 51
       },
       "stars": {
-        "count": 6,
-        "fetchedAt": "2026-12-28T06:10:07.790Z",
+        "count": 7,
+        "fetchedAt": "2026-12-28T06:30:36.157Z",
         "fullName": "AlirezaParsi/NextBoard",
         "repositoryId": 1512765309,
         "verified": "self"
