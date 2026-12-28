@@ -910,8 +910,8 @@
         "versionCode": 3566
       },
       "stars": {
-        "count": 162,
-        "fetchedAt": "2026-12-24T06:35:32.448Z",
+        "count": 163,
+        "fetchedAt": "2026-12-28T11:44:50.844Z",
         "fullName": "Liliya2727/AZenith",
         "repositoryId": 937420284,
         "verified": "self"
@@ -22304,17 +22304,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T10:55:59.748Z",
-        "lastSuccessAt": "2026-12-28T10:55:59.748Z",
+        "lastAttemptAt": "2026-12-28T11:44:50.844Z",
+        "lastSuccessAt": "2026-12-28T11:44:50.844Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 3073,
-      "maxVersionCode": 3073,
+      "maxStableVersionCode": 3074,
+      "maxVersionCode": 3074,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:3fd8af609589e457ffe95e1ac5db67f08c078edc15d6af8a3c42432320ea355e",
+            "id": 958131963,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "3fd8af609589e457ffe95e1ac5db67f08c078edc15d6af8a3c42432320ea355e",
+            "size": 7658418,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.74/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP 0.30.74\n\n- **MCP 会话稳定性修复**：将 `src/proxy/shell.rs` 的会话空闲回收超时（`IDLE_TIMEOUT`）从 5 分钟对齐至 60 分钟（与中继 `ROOT_SESSION_IDLE` 一致），修复空闲超过 5 分钟后返回 `404` 导致客户端报 `MCP session with server terminated` 的问题。\n- **单用户会话上限与淘汰**：将单用户 `SESSION_LIMIT` 从 `64` 提升至 `256`，达到上限时优先淘汰最久未活跃且未加锁的空闲会话，避免多会话/定时任务并发时直接触发 `503`。\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.74",
+          "immutable": true,
+          "name": "v0.30.74",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.30.74",
+            "versionCode": "3074"
+          },
+          "publishedAt": "2026-12-28T11:44:26Z",
+          "releaseId": 500787799,
+          "tag": "v0.30.74",
+          "tagCommit": "b96468f103d40b00fdd5088baadc44b95ce0aafb",
+          "version": "v0.30.74",
+          "versionCode": 3074
+        },
         {
           "asset": {
             "digest": "sha256:a44b9132fb71632a4281b50f4dd1e91ca636db47a2924d8e0ae31ba30d0d1b78",
@@ -22593,37 +22624,6 @@
           "tagCommit": "b7441d837d48bb56af61e37c13403af51b38db1f",
           "version": "v0.30.36",
           "versionCode": 3036
-        },
-        {
-          "asset": {
-            "digest": "sha256:c35c1c1c18edd525e6713332cf6167dde981366c9d1c68cf62e913623c0b2700",
-            "id": 937970897,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "c35c1c1c18edd525e6713332cf6167dde981366c9d1c68cf62e913623c0b2700",
-            "size": 6671147,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.29/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.30.29\n\n## 中文\n\n- **修复 ARM64 `background-multi` 启动竞态**：合入 `tests/background-multi.py` 的 `CountingProxy.stable_count()` 稳定窗口调整（`0.6s → 1.5s`，总超时 `6s → 10s`，提交 `d2443374`），消除 ARM64 发布流水线反复命中的 `(9, 10)` 竞态。\n- **包含 v0.30.28 全部改进**：Magisk 看门狗 `supervisor_alive()` + `publisher_alive()` 双活检测、`status.json`/`service.log` 符号链接防护与持续 `partial` 120s 宽限期自愈（`8e41d481`），`receive-file` 外网 HTTPS 瞬时重试测试修复（`78dc0c50`），以及独立 `agent-hub` wasmcp 插件合约草案（`8a726497`）。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.29（versionCode 3029）。\n\n## English\n\n- **Fixed ARM64 `background-multi` startup race**: Includes the widened `CountingProxy.stable_count()` settle window (`0.6s → 1.5s`, timeout `6s → 10s`, commit `d2443374`) to eliminate the recurring `(9, 10)` race on ARM64 release builds.\n- **Includes all v0.30.28 improvements**: Magisk watchdog dual liveness (`supervisor_alive()` + `publisher_alive()`), symlink guards and rotation for `status.json`/`service.log`, sustained `partial` 120s grace-period self-healing (`8e41d481`), transient HTTPS retry hardening in `receive-file` tests (`78dc0c50`), and the standalone `agent-hub` wasmcp plugin contract draft (`8a726497`).\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.29 (versionCode 3029).\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.29",
-          "immutable": true,
-          "name": "SSMCP v0.30.29",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.30.29",
-            "versionCode": "3029"
-          },
-          "publishedAt": "2026-12-25T02:12:33Z",
-          "releaseId": 496832915,
-          "tag": "v0.30.29",
-          "tagCommit": "ec42c39c8bbab57b95972cdc24af7837fd9fbf9a",
-          "version": "v0.30.29",
-          "versionCode": 3029
         }
       ],
       "repositoryId": 1459020791,
@@ -23187,21 +23187,25 @@
         "500722214": {
           "checkedAt": "2026-12-28T10:55:59.748Z",
           "ok": true
+        },
+        "500787799": {
+          "checkedAt": "2026-12-28T11:44:50.844Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:a44b9132fb71632a4281b50f4dd1e91ca636db47a2924d8e0ae31ba30d0d1b78",
-          "id": 957900054,
+          "digest": "sha256:3fd8af609589e457ffe95e1ac5db67f08c078edc15d6af8a3c42432320ea355e",
+          "id": 958131963,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "a44b9132fb71632a4281b50f4dd1e91ca636db47a2924d8e0ae31ba30d0d1b78",
-          "size": 7655290,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.73/ssmcp-magisk-arm64.zip"
+          "sha256": "3fd8af609589e457ffe95e1ac5db67f08c078edc15d6af8a3c42432320ea355e",
+          "size": 7658418,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.74/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP 0.30.73\n\n- **Android WebUI**：将 `src/client/android-menu.html` 切换为极客克制暗色单色风格，去除渐变投影、装饰性图标与胶囊标签，改用 1px 细分割线、小圆角、等宽延迟与顶部细激活线。\n- **配置默认项与文档迁移**：将 `src/client/android.rs` 默认写入的配置键、全部文档/示例、`packaging/magisk/src/ssmcp/defaults/config.toml`、`packaging/omarchy/ConfigSyntax.js` 中的已弃用 `publisher_name` 统一迁移为 `prefix`（`prefix = \"${HOSTNAME}\"` 或 `prefix = \"/<device>\"`）。\n- **Magisk 模块文档**：新增 `packaging/magisk/README.zh-CN.md` 并更新模块元数据与徽章。\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.73",
+        "body": "# SSMCP 0.30.74\n\n- **MCP 会话稳定性修复**：将 `src/proxy/shell.rs` 的会话空闲回收超时（`IDLE_TIMEOUT`）从 5 分钟对齐至 60 分钟（与中继 `ROOT_SESSION_IDLE` 一致），修复空闲超过 5 分钟后返回 `404` 导致客户端报 `MCP session with server terminated` 的问题。\n- **单用户会话上限与淘汰**：将单用户 `SESSION_LIMIT` 从 `64` 提升至 `256`，达到上限时优先淘汰最久未活跃且未加锁的空闲会话，避免多会话/定时任务并发时直接触发 `503`。\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.74",
         "immutable": true,
-        "name": "v0.30.73",
+        "name": "v0.30.74",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -23210,15 +23214,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.73",
-          "versionCode": "3073"
+          "version": "v0.30.74",
+          "versionCode": "3074"
         },
-        "publishedAt": "2026-12-28T10:55:58Z",
-        "releaseId": 500722214,
-        "tag": "v0.30.73",
-        "tagCommit": "96acd8945823869e971df12d1844c32cbce71355",
-        "version": "v0.30.73",
-        "versionCode": 3073
+        "publishedAt": "2026-12-28T11:44:26Z",
+        "releaseId": 500787799,
+        "tag": "v0.30.74",
+        "tagCommit": "b96468f103d40b00fdd5088baadc44b95ce0aafb",
+        "version": "v0.30.74",
+        "versionCode": 3074
       },
       "stars": {
         "count": 32,
