@@ -29350,13 +29350,13 @@
     "zygisksu": {
       "content": {
         "blobs": {
-          "README.md": "95d62a57965445d264d3abd01c7fa4bca57424af",
+          "README.md": "4d75de384d66e0c1a73b096562874fa38e31e75d",
           "module.yaml": "8e24759eb44cf53c9bfb8c8af3b59c509454d246"
         },
-        "commit": "a638ed1d6a60f8cd732b07223a95fcadf7ec09f2",
-        "fetchedAt": "2026-11-09T03:48:49.487Z",
+        "commit": "0c5018c5ff411516821e7a8e516d06891649619a",
+        "fetchedAt": "2026-12-29T10:26:47.153Z",
         "files": {
-          "README.md": "1b36b860a9b741a82354afcd10dc5af1e3d895f5207dfa42884a8f3269ee2606",
+          "README.md": "ece945ada82e2b2df14596634c04330d350c6aeecc1840b3ab73f768f8d3a1af",
           "module.yaml": "c5d4af6bac60c9a2ecdc6805f621cd27968313b1eab43a06bb6c882d6ee01aab"
         },
         "manifestPath": "module.yaml",
@@ -29365,46 +29365,47 @@
       "fullName": "Dr-TSNG/ZygiskNext",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-29T10:20:04.888Z",
-        "lastSuccessAt": "2026-12-29T10:20:04.888Z",
+        "lastAttemptAt": "2026-12-29T10:26:47.153Z",
+        "lastSuccessAt": "2026-12-29T10:26:47.153Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisksu",
       "installationId": 171730441,
-      "maxStableVersionCode": 880,
+      "maxStableVersionCode": 905,
       "maxVersionCode": 905,
-      "prerelease": {
-        "asset": {
-          "digest": "sha256:da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
-          "id": 964357122,
-          "name": "Zygisk-Next-1.5.4-905-8e766fa-release.zip",
-          "sha256": "da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
-          "size": 7203196,
-          "url": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-905/Zygisk-Next-1.5.4-905-8e766fa-release.zip"
-        },
-        "body": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-29 10:19 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.4-905-8e766fa-release.zip` | 6.87 MiB | `da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa` |\n",
-        "htmlUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-905",
-        "immutable": true,
-        "name": "CI Pre-Release — v1.5.4 (905)",
-        "prerelease": true,
-        "prop": {
-          "author": "LSPosed Developers",
-          "description": "Standalone implementation of Zygisk.",
-          "id": "zygisksu",
-          "name": "Zygisk Next",
-          "updateJson": "https://lsposed.zip/zygisk-next/update.json",
-          "version": "1.5.4 (905-8e766fa-release)",
-          "versionCode": "905"
-        },
-        "publishedAt": "2026-12-29T10:19:30Z",
-        "releaseId": 502208154,
-        "tag": "ci-905",
-        "tagCommit": "a638ed1d6a60f8cd732b07223a95fcadf7ec09f2",
-        "version": "1.5.4 (905-8e766fa-release)",
-        "versionCode": 905
-      },
+      "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
+            "id": 964388677,
+            "name": "Zygisk-Next-1.5.4-905-8e766fa-release.zip",
+            "sha256": "da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
+            "size": 7203196,
+            "url": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.4/Zygisk-Next-1.5.4-905-8e766fa-release.zip"
+          },
+          "body": "- 提升 root 实现最低要求：Magisk 31.1+；KernelSU 内核 UAPI 7+ （3.3.2+）\r\n- 支持 StepOS 16\r\n- 点击模块操作按钮可查看运行状态，30 秒内再次进入可收集并分享日志\r\n- 完善异常提示和日志收集，方便排查模块无法工作的问题\r\n- 修复其他一些问题\r\n\r\n---\r\n\r\n- Bump minimum root solution requirements: Magisk 31.1+; KernelSU kernel UAPI 7+ (3.3.2+)\r\n- Add support for StepOS 16\r\n- Tap the module action button to view its status; open it again within 30 seconds to collect and share logs\r\n- Improve error messages and log collection to help troubleshoot module issues\r\n- Fix some other issues\r\n\r\n---\r\n\r\nSHA256: da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
+          "htmlUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/v1.5.4",
+          "immutable": true,
+          "name": "1.5.4",
+          "prerelease": false,
+          "prop": {
+            "author": "LSPosed Developers",
+            "description": "Standalone implementation of Zygisk.",
+            "id": "zygisksu",
+            "name": "Zygisk Next",
+            "updateJson": "https://lsposed.zip/zygisk-next/update.json",
+            "version": "1.5.4 (905-8e766fa-release)",
+            "versionCode": "905"
+          },
+          "publishedAt": "2026-12-29T10:26:31Z",
+          "releaseId": 502215823,
+          "tag": "v1.5.4",
+          "tagCommit": "0c5018c5ff411516821e7a8e516d06891649619a",
+          "version": "1.5.4 (905-8e766fa-release)",
+          "versionCode": 905
+        },
         {
           "asset": {
             "digest": "sha256:da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
@@ -29697,21 +29698,25 @@
         "502208154": {
           "checkedAt": "2026-12-29T10:20:04.888Z",
           "ok": true
+        },
+        "502215823": {
+          "checkedAt": "2026-12-29T10:26:47.153Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67",
-          "id": 721250705,
-          "name": "Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
-          "sha256": "186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67",
-          "size": 6638473,
-          "url": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip"
+          "digest": "sha256:da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
+          "id": 964388677,
+          "name": "Zygisk-Next-1.5.4-905-8e766fa-release.zip",
+          "sha256": "da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
+          "size": 7203196,
+          "url": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.4/Zygisk-Next-1.5.4-905-8e766fa-release.zip"
         },
-        "body": "适配 Android 17 QPR3\r\n修复一些死锁问题\r\n修复 16KB 页面兼容问题\r\n修复其他问题\r\n\r\nAdded support for Android 17 QPR3\r\nFixed some deadlock issues\r\nFixed compatibility with 16 KB page sizes\r\nFixed some other issues\r\n\r\nSHA256: 186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67\r\n",
-        "htmlUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/v1.5.3",
+        "body": "- 提升 root 实现最低要求：Magisk 31.1+；KernelSU 内核 UAPI 7+ （3.3.2+）\r\n- 支持 StepOS 16\r\n- 点击模块操作按钮可查看运行状态，30 秒内再次进入可收集并分享日志\r\n- 完善异常提示和日志收集，方便排查模块无法工作的问题\r\n- 修复其他一些问题\r\n\r\n---\r\n\r\n- Bump minimum root solution requirements: Magisk 31.1+; KernelSU kernel UAPI 7+ (3.3.2+)\r\n- Add support for StepOS 16\r\n- Tap the module action button to view its status; open it again within 30 seconds to collect and share logs\r\n- Improve error messages and log collection to help troubleshoot module issues\r\n- Fix some other issues\r\n\r\n---\r\n\r\nSHA256: da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
+        "htmlUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/v1.5.4",
         "immutable": true,
-        "name": "1.5.3",
+        "name": "1.5.4",
         "prerelease": false,
         "prop": {
           "author": "LSPosed Developers",
@@ -29719,15 +29724,15 @@
           "id": "zygisksu",
           "name": "Zygisk Next",
           "updateJson": "https://lsposed.zip/zygisk-next/update.json",
-          "version": "1.5.3 (880-22a1bf5-release)",
-          "versionCode": "880"
+          "version": "1.5.4 (905-8e766fa-release)",
+          "versionCode": "905"
         },
-        "publishedAt": "2026-11-07T16:32:11Z",
-        "releaseId": 437695261,
-        "tag": "v1.5.3",
-        "tagCommit": "cddf38d5b1501d0cbf08393767afed09ac478b14",
-        "version": "1.5.3 (880-22a1bf5-release)",
-        "versionCode": 880
+        "publishedAt": "2026-12-29T10:26:31Z",
+        "releaseId": 502215823,
+        "tag": "v1.5.4",
+        "tagCommit": "0c5018c5ff411516821e7a8e516d06891649619a",
+        "version": "1.5.4 (905-8e766fa-release)",
+        "versionCode": 905
       },
       "stars": {
         "count": 11871,
