@@ -18504,17 +18504,47 @@
       "fullName": "NetProxy-Project/NetProxy-KernelSU",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-29T06:47:03.091Z",
-        "lastSuccessAt": "2026-12-29T06:47:03.091Z",
+        "lastAttemptAt": "2026-12-29T15:12:56.172Z",
+        "lastSuccessAt": "2026-12-29T15:12:56.172Z",
         "message": null,
         "status": "ok"
       },
       "id": "netproxy",
       "installationId": 196395584,
-      "maxStableVersionCode": 1350,
-      "maxVersionCode": 1350,
+      "maxStableVersionCode": 1353,
+      "maxVersionCode": 1353,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:f2f2d1abde978ccc8eb171662f6578932bec9957a4001ce3fec1bd8da23d6d31",
+            "id": 965789740,
+            "name": "netproxy-1353-v9.2.7.zip",
+            "sha256": "f2f2d1abde978ccc8eb171662f6578932bec9957a4001ce3fec1bd8da23d6d31",
+            "size": 25126948,
+            "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.7/netproxy-1353-v9.2.7.zip"
+          },
+          "body": "## 版本 9.2.7\n\n### 元旦限定\n\n- 1 月 1 日零点，Android、Windows、Linux 和 Web 面板将按设备当地时间自动换上红金主题。轻点仪表盘上的灯笼，即可再次点亮烟花。1 月 2 日零点自动恢复原有外观。\n\n### Tailscale\n\n- 修复启用 Tailscale 后，手动切换直连和 Wi-Fi 黑名单自动直连可能失败的问题。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/dfa07887feae3994c6a1470ec9ed10461689054b)\n\nSHA-256: `f2f2d1abde978ccc8eb171662f6578932bec9957a4001ce3fec1bd8da23d6d31`\n",
+          "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.2.7",
+          "immutable": true,
+          "name": "v9.2.7",
+          "prerelease": false,
+          "prop": {
+            "author": "Fanju",
+            "description": "基于 sing-box 内核的透明代理工具",
+            "id": "netproxy",
+            "name": "NetProxy",
+            "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
+            "version": "v9.2.7",
+            "versionCode": "1353"
+          },
+          "publishedAt": "2026-12-29T15:12:27Z",
+          "releaseId": 502574548,
+          "tag": "v9.2.7",
+          "tagCommit": "55088067a4ae6a26d49db5cef95179083d356898",
+          "version": "v9.2.7",
+          "versionCode": 1353
+        },
         {
           "asset": {
             "digest": "sha256:9cd0925f34c8f88f83a9f31e2bc4f31946b0f5a7adb6b8a017d456d119daa4a8",
@@ -18784,36 +18814,6 @@
           "tagCommit": "4ff53c1931c5e17d98a7f675aa0bf5c4b6e48c14",
           "version": "v9.1.1",
           "versionCode": 1294
-        },
-        {
-          "asset": {
-            "digest": "sha256:f00833d58a3c0c801140fe8bd52794d8d49db546cba3a01930d1bd4cb4de7624",
-            "id": 940736287,
-            "name": "netproxy-1286-v9.1.0.zip",
-            "sha256": "f00833d58a3c0c801140fe8bd52794d8d49db546cba3a01930d1bd4cb4de7624",
-            "size": 25390495,
-            "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.1.0/netproxy-1286-v9.1.0.zip"
-          },
-          "body": "## 版本 9.1.0\n\n### 请求与流量统计\n\n- Android、Windows、Linux 和 Web 面板新增「设置 → 网络活动」。在「请求」中搜索活动或已关闭的连接，查看匹配规则、出站和代理链，支持断开单条或全部活动连接。\n- 「流量统计」支持按日、周、月查看用量，按应用、域名或节点查看排行。默认开启，记录仅保存在运行后台的设备上，保留当月及前两个月。可在右上角菜单关闭统计或清空记录。\n\n### 平台与入站\n\n- Windows 和 Linux 新增应用代理黑白名单、进程分流和 Wi-Fi 网络匹配。支持显示应用图标，Windows 可搜索已保存的 Wi-Fi。\n- Linux 新增 RPM 安装包和实验性 eBPF 入站，默认仍为 TUN。Android 和 Linux 可在入站设置中开启或关闭 TUN 自动重定向。\n- Windows 安装器支持中文，修复覆盖更新时误报需要重启的问题。窗口标题栏和边框跟随主题，Linux 支持拖动顶栏空白区域。\n- 移除系统托盘。关闭窗口即退出管理器，后台和代理继续运行。\n\n### 安装与更新\n\n- 三个平台更新时自动保留数据。修复 Android 保留数据升级时卡在配置校验的问题，模块包文件名新增 `_android_arm64.zip` 后缀。\n- 「设置 → 服务与更新」集中管理开机自启、客户端连接和服务端 API，支持单独恢复配置或清除全部数据。**清除全部数据会删除节点和订阅，重置管理地址和密钥，并断开远程连接。**\n- 支持选择正式版或测试版通道。原生管理器下载并校验安装包后交给系统安装；Android 尝试调用 KernelSU、APatch 或 Magisk，跳转失败时可手动安装下载目录中的 ZIP。Web 面板提供发布页入口。\n\n### 日常体验\n\n- 代理页优先显示内核已有延迟，嵌套策略组共享测速结果，跳过拦截出站。\n- 加快 Web 首屏加载，减少仪表盘流量图的动画开销。修复部分设备不显示内网 IP、快速双击资源卡片闪退的问题。\n- 优化 JSON 编辑器补全提示，长按全选和 Ctrl+A 均保留当前阅读位置。\n\n### 升级说明\n\n- 从 9.0.0 可直接升级，建议先[备份配置和资源](https://www.netproxy.store/guide/maintenance)。三端统一使用 sing-box `v1.15.0-beta.6-reF1nd`，支持 Tailscale，不包含独立 WireGuard 端点。使用该端点的自定义配置请先调整。\n- 自动迁移路由解析字段 `match_only` → `route_only` 和 eBPF 共享入站字段 `default_interface` → `allow_default_upstream_interface`。已有 `route` 缺少 `find_process` 时补为 `true`，保留显式设置的 `false`。\n- 全新安装或重置主配置时，三端的 Service API 和 Clash API 默认密钥统一为 `NETPROXY`。保留配置升级不会替换已有密钥。\n- 请同步更新管理器与后台。第三方客户端将 `/android/apps` 和 `/android/icons/{key}` 改为 `/apps` 和 `/apps/icons/{key}`，使用 `identifier` 匹配应用。详见 [API 文档](https://www.netproxy.store/api/)。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/4c1b94d5e6c857a7990b9e1d667deae6226ed8de)\n\nSHA-256: `f00833d58a3c0c801140fe8bd52794d8d49db546cba3a01930d1bd4cb4de7624`\n",
-          "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.1.0",
-          "immutable": true,
-          "name": "v9.1.0",
-          "prerelease": false,
-          "prop": {
-            "author": "Fanju",
-            "description": "基于 sing-box 内核的透明代理工具",
-            "id": "netproxy",
-            "name": "NetProxy",
-            "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
-            "version": "v9.1.0",
-            "versionCode": "1286"
-          },
-          "publishedAt": "2026-12-25T13:20:42Z",
-          "releaseId": 497345549,
-          "tag": "v9.1.0",
-          "tagCommit": "4ff53c1931c5e17d98a7f675aa0bf5c4b6e48c14",
-          "version": "v9.1.0",
-          "versionCode": 1286
         }
       ],
       "repositoryId": 1414363922,
@@ -18975,21 +18975,25 @@
         "501978940": {
           "checkedAt": "2026-12-29T06:47:03.091Z",
           "ok": true
+        },
+        "502574548": {
+          "checkedAt": "2026-12-29T15:12:56.172Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:9cd0925f34c8f88f83a9f31e2bc4f31946b0f5a7adb6b8a017d456d119daa4a8",
-          "id": 963363096,
-          "name": "netproxy-1350-v9.2.6.zip",
-          "sha256": "9cd0925f34c8f88f83a9f31e2bc4f31946b0f5a7adb6b8a017d456d119daa4a8",
-          "size": 24296949,
-          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.6/netproxy-1350-v9.2.6.zip"
+          "digest": "sha256:f2f2d1abde978ccc8eb171662f6578932bec9957a4001ce3fec1bd8da23d6d31",
+          "id": 965789740,
+          "name": "netproxy-1353-v9.2.7.zip",
+          "sha256": "f2f2d1abde978ccc8eb171662f6578932bec9957a4001ce3fec1bd8da23d6d31",
+          "size": 25126948,
+          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.7/netproxy-1353-v9.2.7.zip"
         },
-        "body": "## 版本 9.2.6\n\n### 管理器\n\n- Android、Windows、Linux 和 Web 面板统一升级至 Miuix `0.9.5-rc07`。更新导航栏和设置页图标，为「内核配置」各分区配上独立图标，修正策略组展开、收起和 JSON 编辑器查找的方向箭头。\n- 在「设置 → 外观」中，可通过带色块的下拉菜单选择强调色，直接拖动滑块调整界面缩放比例。\n- 统一请求详情、流量统计详情和 Tailscale 设备详情等面板的玻璃卡片样式。「关于」页保留彩色背景，移除链接卡片的额外模糊处理。\n- 修正「设置」等主页面滚到底时，最后一张卡片与悬浮导航栏之间留白过大的问题。为订阅详情的操作按钮、编辑订阅和策略组时的保存状态添加过渡动画。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/2c6036a423705a0d9aea1c8a2c80cd8f6c932486)\n\nSHA-256: `9cd0925f34c8f88f83a9f31e2bc4f31946b0f5a7adb6b8a017d456d119daa4a8`\n",
-        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.2.6",
+        "body": "## 版本 9.2.7\n\n### 元旦限定\n\n- 1 月 1 日零点，Android、Windows、Linux 和 Web 面板将按设备当地时间自动换上红金主题。轻点仪表盘上的灯笼，即可再次点亮烟花。1 月 2 日零点自动恢复原有外观。\n\n### Tailscale\n\n- 修复启用 Tailscale 后，手动切换直连和 Wi-Fi 黑名单自动直连可能失败的问题。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/dfa07887feae3994c6a1470ec9ed10461689054b)\n\nSHA-256: `f2f2d1abde978ccc8eb171662f6578932bec9957a4001ce3fec1bd8da23d6d31`\n",
+        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.2.7",
         "immutable": true,
-        "name": "v9.2.6",
+        "name": "v9.2.7",
         "prerelease": false,
         "prop": {
           "author": "Fanju",
@@ -18997,19 +19001,19 @@
           "id": "netproxy",
           "name": "NetProxy",
           "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
-          "version": "v9.2.6",
-          "versionCode": "1350"
+          "version": "v9.2.7",
+          "versionCode": "1353"
         },
-        "publishedAt": "2026-12-29T06:46:37Z",
-        "releaseId": 501978940,
-        "tag": "v9.2.6",
+        "publishedAt": "2026-12-29T15:12:27Z",
+        "releaseId": 502574548,
+        "tag": "v9.2.7",
         "tagCommit": "55088067a4ae6a26d49db5cef95179083d356898",
-        "version": "v9.2.6",
-        "versionCode": 1350
+        "version": "v9.2.7",
+        "versionCode": 1353
       },
       "stars": {
-        "count": 1624,
-        "fetchedAt": "2026-12-29T04:05:58.371Z",
+        "count": 1626,
+        "fetchedAt": "2026-12-29T15:12:56.172Z",
         "fullName": "NetProxy-Project/NetProxy",
         "repositoryId": 981411467,
         "requested": "NetProxy-Project/NetProxy",
