@@ -3232,17 +3232,47 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-29T06:17:09.782Z",
-        "lastSuccessAt": "2026-12-29T06:17:09.782Z",
+        "lastAttemptAt": "2026-12-29T07:48:56.288Z",
+        "lastSuccessAt": "2026-12-29T07:48:56.288Z",
         "message": null,
         "status": "ok"
       },
       "id": "Clear_Rubbish",
       "installationId": 179494625,
-      "maxStableVersionCode": 5310,
-      "maxVersionCode": 5310,
+      "maxStableVersionCode": 5320,
+      "maxVersionCode": 5320,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:e032df37246133ed7ec38e84302a8a7356c84ac87340ff794eec895b7d9b609f",
+            "id": 963641885,
+            "name": "Clear_Rubbish-5320-v5.3.2.zip",
+            "sha256": "e032df37246133ed7ec38e84302a8a7356c84ac87340ff794eec895b7d9b609f",
+            "size": 212785,
+            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.3.2/Clear_Rubbish-5320-v5.3.2.zip"
+          },
+          "body": "## v5.3.2\n\n### 首页累计数据与 UI 修复\n\n- **修复累计释放空间 2 GiB 溢出**：Android `mksh` 的 `$(( ))` 为 32 位有符号整数，累计字节超过 2 GiB 时会溢出成负数导致首页归零或异常。现统一改用 `awk` 无符号大数累加，并在升级读取到历史负数记录时自动从分类累计恢复。\n- **重构首页统计卡片布局**：将「累计释放空间」升级为顶部通栏主卡并展示执行次数与上次释放，中间双列对称展示「累计清理文件」与「累计清理目录」，底部通栏展示「最近清理」（智能缩写为 `今天/昨天/MM-DD HH:MM`）与「定时计划」。\n- **消除数字截断与显示异常**：移除大数字上的 `overflow-wrap: anywhere`，改用单行不换行 + `clamp()` 响应式字号；修正字节级数值显示 `10.0 B` 为整数 `10 B`，补齐前端累计下界防呆与重置统计即时刷新。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
+          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.3.2",
+          "immutable": true,
+          "name": "v5.3.2",
+          "prerelease": false,
+          "prop": {
+            "author": "liancan",
+            "description": "KernelSU Root cleanup module: one-tap & tiered cache cleaning, recoverable quarantine, storage drill-down, smart power/thermal scheduling and WebUI",
+            "id": "Clear_Rubbish",
+            "name": "AutoPurge Pro",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
+            "version": "v5.3.2",
+            "versionCode": "5320"
+          },
+          "publishedAt": "2026-12-29T07:48:29Z",
+          "releaseId": 502037237,
+          "tag": "v5.3.2",
+          "tagCommit": "f0bdc0893482494ffead33a27904230dccbb61bf",
+          "version": "v5.3.2",
+          "versionCode": 5320
+        },
         {
           "asset": {
             "digest": "sha256:b614f0c7486e3192d04e0d61a5a32f0fc19af52ab0345d54ed26f87fcc4118ef",
@@ -3512,36 +3542,6 @@
           "tagCommit": "86f785a7646cf174763a6fbccc0d58a0c46de5ad",
           "version": "v5.0.2",
           "versionCode": 5002
-        },
-        {
-          "asset": {
-            "digest": "sha256:04ff8a51e43fbbd765caf1c8572a23d5eee3435e760dec98930aff567453aef8",
-            "id": 881469215,
-            "name": "Clear_Rubbish-5001-v5.0.1-dev.zip",
-            "sha256": "04ff8a51e43fbbd765caf1c8572a23d5eee3435e760dec98930aff567453aef8",
-            "size": 3530709,
-            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.1-dev/Clear_Rubbish-5001-v5.0.1-dev.zip"
-          },
-          "body": "## v5.0.1-dev\n\n### 本版基线\n\n- 完成 v5 系列安全清理架构：Shell 控制层、C 原生扫描/清理引擎与 WebUI 协作。\n- 应用缓存扫描支持多 Android 用户，并将应用私有目录清理限制在精确 cache 路径。\n- 系统垃圾候选使用风险级别与精确路径 allowlist 控制清理资格。\n- 卸载残留扫描遇到不完整结果、权限错误或安全条件不满足时，不开放删除。\n- 清理执行端使用目录文件描述符相对操作并拒绝跟随符号链接；执行前重新校验路径与文件类型。\n- 文件页提供存储分析、大文件发现、重复文件只读识别及 APK / XAPK / APKS / APKM 扫描。\n- 保留可配置的定时 APK 清理开关、安装向导设置与后台执行流程；自动清理范围限定为用户配置的共享存储下载目录，最多两层。\n- 安装包扫描同时保留安全范围内的手动删除；ZIP 文件头检查不代表 APK 签名验证。\n- CI 对 Shell、JavaScript、C 扫描器、清理边界、符号链接保护、APK 清理范围、调度和模块 ZIP 结构执行静态与模拟测试。\n- ARM64 原生扫描器由固定版本 Android NDK 从 C 源码重新构建。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)",
-          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.0.1-dev",
-          "immutable": true,
-          "name": "v5.0.1-dev",
-          "prerelease": true,
-          "prop": {
-            "author": "liancan",
-            "description": "KernelSU Root cleanup module with WebUI, safe cache scanning and storage analysis",
-            "id": "Clear_Rubbish",
-            "name": "AutoPurge Pro",
-            "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
-            "version": "v5.0.1-dev",
-            "versionCode": "5001"
-          },
-          "publishedAt": "2026-12-14T19:56:58Z",
-          "releaseId": 482215684,
-          "tag": "v5.0.1-dev",
-          "tagCommit": "a68f1a2945021e923bf6ad217aab9cb483ff9045",
-          "version": "v5.0.1-dev",
-          "versionCode": 5001
         }
       ],
       "repositoryId": 1442603685,
@@ -3653,21 +3653,25 @@
         "501952884": {
           "checkedAt": "2026-12-29T06:17:09.782Z",
           "ok": true
+        },
+        "502037237": {
+          "checkedAt": "2026-12-29T07:48:56.288Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:b614f0c7486e3192d04e0d61a5a32f0fc19af52ab0345d54ed26f87fcc4118ef",
-          "id": 963234552,
-          "name": "Clear_Rubbish-5310-v5.3.1.zip",
-          "sha256": "b614f0c7486e3192d04e0d61a5a32f0fc19af52ab0345d54ed26f87fcc4118ef",
-          "size": 211792,
-          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.3.1/Clear_Rubbish-5310-v5.3.1.zip"
+          "digest": "sha256:e032df37246133ed7ec38e84302a8a7356c84ac87340ff794eec895b7d9b609f",
+          "id": 963641885,
+          "name": "Clear_Rubbish-5320-v5.3.2.zip",
+          "sha256": "e032df37246133ed7ec38e84302a8a7356c84ac87340ff794eec895b7d9b609f",
+          "size": 212785,
+          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.3.2/Clear_Rubbish-5320-v5.3.2.zip"
         },
-        "body": "## v5.3.1\n\n### 统计准确性修复\n\n- **修复累计清理目录长期为 0**：清理时记录实际成功移除的目录（递归清理中的各级子目录同样计入）；失败、跳过与预演不计入，避免用预估条目数代替真实结果。\n- **修复累计释放不准确、清理后不更新**：本次释放、分类明细与累计值只结算引擎实际成功移除的数据，不再把扫描估算、预演或失败条目当作已释放；多个清理阶段在同一次任务中合并记账，避免漏记或重复累加。清理完成即刷新首页的本次释放、累计文件数、累计目录数、累计释放、最近清理时间及分类明细，无需退出重进。\n- **兼容已有统计**：升级保留原有累计记录；旧版账本缺少释放字节时，从已保存的分类累计恢复展示，后续清理继续累加。新安装、缺失或损坏的统计文件不会覆盖清理前已读取的基线。\n\n### 界面稳定性\n\n- **修复清理完成后数字重叠、重进才恢复**：金额和计数直接显示最终值，不再对统计文本逐帧写入数字滚动动画；仅对已写入最终值的指标做不改变文本与布局的轻量透明度淡入，消除旧值、过渡值与刷新结果叠字。\n- **消除滚动透字和错位**：底部导航、顶部栏与提示层改用不透明纯色背景，去除背景模糊，固定导航与滚动内容保持清晰层级；底部选中指示条随当前页签稳定定位与切换。\n- **减少动态效果**：系统开启「减少动态效果」时禁用元素及其伪元素的动画与过渡，指标直接显示，不影响结果读取。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
-        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.3.1",
+        "body": "## v5.3.2\n\n### 首页累计数据与 UI 修复\n\n- **修复累计释放空间 2 GiB 溢出**：Android `mksh` 的 `$(( ))` 为 32 位有符号整数，累计字节超过 2 GiB 时会溢出成负数导致首页归零或异常。现统一改用 `awk` 无符号大数累加，并在升级读取到历史负数记录时自动从分类累计恢复。\n- **重构首页统计卡片布局**：将「累计释放空间」升级为顶部通栏主卡并展示执行次数与上次释放，中间双列对称展示「累计清理文件」与「累计清理目录」，底部通栏展示「最近清理」（智能缩写为 `今天/昨天/MM-DD HH:MM`）与「定时计划」。\n- **消除数字截断与显示异常**：移除大数字上的 `overflow-wrap: anywhere`，改用单行不换行 + `clamp()` 响应式字号；修正字节级数值显示 `10.0 B` 为整数 `10 B`，补齐前端累计下界防呆与重置统计即时刷新。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
+        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.3.2",
         "immutable": true,
-        "name": "v5.3.1",
+        "name": "v5.3.2",
         "prerelease": false,
         "prop": {
           "author": "liancan",
@@ -3675,15 +3679,15 @@
           "id": "Clear_Rubbish",
           "name": "AutoPurge Pro",
           "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
-          "version": "v5.3.1",
-          "versionCode": "5310"
+          "version": "v5.3.2",
+          "versionCode": "5320"
         },
-        "publishedAt": "2026-12-29T06:16:39Z",
-        "releaseId": 501952884,
-        "tag": "v5.3.1",
-        "tagCommit": "d3b9feeae05277cb5b4ddebca0c74642da6e269e",
-        "version": "v5.3.1",
-        "versionCode": 5310
+        "publishedAt": "2026-12-29T07:48:29Z",
+        "releaseId": 502037237,
+        "tag": "v5.3.2",
+        "tagCommit": "f0bdc0893482494ffead33a27904230dccbb61bf",
+        "version": "v5.3.2",
+        "versionCode": 5320
       },
       "stars": {
         "count": 49,
@@ -19772,8 +19776,8 @@
         "versionCode": 182
       },
       "stars": {
-        "count": 948,
-        "fetchedAt": "2026-12-28T07:07:43.774Z",
+        "count": 955,
+        "fetchedAt": "2026-12-29T07:48:56.288Z",
         "fullName": "qwq233/OhMyKeymint",
         "repositoryId": 1068442938,
         "verified": "self"
