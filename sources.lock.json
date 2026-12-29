@@ -3232,17 +3232,47 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-29T07:48:56.288Z",
-        "lastSuccessAt": "2026-12-29T07:48:56.288Z",
+        "lastAttemptAt": "2026-12-29T14:49:44.882Z",
+        "lastSuccessAt": "2026-12-29T14:49:44.882Z",
         "message": null,
         "status": "ok"
       },
       "id": "Clear_Rubbish",
       "installationId": 179494625,
-      "maxStableVersionCode": 5320,
-      "maxVersionCode": 5320,
+      "maxStableVersionCode": 5330,
+      "maxVersionCode": 5330,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:fadb150b41ffe45782276a51c1b00e461094ee35997b7f7f13b276ad9e3a8045",
+            "id": 965669050,
+            "name": "Clear_Rubbish-5330-v5.3.3.zip",
+            "sha256": "fadb150b41ffe45782276a51c1b00e461094ee35997b7f7f13b276ad9e3a8045",
+            "size": 215083,
+            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.3.3/Clear_Rubbish-5330-v5.3.3.zip"
+          },
+          "body": "## v5.3.3\n\n### 白名单全链路修复与隐私隐藏目录硬保护\n\n- **修复大文件（`storage`）与重复文件（`duplicates`）扫描绕过白名单**：扫描阶段正式接入 `--whitelist`，自动过滤白名单路径与模块自身 `.autopurge_quarantine` 隔离区。\n- **修复 4 种白名单常见写法静默失效**：自动裁剪行尾空格、规范化末尾 `/*` 通配符、修复 `/` 根目录前缀匹配，并支持直接填写共享存储根目录隐藏文件夹名（如 `.neoplayer_private`）。\n- **新增共享存储根目录隐藏隐私目录硬保护**：默认保护 `/data/media/0/` 下所有 `.xxx` 隐藏目录（如 `.neoplayer_private`、各类隐私保险箱与 `.autopurge_quarantine`），未加白也不会被手动文件或空文件清理误伤。\n- **补齐 APK 自动清理与系统规则清理的白名单复核**：`clean_apk_packages()` 与 `clean_one()` 系统规则分支均严格遵守 `白名单.conf`。\n\n### 安全隔离区打通与跨 Root/ROM 兼容性升级\n\n- **打通 WebUI「安全隔离区（可恢复回收站）」**：开启 `quarantine_enabled` 后，大文件、重复文件、卸载残留与专项清理的手动操作均先移入隔离区保留可恢复，不再直接永久删除。\n- **移除 WebUI 对 `nohup` 的强依赖**：清理后台任务与 `Timing_Settings.sh` 的 `crond` 统一改用 POSIX 原生 `trap '' HUP`，完整兼容无 BusyBox 的 KernelSU Next / APatch / 精简 ROM，并补齐常见 BusyBox 与 APatch/MMRL 模块路径探测。\n- **修复安装向导与日志轮转边界问题**：修复无 `getevent`/静默刷入时音量键向导误将默认开关全部关闭的 Bug；修复 `log_purge_size=5MB` 单位不匹配导致二次截断的问题；`auto_trigger.sh` 优先读轻量背光节点并兼容多厂商电池温度节点。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
+          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.3.3",
+          "immutable": true,
+          "name": "v5.3.3",
+          "prerelease": false,
+          "prop": {
+            "author": "liancan",
+            "description": "KernelSU Root cleanup module: one-tap & tiered cache cleaning, recoverable quarantine, storage drill-down, smart power/thermal scheduling and WebUI",
+            "id": "Clear_Rubbish",
+            "name": "AutoPurge Pro",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
+            "version": "v5.3.3",
+            "versionCode": "5330"
+          },
+          "publishedAt": "2026-12-29T14:49:20Z",
+          "releaseId": 502540880,
+          "tag": "v5.3.3",
+          "tagCommit": "18857cc67db6765c4ddc9dd5ec615bb96099ae64",
+          "version": "v5.3.3",
+          "versionCode": 5330
+        },
         {
           "asset": {
             "digest": "sha256:e032df37246133ed7ec38e84302a8a7356c84ac87340ff794eec895b7d9b609f",
@@ -3512,36 +3542,6 @@
           "tagCommit": "c479bb43f2e3f0671c950379b1695595b4670b79",
           "version": "v5.0.3",
           "versionCode": 5003
-        },
-        {
-          "asset": {
-            "digest": "sha256:bad62bf11957af7adb6c3178dedb24005b595a73aef3f0ed5f4cc81fe2b04994",
-            "id": 884455803,
-            "name": "Clear_Rubbish-5002-v5.0.2.zip",
-            "sha256": "bad62bf11957af7adb6c3178dedb24005b595a73aef3f0ed5f4cc81fe2b04994",
-            "size": 3531732,
-            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.2/Clear_Rubbish-5002-v5.0.2.zip"
-          },
-          "body": "## v5.0.2\n\n### 修复与安全加固\n\n- MT 清理规则不再包含共享存储根级通配符 `/data/media/0/.*`，避免删除 Android 11+ MediaProvider 依赖的 `.transforms` 目录，修复 Photo Picker 等媒体功能报 `ENOENT` 的问题。\n- 默认 MT 规则同步移除 `/data/media/0/Download/.*` 与 `/data/media/0/Pictures/.*` 等过宽隐藏通配符，避免误删媒体回收站文件（`.trashed-*`）等隐藏数据。\n- 安装/升级时执行规则迁移：旧 `MT.conf` 中命中共享存储根目录、`.transforms` 或上述过宽通配符的规则会被忽略并移除，其余规则保持不变。\n- MT 清理执行前再次过滤高风险规则；WebUI 保存 MT 名单时拦截受保护路径，并明确提示旧版黑名单 / MT 名单组件不读取白名单。\n- 发布工作流不再硬编码 versionCode，改为与 `source/module.prop` 比对，避免后续发版遗漏。\n- 版本标识统一为正式版 **v5.0.2**，安装器、扫描引擎与 WebUI 版本显示保持一致。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\nCI 静态检查、MT 规则迁移测试和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。首次安装或升级后请先检查配置和清理范围。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)",
-          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.0.2",
-          "immutable": true,
-          "name": "AutoPurge Pro v5.0.2 · 正式版",
-          "prerelease": false,
-          "prop": {
-            "author": "liancan",
-            "description": "KernelSU Root cleanup module with WebUI, safe cache scanning and storage analysis",
-            "id": "Clear_Rubbish",
-            "name": "AutoPurge Pro",
-            "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
-            "version": "v5.0.2",
-            "versionCode": "5002"
-          },
-          "publishedAt": "2026-12-15T10:00:14Z",
-          "releaseId": 482998179,
-          "tag": "v5.0.2",
-          "tagCommit": "86f785a7646cf174763a6fbccc0d58a0c46de5ad",
-          "version": "v5.0.2",
-          "versionCode": 5002
         }
       ],
       "repositoryId": 1442603685,
@@ -3657,21 +3657,25 @@
         "502037237": {
           "checkedAt": "2026-12-29T07:48:56.288Z",
           "ok": true
+        },
+        "502540880": {
+          "checkedAt": "2026-12-29T14:49:44.882Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:e032df37246133ed7ec38e84302a8a7356c84ac87340ff794eec895b7d9b609f",
-          "id": 963641885,
-          "name": "Clear_Rubbish-5320-v5.3.2.zip",
-          "sha256": "e032df37246133ed7ec38e84302a8a7356c84ac87340ff794eec895b7d9b609f",
-          "size": 212785,
-          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.3.2/Clear_Rubbish-5320-v5.3.2.zip"
+          "digest": "sha256:fadb150b41ffe45782276a51c1b00e461094ee35997b7f7f13b276ad9e3a8045",
+          "id": 965669050,
+          "name": "Clear_Rubbish-5330-v5.3.3.zip",
+          "sha256": "fadb150b41ffe45782276a51c1b00e461094ee35997b7f7f13b276ad9e3a8045",
+          "size": 215083,
+          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.3.3/Clear_Rubbish-5330-v5.3.3.zip"
         },
-        "body": "## v5.3.2\n\n### 首页累计数据与 UI 修复\n\n- **修复累计释放空间 2 GiB 溢出**：Android `mksh` 的 `$(( ))` 为 32 位有符号整数，累计字节超过 2 GiB 时会溢出成负数导致首页归零或异常。现统一改用 `awk` 无符号大数累加，并在升级读取到历史负数记录时自动从分类累计恢复。\n- **重构首页统计卡片布局**：将「累计释放空间」升级为顶部通栏主卡并展示执行次数与上次释放，中间双列对称展示「累计清理文件」与「累计清理目录」，底部通栏展示「最近清理」（智能缩写为 `今天/昨天/MM-DD HH:MM`）与「定时计划」。\n- **消除数字截断与显示异常**：移除大数字上的 `overflow-wrap: anywhere`，改用单行不换行 + `clamp()` 响应式字号；修正字节级数值显示 `10.0 B` 为整数 `10 B`，补齐前端累计下界防呆与重置统计即时刷新。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
-        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.3.2",
+        "body": "## v5.3.3\n\n### 白名单全链路修复与隐私隐藏目录硬保护\n\n- **修复大文件（`storage`）与重复文件（`duplicates`）扫描绕过白名单**：扫描阶段正式接入 `--whitelist`，自动过滤白名单路径与模块自身 `.autopurge_quarantine` 隔离区。\n- **修复 4 种白名单常见写法静默失效**：自动裁剪行尾空格、规范化末尾 `/*` 通配符、修复 `/` 根目录前缀匹配，并支持直接填写共享存储根目录隐藏文件夹名（如 `.neoplayer_private`）。\n- **新增共享存储根目录隐藏隐私目录硬保护**：默认保护 `/data/media/0/` 下所有 `.xxx` 隐藏目录（如 `.neoplayer_private`、各类隐私保险箱与 `.autopurge_quarantine`），未加白也不会被手动文件或空文件清理误伤。\n- **补齐 APK 自动清理与系统规则清理的白名单复核**：`clean_apk_packages()` 与 `clean_one()` 系统规则分支均严格遵守 `白名单.conf`。\n\n### 安全隔离区打通与跨 Root/ROM 兼容性升级\n\n- **打通 WebUI「安全隔离区（可恢复回收站）」**：开启 `quarantine_enabled` 后，大文件、重复文件、卸载残留与专项清理的手动操作均先移入隔离区保留可恢复，不再直接永久删除。\n- **移除 WebUI 对 `nohup` 的强依赖**：清理后台任务与 `Timing_Settings.sh` 的 `crond` 统一改用 POSIX 原生 `trap '' HUP`，完整兼容无 BusyBox 的 KernelSU Next / APatch / 精简 ROM，并补齐常见 BusyBox 与 APatch/MMRL 模块路径探测。\n- **修复安装向导与日志轮转边界问题**：修复无 `getevent`/静默刷入时音量键向导误将默认开关全部关闭的 Bug；修复 `log_purge_size=5MB` 单位不匹配导致二次截断的问题；`auto_trigger.sh` 优先读轻量背光节点并兼容多厂商电池温度节点。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
+        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.3.3",
         "immutable": true,
-        "name": "v5.3.2",
+        "name": "v5.3.3",
         "prerelease": false,
         "prop": {
           "author": "liancan",
@@ -3679,15 +3683,15 @@
           "id": "Clear_Rubbish",
           "name": "AutoPurge Pro",
           "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
-          "version": "v5.3.2",
-          "versionCode": "5320"
+          "version": "v5.3.3",
+          "versionCode": "5330"
         },
-        "publishedAt": "2026-12-29T07:48:29Z",
-        "releaseId": 502037237,
-        "tag": "v5.3.2",
-        "tagCommit": "f0bdc0893482494ffead33a27904230dccbb61bf",
-        "version": "v5.3.2",
-        "versionCode": 5320
+        "publishedAt": "2026-12-29T14:49:20Z",
+        "releaseId": 502540880,
+        "tag": "v5.3.3",
+        "tagCommit": "18857cc67db6765c4ddc9dd5ec615bb96099ae64",
+        "version": "v5.3.3",
+        "versionCode": 5330
       },
       "stars": {
         "count": 49,
