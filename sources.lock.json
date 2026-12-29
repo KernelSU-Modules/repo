@@ -5011,15 +5011,15 @@
     "MagicNet": {
       "content": {
         "blobs": {
-          "README.md": "554d010c7397b96612e0a8732839e9735904dc9d",
+          "README.md": "cbc0c69b8ff0ecf4738aafb4bdee57f8f02e600b",
           "docs/images/jtti-banner.png": "aa87cca32fe2b9845148db7a609a5b19f6841003",
           "icon.png": "926257fcbd9316dcfe7844695071347395680fdb",
           "module.yaml": "f465bff455fc03751f2fff8d8f00b082127c0d5d"
         },
-        "commit": "bba667f5bada4be7cf5b988330ed1941f537d558",
-        "fetchedAt": "2026-12-29T11:07:17.659Z",
+        "commit": "55d097fa264f2ec7bed5a209c3a27695d9b4b0da",
+        "fetchedAt": "2026-12-29T16:56:05.576Z",
         "files": {
-          "README.md": "dc1a69837d8e0efca7ac76ee547298acfc6b8aaf9b569e6fe3ecda8f48398d18",
+          "README.md": "757e8a71fa8a9821b7eb2b7863b683dd94dc1561b82074c32a07e4fdf5bfee57",
           "docs/images/jtti-banner.png": "b7b3b20af155b58ccb38db38fe4285694f6c1dca27e4ee47fd2e7c7bec904a5a",
           "icon.png": "3c34d4d23d484c3b39b56cec30a58911cb3cb01c090fb054883aa3b0dea6bf1e",
           "module.yaml": "5f9e544c585e35d408fc6484cbe95e0d74faaf923f1cb8cb2fa322da48177a48"
@@ -5030,8 +5030,8 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-29T11:07:17.659Z",
-        "lastSuccessAt": "2026-12-29T11:07:17.659Z",
+        "lastAttemptAt": "2026-12-29T16:56:05.576Z",
+        "lastSuccessAt": "2026-12-29T16:56:05.576Z",
         "message": null,
         "status": "ok"
       },
@@ -29537,17 +29537,76 @@
       "fullName": "Dr-TSNG/ZygiskNext",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-29T10:26:47.153Z",
-        "lastSuccessAt": "2026-12-29T10:26:47.153Z",
+        "lastAttemptAt": "2026-12-29T16:56:05.576Z",
+        "lastSuccessAt": "2026-12-29T16:56:05.576Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisksu",
       "installationId": 171730441,
       "maxStableVersionCode": 905,
-      "maxVersionCode": 905,
-      "prerelease": null,
+      "maxVersionCode": 906,
+      "prerelease": {
+        "asset": {
+          "digest": "sha256:fe7e7c31b8cf47307470ec64998d9847d99f28e152f3f151f5cfac6e2175efda",
+          "id": 966306209,
+          "name": "Zygisk-Next-1.5.4-906-82434e1-release.zip",
+          "sha256": "fe7e7c31b8cf47307470ec64998d9847d99f28e152f3f151f5cfac6e2175efda",
+          "size": 7205971,
+          "url": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-906/Zygisk-Next-1.5.4-906-82434e1-release.zip"
+        },
+        "body": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-29 16:55 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.4-906-82434e1-release.zip` | 6.87 MiB | `fe7e7c31b8cf47307470ec64998d9847d99f28e152f3f151f5cfac6e2175efda` |\n",
+        "htmlUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-906",
+        "immutable": true,
+        "name": "CI Pre-Release — v1.5.4 (906)",
+        "prerelease": true,
+        "prop": {
+          "author": "LSPosed Developers",
+          "description": "Standalone implementation of Zygisk.",
+          "id": "zygisksu",
+          "name": "Zygisk Next",
+          "updateJson": "https://lsposed.zip/zygisk-next/update.json",
+          "version": "1.5.4 (906-82434e1-release)",
+          "versionCode": "906"
+        },
+        "publishedAt": "2026-12-29T16:55:33Z",
+        "releaseId": 502715596,
+        "tag": "ci-906",
+        "tagCommit": "0c5018c5ff411516821e7a8e516d06891649619a",
+        "version": "1.5.4 (906-82434e1-release)",
+        "versionCode": 906
+      },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:fe7e7c31b8cf47307470ec64998d9847d99f28e152f3f151f5cfac6e2175efda",
+            "id": 966306209,
+            "name": "Zygisk-Next-1.5.4-906-82434e1-release.zip",
+            "sha256": "fe7e7c31b8cf47307470ec64998d9847d99f28e152f3f151f5cfac6e2175efda",
+            "size": 7205971,
+            "url": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-906/Zygisk-Next-1.5.4-906-82434e1-release.zip"
+          },
+          "body": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-29 16:55 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.4-906-82434e1-release.zip` | 6.87 MiB | `fe7e7c31b8cf47307470ec64998d9847d99f28e152f3f151f5cfac6e2175efda` |\n",
+          "htmlUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-906",
+          "immutable": true,
+          "name": "CI Pre-Release — v1.5.4 (906)",
+          "prerelease": true,
+          "prop": {
+            "author": "LSPosed Developers",
+            "description": "Standalone implementation of Zygisk.",
+            "id": "zygisksu",
+            "name": "Zygisk Next",
+            "updateJson": "https://lsposed.zip/zygisk-next/update.json",
+            "version": "1.5.4 (906-82434e1-release)",
+            "versionCode": "906"
+          },
+          "publishedAt": "2026-12-29T16:55:33Z",
+          "releaseId": 502715596,
+          "tag": "ci-906",
+          "tagCommit": "0c5018c5ff411516821e7a8e516d06891649619a",
+          "version": "1.5.4 (906-82434e1-release)",
+          "versionCode": 906
+        },
         {
           "asset": {
             "digest": "sha256:da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
@@ -29575,36 +29634,6 @@
           "releaseId": 502215823,
           "tag": "v1.5.4",
           "tagCommit": "0c5018c5ff411516821e7a8e516d06891649619a",
-          "version": "1.5.4 (905-8e766fa-release)",
-          "versionCode": 905
-        },
-        {
-          "asset": {
-            "digest": "sha256:da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
-            "id": 964357122,
-            "name": "Zygisk-Next-1.5.4-905-8e766fa-release.zip",
-            "sha256": "da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
-            "size": 7203196,
-            "url": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-905/Zygisk-Next-1.5.4-905-8e766fa-release.zip"
-          },
-          "body": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-29 10:19 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.4-905-8e766fa-release.zip` | 6.87 MiB | `da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa` |\n",
-          "htmlUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-905",
-          "immutable": true,
-          "name": "CI Pre-Release — v1.5.4 (905)",
-          "prerelease": true,
-          "prop": {
-            "author": "LSPosed Developers",
-            "description": "Standalone implementation of Zygisk.",
-            "id": "zygisksu",
-            "name": "Zygisk Next",
-            "updateJson": "https://lsposed.zip/zygisk-next/update.json",
-            "version": "1.5.4 (905-8e766fa-release)",
-            "versionCode": "905"
-          },
-          "publishedAt": "2026-12-29T10:19:30Z",
-          "releaseId": 502208154,
-          "tag": "ci-905",
-          "tagCommit": "a638ed1d6a60f8cd732b07223a95fcadf7ec09f2",
           "version": "1.5.4 (905-8e766fa-release)",
           "versionCode": 905
         },
@@ -29874,6 +29903,10 @@
         "502215823": {
           "checkedAt": "2026-12-29T10:26:47.153Z",
           "ok": true
+        },
+        "502715596": {
+          "checkedAt": "2026-12-29T16:56:05.576Z",
+          "ok": true
         }
       },
       "stable": {
@@ -29907,8 +29940,8 @@
         "versionCode": 905
       },
       "stars": {
-        "count": 11877,
-        "fetchedAt": "2026-12-29T11:16:22.555Z",
+        "count": 11898,
+        "fetchedAt": "2026-12-29T16:56:05.576Z",
         "fullName": "Dr-TSNG/ZygiskNext",
         "repositoryId": 594330628,
         "verified": "self"
