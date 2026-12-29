@@ -3207,8 +3207,8 @@
         "versionCode": 50210
       },
       "stars": {
-        "count": 96,
-        "fetchedAt": "2026-12-26T06:33:57.044Z",
+        "count": 97,
+        "fetchedAt": "2026-12-29T04:05:58.371Z",
         "fullName": "Eikeitsu/CertBridge",
         "repositoryId": 1306329220,
         "verified": "self"
@@ -3217,14 +3217,14 @@
     "Clear_Rubbish": {
       "content": {
         "blobs": {
-          "MODULE_DESCRIPTION.md": "f18f71ec85158e8e8368768519883c519c2d803e",
-          "module.yaml": "1784e0893fe8679fc7471ee4a07e0c5bc64a923b"
+          "MODULE_DESCRIPTION.md": "e97ea7127d5cfaf0239b68a02bb2345148c35532",
+          "module.yaml": "0f2230976c8a6088df077c9a9d817b3c03bfbbda"
         },
-        "commit": "810b0838c38dd230698d48bc6e5163f74e4069c3",
-        "fetchedAt": "2026-12-25T02:28:40.492Z",
+        "commit": "b1788915db90e8ee54cffd52037f43d7e48c4362",
+        "fetchedAt": "2026-12-29T04:05:58.371Z",
         "files": {
-          "MODULE_DESCRIPTION.md": "41a4bafca24c41f1145c0daa946fa7fe6d981a027160861075d335f967f9f2ad",
-          "module.yaml": "f276a7f9a058634f677d33cda0093b134e8a179c868cc740d96bfa65b9fd5ab3"
+          "MODULE_DESCRIPTION.md": "cb1a0073d8f6b1e6ae4cafb5880351602d73fd5b04f1e4ba7a342dfae82bd171",
+          "module.yaml": "edfb548086ac64ff642e6386d2489ac9fdcdbe2c500c54db33b739760fe0e9d0"
         },
         "manifestPath": "module.yaml",
         "ref": "main"
@@ -3232,17 +3232,47 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-25T15:20:18.371Z",
-        "lastSuccessAt": "2026-12-25T15:20:18.371Z",
+        "lastAttemptAt": "2026-12-29T04:05:58.371Z",
+        "lastSuccessAt": "2026-12-29T04:05:58.371Z",
         "message": null,
         "status": "ok"
       },
       "id": "Clear_Rubbish",
       "installationId": 179494625,
-      "maxStableVersionCode": 5008,
-      "maxVersionCode": 5008,
+      "maxStableVersionCode": 5300,
+      "maxVersionCode": 5300,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:201626e4dcb43947c0ecefc028e10871c4d33e926a19bbb3242f8aaa7c001e2f",
+            "id": 962681441,
+            "name": "Clear_Rubbish-5300-v5.3.0.zip",
+            "sha256": "201626e4dcb43947c0ecefc028e10871c4d33e926a19bbb3242f8aaa7c001e2f",
+            "size": 210186,
+            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.3.0/Clear_Rubbish-5300-v5.3.0.zip"
+          },
+          "body": "## v5.3.0\n\n### 架构瘦身与彻底去黑盒\n\n- 全面移除 7.2 MB 无源码 Termux 预编译二进制（`MainControl`、`SmartClear`、`LogClear`、`TimingClear`、`MTClear.legacy`、`libc++_shared.so`）及旧 `Service_Config` 包装脚本，消除 `DT_RUNPATH` 提权面与 `SmartClear` 高频 `dumpsys` 耗电，模块全开源可复现构建。\n- 黑名单与 MT 名单统一由原生安全引擎执行，日志轮转由引擎 `rotate-log`（`O_NOFOLLOW`）接管。\n\n### 新功能与体验提升\n\n- **可恢复安全隔离区（回收站）**：新增 `quarantine` 引擎子命令与文件页「安全回收站」卡片，支持零拷贝移入隔离区、一键还原到原路径及到期自动彻底清理。\n- **省流模式（`data_saver_mode`）**：新增 `cost=high` 规则标记与 `--data-saver` 开关，一键跳过需要大流量重新拉取的贴图、特效与离线资源缓存。\n- **空文件夹与 0 字节文件清理**：新增 `empty` 引擎子命令与文件页清理卡片，自动避开全部受保护目录。\n- **交互式目录占用钻取 & 空间趋势图**：新增 `drill` 目录逐级下钻与首页近 14 次空间占用趋势 SVG 折线图。\n- **一键加白 & 单条规则实时试跑器**：应用缓存每行新增快捷「加白」按钮；规则页新增「试跑」按钮实时预览规则命中与保护拦截情况。\n- **智能功耗与完整设置面板**：自动触发守护新增最低电量保护（`min_battery_percent`）、仅充电自动深度清理（`charge_only_deep`）、温控避让（`max_temp_c`），并将低空间触发与熄屏开关解耦；设置页补齐间隔/每天定时切换、全部策略下拉与系统维护工具（`trim-caches`、`fstrim`、一键配置备份、环境诊断）。\n- **规则库安全扩充**：新增 B 站、小红书、微博、支付宝、网易云/QQ 音乐试听缓存、京东、拼多多等安全深度规则。\n\n### 关键安全与可靠性修复\n\n- 修复 `deep_paths.conf:121` 错用 `|` 导致 `pkg=com.taobao.taobao` 静默丢失、误删全机 Split APK 的严重漏洞。\n- 修复 `autopurge_scan.c` 中 `lists_load()` `/sdcard` 与 `/storage/emulated/0` 偏移越界读、路径词法规范化不一致导致的保护/白名单绕过、常规文件忽略 `age=N`、`TIER_SPECIAL` 跳过白名单、`size_dir_fd`/`clear_dir_fd` 深度超限 FD 泄漏、`cmd_cache()` 未初始化读与整数溢出、`expand_and_scan()` 通配错误、`cmd_duplicates()` 统计时序错误及 `cmd_appsize()` 预算错误。\n- 修复 `autopurge_ctl.sh` 在 Android `mksh` 下规则净化失效、`awk -v` 注入 `module.prop`、锁抢占与状态竞态；修复 `auto_trigger.sh` `EXIT` trap `kill 0` 误杀进程组；修复 `Timing_Settings.sh` 缺少 `cron.update` 热重载；修复 `update-binary` `umask 000`；收敛默认 `黑名单.conf` 与 `MT.conf`。\n- 修复 WebUI `it.risk` 属性注入并增加 CSP、修复 `STATE.status` 确认框误报、定时日志路径错位、清空第二次定时回弹、规则页签切换竞态及 `ui-effects.js` 动画死代码。\n- 新增 `tests/rules_lint.py` 静态规则门禁，修复 `validate.yml` `$.txt` 假通过测试与 `publish-release.yml` 分支约束。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
+          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.3.0",
+          "immutable": true,
+          "name": "v5.3.0",
+          "prerelease": false,
+          "prop": {
+            "author": "liancan",
+            "description": "KernelSU Root cleanup module: one-tap & tiered cache cleaning, recoverable quarantine, storage drill-down, smart power/thermal scheduling and WebUI",
+            "id": "Clear_Rubbish",
+            "name": "AutoPurge Pro",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
+            "version": "v5.3.0",
+            "versionCode": "5300"
+          },
+          "publishedAt": "2026-12-29T04:05:28Z",
+          "releaseId": 501845050,
+          "tag": "v5.3.0",
+          "tagCommit": "b1788915db90e8ee54cffd52037f43d7e48c4362",
+          "version": "v5.3.0",
+          "versionCode": 5300
+        },
         {
           "asset": {
             "digest": "sha256:d18921fb892b7a62ce6e6fc18b19958c46b32d5a58d3ed53140fd578d09a4dce",
@@ -3511,35 +3541,6 @@
           "tagCommit": "028fb483be91e639f2e1620b3f9c97fa3daaedfe",
           "version": "v4.5.4",
           "versionCode": 454
-        },
-        {
-          "asset": {
-            "digest": "sha256:112c4247944126b1c0d99e9c2d3a8176ae2e6ab422dc7c05e38f9abb3bf0dc96",
-            "id": 828817980,
-            "name": "Clear_Rubbish-453-4.5.3.zip",
-            "sha256": "112c4247944126b1c0d99e9c2d3a8176ae2e6ab422dc7c05e38f9abb3bf0dc96",
-            "size": 3798069,
-            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v4.5.3/Clear_Rubbish-453-4.5.3.zip"
-          },
-          "body": "# AutoPurge Pro v4.5.3\n\n这一版修的是「点完没反应」和「数字全是 0」。\n\n## 修正\n\n**概览统计永远是 0**\n\n`status` 的统计数字在 `stats` 对象里，前端却从顶层读 `total_files`，取到的一直是 undefined，渲染成 0。现在改成读 `stats.*`，累计文件、目录、释放空间、上次清理时间都能正常显示。\n\n**界面卡顿与卡死**\n\n三个原因叠一起：\n\n1. 所有后台命令走一条串行队列，一条慢命令会把后面的操作全部堵住\n2. 清理操作同步等待，最长要等 5 分钟\n3. 搜索框每按一个键就全量重绘列表\n\n改法：\n\n- 去掉串行队列，命令并发执行\n- 立即清理也改成后台任务，点完立刻返回，轮询结果后自动刷新\n- 搜索输入加 220ms 防抖\n- 概览刷新加 3 秒节流\n- 命令超时从 180s / 120s 收敛到 90s / 45s\n\n实测所有命令响应时间：\n\n```\nstatus            949ms\nscan apps         111ms\nscan cache        177ms\nscan system       168ms\nscan corpse       134ms\nscan storage      279ms\n```\n\n**下次执行时间永远是 0**\n\n`next_run_epoch` 只在间隔模式下计算，每天模式直接置 0，设置页一直显示「尚未计算」。设备上的 `date` 是 toybox，不支持 `-d`，改成手动求当天零点再加偏移。\n\n**第二个执行时间不生效**\n\n配置里一直有 `Set_Time2`，状态接口也返回了 `t2`，但定时脚本从没读过它，crontab 只写一条。现在支持两个时间点：\n\n```\n0 0 * * *   Main.sh\n0 12 * * *  Main.sh\n```\n\n设置页也加了「第二次」输入框，留空就是每天一次。\n\n**清理后列表刷新**\n\n原来固定等 3.5 秒就重扫，清理没跑完时会读到中间状态。现在轮询结果文件，确认后台任务结束再刷新。\n\n## 安装\n\n下载 `Clear_Rubbish-453-4.5.3.zip`，在 KernelSU / APatch / Magisk 里本地安装。\n\n升级不覆盖已有配置。\n",
-          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v4.5.3",
-          "immutable": true,
-          "name": "AutoPurge Pro v4.5.3 · 修复全零统计与界面卡顿",
-          "prerelease": false,
-          "prop": {
-            "author": "liancan",
-            "description": "Android Root cleanup, file organization and scheduled maintenance with WebUI",
-            "id": "Clear_Rubbish",
-            "name": "AutoPurge Pro",
-            "version": "v4.5.3",
-            "versionCode": "453"
-          },
-          "publishedAt": "2026-12-03T20:04:00Z",
-          "releaseId": 468279459,
-          "tag": "v4.5.3",
-          "tagCommit": "529d3ac5cbec6d674d51bdd70db75296cd0250c3",
-          "version": "v4.5.3",
-          "versionCode": 453
         }
       ],
       "repositoryId": 1442603685,
@@ -3643,37 +3644,41 @@
         "497434014": {
           "checkedAt": "2026-12-25T15:05:31.866Z",
           "ok": true
+        },
+        "501845050": {
+          "checkedAt": "2026-12-29T04:05:58.371Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:d18921fb892b7a62ce6e6fc18b19958c46b32d5a58d3ed53140fd578d09a4dce",
-          "id": 941206986,
-          "name": "Clear_Rubbish-5008-v5.1.2.zip",
-          "sha256": "d18921fb892b7a62ce6e6fc18b19958c46b32d5a58d3ed53140fd578d09a4dce",
-          "size": 3607838,
-          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.1.2/Clear_Rubbish-5008-v5.1.2.zip"
+          "digest": "sha256:201626e4dcb43947c0ecefc028e10871c4d33e926a19bbb3242f8aaa7c001e2f",
+          "id": 962681441,
+          "name": "Clear_Rubbish-5300-v5.3.0.zip",
+          "sha256": "201626e4dcb43947c0ecefc028e10871c4d33e926a19bbb3242f8aaa7c001e2f",
+          "size": 210186,
+          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.3.0/Clear_Rubbish-5300-v5.3.0.zip"
         },
-        "body": "## v5.1.2\n\n### 安全加固与引擎修复\n\n- 修复 `autopurge_scan clean` 命令未加载应用清单导致 `--skip-running` 永远不生效的问题。\n- 目录递归清理新增跨设备（`st_dev`）挂载点检测，防止清空目录内挂载的其他文件系统。\n- 共享存储手动删除的保护检查改为按路径段匹配，并扩展至 `DCIM`、`Pictures`、`Movies`、`Documents`、`Android`、`Music`、`Recordings`、`Download`、`Tencent`。\n- 应用私有数据库保护补充 `nt_db` 目录段；更新 `code_cache` 相关注释与实际分档口径一致。\n\n### 规则库收敛\n\n- 为应用升级安装包规则（`files/upgrade`、`files/update`、`files/download/*.apk`、`files/apk/*.apk`）增加 `age=1` 限制，避免应用运行或下载更新时被中断。\n- 收窄过宽的日志与崩溃通配规则（移除 `*logs`、`*crash*`，改为显式目录名），避免误命中 `catalogs`、`blogs` 等目录。\n- 将 Telegram 媒体与文件目录（Images / Video / Video Notes / Audio / Files）从深度清理移至「专项清理」，需用户手动勾选。\n- 移除系统规则表中永不命中的无效规则 `/storage/emulated/0/huawei/.*log`，并统一 `[protected]` 中 QQ 保护路径。\n\n### 界面与脚本可靠性\n\n- 一键清理增加执行前确认弹窗，展示当前档位（是否含深度清理）及预览类别与大小。\n- 修正卸载残留确认弹窗文案，与实际「连同目录本身一并删除」的行为保持一致，并注明不可撤销。\n- 系统垃圾、卸载残留、大文件删除按钮统一改为危险样式（红色），更新设置页说明文案。\n- `autopurge_ctl.sh` 接入 `log_purge_size` 配置用于日志轮转，收紧未知 `scan` 子命令透传，增强 `Cleanup_summary.json` 校验，移除未赋值变量 `fileorg`。\n- `auto_trigger.sh` 新增目录锁防止重复拉起守护进程，`stop_daemon` 超时补 `kill -9`，低空间触发改为仅在熄屏/待机状态独立检查，并记录执行日志与 1 MB 轮转。\n- `interval_daemon.sh` 对无效间隔配置降低重试与日志写入频率。\n- 仓库新增 `.gitattributes` 统一 LF 换行符。\n\n### 安装与升级\n\n从 GitHub Release 或 KernelSU 模块仓库更新。模块 ID 保持为 `Clear_Rubbish`。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)",
-        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.1.2",
+        "body": "## v5.3.0\n\n### 架构瘦身与彻底去黑盒\n\n- 全面移除 7.2 MB 无源码 Termux 预编译二进制（`MainControl`、`SmartClear`、`LogClear`、`TimingClear`、`MTClear.legacy`、`libc++_shared.so`）及旧 `Service_Config` 包装脚本，消除 `DT_RUNPATH` 提权面与 `SmartClear` 高频 `dumpsys` 耗电，模块全开源可复现构建。\n- 黑名单与 MT 名单统一由原生安全引擎执行，日志轮转由引擎 `rotate-log`（`O_NOFOLLOW`）接管。\n\n### 新功能与体验提升\n\n- **可恢复安全隔离区（回收站）**：新增 `quarantine` 引擎子命令与文件页「安全回收站」卡片，支持零拷贝移入隔离区、一键还原到原路径及到期自动彻底清理。\n- **省流模式（`data_saver_mode`）**：新增 `cost=high` 规则标记与 `--data-saver` 开关，一键跳过需要大流量重新拉取的贴图、特效与离线资源缓存。\n- **空文件夹与 0 字节文件清理**：新增 `empty` 引擎子命令与文件页清理卡片，自动避开全部受保护目录。\n- **交互式目录占用钻取 & 空间趋势图**：新增 `drill` 目录逐级下钻与首页近 14 次空间占用趋势 SVG 折线图。\n- **一键加白 & 单条规则实时试跑器**：应用缓存每行新增快捷「加白」按钮；规则页新增「试跑」按钮实时预览规则命中与保护拦截情况。\n- **智能功耗与完整设置面板**：自动触发守护新增最低电量保护（`min_battery_percent`）、仅充电自动深度清理（`charge_only_deep`）、温控避让（`max_temp_c`），并将低空间触发与熄屏开关解耦；设置页补齐间隔/每天定时切换、全部策略下拉与系统维护工具（`trim-caches`、`fstrim`、一键配置备份、环境诊断）。\n- **规则库安全扩充**：新增 B 站、小红书、微博、支付宝、网易云/QQ 音乐试听缓存、京东、拼多多等安全深度规则。\n\n### 关键安全与可靠性修复\n\n- 修复 `deep_paths.conf:121` 错用 `|` 导致 `pkg=com.taobao.taobao` 静默丢失、误删全机 Split APK 的严重漏洞。\n- 修复 `autopurge_scan.c` 中 `lists_load()` `/sdcard` 与 `/storage/emulated/0` 偏移越界读、路径词法规范化不一致导致的保护/白名单绕过、常规文件忽略 `age=N`、`TIER_SPECIAL` 跳过白名单、`size_dir_fd`/`clear_dir_fd` 深度超限 FD 泄漏、`cmd_cache()` 未初始化读与整数溢出、`expand_and_scan()` 通配错误、`cmd_duplicates()` 统计时序错误及 `cmd_appsize()` 预算错误。\n- 修复 `autopurge_ctl.sh` 在 Android `mksh` 下规则净化失效、`awk -v` 注入 `module.prop`、锁抢占与状态竞态；修复 `auto_trigger.sh` `EXIT` trap `kill 0` 误杀进程组；修复 `Timing_Settings.sh` 缺少 `cron.update` 热重载；修复 `update-binary` `umask 000`；收敛默认 `黑名单.conf` 与 `MT.conf`。\n- 修复 WebUI `it.risk` 属性注入并增加 CSP、修复 `STATE.status` 确认框误报、定时日志路径错位、清空第二次定时回弹、规则页签切换竞态及 `ui-effects.js` 动画死代码。\n- 新增 `tests/rules_lint.py` 静态规则门禁，修复 `validate.yml` `$.txt` 假通过测试与 `publish-release.yml` 分支约束。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
+        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.3.0",
         "immutable": true,
-        "name": "v5.1.2",
+        "name": "v5.3.0",
         "prerelease": false,
         "prop": {
           "author": "liancan",
-          "description": "KernelSU Root cleanup module: one-tap and tiered cache cleaning, list preview, automatic cleaning and storage analysis, managed in a WebUI",
+          "description": "KernelSU Root cleanup module: one-tap & tiered cache cleaning, recoverable quarantine, storage drill-down, smart power/thermal scheduling and WebUI",
           "id": "Clear_Rubbish",
           "name": "AutoPurge Pro",
           "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
-          "version": "v5.1.2",
-          "versionCode": "5008"
+          "version": "v5.3.0",
+          "versionCode": "5300"
         },
-        "publishedAt": "2026-12-25T15:05:06Z",
-        "releaseId": 497434014,
-        "tag": "v5.1.2",
-        "tagCommit": "c8e03a756f2ff36edf7efec981df68d3f98cf03e",
-        "version": "v5.1.2",
-        "versionCode": 5008
+        "publishedAt": "2026-12-29T04:05:28Z",
+        "releaseId": 501845050,
+        "tag": "v5.3.0",
+        "tagCommit": "b1788915db90e8ee54cffd52037f43d7e48c4362",
+        "version": "v5.3.0",
+        "versionCode": 5300
       },
       "stars": {
         "count": 48,
@@ -7273,8 +7278,8 @@
         "versionCode": 17
       },
       "stars": {
-        "count": 58,
-        "fetchedAt": "2026-12-28T03:18:25.518Z",
+        "count": 60,
+        "fetchedAt": "2026-12-29T04:05:58.371Z",
         "fullName": "LimpidMo/SvcHub",
         "repositoryId": 1353509468,
         "verified": "self"
@@ -14042,8 +14047,8 @@
         "versionCode": 603000999
       },
       "stars": {
-        "count": 2015,
-        "fetchedAt": "2026-12-28T03:18:25.518Z",
+        "count": 2019,
+        "fetchedAt": "2026-12-29T04:05:58.371Z",
         "fullName": "Hybrid-Mount/meta-hybrid_mount",
         "repositoryId": 1103029590,
         "verified": "self"
@@ -15454,8 +15459,8 @@
         "versionCode": 17
       },
       "stars": {
-        "count": 71,
-        "fetchedAt": "2026-12-13T11:41:18.596Z",
+        "count": 70,
+        "fetchedAt": "2026-12-29T04:05:58.371Z",
         "fullName": "NativeStar/KernelSUGrantToast",
         "repositoryId": 1205795668,
         "verified": "self"
@@ -18933,8 +18938,8 @@
         "versionCode": 1346
       },
       "stars": {
-        "count": 1616,
-        "fetchedAt": "2026-12-28T03:47:56.344Z",
+        "count": 1624,
+        "fetchedAt": "2026-12-29T04:05:58.371Z",
         "fullName": "NetProxy-Project/NetProxy",
         "repositoryId": 981411467,
         "requested": "NetProxy-Project/NetProxy",
@@ -20185,8 +20190,8 @@
         "versionCode": 4100
       },
       "stars": {
-        "count": 4384,
-        "fetchedAt": "2026-12-28T03:18:25.518Z",
+        "count": 4383,
+        "fetchedAt": "2026-12-29T04:05:58.371Z",
         "fullName": "KOWX712/PlayIntegrityFix",
         "repositoryId": 908441330,
         "verified": "self"
@@ -21328,8 +21333,8 @@
         "versionCode": 1799958083
       },
       "stars": {
-        "count": 141,
-        "fetchedAt": "2026-12-28T03:18:25.518Z",
+        "count": 142,
+        "fetchedAt": "2026-12-29T04:05:58.371Z",
         "fullName": "Najip/RKP-Mfr-Auto-Match",
         "repositoryId": 1473831144,
         "verified": "self"
@@ -24531,8 +24536,8 @@
         "versionCode": 103000
       },
       "stars": {
-        "count": 147,
-        "fetchedAt": "2026-12-27T21:46:21.031Z",
+        "count": 148,
+        "fetchedAt": "2026-12-29T04:05:58.371Z",
         "fullName": "VD171/VD-Backup",
         "repositoryId": 1444762742,
         "verified": "self"
