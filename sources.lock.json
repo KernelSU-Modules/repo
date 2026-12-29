@@ -11685,14 +11685,14 @@
     "deadhand": {
       "content": {
         "blobs": {
-          "README.md": "378af7309d9693e23da6ae057affa9eab8076a3e",
+          "README.md": "a00bef0f60ae0aff077bce531a5d50e02fa3d96f",
           "assets/icon.png": "27c9daab529798001bf32588571dcdf03cae9472",
           "module.yaml": "3a690da10a3013721dd08b80ad9f775f1f95561c"
         },
-        "commit": "820899bb5bdacad88cdd9e25164c8e17e040c31c",
-        "fetchedAt": "2026-12-10T12:24:55.971Z",
+        "commit": "fad8ae96ecc291e6a1951640ddff2834996a31fd",
+        "fetchedAt": "2026-12-29T05:33:26.532Z",
         "files": {
-          "README.md": "ea8818193f03b8f2d60a0fedb53697f380c5af27d7d1f4f167c7003fe94cd6f9",
+          "README.md": "75def1688641a68b5be4be0f962bc1f3f7c950b9b9510a92cc0e6976ee3d6a69",
           "assets/icon.png": "46c774f6a23ecf2828b78ff90745c7a9bf877ee87d609d36994301b54ade50ad",
           "module.yaml": "1f7da83c4fb7ae99133337feb828545c197121dd59c3907eae53ba05c4d1067b"
         },
@@ -11702,17 +11702,49 @@
       "fullName": "VD171/deadhand",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T15:30:13.507Z",
-        "lastSuccessAt": "2026-12-28T15:30:13.507Z",
+        "lastAttemptAt": "2026-12-29T05:33:26.532Z",
+        "lastSuccessAt": "2026-12-29T05:33:26.532Z",
         "message": null,
         "status": "ok"
       },
       "id": "deadhand",
       "installationId": 186637840,
-      "maxStableVersionCode": 6,
-      "maxVersionCode": 6,
+      "maxStableVersionCode": 7,
+      "maxVersionCode": 7,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:08354095231488ef26777e8aceccef8d32e57b7122aaad5683ea3542879d2cca",
+            "id": 963049944,
+            "name": "deadhand-v0.3.4.zip",
+            "sha256": "08354095231488ef26777e8aceccef8d32e57b7122aaad5683ea3542879d2cca",
+            "size": 108455,
+            "url": "https://github.com/VD171/deadhand/releases/download/v0.3.4/deadhand-v0.3.4.zip"
+          },
+          "body": "<!--\n  ======================================================================\n   DEADHAND  ::  panic wipe\n   Crypto-shred of the FBE keys + factory reset on a configurable key-hold gesture. Ships DISARMED and in DRY_RUN.\n\n   Copyright (C) 2026  VD171\n   SPDX-License-Identifier: MIT\n\n   Fork of nedorazrab0/abootloop (MIT). Free software under the MIT license;\n   see LICENSE. NO WARRANTY: use is entirely at your own risk.\n\n   Site           : https://vd171.ru\n   Site           : https://vd.priv8.ru\n   Site           : https://vd171.github.io/VD-Modules/\n   Source         : https://github.com/VD171/deadhand\n   GitHub         : @VD171 https://github.com/VD171\n   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/\n   Telegram       : @VD_Priv8 https://t.me/VD_Priv8\n   Channel        : @Priv8_VD https://t.me/Priv8_VD\n   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721\n   E-mail         : vd.priv8@pm.me\n  ======================================================================\n-->\n\n## v0.3.4\n\n**Update now if you use live mode (`DRY_RUN=0`).** In earlier versions the wipe\ncould fire with the keys already released.\n\n- fix(trigger): two short taps, or one very quick tap, could wipe the device.\n  Key events of a cancelled hold stayed queued and were read later as if they\n  were current. The module now asks the kernel whether both keys are down: when\n  the window opens, every second and when it closes.\n- fix(config): only an exact `DRY_RUN=0` goes live. An empty value, a typo, a\n  missing line or a file saved with Windows line endings used to count as live.\n- fix(service): an armed module could stay inactive after a reboot, when the\n  saved process number belonged to another process.\n- fix(config): `HOLD_SECONDS` accepts leading zeros, and its minimum is 3.\n- fix(action): shows the state read back from the file, and says so when it\n  could not arm or disarm.\n- fix(install): an update keeps your config and now tells whether it is armed.\n- fix(recovery): leftovers of an older recovery command are cleared.\n\n## v0.3.3\n\n- fix(trigger): a completed hold was always read as cancelled when the module\n  ran under the BusyBox shell of the root manager, so the wipe never fired. The\n  gate now accepts the BusyBox exit code too, and only when the clock confirms\n  that the whole window went by.\n- fix(wipe fallback): the recovery command is written whole on Android 11.\n- The config, log and state files are no longer writable by other users.\n- The temporary file of the hold check lives in the module's own state folder.\n- Polished translations and native section headings in the READMEs.\n\n## v0.3.2\n\n- fix(trigger): the hold-window gate now fires only on positive proof of a\n  full, uninterrupted hold, failing safe on any ambiguity.\n- Adds a catalog icon and the VD-Modules catalog to the contact chain, and\n  lands the See-also, banner and separator polish of the standardization pass.\n- No change to the crypto-shred or factory-reset logic.\n\n## v0.3.1\n\n- Fleet standardization pass: 21-language READMEs with a language switcher, a\n  full top banner and a See-also section, the canonical contact banner, and the\n  full contact-chain banner on every source file.\n- Release asset renamed to `deadhand-<version>.zip`.\n- No change to the wipe logic.\n\n## v0.3.0\n\n- **Trigger changed to a hold-combo: HOLD Volume-Down + Volume-Up together for\n  HOLD_SECONDS (default 5s).** Release either key before the time is up to\n  cancel. A sustained two-button hold is far harder to hit by accident than a\n  tap count, and the hold itself is the change-your-mind window.\n- Detection now tracks the pressed state of both keys and measures the hold with\n  a `timeout getevent` clock (no events flow during a static hold, so a plain\n  event loop cannot time it). A release event within the window cancels.\n- Config: `WINDOW_MS`/`DEBOUNCE_MS`/`ABORT_SECONDS` replaced by `HOLD_SECONDS`.\n  Existing installs keep their config. `HOLD_SECONDS` defaults to 5 if absent.\n\n## v0.2.0\n\n- Trigger changed from Power to Volume-Down (VOL-) 4x. On Android 12+ rapid\n  Power presses are grabbed by the OS Emergency SOS feature, so Power is\n  unreliable and unsafe as a trigger. Detection reads all input nodes instead of\n  guessing one.\n\n## v0.1.0\n\n- First release of deadhand (fork of nedorazrab0/abootloop).\n- Trigger: 4x Power presses (rapid) within a configurable window.\n- Action: crypto-shred of the FBE/metadata/keystore keys + factory reset via BCB (recovery).\n- Safety rails: ships DISARMED (ARMED=0) and in SIMULATION (DRY_RUN=1);\n  abort window, debounce, single-instance daemon.\n- Action button arms/disarms and shows state + log.\n",
+          "htmlUrl": "https://github.com/VD171/deadhand/releases/tag/v0.3.4",
+          "immutable": true,
+          "name": null,
+          "prerelease": false,
+          "prop": {
+            "author": "VD171 (fork of nedorazrab0/abootloop)",
+            "changelog": "https://raw.githubusercontent.com/VD171/deadhand/main/CHANGELOG.md",
+            "description": "[!] CATASTROPHIC AND IRREVERSIBLE. A configurable key-hold gesture wipes the device: crypto-shred of the FBE keys + factory reset. Ships DISARMED and in DRY_RUN (simulation only). Action button = arm/disarm. READ THE README FIRST.",
+            "id": "deadhand",
+            "name": "deadhand (panic wipe)",
+            "updateJson": "https://raw.githubusercontent.com/VD171/deadhand/main/update.json",
+            "version": "v0.3.4",
+            "versionCode": "7",
+            "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.4/deadhand-v0.3.4.zip"
+          },
+          "publishedAt": "2026-12-29T05:32:58Z",
+          "releaseId": 501916436,
+          "tag": "v0.3.4",
+          "tagCommit": "d50b7dd7709572b879a2bacce7aeff13fc294abd",
+          "version": "v0.3.4",
+          "versionCode": 7
+        },
         {
           "asset": {
             "digest": "sha256:b2eeddf33eb0de6d0340265ea977a227147afd183e3f3f14d958e1aca0084880",
@@ -11841,19 +11873,23 @@
         "501072775": {
           "checkedAt": "2026-12-28T15:30:13.507Z",
           "ok": true
+        },
+        "501916436": {
+          "checkedAt": "2026-12-29T05:33:26.532Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:b2eeddf33eb0de6d0340265ea977a227147afd183e3f3f14d958e1aca0084880",
-          "id": 959270467,
-          "name": "deadhand-v0.3.3.zip",
-          "sha256": "b2eeddf33eb0de6d0340265ea977a227147afd183e3f3f14d958e1aca0084880",
-          "size": 107604,
-          "url": "https://github.com/VD171/deadhand/releases/download/v0.3.3/deadhand-v0.3.3.zip"
+          "digest": "sha256:08354095231488ef26777e8aceccef8d32e57b7122aaad5683ea3542879d2cca",
+          "id": 963049944,
+          "name": "deadhand-v0.3.4.zip",
+          "sha256": "08354095231488ef26777e8aceccef8d32e57b7122aaad5683ea3542879d2cca",
+          "size": 108455,
+          "url": "https://github.com/VD171/deadhand/releases/download/v0.3.4/deadhand-v0.3.4.zip"
         },
-        "body": "<!--\n  ======================================================================\n   DEADHAND  ::  panic wipe\n   Crypto-shred of the FBE keys + factory reset on a configurable key-hold gesture. Ships DISARMED and in DRY_RUN.\n\n   Copyright (C) 2026  VD171\n   SPDX-License-Identifier: MIT\n\n   Fork of nedorazrab0/abootloop (MIT). Free software under the MIT license;\n   see LICENSE. NO WARRANTY: use is entirely at your own risk.\n\n   Site           : https://vd171.ru\n   Site           : https://vd.priv8.ru\n   Site           : https://vd171.github.io/VD-Modules/\n   Source         : https://github.com/VD171/deadhand\n   GitHub         : @VD171 https://github.com/VD171\n   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/\n   Telegram       : @VD_Priv8 https://t.me/VD_Priv8\n   Channel        : @Priv8_VD https://t.me/Priv8_VD\n   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721\n   E-mail         : vd.priv8@pm.me\n  ======================================================================\n-->\n\n## v0.3.3\n\n- fix(trigger): a completed hold was always read as cancelled when the module\n  ran under the BusyBox shell of the root manager, so the wipe never fired. The\n  gate now accepts the BusyBox exit code too, and only when the clock confirms\n  that the whole window went by.\n- fix(wipe fallback): the recovery command is written whole on Android 11.\n- The config, log and state files are no longer writable by other users.\n- The temporary file of the hold check lives in the module's own state folder.\n- Polished translations and native section headings in the READMEs.\n\n## v0.3.2\n\n- fix(trigger): the hold-window gate now fires only on positive proof of a\n  full, uninterrupted hold, failing safe on any ambiguity.\n- Adds a catalog icon and the VD-Modules catalog to the contact chain, and\n  lands the See-also, banner and separator polish of the standardization pass.\n- No change to the crypto-shred or factory-reset logic.\n\n## v0.3.1\n\n- Fleet standardization pass: 21-language READMEs with a language switcher, a\n  full top banner and a See-also section, the canonical contact banner, and the\n  full contact-chain banner on every source file.\n- Release asset renamed to `deadhand-<version>.zip`.\n- No change to the wipe logic.\n\n## v0.3.0\n\n- **Trigger changed to a hold-combo: HOLD Volume-Down + Volume-Up together for\n  HOLD_SECONDS (default 5s).** Release either key before the time is up to\n  cancel. A sustained two-button hold is far harder to hit by accident than a\n  tap count, and the hold itself is the change-your-mind window.\n- Detection now tracks the pressed state of both keys and measures the hold with\n  a `timeout getevent` clock (no events flow during a static hold, so a plain\n  event loop cannot time it). A release event within the window cancels.\n- Config: `WINDOW_MS`/`DEBOUNCE_MS`/`ABORT_SECONDS` replaced by `HOLD_SECONDS`.\n  Existing installs keep their config. `HOLD_SECONDS` defaults to 5 if absent.\n\n## v0.2.0\n\n- Trigger changed from Power to Volume-Down (VOL-) 4x. On Android 12+ rapid\n  Power presses are grabbed by the OS Emergency SOS feature, so Power is\n  unreliable and unsafe as a trigger. Detection reads all input nodes instead of\n  guessing one.\n\n## v0.1.0\n\n- First release of deadhand (fork of nedorazrab0/abootloop).\n- Trigger: 4x Power presses (rapid) within a configurable window.\n- Action: crypto-shred of the FBE/metadata/keystore keys + factory reset via BCB (recovery).\n- Safety rails: ships DISARMED (ARMED=0) and in SIMULATION (DRY_RUN=1);\n  abort window, debounce, single-instance daemon.\n- Action button arms/disarms and shows state + log.\n",
-        "htmlUrl": "https://github.com/VD171/deadhand/releases/tag/v0.3.3",
+        "body": "<!--\n  ======================================================================\n   DEADHAND  ::  panic wipe\n   Crypto-shred of the FBE keys + factory reset on a configurable key-hold gesture. Ships DISARMED and in DRY_RUN.\n\n   Copyright (C) 2026  VD171\n   SPDX-License-Identifier: MIT\n\n   Fork of nedorazrab0/abootloop (MIT). Free software under the MIT license;\n   see LICENSE. NO WARRANTY: use is entirely at your own risk.\n\n   Site           : https://vd171.ru\n   Site           : https://vd.priv8.ru\n   Site           : https://vd171.github.io/VD-Modules/\n   Source         : https://github.com/VD171/deadhand\n   GitHub         : @VD171 https://github.com/VD171\n   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/\n   Telegram       : @VD_Priv8 https://t.me/VD_Priv8\n   Channel        : @Priv8_VD https://t.me/Priv8_VD\n   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721\n   E-mail         : vd.priv8@pm.me\n  ======================================================================\n-->\n\n## v0.3.4\n\n**Update now if you use live mode (`DRY_RUN=0`).** In earlier versions the wipe\ncould fire with the keys already released.\n\n- fix(trigger): two short taps, or one very quick tap, could wipe the device.\n  Key events of a cancelled hold stayed queued and were read later as if they\n  were current. The module now asks the kernel whether both keys are down: when\n  the window opens, every second and when it closes.\n- fix(config): only an exact `DRY_RUN=0` goes live. An empty value, a typo, a\n  missing line or a file saved with Windows line endings used to count as live.\n- fix(service): an armed module could stay inactive after a reboot, when the\n  saved process number belonged to another process.\n- fix(config): `HOLD_SECONDS` accepts leading zeros, and its minimum is 3.\n- fix(action): shows the state read back from the file, and says so when it\n  could not arm or disarm.\n- fix(install): an update keeps your config and now tells whether it is armed.\n- fix(recovery): leftovers of an older recovery command are cleared.\n\n## v0.3.3\n\n- fix(trigger): a completed hold was always read as cancelled when the module\n  ran under the BusyBox shell of the root manager, so the wipe never fired. The\n  gate now accepts the BusyBox exit code too, and only when the clock confirms\n  that the whole window went by.\n- fix(wipe fallback): the recovery command is written whole on Android 11.\n- The config, log and state files are no longer writable by other users.\n- The temporary file of the hold check lives in the module's own state folder.\n- Polished translations and native section headings in the READMEs.\n\n## v0.3.2\n\n- fix(trigger): the hold-window gate now fires only on positive proof of a\n  full, uninterrupted hold, failing safe on any ambiguity.\n- Adds a catalog icon and the VD-Modules catalog to the contact chain, and\n  lands the See-also, banner and separator polish of the standardization pass.\n- No change to the crypto-shred or factory-reset logic.\n\n## v0.3.1\n\n- Fleet standardization pass: 21-language READMEs with a language switcher, a\n  full top banner and a See-also section, the canonical contact banner, and the\n  full contact-chain banner on every source file.\n- Release asset renamed to `deadhand-<version>.zip`.\n- No change to the wipe logic.\n\n## v0.3.0\n\n- **Trigger changed to a hold-combo: HOLD Volume-Down + Volume-Up together for\n  HOLD_SECONDS (default 5s).** Release either key before the time is up to\n  cancel. A sustained two-button hold is far harder to hit by accident than a\n  tap count, and the hold itself is the change-your-mind window.\n- Detection now tracks the pressed state of both keys and measures the hold with\n  a `timeout getevent` clock (no events flow during a static hold, so a plain\n  event loop cannot time it). A release event within the window cancels.\n- Config: `WINDOW_MS`/`DEBOUNCE_MS`/`ABORT_SECONDS` replaced by `HOLD_SECONDS`.\n  Existing installs keep their config. `HOLD_SECONDS` defaults to 5 if absent.\n\n## v0.2.0\n\n- Trigger changed from Power to Volume-Down (VOL-) 4x. On Android 12+ rapid\n  Power presses are grabbed by the OS Emergency SOS feature, so Power is\n  unreliable and unsafe as a trigger. Detection reads all input nodes instead of\n  guessing one.\n\n## v0.1.0\n\n- First release of deadhand (fork of nedorazrab0/abootloop).\n- Trigger: 4x Power presses (rapid) within a configurable window.\n- Action: crypto-shred of the FBE/metadata/keystore keys + factory reset via BCB (recovery).\n- Safety rails: ships DISARMED (ARMED=0) and in SIMULATION (DRY_RUN=1);\n  abort window, debounce, single-instance daemon.\n- Action button arms/disarms and shows state + log.\n",
+        "htmlUrl": "https://github.com/VD171/deadhand/releases/tag/v0.3.4",
         "immutable": true,
         "name": null,
         "prerelease": false,
@@ -11864,16 +11900,16 @@
           "id": "deadhand",
           "name": "deadhand (panic wipe)",
           "updateJson": "https://raw.githubusercontent.com/VD171/deadhand/main/update.json",
-          "version": "v0.3.3",
-          "versionCode": "6",
-          "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.3/deadhand-v0.3.3.zip"
+          "version": "v0.3.4",
+          "versionCode": "7",
+          "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.4/deadhand-v0.3.4.zip"
         },
-        "publishedAt": "2026-12-28T15:29:48Z",
-        "releaseId": 501072775,
-        "tag": "v0.3.3",
-        "tagCommit": "31c1f4c0a2f12554af69550ee0ce03ebdc9ecd74",
-        "version": "v0.3.3",
-        "versionCode": 6
+        "publishedAt": "2026-12-29T05:32:58Z",
+        "releaseId": 501916436,
+        "tag": "v0.3.4",
+        "tagCommit": "d50b7dd7709572b879a2bacce7aeff13fc294abd",
+        "version": "v0.3.4",
+        "versionCode": 7
       },
       "stars": {
         "count": 16,
