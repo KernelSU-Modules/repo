@@ -4998,14 +4998,16 @@
     "MagicNet": {
       "content": {
         "blobs": {
-          "README.md": "96156c5be7856fdbaea0c5d5f385aeb103f943f9",
+          "README.md": "5e3af0e5ddbd3f5d9286b6cd559c029473ea8505",
+          "docs/images/jtti-banner.png": "aa87cca32fe2b9845148db7a609a5b19f6841003",
           "icon.png": "926257fcbd9316dcfe7844695071347395680fdb",
           "module.yaml": "f465bff455fc03751f2fff8d8f00b082127c0d5d"
         },
-        "commit": "4ad3d3949391334e284c9bd56e63dead4a40032f",
-        "fetchedAt": "2026-12-28T23:08:56.211Z",
+        "commit": "a9700015dec188088af1416396ac51b39e9b211e",
+        "fetchedAt": "2026-12-29T05:11:40.526Z",
         "files": {
-          "README.md": "cef043c39aeae6192a5dd5deaa4b258a592505a8349c1b3c3868bd1b5f716e02",
+          "README.md": "7505508176fc184d3180676d3836f3057cb37c987b8ecc53bdeeed05393de463",
+          "docs/images/jtti-banner.png": "b7b3b20af155b58ccb38db38fe4285694f6c1dca27e4ee47fd2e7c7bec904a5a",
           "icon.png": "3c34d4d23d484c3b39b56cec30a58911cb3cb01c090fb054883aa3b0dea6bf1e",
           "module.yaml": "5f9e544c585e35d408fc6484cbe95e0d74faaf923f1cb8cb2fa322da48177a48"
         },
@@ -5015,8 +5017,8 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T23:08:56.211Z",
-        "lastSuccessAt": "2026-12-28T23:08:56.211Z",
+        "lastAttemptAt": "2026-12-29T05:11:40.526Z",
+        "lastSuccessAt": "2026-12-29T05:11:40.526Z",
         "message": null,
         "status": "ok"
       },
@@ -7407,8 +7409,8 @@
         "versionCode": 31
       },
       "stars": {
-        "count": 31,
-        "fetchedAt": "2026-12-26T02:37:59.815Z",
+        "count": 30,
+        "fetchedAt": "2026-12-29T05:11:40.526Z",
         "fullName": "LeanxModulostk/VanadiumWebviewManager",
         "repositoryId": 1430564726,
         "verified": "self"
@@ -22556,17 +22558,48 @@
       "fullName": "LIghtJUNction/ssmcp",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T23:48:03.344Z",
-        "lastSuccessAt": "2026-12-28T23:48:03.344Z",
+        "lastAttemptAt": "2026-12-29T05:11:40.526Z",
+        "lastSuccessAt": "2026-12-29T05:11:40.526Z",
         "message": null,
         "status": "ok"
       },
       "id": "ssmcp",
       "installationId": 172483675,
-      "maxStableVersionCode": 3075,
-      "maxVersionCode": 3075,
+      "maxStableVersionCode": 3076,
+      "maxVersionCode": 3076,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:14063a845a49e18812d16eb13bf21a59e3c5cd55e2e90c9be3cd6978add9ea61",
+            "id": 962960997,
+            "name": "ssmcp-magisk-arm64.zip",
+            "sha256": "14063a845a49e18812d16eb13bf21a59e3c5cd55e2e90c9be3cd6978add9ea61",
+            "size": 7715462,
+            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.76/ssmcp-magisk-arm64.zip"
+          },
+          "body": "# SSMCP 0.30.76\n\n- **客户端健康空闲隧道快速重连**：当存活超过 `PEER_TIMEOUT`（60 秒）的非冲突空闲隧道断开时，首次重连退避由 2–4 秒降至 100–200 毫秒，缩短 Cloudflare Worker / 原生中继的瞬时可用通道空窗；若重连失败仍按原指数退避。\n- **服务端空闲隧道 `START` 帧确认重试**：`ssmcpd` 的 `serve_channel` 在确认 WebSocket `START` 帧真正发送成功后才将通道交给 `send_to_publisher` 与 `native_stream`，遇到已失效/半开空闲隧道时自动切换下一条可用通道，避免请求尚未发出即返回 502。\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.76",
+          "immutable": true,
+          "name": "v0.30.76",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
+            "id": "ssmcp",
+            "metamodule": "false",
+            "name": "SSMCP",
+            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
+            "version": "v0.30.76",
+            "versionCode": "3076"
+          },
+          "publishedAt": "2026-12-29T05:11:30Z",
+          "releaseId": 501898805,
+          "tag": "v0.30.76",
+          "tagCommit": "98f34a54846fb463293466818199d87236ef68af",
+          "version": "v0.30.76",
+          "versionCode": 3076
+        },
         {
           "asset": {
             "digest": "sha256:cbcc6178392135115bf36a7792c8daeeabd01dbd0ddf0180318a3875e3118232",
@@ -22845,37 +22878,6 @@
           "tagCommit": "64795461281fd9d3bba3f1b2cbb50a842574f3d8",
           "version": "v0.30.45",
           "versionCode": 3045
-        },
-        {
-          "asset": {
-            "digest": "sha256:32babf8a5d4c6bfc971f8ebc7c2adcd6577a6b66c3e85f02ecfc0ceb12eddfd7",
-            "id": 944081368,
-            "name": "ssmcp-magisk-arm64.zip",
-            "sha256": "32babf8a5d4c6bfc971f8ebc7c2adcd6577a6b66c3e85f02ecfc0ceb12eddfd7",
-            "size": 6733018,
-            "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.39/ssmcp-magisk-arm64.zip"
-          },
-          "body": "# SSMCP v0.30.39\n\n- **Foreground Rescue Mode (`ssmcp rescue <relay>`)**: One-line foreground-only rescue mode requiring only the target relay address, with zero config file required and automatic cross-platform shell discovery and mounting (Unix `bash`/`zsh`/`sh`/`fish`/`dash`/`ash`/`ksh`/`pwsh`, Windows `pwsh.exe`/`powershell.exe`/`cmd.exe`/Git Bash). Supports `--init` / `--save` to initialize `config.toml`.\n- **Terminal QR Code + Link + Code**: Built-in zero-dependency ISO/IEC 18004 QR code encoder renders scannable UTF-8 QR codes alongside the verification link and device authorization code during terminal login.\n- **Optional Username**: Bare relay addresses (`ssmcp <server>`, `ssmcp login <server>`, `ssmcp rescue <server>`) now work without a username prefix, using `/tunnel` discovery and transport; `user@server` remains supported when signing into multiple accounts on the same relay simultaneously.\n- **Portal Guides**: Updated bilingual web guides (`website/guide-zh.html`, `website/guide-en.html`) for Rescue Mode, optional usernames, and Android QR authorization.\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.39",
-          "immutable": true,
-          "name": "SSMCP v0.30.39",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "安全资源共享 · 已停止 | MCP gateway · stopped | https://github.com/LIghtJUNction/ssmcp",
-            "id": "ssmcp",
-            "metamodule": "false",
-            "name": "SSMCP",
-            "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-            "version": "v0.30.39",
-            "versionCode": "3039"
-          },
-          "publishedAt": "2026-12-26T02:48:50Z",
-          "releaseId": 497972109,
-          "tag": "v0.30.39",
-          "tagCommit": "70f09c4a11e68dae1cace73b37783f2adcfa9770",
-          "version": "v0.30.39",
-          "versionCode": 3039
         }
       ],
       "repositoryId": 1459020791,
@@ -23447,21 +23449,25 @@
         "501629879": {
           "checkedAt": "2026-12-28T23:48:03.344Z",
           "ok": true
+        },
+        "501898805": {
+          "checkedAt": "2026-12-29T05:11:40.526Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:cbcc6178392135115bf36a7792c8daeeabd01dbd0ddf0180318a3875e3118232",
-          "id": 961587026,
+          "digest": "sha256:14063a845a49e18812d16eb13bf21a59e3c5cd55e2e90c9be3cd6978add9ea61",
+          "id": 962960997,
           "name": "ssmcp-magisk-arm64.zip",
-          "sha256": "cbcc6178392135115bf36a7792c8daeeabd01dbd0ddf0180318a3875e3118232",
-          "size": 7711708,
-          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.75/ssmcp-magisk-arm64.zip"
+          "sha256": "14063a845a49e18812d16eb13bf21a59e3c5cd55e2e90c9be3cd6978add9ea61",
+          "size": 7715462,
+          "url": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.76/ssmcp-magisk-arm64.zip"
         },
-        "body": "# SSMCP 0.30.75\n\n- **插件搜索与外部注册表增强**：`ssmcp plugin search` 支持空格分词多词匹配、相关性排序、`--transport` / `--tag` 过滤，以及显式只读外部源 `--registry-file`、`--registry-url`（仅直连 HTTPS）与 `--registry-sha256` 完整性校验。\n- **插件发布与注册表校验工作流**：新增 `ssmcp plugin publish FILE --package`、`--into-registry FILE` 与 `ssmcp plugin validate --registry-file FILE`，支持生成发布审阅包、原子更新本地注册表及整表校验。\n- **服务端 `wasmcp` 插件 CLI 管理**：新增 `ssmcp plugin wasm`（`init` / `validate --check-file` / `snippet` / `publish` / `search` / `inspect`）与 `plugins/wasmcp-registry.json`，覆盖清单校验、`.wasm` SHA-256 核对与 `[[tools.wasm]]` 片段生成。\n- **官方预设扩充**：为 Manifest Schema v1 新增可选 `tags` 字段，并在 `plugins/registry.json` 与官网目录中新增 `mcp-memory`、`mcp-sequential-thinking`、`mcp-fetch`、`mcp-git` 四个官方 MCP 标准预设。\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.75",
+        "body": "# SSMCP 0.30.76\n\n- **客户端健康空闲隧道快速重连**：当存活超过 `PEER_TIMEOUT`（60 秒）的非冲突空闲隧道断开时，首次重连退避由 2–4 秒降至 100–200 毫秒，缩短 Cloudflare Worker / 原生中继的瞬时可用通道空窗；若重连失败仍按原指数退避。\n- **服务端空闲隧道 `START` 帧确认重试**：`ssmcpd` 的 `serve_channel` 在确认 WebSocket `START` 帧真正发送成功后才将通道交给 `send_to_publisher` 与 `native_stream`，遇到已失效/半开空闲隧道时自动切换下一条可用通道，避免请求尚未发出即返回 502。\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.30.76",
         "immutable": true,
-        "name": "v0.30.75",
+        "name": "v0.30.76",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -23470,15 +23476,15 @@
           "metamodule": "false",
           "name": "SSMCP",
           "updateJson": "https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-update.json",
-          "version": "v0.30.75",
-          "versionCode": "3075"
+          "version": "v0.30.76",
+          "versionCode": "3076"
         },
-        "publishedAt": "2026-12-28T23:48:02Z",
-        "releaseId": 501629879,
-        "tag": "v0.30.75",
-        "tagCommit": "310cca100572abccce6211f3b2248aa241b54bad",
-        "version": "v0.30.75",
-        "versionCode": 3075
+        "publishedAt": "2026-12-29T05:11:30Z",
+        "releaseId": 501898805,
+        "tag": "v0.30.76",
+        "tagCommit": "98f34a54846fb463293466818199d87236ef68af",
+        "version": "v0.30.76",
+        "versionCode": 3076
       },
       "stars": {
         "count": 32,
