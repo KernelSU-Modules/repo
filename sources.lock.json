@@ -28970,17 +28970,47 @@
       "fullName": "VeryBaaad/ZNNext",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T16:52:43.871Z",
-        "lastSuccessAt": "2026-12-28T16:52:43.871Z",
+        "lastAttemptAt": "2026-12-29T14:34:04.520Z",
+        "lastSuccessAt": "2026-12-29T14:34:04.520Z",
         "message": null,
         "status": "ok"
       },
       "id": "zygisknextsu",
       "installationId": 191972712,
-      "maxStableVersionCode": 573,
-      "maxVersionCode": 573,
+      "maxStableVersionCode": 576,
+      "maxVersionCode": 576,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:143b3aa7e7960c5bc9a906793cc63e46ef324c1aa80eb0bdeff5384e626d3190",
+            "id": 965588095,
+            "name": "ZNNext-v3.3.2-576-f39886f-release.zip",
+            "sha256": "143b3aa7e7960c5bc9a906793cc63e46ef324c1aa80eb0bdeff5384e626d3190",
+            "size": 9064945,
+            "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.2/ZNNext-v3.3.2-576-f39886f-release.zip"
+          },
+          "body": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.3.1...v3.3.2\n",
+          "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.3.2",
+          "immutable": true,
+          "name": "v3.3.2",
+          "prerelease": false,
+          "prop": {
+            "author": "VeryBaaad",
+            "description": "Standalone Zygisk Next module loader.",
+            "id": "zygisknextsu",
+            "name": "ZNNext",
+            "updateJson": "https://raw.githubusercontent.com/VeryBaaad/ZNNext/refs/heads/update/update.json",
+            "version": "v3.3.2 (576-f39886f-release)",
+            "versionCode": "576"
+          },
+          "publishedAt": "2026-12-29T14:33:40Z",
+          "releaseId": 502519033,
+          "tag": "v3.3.2",
+          "tagCommit": "f39886ff5f323ee0e28a0b480ff420ce11752cfd",
+          "version": "v3.3.2 (576-f39886f-release)",
+          "versionCode": 576
+        },
         {
           "asset": {
             "digest": "sha256:97cd9fcb70fb5bb01e91874e333eaa8b6638a1cc45a6d4a249449308182a0edb",
@@ -29401,21 +29431,25 @@
         "501178308": {
           "checkedAt": "2026-12-28T16:52:43.871Z",
           "ok": true
+        },
+        "502519033": {
+          "checkedAt": "2026-12-29T14:34:04.520Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:97cd9fcb70fb5bb01e91874e333eaa8b6638a1cc45a6d4a249449308182a0edb",
-          "id": 959689771,
-          "name": "ZNNext-v3.3.1-573-8c7fffe-release.zip",
-          "sha256": "97cd9fcb70fb5bb01e91874e333eaa8b6638a1cc45a6d4a249449308182a0edb",
-          "size": 9040739,
-          "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.1/ZNNext-v3.3.1-573-8c7fffe-release.zip"
+          "digest": "sha256:143b3aa7e7960c5bc9a906793cc63e46ef324c1aa80eb0bdeff5384e626d3190",
+          "id": 965588095,
+          "name": "ZNNext-v3.3.2-576-f39886f-release.zip",
+          "sha256": "143b3aa7e7960c5bc9a906793cc63e46ef324c1aa80eb0bdeff5384e626d3190",
+          "size": 9064945,
+          "url": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.2/ZNNext-v3.3.2-576-f39886f-release.zip"
         },
-        "body": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.3.0...v3.3.1\n",
-        "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.3.1",
+        "body": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.3.1...v3.3.2\n",
+        "htmlUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.3.2",
         "immutable": true,
-        "name": "v3.3.1",
+        "name": "v3.3.2",
         "prerelease": false,
         "prop": {
           "author": "VeryBaaad",
@@ -29423,19 +29457,19 @@
           "id": "zygisknextsu",
           "name": "ZNNext",
           "updateJson": "https://raw.githubusercontent.com/VeryBaaad/ZNNext/refs/heads/update/update.json",
-          "version": "v3.3.1 (573-8c7fffe-release)",
-          "versionCode": "573"
+          "version": "v3.3.2 (576-f39886f-release)",
+          "versionCode": "576"
         },
-        "publishedAt": "2026-12-28T16:52:14Z",
-        "releaseId": 501178308,
-        "tag": "v3.3.1",
-        "tagCommit": "8c7fffe2ab8dcd964151f4bff73cbefc85b48eb0",
-        "version": "v3.3.1 (573-8c7fffe-release)",
-        "versionCode": 573
+        "publishedAt": "2026-12-29T14:33:40Z",
+        "releaseId": 502519033,
+        "tag": "v3.3.2",
+        "tagCommit": "f39886ff5f323ee0e28a0b480ff420ce11752cfd",
+        "version": "v3.3.2 (576-f39886f-release)",
+        "versionCode": 576
       },
       "stars": {
-        "count": 141,
-        "fetchedAt": "2026-12-28T16:52:43.871Z",
+        "count": 142,
+        "fetchedAt": "2026-12-29T14:34:04.520Z",
         "fullName": "VeryBaaad/ZNNext",
         "repositoryId": 1348255159,
         "verified": "self"
