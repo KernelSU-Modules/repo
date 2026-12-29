@@ -14202,17 +14202,48 @@
       "fullName": "yudharn/HyperCool",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-29T13:12:58.920Z",
-        "lastSuccessAt": "2026-12-29T13:12:58.920Z",
+        "lastAttemptAt": "2026-12-29T22:10:41.420Z",
+        "lastSuccessAt": "2026-12-29T22:10:41.420Z",
         "message": null,
         "status": "ok"
       },
       "id": "hypercool",
       "installationId": 179696560,
-      "maxStableVersionCode": 261,
-      "maxVersionCode": 261,
+      "maxStableVersionCode": 262,
+      "maxVersionCode": 262,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:c0ddbc126a608274dc5aa73438fdf75723c9232627e7fadc6a454187776fa134",
+            "id": 967786424,
+            "name": "HyperCool_v2.6.2.zip",
+            "sha256": "c0ddbc126a608274dc5aa73438fdf75723c9232627e7fadc6a454187776fa134",
+            "size": 956098,
+            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.6.2/HyperCool_v2.6.2.zip"
+          },
+          "body": "\n- Fixed: Adaptive refresh rate now listens only to the built-in touchscreen and buttons. A Bluetooth, USB or virtual HID device (smart band, remote, gamepad) could keep the CPU spinning after it disconnected or slept.\n- Fixed: Android's own optimizer (Optimize apps) now starts only under 47 °C and stops after two readings at 48 °C, shows the real battery temperature in its status, and refuses to start when the temperature cannot be read. Clean old files is logged in Recent activity again, with the freed size or failure.\n\n",
+          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.6.2",
+          "immutable": true,
+          "name": "HyperCool v2.6.2",
+          "prerelease": false,
+          "prop": {
+            "author": "Yudharn",
+            "banner": "banner.jpg",
+            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
+            "id": "hypercool",
+            "name": "HyperCool - Heat & Battery Fix",
+            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
+            "version": "v2.6.2",
+            "versionCode": "262"
+          },
+          "publishedAt": "2026-12-29T22:10:04Z",
+          "releaseId": 503095626,
+          "tag": "v2.6.2",
+          "tagCommit": "ba2abe8cb5113d22709ece478fe33380242f2203",
+          "version": "v2.6.2",
+          "versionCode": 262
+        },
         {
           "asset": {
             "digest": "sha256:cb56d507d9fca220632ec85355fb9ca0b076e33863b6c957e6e1a1b54a201836",
@@ -14491,37 +14522,6 @@
           "tagCommit": "b4a93dd52118a25f01caa8daa613aca917a4d64e",
           "version": "v2.5.3",
           "versionCode": 253
-        },
-        {
-          "asset": {
-            "digest": "sha256:e0ac16c2441452794b1bb93688387ea0ee01313603c113dd1ed09b0a4f4fd182",
-            "id": 815201179,
-            "name": "HyperCool_v2.5.2.zip",
-            "sha256": "e0ac16c2441452794b1bb93688387ea0ee01313603c113dd1ed09b0a4f4fd182",
-            "size": 449477,
-            "url": "https://github.com/yudharn/HyperCool/releases/download/v2.5.2/HyperCool_v2.5.2.zip"
-          },
-          "body": "\n- Fixed: Bypass Charging now uses a real bypass first, then the 0 mA current limit, and only then cuts the charger input. A switch that leaves the phone running on the battery is not taken as a bypass.\n- New: The bypass switch that passes the check is remembered and used right away at the next pause and after a reboot, without checking again; it is checked again after a kernel update, when another way is picked, or when it stops the charging (3 looks in a row).\n- New: Many more bypass nodes (Samsung, ASUS, Xiaomi, Google, LG, MediaTek, OPPO, Huawei and others), plus Xiaomi `mtbf_current` current regulation for kernels without a real bypass: the battery current is held near 0 mA while the charger powers the phone. Restore and uninstall put `mtbf_current` back to 0.\n- New: Bypass Charging has its own game list (`chg_pause_game_pkgs`); empty, it uses the Game battery mode list, or every installed game. Xiaomi night charging bypass starts from 80%.\n- Changed: Default pause temperature is 45 °C (was 40 °C); `chg_pause_how` gains `limit` (0 mA current limit only); the WebUI feature is named Bypass Charging.\n- Fixed: Cooler charging keeps the chosen current after a bypass or a replug instead of jumping above it; the battery keeper writes the level back.\n- Fixed: The health HAL is no longer moved to the background cpuset, so battery mA readings stay current in the status bar.\n\n",
-          "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.5.2",
-          "immutable": true,
-          "name": "HyperCool v2.5.2",
-          "prerelease": false,
-          "prop": {
-            "author": "Yudharn",
-            "banner": "banner.jpg",
-            "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
-            "id": "hypercool",
-            "name": "HyperCool - Heat & Battery Fix",
-            "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-            "version": "v2.5.2",
-            "versionCode": "252"
-          },
-          "publishedAt": "2026-12-01T01:14:52Z",
-          "releaseId": 464147565,
-          "tag": "v2.5.2",
-          "tagCommit": "1ebf772227af7de221a134497145131e92341b86",
-          "version": "v2.5.2",
-          "versionCode": 252
         }
       ],
       "repositoryId": 1446403674,
@@ -14679,21 +14679,25 @@
         "487849415": {
           "checkedAt": "2026-12-18T12:19:11.805Z",
           "ok": true
+        },
+        "503095626": {
+          "checkedAt": "2026-12-29T22:10:41.420Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:cb56d507d9fca220632ec85355fb9ca0b076e33863b6c957e6e1a1b54a201836",
-          "id": 900965907,
-          "name": "HyperCool_v2.6.1.zip",
-          "sha256": "cb56d507d9fca220632ec85355fb9ca0b076e33863b6c957e6e1a1b54a201836",
-          "size": 950499,
-          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.6.1/HyperCool_v2.6.1.zip"
+          "digest": "sha256:c0ddbc126a608274dc5aa73438fdf75723c9232627e7fadc6a454187776fa134",
+          "id": 967786424,
+          "name": "HyperCool_v2.6.2.zip",
+          "sha256": "c0ddbc126a608274dc5aa73438fdf75723c9232627e7fadc6a454187776fa134",
+          "size": 956098,
+          "url": "https://github.com/yudharn/HyperCool/releases/download/v2.6.2/HyperCool_v2.6.2.zip"
         },
-        "body": "\n- New: Optimize new and updated apps (dex2oat), off by default: after you turn it on, only apps installed or updated from then on are compiled, one at a time and without force, after 10 min of screen-off. It uses the Compile mode you pick, the same start limits as Auto optimize apps, and the same result notification. Failed apps are not retried, an app updated again is queued again, and turning it off clears its snapshot so the next start begins fresh.\n- New: Recent activity now shows the result of the new/updated apps optimization (App optimization (new/updated apps, auto)) separately from the weekly one, and Android's own optimizer (Optimize apps, Run now) logs its result too when it finishes, fails or is stopped.\n- New: Android's own optimizer in Optimize apps: Run now starts the dexopt job Android runs by itself while idle and charging (`pm art dexopt-packages -r bg-dexopt`, or `cmd package bg-dexopt-job` on older ROMs), and Clean old files runs `pm art cleanup` to remove compiled files Android no longer needs. They show only when the ROM supports them, stop at 48 °C, at 15% battery without a charger, under 1 GB free storage or after 3 hours, and do not run alongside Optimize apps.\n- New: Smart charge below 80%: on phones with the `smart_chg` switch (Xiaomi), Bypass Charging uses it again whenever the battery is under 80%, instead of staying on `mtbf_current`.\n- Changed: Faster WebUI start: slow readings (idle drain, refresh rates, Monet) run in the background so the page can be tapped right away, and the last idle drain shows at once from cache.\n\n",
-        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.6.1",
+        "body": "\n- Fixed: Adaptive refresh rate now listens only to the built-in touchscreen and buttons. A Bluetooth, USB or virtual HID device (smart band, remote, gamepad) could keep the CPU spinning after it disconnected or slept.\n- Fixed: Android's own optimizer (Optimize apps) now starts only under 47 °C and stops after two readings at 48 °C, shows the real battery temperature in its status, and refuses to start when the temperature cannot be read. Clean old files is logged in Recent activity again, with the freed size or failure.\n\n",
+        "htmlUrl": "https://github.com/yudharn/HyperCool/releases/tag/v2.6.2",
         "immutable": true,
-        "name": "HyperCool v2.6.1",
+        "name": "HyperCool v2.6.2",
         "prerelease": false,
         "prop": {
           "author": "Yudharn",
@@ -14702,19 +14706,19 @@
           "id": "hypercool",
           "name": "HyperCool - Heat & Battery Fix",
           "updateJson": "https://raw.githubusercontent.com/yudharn/HyperCool/master/update.json",
-          "version": "v2.6.1",
-          "versionCode": "261"
+          "version": "v2.6.2",
+          "versionCode": "262"
         },
-        "publishedAt": "2026-12-18T12:18:22Z",
-        "releaseId": 487849415,
-        "tag": "v2.6.1",
-        "tagCommit": "80ca056584852783b7a5fac0471abc28ca7b6690",
-        "version": "v2.6.1",
-        "versionCode": 261
+        "publishedAt": "2026-12-29T22:10:04Z",
+        "releaseId": 503095626,
+        "tag": "v2.6.2",
+        "tagCommit": "ba2abe8cb5113d22709ece478fe33380242f2203",
+        "version": "v2.6.2",
+        "versionCode": 262
       },
       "stars": {
-        "count": 87,
-        "fetchedAt": "2026-12-29T13:12:58.920Z",
+        "count": 88,
+        "fetchedAt": "2026-12-29T22:10:41.420Z",
         "fullName": "yudharn/HyperCool",
         "repositoryId": 1446403674,
         "verified": "self"
