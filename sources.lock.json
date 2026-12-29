@@ -19015,14 +19015,14 @@
     "nextboard": {
       "content": {
         "blobs": {
-          "README.md": "fe3c1a9b661a76dee87bc39284b9190a2342f3ce",
+          "README.md": "773c17d237f4f5b796c654b62a1c370e07a21e1d",
           "art/banner.png": "1d881631c214536147b635d2bae1efa0b56bf8a5",
           "art/logo.png": "9d1fef9ca860810ea775d016813245861bab4498",
           "art/more/copg.png": "acfbc353d5a24bab8f3b2e809d2b9ab78388bb9d",
           "art/more/ferret.png": "bb2757923ff11f663a29b6a5e0be2f971fb853b9",
           "art/screens/edit.png": "05174ffaaa0151c99cf11b122686999f5a423362",
           "art/screens/search.png": "f2ab51015cc6387b427cad885031b2463addbda7",
-          "art/screens/settings.png": "817e17d16efeedc142c368741bdae77f946178f9",
+          "art/screens/settings.png": "8cae482b5721f9daf26c24d1e4f380404d936057",
           "art/show/calculator.png": "46f2d026d75e8df780fc02f12ce1611ccd14c93e",
           "art/show/clipboard.png": "139dad08f24a6b3e144327f38159de250f71f7fa",
           "art/show/first.png": "5fb1d43be9dbd5a0572b0a254c2b3b6d0d8190dd",
@@ -19035,17 +19035,17 @@
           "art/show/termux.png": "d48141876215fa452a7416d2823204a1d440c086",
           "module.yaml": "3fd205550736a46316fd368129b025baad697459"
         },
-        "commit": "04b2ec8466e17f2428fe64e48997c1a921ca6368",
-        "fetchedAt": "2026-12-29T13:54:19.955Z",
+        "commit": "c23b2374a6fded955e2e941f028241abbc635650",
+        "fetchedAt": "2026-12-29T14:30:18.765Z",
         "files": {
-          "README.md": "686eb7e083ab8cace9fc3c3c692b0aaa5ddc226acd03c70ec5ec29f07da05371",
+          "README.md": "4c56a2344b1a73c733c3e3c24ef2c23e4e8d6276a326c3c8a10d3b6421320d8c",
           "art/banner.png": "b0b8d462dfee9e1203f3cf3b37a15c3d79f7aed8fd62825822aa4f9e213a1554",
           "art/logo.png": "8288a90ce24a72d0c5310ad3308321dbdcf8b760bf54688a3625e22c5e597e5d",
           "art/more/copg.png": "d5621531ec704df53b4a5246e06d202fc35be1ac25917deb95782af5b2c58fe7",
           "art/more/ferret.png": "659f208b0563aa0767d12eccbd48833def21459d5e67acbf1d3b1d5bbadda7e4",
           "art/screens/edit.png": "3bbda43f652b80c73e31ef213868b5d2674be303508dc1dd40baab214385999f",
           "art/screens/search.png": "b5a3cd58e47cacf52b6d4224894f422a607e4a730ace05ab6af2914ad411589d",
-          "art/screens/settings.png": "b179ef58f270958059ae496eaa50f63cd9fa8b8e191eaa34c6726a7196af3185",
+          "art/screens/settings.png": "5d5553603f1f874497d343b3a1ddafb8dcf44f8655f8ff1b6b482f18d48b3747",
           "art/show/calculator.png": "c0fdd3b817e72d699e47efb521df9d7cc716677919b949bf1b388cee76440200",
           "art/show/clipboard.png": "ceba7dd9e774f601e0b493f055a711c4df00fd2c05decb3d51f2acd0dadd9726",
           "art/show/first.png": "871d775b2a46a4fa374eda61928a55060f4cbacfed3f01ed842eca80f7620235",
@@ -19064,17 +19064,50 @@
       "fullName": "AlirezaParsi/NextBoard",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-29T13:54:19.955Z",
-        "lastSuccessAt": "2026-12-29T13:54:19.955Z",
+        "lastAttemptAt": "2026-12-29T14:30:18.765Z",
+        "lastSuccessAt": "2026-12-29T14:30:18.765Z",
         "message": null,
         "status": "ok"
       },
       "id": "nextboard",
       "installationId": 174213522,
-      "maxStableVersionCode": 61,
-      "maxVersionCode": 61,
+      "maxStableVersionCode": 87,
+      "maxVersionCode": 87,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:b259646a744323f30b793208c82649e5b09c197c8c38dabe254581dbfa9b41ae",
+            "id": 965569414,
+            "name": "NextBoard-1.0.7.zip",
+            "sha256": "b259646a744323f30b793208c82649e5b09c197c8c38dabe254581dbfa9b41ae",
+            "size": 460995,
+            "url": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.7/NextBoard-1.0.7.zip"
+          },
+          "body": "### Clipboard\n* **Only the link:** links, numbers and emails have a button on their clip. One tap pastes just that\n* **Filters:** icons above the clips show only links, numbers, emails or pictures\n* **Short words:** name a clip addr, type addr in any app, and it is one tap away\n* **Locked clips:** hidden until you use your fingerprint or PIN. They are not encrypted\n* **Undo:** a deleted clip can come back for a few seconds\n\n### Typing\n* **Wrong language?** Change it and tap once, your last words are typed again with the right letters\n* **5/6** shows its result while you type, like other sums\n\n### Look\n* **First page:** your last clips and all tools in one place. Hold the button beside the microphone\n* **Your own button:** a tap on it opens the PC keys as before. Want the clipboard or the first page there? Tap the pencil on the first page and choose\n* **Your theme:** the pages have the background and key colors of your Gboard\n* **Icons** for cut, copy, paste and undo on the Edit page\n\n### More\n* **About:** the sign at the top of the settings page has the version, the Telegram channel and the chat\n* **10 new languages:** Arabic, Russian, Turkish, Spanish, Portuguese, Indonesian, Hindi, German, French and Chinese\n* **Report a problem:** the settings page writes a file you can send. Your clips and what you type are not in it\n\n",
+          "htmlUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.7",
+          "immutable": true,
+          "name": "NextBoard 1.0.7",
+          "prerelease": false,
+          "prop": {
+            "author": "AlirezaParsi",
+            "banner": "banner.png",
+            "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
+            "id": "nextboard",
+            "name": "NextBoard",
+            "support": "https://github.com/AlirezaParsi/NextBoard/issues",
+            "updateJson": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/update.json",
+            "version": "1.0.7",
+            "versionCode": "87",
+            "webuiIcon": "webroot/icon.png"
+          },
+          "publishedAt": "2026-12-29T14:29:52Z",
+          "releaseId": 502513141,
+          "tag": "v1.0.7",
+          "tagCommit": "5708507f89fd4907b9fe1caf22bf58bc251c0d0b",
+          "version": "1.0.7",
+          "versionCode": 87
+        },
         {
           "asset": {
             "digest": "sha256:c3710c274ab5c13c7ed84d59d3ee574a8ca94ffdf4c83d1139360e7e2517657f",
@@ -19212,21 +19245,25 @@
         "501929801": {
           "checkedAt": "2026-12-29T05:49:25.014Z",
           "ok": true
+        },
+        "502513141": {
+          "checkedAt": "2026-12-29T14:30:18.765Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:c3710c274ab5c13c7ed84d59d3ee574a8ca94ffdf4c83d1139360e7e2517657f",
-          "id": 963117280,
-          "name": "NextBoard-1.0.6.zip",
-          "sha256": "c3710c274ab5c13c7ed84d59d3ee574a8ca94ffdf4c83d1139360e7e2517657f",
-          "size": 394066,
-          "url": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.6/NextBoard-1.0.6.zip"
+          "digest": "sha256:b259646a744323f30b793208c82649e5b09c197c8c38dabe254581dbfa9b41ae",
+          "id": 965569414,
+          "name": "NextBoard-1.0.7.zip",
+          "sha256": "b259646a744323f30b793208c82649e5b09c197c8c38dabe254581dbfa9b41ae",
+          "size": 460995,
+          "url": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.7/NextBoard-1.0.7.zip"
         },
-        "body": "### New\n* Calculator: type 12*8 in any app and two buttons stand above the letters, 96 and 12*8=96. Tap the one you want to write. It knows √ π × ÷ ^ ² ! % and brackets, sin, cos, tan, log and ln, and Persian and Arabic digits. You can turn it off\n* A page with a calculator, with keys for all of these\n* NextBoard is in the menu of Gboard now, with all its pages by name\n* Clips can go by themselves after a day, a week or a month\n* The Edit page has upper and lower case, start and end of the text, and Del. Copy with nothing selected copies everything\n* Backup: your clips, pictures, pins, settings and fonts in one file, with a password if you want one. Bring it back on this phone or on a new one, what is already there stays\n* The settings page is new, with a part for the clipboard, typing, symbols, the look and backups\n* The clip editor has pointers to pull: one below the cursor, two when you hold a word to select it. Or slide your finger along a line and the cursor goes with it\n* Cut, copy, paste and select all are in the clip editor too, between Cancel and Save\n### Fixed\n* Moving the cursor, selecting and deleting in the clip editor made the keyboard hang for a moment each time\n\n",
-        "htmlUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.6",
+        "body": "### Clipboard\n* **Only the link:** links, numbers and emails have a button on their clip. One tap pastes just that\n* **Filters:** icons above the clips show only links, numbers, emails or pictures\n* **Short words:** name a clip addr, type addr in any app, and it is one tap away\n* **Locked clips:** hidden until you use your fingerprint or PIN. They are not encrypted\n* **Undo:** a deleted clip can come back for a few seconds\n\n### Typing\n* **Wrong language?** Change it and tap once, your last words are typed again with the right letters\n* **5/6** shows its result while you type, like other sums\n\n### Look\n* **First page:** your last clips and all tools in one place. Hold the button beside the microphone\n* **Your own button:** a tap on it opens the PC keys as before. Want the clipboard or the first page there? Tap the pencil on the first page and choose\n* **Your theme:** the pages have the background and key colors of your Gboard\n* **Icons** for cut, copy, paste and undo on the Edit page\n\n### More\n* **About:** the sign at the top of the settings page has the version, the Telegram channel and the chat\n* **10 new languages:** Arabic, Russian, Turkish, Spanish, Portuguese, Indonesian, Hindi, German, French and Chinese\n* **Report a problem:** the settings page writes a file you can send. Your clips and what you type are not in it\n\n",
+        "htmlUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.7",
         "immutable": true,
-        "name": "NextBoard 1.0.6",
+        "name": "NextBoard 1.0.7",
         "prerelease": false,
         "prop": {
           "author": "AlirezaParsi",
@@ -19236,16 +19273,16 @@
           "name": "NextBoard",
           "support": "https://github.com/AlirezaParsi/NextBoard/issues",
           "updateJson": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/update.json",
-          "version": "1.0.6",
-          "versionCode": "61",
+          "version": "1.0.7",
+          "versionCode": "87",
           "webuiIcon": "webroot/icon.png"
         },
-        "publishedAt": "2026-12-29T05:48:51Z",
-        "releaseId": 501929801,
-        "tag": "v1.0.6",
-        "tagCommit": "ec4bee398d834f9ece14a092d0f89efce85bb9ca",
-        "version": "1.0.6",
-        "versionCode": 61
+        "publishedAt": "2026-12-29T14:29:52Z",
+        "releaseId": 502513141,
+        "tag": "v1.0.7",
+        "tagCommit": "5708507f89fd4907b9fe1caf22bf58bc251c0d0b",
+        "version": "1.0.7",
+        "versionCode": 87
       },
       "stars": {
         "count": 18,
