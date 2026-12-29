@@ -29541,8 +29541,8 @@
       "fullName": "Dr-TSNG/ZygiskNext",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-29T19:45:18.744Z",
-        "lastSuccessAt": "2026-12-29T19:45:18.744Z",
+        "lastAttemptAt": "2026-12-29T20:11:10.120Z",
+        "lastSuccessAt": "2026-12-29T20:11:10.120Z",
         "message": null,
         "status": "ok"
       },
@@ -29550,67 +29550,8 @@
       "installationId": 171730441,
       "maxStableVersionCode": 905,
       "maxVersionCode": 907,
-      "prerelease": {
-        "asset": {
-          "digest": "sha256:f09a57f9110f570299fd51c67b9633309c5fd01af64d65ea2c54f1bee2c56de9",
-          "id": 967115985,
-          "name": "Zygisk-Next-1.5.4-907-a8e9823-release.zip",
-          "sha256": "f09a57f9110f570299fd51c67b9633309c5fd01af64d65ea2c54f1bee2c56de9",
-          "size": 7205515,
-          "url": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-907/Zygisk-Next-1.5.4-907-a8e9823-release.zip"
-        },
-        "body": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-29 19:44 UTC).\n\n## Build Notes\n\n安装时和运行时检查 KernelSU uid policy event fd 是否可用 / Check KernelSU UID policy event FD availability during installation and at runtime\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.4-907-a8e9823-release.zip` | 6.87 MiB | `f09a57f9110f570299fd51c67b9633309c5fd01af64d65ea2c54f1bee2c56de9` |\n",
-        "htmlUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-907",
-        "immutable": true,
-        "name": "CI Pre-Release — v1.5.4 (907)",
-        "prerelease": true,
-        "prop": {
-          "author": "LSPosed Developers",
-          "description": "Standalone implementation of Zygisk.",
-          "id": "zygisksu",
-          "name": "Zygisk Next",
-          "updateJson": "https://lsposed.zip/zygisk-next/update.json",
-          "version": "1.5.4 (907-a8e9823-release)",
-          "versionCode": "907"
-        },
-        "publishedAt": "2026-12-29T19:45:10Z",
-        "releaseId": 502931972,
-        "tag": "ci-907",
-        "tagCommit": "0c5018c5ff411516821e7a8e516d06891649619a",
-        "version": "1.5.4 (907-a8e9823-release)",
-        "versionCode": 907
-      },
+      "prerelease": null,
       "releases": [
-        {
-          "asset": {
-            "digest": "sha256:f09a57f9110f570299fd51c67b9633309c5fd01af64d65ea2c54f1bee2c56de9",
-            "id": 967115985,
-            "name": "Zygisk-Next-1.5.4-907-a8e9823-release.zip",
-            "sha256": "f09a57f9110f570299fd51c67b9633309c5fd01af64d65ea2c54f1bee2c56de9",
-            "size": 7205515,
-            "url": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-907/Zygisk-Next-1.5.4-907-a8e9823-release.zip"
-          },
-          "body": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-29 19:44 UTC).\n\n## Build Notes\n\n安装时和运行时检查 KernelSU uid policy event fd 是否可用 / Check KernelSU UID policy event FD availability during installation and at runtime\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.4-907-a8e9823-release.zip` | 6.87 MiB | `f09a57f9110f570299fd51c67b9633309c5fd01af64d65ea2c54f1bee2c56de9` |\n",
-          "htmlUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-907",
-          "immutable": true,
-          "name": "CI Pre-Release — v1.5.4 (907)",
-          "prerelease": true,
-          "prop": {
-            "author": "LSPosed Developers",
-            "description": "Standalone implementation of Zygisk.",
-            "id": "zygisksu",
-            "name": "Zygisk Next",
-            "updateJson": "https://lsposed.zip/zygisk-next/update.json",
-            "version": "1.5.4 (907-a8e9823-release)",
-            "versionCode": "907"
-          },
-          "publishedAt": "2026-12-29T19:45:10Z",
-          "releaseId": 502931972,
-          "tag": "ci-907",
-          "tagCommit": "0c5018c5ff411516821e7a8e516d06891649619a",
-          "version": "1.5.4 (907-a8e9823-release)",
-          "versionCode": 907
-        },
         {
           "asset": {
             "digest": "sha256:da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
@@ -29914,6 +29855,10 @@
         },
         "502931972": {
           "checkedAt": "2026-12-29T19:45:18.744Z",
+          "ok": true
+        },
+        "502963579": {
+          "checkedAt": "2026-12-29T20:11:10.120Z",
           "ok": true
         }
       },
