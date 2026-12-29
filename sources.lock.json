@@ -5030,17 +5030,47 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-29T16:56:05.576Z",
-        "lastSuccessAt": "2026-12-29T16:56:05.576Z",
+        "lastAttemptAt": "2026-12-29T17:05:13.083Z",
+        "lastSuccessAt": "2026-12-29T17:05:13.083Z",
         "message": null,
         "status": "ok"
       },
       "id": "MagicNet",
       "installationId": 172483675,
-      "maxStableVersionCode": 10659,
-      "maxVersionCode": 10659,
+      "maxStableVersionCode": 10660,
+      "maxVersionCode": 10660,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:cad48ca23204cbd3e7243cd875ea7ccb2b90f13508c6c3cd912545fe553b3777",
+            "id": 966352787,
+            "name": "MagicNet-full.zip",
+            "sha256": "cad48ca23204cbd3e7243cd875ea7ccb2b90f13508c6c3cd912545fe553b3777",
+            "size": 53157685,
+            "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.42/MagicNet-full.zip"
+          },
+          "body": "# MagicNet v1.9.42\n\nSource: [4c3833616ce61b7324d3add5c8697b0c594e5429](https://github.com/LIghtJUNction/magicnet-android/commit/4c3833616ce61b7324d3add5c8697b0c594e5429)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: ed60de23e0652e1f1aad0f45a3511eb6116e47b6\nSource commit: 4c3833616ce61b7324d3add5c8697b0c594e5429\n\n<!-- magicnet-release run=52565844582 artifact=18164564782 snapshot=ed60de23e0652e1f1aad0f45a3511eb6116e47b6 -->\n",
+          "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.42",
+          "immutable": true,
+          "name": "MagicNet-10660-v1.9.42",
+          "prerelease": false,
+          "prop": {
+            "author": "LIghtJUNction",
+            "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
+            "id": "MagicNet",
+            "name": "MagicNet",
+            "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
+            "version": "v1.9.42",
+            "versionCode": "10660"
+          },
+          "publishedAt": "2026-12-29T17:05:18Z",
+          "releaseId": 502728613,
+          "tag": "v1.9.42",
+          "tagCommit": "ed60de23e0652e1f1aad0f45a3511eb6116e47b6",
+          "version": "v1.9.42",
+          "versionCode": 10660
+        },
         {
           "asset": {
             "digest": "sha256:301367388fda98c249b7ec15ea513cef8d1f623fa580e9ffd6234f7f949ac5f5",
@@ -5310,36 +5340,6 @@
           "tagCommit": "318615b04b39fdd0cac1f27badb7b84a051cf95f",
           "version": "v1.9.33",
           "versionCode": 10651
-        },
-        {
-          "asset": {
-            "digest": "sha256:152c08416e54f43a971b8f98731cd19f06d2c70ec9671915af343f68c60659ab",
-            "id": 947590288,
-            "name": "MagicNet-full.zip",
-            "sha256": "152c08416e54f43a971b8f98731cd19f06d2c70ec9671915af343f68c60659ab",
-            "size": 53165664,
-            "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.32/MagicNet-full.zip"
-          },
-          "body": "# MagicNet v1.9.32\n\nSource: [b1de5ff84583b273d6db6475faf379ff98ada6eb](https://github.com/LIghtJUNction/magicnet-android/commit/b1de5ff84583b273d6db6475faf379ff98ada6eb)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 1a1b8e3400ee173c30adad29943bf1b3e5205ab7\nSource commit: b1de5ff84583b273d6db6475faf379ff98ada6eb\n\n<!-- magicnet-release run=51976607233 artifact=17923519389 snapshot=1a1b8e3400ee173c30adad29943bf1b3e5205ab7 -->\n",
-          "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.32",
-          "immutable": true,
-          "name": "MagicNet-10650-v1.9.32",
-          "prerelease": false,
-          "prop": {
-            "author": "LIghtJUNction",
-            "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
-            "id": "MagicNet",
-            "name": "MagicNet",
-            "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
-            "version": "v1.9.32",
-            "versionCode": "10650"
-          },
-          "publishedAt": "2026-12-26T17:03:43Z",
-          "releaseId": 498649325,
-          "tag": "v1.9.32",
-          "tagCommit": "1a1b8e3400ee173c30adad29943bf1b3e5205ab7",
-          "version": "v1.9.32",
-          "versionCode": 10650
         }
       ],
       "repositoryId": 998453022,
@@ -5769,21 +5769,25 @@
         "502261153": {
           "checkedAt": "2026-12-29T11:07:17.659Z",
           "ok": true
+        },
+        "502728613": {
+          "checkedAt": "2026-12-29T17:05:13.083Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:301367388fda98c249b7ec15ea513cef8d1f623fa580e9ffd6234f7f949ac5f5",
-          "id": 964583105,
+          "digest": "sha256:cad48ca23204cbd3e7243cd875ea7ccb2b90f13508c6c3cd912545fe553b3777",
+          "id": 966352787,
           "name": "MagicNet-full.zip",
-          "sha256": "301367388fda98c249b7ec15ea513cef8d1f623fa580e9ffd6234f7f949ac5f5",
-          "size": 53157532,
-          "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.41/MagicNet-full.zip"
+          "sha256": "cad48ca23204cbd3e7243cd875ea7ccb2b90f13508c6c3cd912545fe553b3777",
+          "size": 53157685,
+          "url": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.42/MagicNet-full.zip"
         },
-        "body": "# MagicNet v1.9.41\n\nSource: [98aaeef67a35e62d24df93e0692a8e9177509813](https://github.com/LIghtJUNction/magicnet-android/commit/98aaeef67a35e62d24df93e0692a8e9177509813)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 6d460c203cb54cacaef0556dd4f9b14838d76644\nSource commit: 98aaeef67a35e62d24df93e0692a8e9177509813\n\n<!-- magicnet-release run=52503063491 artifact=18137957704 snapshot=6d460c203cb54cacaef0556dd4f9b14838d76644 -->\n",
-        "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.41",
+        "body": "# MagicNet v1.9.42\n\nSource: [4c3833616ce61b7324d3add5c8697b0c594e5429](https://github.com/LIghtJUNction/magicnet-android/commit/4c3833616ce61b7324d3add5c8697b0c594e5429)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: ed60de23e0652e1f1aad0f45a3511eb6116e47b6\nSource commit: 4c3833616ce61b7324d3add5c8697b0c594e5429\n\n<!-- magicnet-release run=52565844582 artifact=18164564782 snapshot=ed60de23e0652e1f1aad0f45a3511eb6116e47b6 -->\n",
+        "htmlUrl": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.42",
         "immutable": true,
-        "name": "MagicNet-10659-v1.9.41",
+        "name": "MagicNet-10660-v1.9.42",
         "prerelease": false,
         "prop": {
           "author": "LIghtJUNction",
@@ -5791,15 +5795,15 @@
           "id": "MagicNet",
           "name": "MagicNet",
           "updateJson": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/update.json",
-          "version": "v1.9.41",
-          "versionCode": "10659"
+          "version": "v1.9.42",
+          "versionCode": "10660"
         },
-        "publishedAt": "2026-12-29T11:06:24Z",
-        "releaseId": 502261153,
-        "tag": "v1.9.41",
-        "tagCommit": "6d460c203cb54cacaef0556dd4f9b14838d76644",
-        "version": "v1.9.41",
-        "versionCode": 10659
+        "publishedAt": "2026-12-29T17:05:18Z",
+        "releaseId": 502728613,
+        "tag": "v1.9.42",
+        "tagCommit": "ed60de23e0652e1f1aad0f45a3511eb6116e47b6",
+        "version": "v1.9.42",
+        "versionCode": 10660
       },
       "stars": {
         "count": 261,
