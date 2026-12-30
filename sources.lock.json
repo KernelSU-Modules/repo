@@ -19189,17 +19189,50 @@
       "fullName": "AlirezaParsi/NextBoard",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-30T14:19:40.358Z",
-        "lastSuccessAt": "2026-12-30T14:19:40.358Z",
+        "lastAttemptAt": "2026-12-30T14:51:29.789Z",
+        "lastSuccessAt": "2026-12-30T14:51:29.789Z",
         "message": null,
         "status": "ok"
       },
       "id": "nextboard",
       "installationId": 174213522,
-      "maxStableVersionCode": 87,
-      "maxVersionCode": 87,
+      "maxStableVersionCode": 103,
+      "maxVersionCode": 103,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:53bd1f6d70c7ab70fa66a989d7c64557218615cce2b9d10dc32826aaa3b30a61",
+            "id": 972272200,
+            "name": "NextBoard-1.0.8.zip",
+            "sha256": "53bd1f6d70c7ab70fa66a989d7c64557218615cce2b9d10dc32826aaa3b30a61",
+            "size": 507984,
+            "url": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.8/NextBoard-1.0.8.zip"
+          },
+          "body": "### New page: Fix it\n* **Tidy** repairs copied commands with broken lines\n* **Fix** corrects your mistakes and adds nothing\n* **Cleaner** makes your text ready to send\n* Works in every app. In Termux, turn on suggestions first\n\nTidy needs no AI. Fix and Cleaner send your text to the AI you choose, only when you tap them. You need your own key, a free one works.\n\n### Also new\n* **Dates:** type a date and tap it in your other language\n* **Scan:** copy any code, link or number it finds\n* **Clipboard:** doubles can go by themselves\n* **Short words:** their clips stay when you clean up\n\n### Fixed\n* Undo always brings back the newest clip\n\n",
+          "htmlUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.8",
+          "immutable": true,
+          "name": "NextBoard 1.0.8",
+          "prerelease": false,
+          "prop": {
+            "author": "AlirezaParsi",
+            "banner": "banner.png",
+            "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
+            "id": "nextboard",
+            "name": "NextBoard",
+            "support": "https://github.com/AlirezaParsi/NextBoard/issues",
+            "updateJson": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/update.json",
+            "version": "1.0.8",
+            "versionCode": "103",
+            "webuiIcon": "webroot/icon.png"
+          },
+          "publishedAt": "2026-12-30T14:51:05Z",
+          "releaseId": 504078671,
+          "tag": "v1.0.8",
+          "tagCommit": "82db650a4c8ee6acea82fe1b87f3a69581f5b723",
+          "version": "1.0.8",
+          "versionCode": 103
+        },
         {
           "asset": {
             "digest": "sha256:b259646a744323f30b793208c82649e5b09c197c8c38dabe254581dbfa9b41ae",
@@ -19374,21 +19407,25 @@
         "502513141": {
           "checkedAt": "2026-12-29T14:30:18.765Z",
           "ok": true
+        },
+        "504078671": {
+          "checkedAt": "2026-12-30T14:51:29.789Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:b259646a744323f30b793208c82649e5b09c197c8c38dabe254581dbfa9b41ae",
-          "id": 965569414,
-          "name": "NextBoard-1.0.7.zip",
-          "sha256": "b259646a744323f30b793208c82649e5b09c197c8c38dabe254581dbfa9b41ae",
-          "size": 460995,
-          "url": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.7/NextBoard-1.0.7.zip"
+          "digest": "sha256:53bd1f6d70c7ab70fa66a989d7c64557218615cce2b9d10dc32826aaa3b30a61",
+          "id": 972272200,
+          "name": "NextBoard-1.0.8.zip",
+          "sha256": "53bd1f6d70c7ab70fa66a989d7c64557218615cce2b9d10dc32826aaa3b30a61",
+          "size": 507984,
+          "url": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.8/NextBoard-1.0.8.zip"
         },
-        "body": "### Clipboard\n* **Only the link:** links, numbers and emails have a button on their clip. One tap pastes just that\n* **Filters:** icons above the clips show only links, numbers, emails or pictures\n* **Short words:** name a clip addr, type addr in any app, and it is one tap away\n* **Locked clips:** hidden until you use your fingerprint or PIN. They are not encrypted\n* **Undo:** a deleted clip can come back for a few seconds\n\n### Typing\n* **Wrong language?** Change it and tap once, your last words are typed again with the right letters\n* **5/6** shows its result while you type, like other sums\n\n### Look\n* **First page:** your last clips and all tools in one place. Hold the button beside the microphone\n* **Your own button:** a tap on it opens the PC keys as before. Want the clipboard or the first page there? Tap the pencil on the first page and choose\n* **Your theme:** the pages have the background and key colors of your Gboard\n* **Icons** for cut, copy, paste and undo on the Edit page\n\n### More\n* **About:** the sign at the top of the settings page has the version, the Telegram channel and the chat\n* **10 new languages:** Arabic, Russian, Turkish, Spanish, Portuguese, Indonesian, Hindi, German, French and Chinese\n* **Report a problem:** the settings page writes a file you can send. Your clips and what you type are not in it\n\n",
-        "htmlUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.7",
+        "body": "### New page: Fix it\n* **Tidy** repairs copied commands with broken lines\n* **Fix** corrects your mistakes and adds nothing\n* **Cleaner** makes your text ready to send\n* Works in every app. In Termux, turn on suggestions first\n\nTidy needs no AI. Fix and Cleaner send your text to the AI you choose, only when you tap them. You need your own key, a free one works.\n\n### Also new\n* **Dates:** type a date and tap it in your other language\n* **Scan:** copy any code, link or number it finds\n* **Clipboard:** doubles can go by themselves\n* **Short words:** their clips stay when you clean up\n\n### Fixed\n* Undo always brings back the newest clip\n\n",
+        "htmlUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.8",
         "immutable": true,
-        "name": "NextBoard 1.0.7",
+        "name": "NextBoard 1.0.8",
         "prerelease": false,
         "prop": {
           "author": "AlirezaParsi",
@@ -19398,16 +19435,16 @@
           "name": "NextBoard",
           "support": "https://github.com/AlirezaParsi/NextBoard/issues",
           "updateJson": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/update.json",
-          "version": "1.0.7",
-          "versionCode": "87",
+          "version": "1.0.8",
+          "versionCode": "103",
           "webuiIcon": "webroot/icon.png"
         },
-        "publishedAt": "2026-12-29T14:29:52Z",
-        "releaseId": 502513141,
-        "tag": "v1.0.7",
-        "tagCommit": "5708507f89fd4907b9fe1caf22bf58bc251c0d0b",
-        "version": "1.0.7",
-        "versionCode": 87
+        "publishedAt": "2026-12-30T14:51:05Z",
+        "releaseId": 504078671,
+        "tag": "v1.0.8",
+        "tagCommit": "82db650a4c8ee6acea82fe1b87f3a69581f5b723",
+        "version": "1.0.8",
+        "versionCode": 103
       },
       "stars": {
         "count": 19,
