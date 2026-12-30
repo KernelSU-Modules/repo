@@ -1,0 +1,20 @@
+id: cloud_rvc
+status: pending
+request:
+  submissionId: eif80ula7m
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1515441703
+    ownerId: 200908239
+    fullName: TATVTAT/cloud-rvc
+    manifestPath: module.yaml
+  submittedBy: 200908239
+  submittedByLogin: TATVTAT
+  submittedAt: 2026-12-30T07:34:21.465Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65754
+  note: cloud-rvc 将所选应用的麦克风输入替换为 RVC 实时变声后的音频，可用于语音聊天、游戏和录音。变声在用户自行部署的服务器上运行，服务端与模块位于同一仓库，均以 GPL-3.0 开源。模块只连接用户填写的服务器；未连接、断线或推理出错时输出静音。支持 Android 13 及以上版本的 arm64 设备，只需 root，不依赖 Zygisk。已在 Redmi K40S（Android 14）和一加 Ace 7 Pro（Android 17）上测试。卸载模块时删除全部配置、日志和通知渠道。
+createdAt: 2026-12-30T07:34:21.465Z
+updatedAt: 2026-12-30T07:34:21.465Z
