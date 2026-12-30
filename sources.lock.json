@@ -4542,20 +4542,20 @@
     "LiteFont": {
       "content": {
         "blobs": {
-          "README.md": "787d3818082736dabd1dfb08d63351272aa20a3f",
+          "README.md": "7ee935e2b9f86d220e42fc10f45f602d441690ae",
           "docs/assets/icon.png": "c9c22dae5d5db6fb24393c8a8c0283f3ca2c5265",
           "docs/assets/webui-config.webp": "5987d3119b9b634d249ce37679c6ac0ab8603c3c",
           "docs/assets/webui-preview.webp": "02d6e82d09faee571e36f7ada00bee799ce15663",
-          "module.yaml": "eedb37938faa5f70b00d6aa771ef1eb3c79e3b78"
+          "module.yaml": "899a161f37778502aaf4b75aa7d5dae53956d3cc"
         },
-        "commit": "81e42c06e72395cbcc09586b5d4e41123707badc",
-        "fetchedAt": "2026-12-28T06:08:31.557Z",
+        "commit": "9878671c72dd39068d48e78114d2d2f41fe2f26d",
+        "fetchedAt": "2026-12-30T14:23:40.357Z",
         "files": {
-          "README.md": "51f0cb2eb1432777a6a70bb92c696c8e42554b2c46ea0973a18ac400b4418fb9",
+          "README.md": "3275a64cbf2cabf1f673cd8b2996fbd1e563322bb7c93480302965c6382665d7",
           "docs/assets/icon.png": "4b31e50693b6379226e2177f0cf6c5491aa565e7330189cd87505d4afa286ac5",
           "docs/assets/webui-config.webp": "ebd92a4440dcff8c713bcd7d9ecdd490fff2f82627baed2cfd14f437f14b78a2",
           "docs/assets/webui-preview.webp": "5b8e1a96cee6d7138c42c008e377d47b533723e557e3125bb036c8ecd3165909",
-          "module.yaml": "02803a2f95fd37b011987695675b8042708e111ee3738bb81a49f481c6beb80b"
+          "module.yaml": "a3ad7d22385791941fe581383e7b18a131c7a367bf3e13bb026d4528d7f79e16"
         },
         "manifestPath": "module.yaml",
         "ref": "main"
@@ -4563,17 +4563,47 @@
       "fullName": "LikeZHY/LiteFont",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T06:08:31.557Z",
-        "lastSuccessAt": "2026-12-28T06:08:31.557Z",
+        "lastAttemptAt": "2026-12-30T14:23:40.357Z",
+        "lastSuccessAt": "2026-12-30T14:23:40.357Z",
         "message": null,
         "status": "ok"
       },
       "id": "LiteFont",
       "installationId": 197248548,
-      "maxStableVersionCode": 106,
-      "maxVersionCode": 106,
+      "maxStableVersionCode": 107,
+      "maxVersionCode": 107,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:f2078a0420d1b79fc3a2a323194b53b3ebe84f347059d8e646844ece1f894b36",
+            "id": 972130478,
+            "name": "LiteFont_v1.0.7.zip",
+            "sha256": "f2078a0420d1b79fc3a2a323194b53b3ebe84f347059d8e646844ece1f894b36",
+            "size": 34978,
+            "url": "https://github.com/LikeZHY/LiteFont/releases/download/v1.0.7/LiteFont_v1.0.7.zip"
+          },
+          "body": "## LiteFont v1.0.7\n\n### 更新内容\n- **修复 `meta-overlayfs` 挂载下修改字体/字重不生效的问题**（#2）：自动检测 KernelSU `meta-overlayfs` 双目录 ext4 镜像（`/data/adb/metamodule/mnt/LiteFont`），将字体与 XML 原子同步写入镜像并规范化为顶级 `system_ext/` 路径，避免遮蔽 `/system/system_ext` 软链。\n- **完善 ColorOS `fonts_base.xml` 与 `fonts_ule.xml` 字重修补**：开启字重微调时自动展开 `fonts_base.xml` 的 `sans-serif` 9 档映射并补齐 `fonts_ule.xml` 的 `weight=\"400\"` 字重轴；同时在 WebUI 提示 ColorOS 下请保持系统「字体粗细」为默认标准档，以免系统滑块在 Java 层覆盖模块字重配置。\n- **修复预览页「当前系统字体」字重显示偏差**（#2）：移除该模式下强制注入的 `font-variation-settings`，避免 CSS 覆盖系统 `fonts.xml` 的 `stylevalue` 映射。\n- **大幅优化内置文件选择器流畅度**（#1）：重构目录遍历脚本消除每文件 `basename` 子进程 fork，配合 `DocumentFragment` 批量渲染与异步竞态保护，解决大目录卡顿延迟。\n- **明确兼容范围**：专注支持 **ColorOS 16 / 17** 与 **永久 Root**（完整重启生效，不支持临时 Root / 软重启）。\n\n### 升级说明\n- 直接覆盖刷入 `LiteFont_v1.0.7.zip` 或在管理器内使用在线更新并**完整重启**即可，原有字体文件、`config.env` 与本机原生 XML 备份会自动继承。\n\n### 校验信息\n- `LiteFont_v1.0.7.zip` SHA256：`f2078a0420d1b79fc3a2a323194b53b3ebe84f347059d8e646844ece1f894b36`\n",
+          "htmlUrl": "https://github.com/LikeZHY/LiteFont/releases/tag/v1.0.7",
+          "immutable": true,
+          "name": "LiteFont v1.0.7",
+          "prerelease": false,
+          "prop": {
+            "author": "LikeZHY",
+            "description": "极致轻量化的 ColorOS 16/17 换字体模块（仅支持永久 Root）：完整保留主字体不裁剪、支持 NoMount / meta-overlayfs、按需最小化修补本机 XML、内置极简 Zygisk 字体预热与 Material You WebUI。",
+            "id": "LiteFont",
+            "name": "LiteFont",
+            "updateJson": "https://raw.githubusercontent.com/LikeZHY/LiteFont/main/update.json",
+            "version": "v1.0.7",
+            "versionCode": "107"
+          },
+          "publishedAt": "2026-12-30T14:23:16Z",
+          "releaseId": 504041882,
+          "tag": "v1.0.7",
+          "tagCommit": "9878671c72dd39068d48e78114d2d2f41fe2f26d",
+          "version": "v1.0.7",
+          "versionCode": 107
+        },
         {
           "asset": {
             "digest": "sha256:d42f9c2199343212818dde735a10e903523404285e79414bade2fe7c159e10cf",
@@ -4640,37 +4670,41 @@
         "499211450": {
           "checkedAt": "2026-12-28T06:08:31.557Z",
           "ok": true
+        },
+        "504041882": {
+          "checkedAt": "2026-12-30T14:23:40.357Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:d42f9c2199343212818dde735a10e903523404285e79414bade2fe7c159e10cf",
-          "id": 950502570,
-          "name": "LiteFont_v1.0.6.zip",
-          "sha256": "d42f9c2199343212818dde735a10e903523404285e79414bade2fe7c159e10cf",
-          "size": 33131,
-          "url": "https://github.com/LikeZHY/LiteFont/releases/download/v1.0.6/LiteFont_v1.0.6.zip"
+          "digest": "sha256:f2078a0420d1b79fc3a2a323194b53b3ebe84f347059d8e646844ece1f894b36",
+          "id": 972130478,
+          "name": "LiteFont_v1.0.7.zip",
+          "sha256": "f2078a0420d1b79fc3a2a323194b53b3ebe84f347059d8e646844ece1f894b36",
+          "size": 34978,
+          "url": "https://github.com/LikeZHY/LiteFont/releases/download/v1.0.7/LiteFont_v1.0.7.zip"
         },
-        "body": "## LiteFont v1.0.6\n\n### 更新内容\n- **移除模块「执行 / Action」按钮**：删除 `action.sh`，去除 KernelSU / Magisk 模块列表卡片上的执行按钮，统一通过 WebUI 进行字体选择、预览与应用操作，界面更清爽。\n- 同步更新 `update.json` 与 `changelog.md`，支持在管理器内直接在线检测并更新。\n\n### 升级说明\n- 已安装 `v1.0.5` 的用户可直接通过 KernelSU / Magisk 的模块更新按钮在线更新，或覆盖刷入 `LiteFont_v1.0.6.zip` 后重启，原有字体与配置会自动继承。\n\n### 校验信息\n- `LiteFont_v1.0.6.zip` SHA256：`d42f9c2199343212818dde735a10e903523404285e79414bade2fe7c159e10cf`",
-        "htmlUrl": "https://github.com/LikeZHY/LiteFont/releases/tag/v1.0.6",
+        "body": "## LiteFont v1.0.7\n\n### 更新内容\n- **修复 `meta-overlayfs` 挂载下修改字体/字重不生效的问题**（#2）：自动检测 KernelSU `meta-overlayfs` 双目录 ext4 镜像（`/data/adb/metamodule/mnt/LiteFont`），将字体与 XML 原子同步写入镜像并规范化为顶级 `system_ext/` 路径，避免遮蔽 `/system/system_ext` 软链。\n- **完善 ColorOS `fonts_base.xml` 与 `fonts_ule.xml` 字重修补**：开启字重微调时自动展开 `fonts_base.xml` 的 `sans-serif` 9 档映射并补齐 `fonts_ule.xml` 的 `weight=\"400\"` 字重轴；同时在 WebUI 提示 ColorOS 下请保持系统「字体粗细」为默认标准档，以免系统滑块在 Java 层覆盖模块字重配置。\n- **修复预览页「当前系统字体」字重显示偏差**（#2）：移除该模式下强制注入的 `font-variation-settings`，避免 CSS 覆盖系统 `fonts.xml` 的 `stylevalue` 映射。\n- **大幅优化内置文件选择器流畅度**（#1）：重构目录遍历脚本消除每文件 `basename` 子进程 fork，配合 `DocumentFragment` 批量渲染与异步竞态保护，解决大目录卡顿延迟。\n- **明确兼容范围**：专注支持 **ColorOS 16 / 17** 与 **永久 Root**（完整重启生效，不支持临时 Root / 软重启）。\n\n### 升级说明\n- 直接覆盖刷入 `LiteFont_v1.0.7.zip` 或在管理器内使用在线更新并**完整重启**即可，原有字体文件、`config.env` 与本机原生 XML 备份会自动继承。\n\n### 校验信息\n- `LiteFont_v1.0.7.zip` SHA256：`f2078a0420d1b79fc3a2a323194b53b3ebe84f347059d8e646844ece1f894b36`\n",
+        "htmlUrl": "https://github.com/LikeZHY/LiteFont/releases/tag/v1.0.7",
         "immutable": true,
-        "name": "LiteFont v1.0.6",
+        "name": "LiteFont v1.0.7",
         "prerelease": false,
         "prop": {
           "author": "LikeZHY",
-          "description": "极致轻量化的 ColorOS / Android 换字体模块：完整保留主字体不裁剪、NoMount 原子替换、按需最小化修补本机 XML、内置极简 Zygisk 字体预热与 Material You WebUI。",
+          "description": "极致轻量化的 ColorOS 16/17 换字体模块（仅支持永久 Root）：完整保留主字体不裁剪、支持 NoMount / meta-overlayfs、按需最小化修补本机 XML、内置极简 Zygisk 字体预热与 Material You WebUI。",
           "id": "LiteFont",
           "name": "LiteFont",
           "updateJson": "https://raw.githubusercontent.com/LikeZHY/LiteFont/main/update.json",
-          "version": "v1.0.6",
-          "versionCode": "106"
+          "version": "v1.0.7",
+          "versionCode": "107"
         },
-        "publishedAt": "2026-12-27T05:28:00Z",
-        "releaseId": 499211450,
-        "tag": "v1.0.6",
-        "tagCommit": "81e42c06e72395cbcc09586b5d4e41123707badc",
-        "version": "v1.0.6",
-        "versionCode": 106
+        "publishedAt": "2026-12-30T14:23:16Z",
+        "releaseId": 504041882,
+        "tag": "v1.0.7",
+        "tagCommit": "9878671c72dd39068d48e78114d2d2f41fe2f26d",
+        "version": "v1.0.7",
+        "versionCode": 107
       },
       "stars": {
         "count": 8,
