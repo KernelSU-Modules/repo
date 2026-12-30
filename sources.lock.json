@@ -6941,17 +6941,47 @@
       "fullName": "LimpidMo/SvcHub",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-30T15:42:32.880Z",
-        "lastSuccessAt": "2026-12-30T15:42:32.880Z",
+        "lastAttemptAt": "2026-12-30T15:48:32.240Z",
+        "lastSuccessAt": "2026-12-30T15:48:32.240Z",
         "message": null,
         "status": "ok"
       },
       "id": "SvcHub",
       "installationId": 170178615,
-      "maxStableVersionCode": 17,
-      "maxVersionCode": 17,
+      "maxStableVersionCode": 18,
+      "maxVersionCode": 18,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:216bd9a2f9ab7c6ab43ef054f927567f45d49c74aaf2df5c98c9141e36a02401",
+            "id": 972554483,
+            "name": "SvcHub-18-1.6.2.zip",
+            "sha256": "216bd9a2f9ab7c6ab43ef054f927567f45d49c74aaf2df5c98c9141e36a02401",
+            "size": 209668,
+            "url": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.2/SvcHub-18-1.6.2.zip"
+          },
+          "body": "## [1.6.2] - 2026-12-30\n\n### Added\n\n- 新增外部访问参数设置项，支持修改监听地址、端口、会话与 Token 有效期和登录锁定策略\n\n### Changed\n\n- 调整新装模块外部访问默认端口由 5555 改为 8888，升级保留原有配置的端口不变\n\n### Fixed\n\n- 修复首次使用默认密码登录后修改密码提示配置写入校验不一致的问题\n\n",
+          "htmlUrl": "https://github.com/LimpidMo/SvcHub/releases/tag/v1.6.2",
+          "immutable": true,
+          "name": "SvcHub v1.6.2",
+          "prerelease": false,
+          "prop": {
+            "author": "LimpidMo",
+            "description": "开机自启和保活 Termux 服务与二进制服务，支持多种启停策略、服务资源下载/更新和 WebUI 聚合管理",
+            "id": "SvcHub",
+            "name": "SvcHub",
+            "updateJson": "https://v6.gh-proxy.org/https://github.com/LimpidMo/SvcHub/releases/latest/download/update.json",
+            "version": "1.6.2",
+            "versionCode": "18"
+          },
+          "publishedAt": "2026-12-30T15:47:43Z",
+          "releaseId": 504152447,
+          "tag": "v1.6.2",
+          "tagCommit": "14c67f18b95e468f2df4ef0ff16c3ce6ddacb7ad",
+          "version": "1.6.2",
+          "versionCode": 18
+        },
         {
           "asset": {
             "digest": "sha256:3d66f7ed9546670ff0b1dc2ba429fc68730041a2efdaf932513d6a65d3609315",
@@ -7318,21 +7348,25 @@
         "497098946": {
           "checkedAt": "2026-12-25T08:18:41.016Z",
           "ok": true
+        },
+        "504152447": {
+          "checkedAt": "2026-12-30T15:48:32.240Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:3d66f7ed9546670ff0b1dc2ba429fc68730041a2efdaf932513d6a65d3609315",
-          "id": 939436278,
-          "name": "SvcHub-17-1.6.1.zip",
-          "sha256": "3d66f7ed9546670ff0b1dc2ba429fc68730041a2efdaf932513d6a65d3609315",
-          "size": 200013,
-          "url": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.1/SvcHub-17-1.6.1.zip"
+          "digest": "sha256:216bd9a2f9ab7c6ab43ef054f927567f45d49c74aaf2df5c98c9141e36a02401",
+          "id": 972554483,
+          "name": "SvcHub-18-1.6.2.zip",
+          "sha256": "216bd9a2f9ab7c6ab43ef054f927567f45d49c74aaf2df5c98c9141e36a02401",
+          "size": 209668,
+          "url": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.2/SvcHub-18-1.6.2.zip"
         },
-        "body": "## [1.6.1] - 2026-12-25\n\n### Added\n\n- 新增搜索，可按名称、端口\n- 服务配置支持备注，展开服务时展示备注与命令内容\n- 新增页面显示设置，可隐藏 Termux 服务、命令与启停功能入口和显示服务数统计等\n\n### Changed\n\n- 配置格式优化，旧配置格式自动迁移\n- 优化页面数据读取逻辑，优化加载速度\n- 资源下载弹窗与首页优先显示本地缓存列表，静默获取资源清单有差异则更新缓存\n\n### Fixed\n\n- 修复服务配置命令无法存储管道符问题，优化命令存储\n- 修复资源下载页面卡顿，优化缓存列表的加载逻辑\n\n",
-        "htmlUrl": "https://github.com/LimpidMo/SvcHub/releases/tag/v1.6.1",
+        "body": "## [1.6.2] - 2026-12-30\n\n### Added\n\n- 新增外部访问参数设置项，支持修改监听地址、端口、会话与 Token 有效期和登录锁定策略\n\n### Changed\n\n- 调整新装模块外部访问默认端口由 5555 改为 8888，升级保留原有配置的端口不变\n\n### Fixed\n\n- 修复首次使用默认密码登录后修改密码提示配置写入校验不一致的问题\n\n",
+        "htmlUrl": "https://github.com/LimpidMo/SvcHub/releases/tag/v1.6.2",
         "immutable": true,
-        "name": "SvcHub v1.6.1",
+        "name": "SvcHub v1.6.2",
         "prerelease": false,
         "prop": {
           "author": "LimpidMo",
@@ -7340,15 +7374,15 @@
           "id": "SvcHub",
           "name": "SvcHub",
           "updateJson": "https://v6.gh-proxy.org/https://github.com/LimpidMo/SvcHub/releases/latest/download/update.json",
-          "version": "1.6.1",
-          "versionCode": "17"
+          "version": "1.6.2",
+          "versionCode": "18"
         },
-        "publishedAt": "2026-12-25T08:18:15Z",
-        "releaseId": 497098946,
-        "tag": "v1.6.1",
-        "tagCommit": "57a99aeb65b63f4f382af436b99d709815b9615f",
-        "version": "1.6.1",
-        "versionCode": 17
+        "publishedAt": "2026-12-30T15:47:43Z",
+        "releaseId": 504152447,
+        "tag": "v1.6.2",
+        "tagCommit": "14c67f18b95e468f2df4ef0ff16c3ce6ddacb7ad",
+        "version": "1.6.2",
+        "versionCode": 18
       },
       "stars": {
         "count": 60,
