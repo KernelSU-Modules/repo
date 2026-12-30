@@ -7541,8 +7541,8 @@
       "seen": {},
       "stable": null,
       "stars": {
-        "count": 95,
-        "fetchedAt": "2026-12-25T02:45:14.147Z",
+        "count": 96,
+        "fetchedAt": "2026-12-30T16:54:40.821Z",
         "fullName": "LxyaoX/VexZygisk",
         "repositoryId": 1305247883,
         "verified": "self"
@@ -9077,8 +9077,8 @@
         "versionCode": 39
       },
       "stars": {
-        "count": 252,
-        "fetchedAt": "2026-12-29T16:13:16.118Z",
+        "count": 254,
+        "fetchedAt": "2026-12-30T16:54:40.821Z",
         "fullName": "LSPosed/AltDusB",
         "repositoryId": 1503348206,
         "verified": "self"
@@ -10285,17 +10285,47 @@
       "fullName": "lihenggui/bigbrother",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-30T15:50:39.474Z",
-        "lastSuccessAt": "2026-12-30T15:50:39.474Z",
+        "lastAttemptAt": "2026-12-30T16:54:40.821Z",
+        "lastSuccessAt": "2026-12-30T16:54:40.821Z",
         "message": null,
         "status": "ok"
       },
       "id": "big_brother",
       "installationId": 183938023,
-      "maxStableVersionCode": 26,
-      "maxVersionCode": 26,
+      "maxStableVersionCode": 27,
+      "maxVersionCode": 27,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:5ab82fa6f2d001bc9d473b11a241afc8960e0b526505fa1d2d01a5c7b8c953be",
+            "id": 972884800,
+            "name": "big_brother-v0.8.2.apk.zip",
+            "sha256": "5ab82fa6f2d001bc9d473b11a241afc8960e0b526505fa1d2d01a5c7b8c953be",
+            "size": 12634396,
+            "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.8.2/big_brother-v0.8.2.apk.zip"
+          },
+          "body": "## What's Changed\n* Record started programs and service calls that were missed by @lihenggui in https://github.com/lihenggui/bigbrother/pull/373\n* Hide USB debugging from isolated apps by @lihenggui in https://github.com/lihenggui/bigbrother/pull/374\n* Keep isolated apps from files picked before on Android 13 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/376\n* Support arm64 5.10 kernels without BTF by @lihenggui in https://github.com/lihenggui/bigbrother/pull/375\n* Hide root, bootloader and accessibility state from isolated apps by @lihenggui in https://github.com/lihenggui/bigbrother/pull/377\n* Show isolated apps a Snapdragon 835 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/379\n* Group an isolated app's items, and fold the advanced options by @lihenggui in https://github.com/lihenggui/bigbrother/pull/380\n* Let the user choose the processor apps are shown by @lihenggui in https://github.com/lihenggui/bigbrother/pull/381\n* Release v0.8.2 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/382\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.8.0...v0.8.2",
+          "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.8.2",
+          "immutable": true,
+          "name": "v0.8.2",
+          "prerelease": false,
+          "prop": {
+            "actionIcon": "icon.png",
+            "author": "Mercury Li",
+            "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
+            "id": "big_brother",
+            "name": "Big Brother",
+            "version": "v0.8.2",
+            "versionCode": "27"
+          },
+          "publishedAt": "2026-12-30T16:54:21Z",
+          "releaseId": 504234381,
+          "tag": "v0.8.2",
+          "tagCommit": "d049abab6fd64b0f3ea02cde88dcdfebab80ac06",
+          "version": "v0.8.2",
+          "versionCode": 27
+        },
         {
           "asset": {
             "digest": "sha256:536a0fc249d526b7aad726fe5020b249820e529ed1b94a0500d17f123155d16a",
@@ -10565,36 +10595,6 @@
           "tagCommit": "114dd70694916ad2a353ca1cf0bf089302594622",
           "version": "v0.7.0",
           "versionCode": 18
-        },
-        {
-          "asset": {
-            "digest": "sha256:c9ce26a3d5ec3a29b0a146379ffa4d6d589cbf5aa2f4340d4842f591c5f4018f",
-            "id": 871731645,
-            "name": "big_brother-v0.6.3.apk.zip",
-            "sha256": "c9ce26a3d5ec3a29b0a146379ffa4d6d589cbf5aa2f4340d4842f591c5f4018f",
-            "size": 10250861,
-            "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.3/big_brother-v0.6.3.apk.zip"
-          },
-          "body": "## What's Changed\n* Let the guard flex on the splash screen by @lihenggui in https://github.com/lihenggui/bigbrother/pull/264\n* Tighten list summaries, search results and record wording by @lihenggui in https://github.com/lihenggui/bigbrother/pull/265\n* Name media collections in search and complete wording across languages by @lihenggui in https://github.com/lihenggui/bigbrother/pull/267\n* Show system apps by default by @lihenggui in https://github.com/lihenggui/bigbrother/pull/268\n* Make the network row a Block network switch and simplify item overrides by @lihenggui in https://github.com/lihenggui/bigbrother/pull/269\n* Group repeated accesses and name system properties in records by @lihenggui in https://github.com/lihenggui/bigbrother/pull/266\n* Count only accesses inside the selected time range by @lihenggui in https://github.com/lihenggui/bigbrother/pull/270\n* Prepare timeline pages and visibility filters off the main thread by @lihenggui in https://github.com/lihenggui/bigbrother/pull/275\n* Match syscall results to their original calls by @lihenggui in https://github.com/lihenggui/bigbrother/pull/271\n* Keep connections recorded after a network history clear by @lihenggui in https://github.com/lihenggui/bigbrother/pull/272\n* Separate sandbox request handling and enforcement reporting by @lihenggui in https://github.com/lihenggui/bigbrother/pull/274\n* Keep app and isolated process histories separate by @lihenggui in https://github.com/lihenggui/bigbrother/pull/273\n* Group repeated accesses once and search interned paths by @lihenggui in https://github.com/lihenggui/bigbrother/pull/276\n* Avoid scanning access history for recorder status by @lihenggui in https://github.com/lihenggui/bigbrother/pull/277\n* Use one time range chip and show isolation on the app page by @lihenggui in https://github.com/lihenggui/bigbrother/pull/278\n* Speed up global search over the full recording history by @lihenggui in https://github.com/lihenggui/bigbrother/pull/279\n* Record less noise and say how often apps act by @lihenggui in https://github.com/lihenggui/bigbrother/pull/280\n* Rank apps by the kinds of data they obtained by @lihenggui in https://github.com/lihenggui/bigbrother/pull/281\n* Maintain a bounded incremental summary for all-time app reports by @lihenggui in https://github.com/lihenggui/bigbrother/pull/282\n* Flush access bursts before the recording buffer fills by @lihenggui in https://github.com/lihenggui/bigbrother/pull/283\n* Rank large timestamp ties before reading file history by @lihenggui in https://github.com/lihenggui/bigbrother/pull/284\n* Keep per-second counts with each buffered hourly record by @lihenggui in https://github.com/lihenggui/bigbrother/pull/285\n* Release v0.6.3 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/286\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.6.2...v0.6.3",
-          "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.6.3",
-          "immutable": true,
-          "name": "v0.6.3",
-          "prerelease": false,
-          "prop": {
-            "actionIcon": "icon.png",
-            "author": "Mercury Li",
-            "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
-            "id": "big_brother",
-            "name": "Big Brother",
-            "version": "v0.6.3",
-            "versionCode": "17"
-          },
-          "publishedAt": "2026-12-12T20:47:26Z",
-          "releaseId": 479824579,
-          "tag": "v0.6.3",
-          "tagCommit": "b4e069faf3ce1b1edf82e060349892b96c96eb9d",
-          "version": "v0.6.3",
-          "versionCode": 17
         }
       ],
       "repositoryId": 1459530172,
@@ -10686,21 +10686,25 @@
         "501561346": {
           "checkedAt": "2026-12-28T22:31:52.363Z",
           "ok": true
+        },
+        "504234381": {
+          "checkedAt": "2026-12-30T16:54:40.821Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:536a0fc249d526b7aad726fe5020b249820e529ed1b94a0500d17f123155d16a",
-          "id": 961254081,
-          "name": "big_brother-v0.8.0.apk.zip",
-          "sha256": "536a0fc249d526b7aad726fe5020b249820e529ed1b94a0500d17f123155d16a",
-          "size": 12377620,
-          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.8.0/big_brother-v0.8.0.apk.zip"
+          "digest": "sha256:5ab82fa6f2d001bc9d473b11a241afc8960e0b526505fa1d2d01a5c7b8c953be",
+          "id": 972884800,
+          "name": "big_brother-v0.8.2.apk.zip",
+          "sha256": "5ab82fa6f2d001bc9d473b11a241afc8960e0b526505fa1d2d01a5c7b8c953be",
+          "size": 12634396,
+          "url": "https://github.com/lihenggui/bigbrother/releases/download/v0.8.2/big_brother-v0.8.2.apk.zip"
         },
-        "body": "## What's Changed\n* Add missing module scopes from the app and ask for fewer restarts by @lihenggui in https://github.com/lihenggui/bigbrother/pull/358\n* Regenerate the baseline and startup profiles by @github-actions[bot] in https://github.com/lihenggui/bigbrother/pull/360\n* Write less while recording and read an app's records faster by @lihenggui in https://github.com/lihenggui/bigbrother/pull/362\n* Move the probes of faccessat and opens by @lihenggui in https://github.com/lihenggui/bigbrother/pull/361\n* Answer an app's checks of its own app ops by @lihenggui in https://github.com/lihenggui/bigbrother/pull/367\n* Update dependencies to their latest stable versions by @lihenggui in https://github.com/lihenggui/bigbrother/pull/368\n* Show what apps obtained by @lihenggui in https://github.com/lihenggui/bigbrother/pull/369\n* Release v0.8.0 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/370\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.7...v0.8.0",
-        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.8.0",
+        "body": "## What's Changed\n* Record started programs and service calls that were missed by @lihenggui in https://github.com/lihenggui/bigbrother/pull/373\n* Hide USB debugging from isolated apps by @lihenggui in https://github.com/lihenggui/bigbrother/pull/374\n* Keep isolated apps from files picked before on Android 13 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/376\n* Support arm64 5.10 kernels without BTF by @lihenggui in https://github.com/lihenggui/bigbrother/pull/375\n* Hide root, bootloader and accessibility state from isolated apps by @lihenggui in https://github.com/lihenggui/bigbrother/pull/377\n* Show isolated apps a Snapdragon 835 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/379\n* Group an isolated app's items, and fold the advanced options by @lihenggui in https://github.com/lihenggui/bigbrother/pull/380\n* Let the user choose the processor apps are shown by @lihenggui in https://github.com/lihenggui/bigbrother/pull/381\n* Release v0.8.2 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/382\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.8.0...v0.8.2",
+        "htmlUrl": "https://github.com/lihenggui/bigbrother/releases/tag/v0.8.2",
         "immutable": true,
-        "name": "v0.8.0",
+        "name": "v0.8.2",
         "prerelease": false,
         "prop": {
           "actionIcon": "icon.png",
@@ -10708,15 +10712,15 @@
           "description": "Records app access to private data. Use Big Brother to browse records and isolate selected apps with Jail.",
           "id": "big_brother",
           "name": "Big Brother",
-          "version": "v0.8.0",
-          "versionCode": "26"
+          "version": "v0.8.2",
+          "versionCode": "27"
         },
-        "publishedAt": "2026-12-28T22:31:38Z",
-        "releaseId": 501561346,
-        "tag": "v0.8.0",
-        "tagCommit": "03348014b36b90b6343e491770eba160d0dcaec3",
-        "version": "v0.8.0",
-        "versionCode": 26
+        "publishedAt": "2026-12-30T16:54:21Z",
+        "releaseId": 504234381,
+        "tag": "v0.8.2",
+        "tagCommit": "d049abab6fd64b0f3ea02cde88dcdfebab80ac06",
+        "version": "v0.8.2",
+        "versionCode": 27
       },
       "stars": {
         "count": 56,
