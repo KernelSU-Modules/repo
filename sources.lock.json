@@ -2278,8 +2278,8 @@
         "versionCode": 602700
       },
       "stars": {
-        "count": 214,
-        "fetchedAt": "2026-12-29T06:41:51.431Z",
+        "count": 215,
+        "fetchedAt": "2026-12-30T07:02:36.768Z",
         "fullName": "VD171/COPG-VD",
         "repositoryId": 1120312669,
         "verified": "self"
@@ -4673,8 +4673,8 @@
         "versionCode": 106
       },
       "stars": {
-        "count": 6,
-        "fetchedAt": "2026-12-29T06:17:09.782Z",
+        "count": 8,
+        "fetchedAt": "2026-12-30T07:02:36.768Z",
         "fullName": "LikeZHY/LiteFont",
         "repositoryId": 1509586919,
         "verified": "self"
@@ -16348,17 +16348,48 @@
       "fullName": "vincentng295/Magic_V2Ray",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-30T02:50:41.645Z",
-        "lastSuccessAt": "2026-12-30T02:50:41.645Z",
+        "lastAttemptAt": "2026-12-30T07:02:36.768Z",
+        "lastSuccessAt": "2026-12-30T07:02:36.768Z",
         "message": null,
         "status": "ok"
       },
       "id": "magic_v2ray",
       "installationId": 184380681,
-      "maxStableVersionCode": 265,
-      "maxVersionCode": 265,
+      "maxStableVersionCode": 267,
+      "maxVersionCode": 267,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:3f4a4d92fd90535319a7841f65c6cb9cf7bf34983e6dadd7a23332481636fccb",
+            "id": 970028846,
+            "name": "magic_v2ray-v8.1.5-stub.zip",
+            "sha256": "3f4a4d92fd90535319a7841f65c6cb9cf7bf34983e6dadd7a23332481636fccb",
+            "size": 3453,
+            "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.5/magic_v2ray-v8.1.5-stub.zip"
+          },
+          "body": "# Magic V2Ray v8.1.5 Release Notes\n\n- **Xray-core on Android 9 and older.** Xray is now built for Android API 26, so it no longer links against system symbols that are missing on these versions (`CANNOT LINK EXECUTABLE`).\n- **TLS 1.3-only servers on Android 9 and older.** When the system TLS handshake fails, in-app requests such as subscription updates now retry with the bundled curl.\n- **Unsaved changes in the node editor.** Pressing Back now asks whether to save, discard or keep editing.\n- **Back navigation.** Going Back right after one window closes and another opens (for example menu → Edit) no longer leaves the WebUI unexpectedly.\n- **Decoy.** TLS ClientHello splitting is improved, with configurable TLS record cuts. Hop measurement and TTL caching adapt better, silent connection failures are detected, and resend and WinDivert recovery are improved on Windows.\n- Fix TPROXY & bpf2socks reply path when the link goes down or loses its address, but keeps it's rule\n- Update APKs are now downloaded into Internal storage\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
+          "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.5",
+          "immutable": true,
+          "name": "v8.1.5",
+          "prerelease": false,
+          "prop": {
+            "author": "HuskyDG @vincentng295",
+            "debug": "0",
+            "description": "Installer stub: tap Action to download and install the Magic V2Ray app, which then installs the module.",
+            "id": "magic_v2ray",
+            "name": "Magic V2Ray",
+            "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
+            "version": "v8.1.5",
+            "versionCode": "267"
+          },
+          "publishedAt": "2026-12-30T07:02:26Z",
+          "releaseId": 503548988,
+          "tag": "v8.1.5",
+          "tagCommit": "b6b46174e90d8adba9a0a6b47dda3830fe5ce4ee",
+          "version": "v8.1.5",
+          "versionCode": 267
+        },
         {
           "asset": {
             "digest": "sha256:1d0136fd97c0a8b0033c6841a2feb6b3a7c094c640c5d4331aaf3326d2825633",
@@ -16946,21 +16977,25 @@
         "503342383": {
           "checkedAt": "2026-12-30T02:50:41.645Z",
           "ok": true
+        },
+        "503548988": {
+          "checkedAt": "2026-12-30T07:02:36.768Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:1d0136fd97c0a8b0033c6841a2feb6b3a7c094c640c5d4331aaf3326d2825633",
-          "id": 968984039,
-          "name": "magic_v2ray-v8.1.4-stub.zip",
-          "sha256": "1d0136fd97c0a8b0033c6841a2feb6b3a7c094c640c5d4331aaf3326d2825633",
-          "size": 3455,
-          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.4/magic_v2ray-v8.1.4-stub.zip"
+          "digest": "sha256:3f4a4d92fd90535319a7841f65c6cb9cf7bf34983e6dadd7a23332481636fccb",
+          "id": 970028846,
+          "name": "magic_v2ray-v8.1.5-stub.zip",
+          "sha256": "3f4a4d92fd90535319a7841f65c6cb9cf7bf34983e6dadd7a23332481636fccb",
+          "size": 3453,
+          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.5/magic_v2ray-v8.1.5-stub.zip"
         },
-        "body": "# Magic V2Ray v8.1.4 Release Notes\n\n- **Xray-core on Android 9 and older.** Xray is now built for Android API 26, so it no longer links against system symbols that are missing on these versions (`CANNOT LINK EXECUTABLE`).\n- **TLS 1.3-only servers on Android 9 and older.** When the system TLS handshake fails, in-app requests such as subscription updates now retry with the bundled curl.\n- **Unsaved changes in the node editor.** Pressing Back now asks whether to save, discard or keep editing.\n- **Back navigation.** Going Back right after one window closes and another opens (for example menu → Edit) no longer leaves the WebUI unexpectedly.\n- **Decoy.** TLS ClientHello splitting is improved, with configurable TLS record cuts. Hop measurement and TTL caching adapt better, silent connection failures are detected, and resend and WinDivert recovery are improved on Windows.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
-        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.4",
+        "body": "# Magic V2Ray v8.1.5 Release Notes\n\n- **Xray-core on Android 9 and older.** Xray is now built for Android API 26, so it no longer links against system symbols that are missing on these versions (`CANNOT LINK EXECUTABLE`).\n- **TLS 1.3-only servers on Android 9 and older.** When the system TLS handshake fails, in-app requests such as subscription updates now retry with the bundled curl.\n- **Unsaved changes in the node editor.** Pressing Back now asks whether to save, discard or keep editing.\n- **Back navigation.** Going Back right after one window closes and another opens (for example menu → Edit) no longer leaves the WebUI unexpectedly.\n- **Decoy.** TLS ClientHello splitting is improved, with configurable TLS record cuts. Hop measurement and TTL caching adapt better, silent connection failures are detected, and resend and WinDivert recovery are improved on Windows.\n- Fix TPROXY & bpf2socks reply path when the link goes down or loses its address, but keeps it's rule\n- Update APKs are now downloaded into Internal storage\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
+        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.5",
         "immutable": true,
-        "name": "v8.1.4",
+        "name": "v8.1.5",
         "prerelease": false,
         "prop": {
           "author": "HuskyDG @vincentng295",
@@ -16969,15 +17004,15 @@
           "id": "magic_v2ray",
           "name": "Magic V2Ray",
           "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
-          "version": "v8.1.4",
-          "versionCode": "265"
+          "version": "v8.1.5",
+          "versionCode": "267"
         },
-        "publishedAt": "2026-12-30T02:50:18Z",
-        "releaseId": 503342383,
-        "tag": "v8.1.4",
-        "tagCommit": "4dbf9bad5b4aad7a9db062ebb204c926827ab9b5",
-        "version": "v8.1.4",
-        "versionCode": 265
+        "publishedAt": "2026-12-30T07:02:26Z",
+        "releaseId": 503548988,
+        "tag": "v8.1.5",
+        "tagCommit": "b6b46174e90d8adba9a0a6b47dda3830fe5ce4ee",
+        "version": "v8.1.5",
+        "versionCode": 267
       },
       "stars": {
         "count": 114,
@@ -29044,8 +29079,8 @@
         "versionCode": 1
       },
       "stars": {
-        "count": 2,
-        "fetchedAt": "2026-12-29T06:41:51.431Z",
+        "count": 3,
+        "fetchedAt": "2026-12-30T07:02:36.768Z",
         "fullName": "MoRanYue/ZygiskFridaFork",
         "repositoryId": 1512784246,
         "verified": "self"
