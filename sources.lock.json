@@ -10182,8 +10182,8 @@
     "big_brother": {
       "content": {
         "blobs": {
-          "README.md": "34b7e0269ee81f218def5ce82b075c94da4e7270",
-          "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "ca6552a2001ce17ae100477066ab53d1fdd509a4",
+          "README.md": "5fa66d1a85b540a30c5b80265e73b49fea00993a",
+          "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "2e39485bf064a76d0fb8c5a79ca6f0e227a874a6",
           "assets/icon.png": "8836be60165a6263e2c1641d9119627b1740cd0d",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/1_overview.png": "a41bac23008ce4d878d13c27870a0cc174bdabda",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/2_app_detail.png": "6b205615de096ca4bb955645cd6336e6c37237c3",
@@ -10191,11 +10191,11 @@
           "fastlane/metadata/android/en-US/images/tenInchScreenshots/1_list_detail.png": "24c60e9a463bff537ab370e29b0b33140bcbf35c",
           "module.yaml": "caa2411b6da356bf3789aa102a9508aef21c05ff"
         },
-        "commit": "03348014b36b90b6343e491770eba160d0dcaec3",
-        "fetchedAt": "2026-12-28T22:19:46.246Z",
+        "commit": "11c16b74eadd4680c2eb6f679f40795b5049dede",
+        "fetchedAt": "2026-12-30T02:50:41.645Z",
         "files": {
-          "README.md": "781357be2d7419d8a9bcd626fad4cccd1efa7237be2ae2500f7aa35093729536",
-          "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "68e2b0160719e187cacdd18c3a8425fc361fcc164b847581792ce67f95326e4c",
+          "README.md": "81c28ddc8b31aac0b4a79eb71ce22a1dab4cc8e7f181a090a3707ce8758922a8",
+          "android/feature/jail/impl/src/test/screenshots/JailAppRecentActivity_phone.png": "1dcb56c8319434e671dc06ce6e2aa6ed166d1b5cf86148e88b933f809a1f262d",
           "assets/icon.png": "2ea2c0086123f94213e1e2919459ca39607e03b44adbb9986b8df1e8e76f2e93",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/1_overview.png": "3bb8ea1d673a27077d93ba70cb1ae21a52d209fcde2d52b3c40015340c08c1a1",
           "fastlane/metadata/android/en-US/images/phoneScreenshots/2_app_detail.png": "3ac1495fea4ab889ddb46784cd503632d3ff05b4f30fe907a6262e34ae029556",
@@ -10209,8 +10209,8 @@
       "fullName": "lihenggui/bigbrother",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T22:31:52.363Z",
-        "lastSuccessAt": "2026-12-28T22:31:52.363Z",
+        "lastAttemptAt": "2026-12-30T02:50:41.645Z",
+        "lastSuccessAt": "2026-12-30T02:50:41.645Z",
         "message": null,
         "status": "ok"
       },
@@ -10643,8 +10643,8 @@
         "versionCode": 26
       },
       "stars": {
-        "count": 50,
-        "fetchedAt": "2026-12-29T23:06:04.974Z",
+        "count": 54,
+        "fetchedAt": "2026-12-30T02:50:41.645Z",
         "fullName": "lihenggui/bigbrother",
         "repositoryId": 1459530172,
         "verified": "self"
@@ -11330,8 +11330,8 @@
         "versionCode": 7
       },
       "stars": {
-        "count": 12,
-        "fetchedAt": "2026-12-25T21:00:49.444Z",
+        "count": 13,
+        "fetchedAt": "2026-12-30T02:50:41.645Z",
         "fullName": "klmmlk/KernelSU-ClipShield",
         "repositoryId": 1417109515,
         "verified": "self"
@@ -16344,17 +16344,48 @@
       "fullName": "vincentng295/Magic_V2Ray",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-27T09:58:26.404Z",
-        "lastSuccessAt": "2026-12-27T09:58:26.404Z",
+        "lastAttemptAt": "2026-12-30T02:50:41.645Z",
+        "lastSuccessAt": "2026-12-30T02:50:41.645Z",
         "message": null,
         "status": "ok"
       },
       "id": "magic_v2ray",
       "installationId": 184380681,
-      "maxStableVersionCode": 263,
-      "maxVersionCode": 263,
+      "maxStableVersionCode": 265,
+      "maxVersionCode": 265,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:1d0136fd97c0a8b0033c6841a2feb6b3a7c094c640c5d4331aaf3326d2825633",
+            "id": 968984039,
+            "name": "magic_v2ray-v8.1.4-stub.zip",
+            "sha256": "1d0136fd97c0a8b0033c6841a2feb6b3a7c094c640c5d4331aaf3326d2825633",
+            "size": 3455,
+            "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.4/magic_v2ray-v8.1.4-stub.zip"
+          },
+          "body": "# Magic V2Ray v8.1.4 Release Notes\n\n- **Xray-core on Android 9 and older.** Xray is now built for Android API 26, so it no longer links against system symbols that are missing on these versions (`CANNOT LINK EXECUTABLE`).\n- **TLS 1.3-only servers on Android 9 and older.** When the system TLS handshake fails, in-app requests such as subscription updates now retry with the bundled curl.\n- **Unsaved changes in the node editor.** Pressing Back now asks whether to save, discard or keep editing.\n- **Back navigation.** Going Back right after one window closes and another opens (for example menu → Edit) no longer leaves the WebUI unexpectedly.\n- **Decoy.** TLS ClientHello splitting is improved, with configurable TLS record cuts. Hop measurement and TTL caching adapt better, silent connection failures are detected, and resend and WinDivert recovery are improved on Windows.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
+          "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.4",
+          "immutable": true,
+          "name": "v8.1.4",
+          "prerelease": false,
+          "prop": {
+            "author": "HuskyDG @vincentng295",
+            "debug": "0",
+            "description": "Installer stub: tap Action to download and install the Magic V2Ray app, which then installs the module.",
+            "id": "magic_v2ray",
+            "name": "Magic V2Ray",
+            "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
+            "version": "v8.1.4",
+            "versionCode": "265"
+          },
+          "publishedAt": "2026-12-30T02:50:18Z",
+          "releaseId": 503342383,
+          "tag": "v8.1.4",
+          "tagCommit": "4dbf9bad5b4aad7a9db062ebb204c926827ab9b5",
+          "version": "v8.1.4",
+          "versionCode": 265
+        },
         {
           "asset": {
             "digest": "sha256:53c39151ed9997d057898f0374ab528d980660e527ea3bb607aca52166b08325",
@@ -16907,21 +16938,25 @@
         "499401494": {
           "checkedAt": "2026-12-27T09:58:26.404Z",
           "ok": true
+        },
+        "503342383": {
+          "checkedAt": "2026-12-30T02:50:41.645Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:53c39151ed9997d057898f0374ab528d980660e527ea3bb607aca52166b08325",
-          "id": 951501587,
-          "name": "magic_v2ray-v8.1.3-stub.zip",
-          "sha256": "53c39151ed9997d057898f0374ab528d980660e527ea3bb607aca52166b08325",
-          "size": 3449,
-          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.3/magic_v2ray-v8.1.3-stub.zip"
+          "digest": "sha256:1d0136fd97c0a8b0033c6841a2feb6b3a7c094c640c5d4331aaf3326d2825633",
+          "id": 968984039,
+          "name": "magic_v2ray-v8.1.4-stub.zip",
+          "sha256": "1d0136fd97c0a8b0033c6841a2feb6b3a7c094c640c5d4331aaf3326d2825633",
+          "size": 3455,
+          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.4/magic_v2ray-v8.1.4-stub.zip"
         },
-        "body": "# Magic V2Ray v8.1.3 Release Notes\n\nPatches for Magic V2Ray v8.1.1:\n\n- **SOCKS, HTTP and Shadowsocks nodes start again with the new Xray-core format.** Their settings are now flat (no `settings.servers`), and the hotspot proxy bridge uses the same format. Reselect your node after updating. Hand-written JSON configs that still use `settings.servers` need to be updated.\n- **Hysteria2 `user:pass` links.** The password is no longer dropped.\n- **MUX works again with the new Xray-core format.** It is now set with `settings.multiplex`, for VLESS and VMess only. With XTLS Vision, only UDP is multiplexed. Hand-written JSON configs that still use `\"mux\"` need to be updated.\n- **Apply proxy on (non-root mode).** Xray now keeps running on the unselected network, so its local inbounds stay usable there. The device's traffic still goes out directly. Xray restarts when you switch networks.\n\n# Magic V2Ray v8.1.1 Release Notes\n\n## New\n\n- **Linux server version (amd64 / arm64).** Run Magic V2Ray as a systemd service and manage it from a browser.\n  - `install.sh` installs, updates and uninstalls it; the `mv2` command shows the status and panel addresses and sets a custom user name and password (`mv2 help` lists everything).\n  - Password-protected panel, with optional HTTPS (`--tls`) or local-only access (`--local`). The default is plain HTTP on all interfaces, so use one of these options or a VPN on untrusted networks.\n  - Connections to the server stay outside the tunnel.\n- **Remember me** on the remote WebUI login page. It saves the user name and password in that browser, so use it only on your own device.\n- **IPv6 for hotspot clients (root mode).** With **Advertise IPv6 to apps** and **Allow tether from proxy** on, devices connected to the hotspot also get a decoy IPv6 address while the upstream network has no IPv6. It is withdrawn once real IPv6 is available or routing stops.\n- **Server test popup setting.** A new option in App settings opens the detailed log after testing a category (TCPing, Check HTTP, Check IP). It is off by default, so results now appear only next to each node.\n\n## Windows & Linux\n\n- System DNS servers are discovered automatically.\n- **Upstream network interface** can be selected. On Linux, tethering through the proxy can also be turned off.\n- With IPv6 disabled, IPv6 traffic is now dropped by the TUN.\n- Android-only settings are hidden.\n- The app version is shown correctly.\n\n## Improvements\n\n- Direct routing connects to the original IP when the domain was only sniffed from it.\n- Direct and Proxy DNS servers are now used for app queries and routing lookups only; outbound server names are left to the outbound DNS servers.\n- Node and category menus open in a centered, scrollable overlay.\n- Section headers stay visible while scrolling, with Save / Apply buttons moved into them. Exclude Apps controls moved there too.\n\n## Fixes\n\n- With the remote WebUI enabled, hotspot clients' traffic to the same port on other servers no longer bypasses the proxy.\n- TPROXY engine: the remote WebUI bypass no longer catches Xray's replies to apps when a server uses the same port.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
-        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.3",
+        "body": "# Magic V2Ray v8.1.4 Release Notes\n\n- **Xray-core on Android 9 and older.** Xray is now built for Android API 26, so it no longer links against system symbols that are missing on these versions (`CANNOT LINK EXECUTABLE`).\n- **TLS 1.3-only servers on Android 9 and older.** When the system TLS handshake fails, in-app requests such as subscription updates now retry with the bundled curl.\n- **Unsaved changes in the node editor.** Pressing Back now asks whether to save, discard or keep editing.\n- **Back navigation.** Going Back right after one window closes and another opens (for example menu → Edit) no longer leaves the WebUI unexpectedly.\n- **Decoy.** TLS ClientHello splitting is improved, with configurable TLS record cuts. Hop measurement and TTL caching adapt better, silent connection failures are detected, and resend and WinDivert recovery are improved on Windows.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
+        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.4",
         "immutable": true,
-        "name": "v8.1.3",
+        "name": "v8.1.4",
         "prerelease": false,
         "prop": {
           "author": "HuskyDG @vincentng295",
@@ -16930,15 +16965,15 @@
           "id": "magic_v2ray",
           "name": "Magic V2Ray",
           "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
-          "version": "v8.1.3",
-          "versionCode": "263"
+          "version": "v8.1.4",
+          "versionCode": "265"
         },
-        "publishedAt": "2026-12-27T09:57:55Z",
-        "releaseId": 499401494,
-        "tag": "v8.1.3",
-        "tagCommit": "1968c6a60fc0fcb06730bd30aa935a07f3b32503",
-        "version": "v8.1.3",
-        "versionCode": 263
+        "publishedAt": "2026-12-30T02:50:18Z",
+        "releaseId": 503342383,
+        "tag": "v8.1.4",
+        "tagCommit": "4dbf9bad5b4aad7a9db062ebb204c926827ab9b5",
+        "version": "v8.1.4",
+        "versionCode": 265
       },
       "stars": {
         "count": 114,
@@ -22078,8 +22113,8 @@
         "versionCode": 110600702
       },
       "stars": {
-        "count": 78,
-        "fetchedAt": "2026-12-28T03:18:25.518Z",
+        "count": 79,
+        "fetchedAt": "2026-12-30T02:50:41.645Z",
         "fullName": "KyuubiRan/Shellscaled",
         "repositoryId": 1435874117,
         "verified": "self"
