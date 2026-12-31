@@ -7018,17 +7018,47 @@
       "fullName": "LimpidMo/SvcHub",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-30T15:48:32.240Z",
-        "lastSuccessAt": "2026-12-30T15:48:32.240Z",
+        "lastAttemptAt": "2026-12-31T17:57:51.774Z",
+        "lastSuccessAt": "2026-12-31T17:57:51.774Z",
         "message": null,
         "status": "ok"
       },
       "id": "SvcHub",
       "installationId": 170178615,
-      "maxStableVersionCode": 18,
-      "maxVersionCode": 18,
+      "maxStableVersionCode": 19,
+      "maxVersionCode": 19,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:0bcb828d95a1c3015794c51d2d435e7e69a552ef43161dc35c733939e4069320",
+            "id": 979449089,
+            "name": "SvcHub-19-1.6.3.zip",
+            "sha256": "0bcb828d95a1c3015794c51d2d435e7e69a552ef43161dc35c733939e4069320",
+            "size": 212815,
+            "url": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.3/SvcHub-19-1.6.3.zip"
+          },
+          "body": "## [1.6.3] - 2027-01-01\n\n### Fixed\n\n- 修复二进制服务无 CA 证书的问题，默认使用可信的系统 CA 证书\n- 修复重启后未解锁前服务自启动失败的问题\n\n",
+          "htmlUrl": "https://github.com/LimpidMo/SvcHub/releases/tag/v1.6.3",
+          "immutable": true,
+          "name": "SvcHub v1.6.3",
+          "prerelease": false,
+          "prop": {
+            "author": "LimpidMo",
+            "description": "开机自启和保活 Termux 服务与二进制服务，支持多种启停策略、服务资源下载/更新和 WebUI 聚合管理",
+            "id": "SvcHub",
+            "name": "SvcHub",
+            "updateJson": "https://v6.gh-proxy.org/https://github.com/LimpidMo/SvcHub/releases/latest/download/update.json",
+            "version": "1.6.3",
+            "versionCode": "19"
+          },
+          "publishedAt": "2026-12-31T17:57:29Z",
+          "releaseId": 505677363,
+          "tag": "v1.6.3",
+          "tagCommit": "439b9444c5e92494759675a6cdd67538a67ffd99",
+          "version": "1.6.3",
+          "versionCode": 19
+        },
         {
           "asset": {
             "digest": "sha256:216bd9a2f9ab7c6ab43ef054f927567f45d49c74aaf2df5c98c9141e36a02401",
@@ -7298,36 +7328,6 @@
           "tagCommit": "5e23270a02c574e0a22d64fd02faa67be5c0ca03",
           "version": "1.3.6",
           "versionCode": 9
-        },
-        {
-          "asset": {
-            "digest": "sha256:592cf196107221318a45007afade4b6441ed521106f7a2b8376694ffd7e2bbed",
-            "id": 630302223,
-            "name": "SvcHub-8-1.3.5.zip",
-            "sha256": "592cf196107221318a45007afade4b6441ed521106f7a2b8376694ffd7e2bbed",
-            "size": 70128,
-            "url": "https://github.com/LimpidMo/SvcHub/releases/download/v1.3.5/SvcHub-8-1.3.5.zip"
-          },
-          "body": "## [1.3.5] - 2026-10-11\n\n### Fixed \n\n- 本版本无实质性更新，仅作 KernelSU 模块发版要求 \n- 功能详见仓库 README.md\n\n",
-          "htmlUrl": "https://github.com/LimpidMo/SvcHub/releases/tag/v1.3.5",
-          "immutable": true,
-          "name": "SvcHub v1.3.5",
-          "prerelease": false,
-          "prop": {
-            "author": "Mo",
-            "description": "开机自启和保活 Termux 服务与二进制服务，并提供定时/ WIFI 启停服务和 WebUI 聚合管理",
-            "id": "SvcHub",
-            "name": "SvcHub",
-            "updateJson": "https://v4.gh-proxy.org/https://github.com/LimpidMo/SvcHub/releases/latest/download/update.json",
-            "version": "1.3.5",
-            "versionCode": "8"
-          },
-          "publishedAt": "2026-10-11T09:13:19Z",
-          "releaseId": 409561282,
-          "tag": "v1.3.5",
-          "tagCommit": "d28cef4f1541381c91ba0e1e005a66ca2ab6a571",
-          "version": "1.3.5",
-          "versionCode": 8
         }
       ],
       "repositoryId": 1353509468,
@@ -7429,21 +7429,25 @@
         "504152447": {
           "checkedAt": "2026-12-30T15:48:32.240Z",
           "ok": true
+        },
+        "505677363": {
+          "checkedAt": "2026-12-31T17:57:51.774Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:216bd9a2f9ab7c6ab43ef054f927567f45d49c74aaf2df5c98c9141e36a02401",
-          "id": 972554483,
-          "name": "SvcHub-18-1.6.2.zip",
-          "sha256": "216bd9a2f9ab7c6ab43ef054f927567f45d49c74aaf2df5c98c9141e36a02401",
-          "size": 209668,
-          "url": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.2/SvcHub-18-1.6.2.zip"
+          "digest": "sha256:0bcb828d95a1c3015794c51d2d435e7e69a552ef43161dc35c733939e4069320",
+          "id": 979449089,
+          "name": "SvcHub-19-1.6.3.zip",
+          "sha256": "0bcb828d95a1c3015794c51d2d435e7e69a552ef43161dc35c733939e4069320",
+          "size": 212815,
+          "url": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.3/SvcHub-19-1.6.3.zip"
         },
-        "body": "## [1.6.2] - 2026-12-30\n\n### Added\n\n- 新增外部访问参数设置项，支持修改监听地址、端口、会话与 Token 有效期和登录锁定策略\n\n### Changed\n\n- 调整新装模块外部访问默认端口由 5555 改为 8888，升级保留原有配置的端口不变\n\n### Fixed\n\n- 修复首次使用默认密码登录后修改密码提示配置写入校验不一致的问题\n\n",
-        "htmlUrl": "https://github.com/LimpidMo/SvcHub/releases/tag/v1.6.2",
+        "body": "## [1.6.3] - 2027-01-01\n\n### Fixed\n\n- 修复二进制服务无 CA 证书的问题，默认使用可信的系统 CA 证书\n- 修复重启后未解锁前服务自启动失败的问题\n\n",
+        "htmlUrl": "https://github.com/LimpidMo/SvcHub/releases/tag/v1.6.3",
         "immutable": true,
-        "name": "SvcHub v1.6.2",
+        "name": "SvcHub v1.6.3",
         "prerelease": false,
         "prop": {
           "author": "LimpidMo",
@@ -7451,15 +7455,15 @@
           "id": "SvcHub",
           "name": "SvcHub",
           "updateJson": "https://v6.gh-proxy.org/https://github.com/LimpidMo/SvcHub/releases/latest/download/update.json",
-          "version": "1.6.2",
-          "versionCode": "18"
+          "version": "1.6.3",
+          "versionCode": "19"
         },
-        "publishedAt": "2026-12-30T15:47:43Z",
-        "releaseId": 504152447,
-        "tag": "v1.6.2",
-        "tagCommit": "14c67f18b95e468f2df4ef0ff16c3ce6ddacb7ad",
-        "version": "1.6.2",
-        "versionCode": 18
+        "publishedAt": "2026-12-31T17:57:29Z",
+        "releaseId": 505677363,
+        "tag": "v1.6.3",
+        "tagCommit": "439b9444c5e92494759675a6cdd67538a67ffd99",
+        "version": "1.6.3",
+        "versionCode": 19
       },
       "stars": {
         "count": 61,
@@ -9154,8 +9158,8 @@
         "versionCode": 39
       },
       "stars": {
-        "count": 254,
-        "fetchedAt": "2026-12-30T16:54:40.821Z",
+        "count": 263,
+        "fetchedAt": "2026-12-31T17:57:51.774Z",
         "fullName": "LSPosed/AltDusB",
         "repositoryId": 1503348206,
         "verified": "self"
