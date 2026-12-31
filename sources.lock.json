@@ -25498,7 +25498,7 @@
     "vdgoogle": {
       "content": {
         "blobs": {
-          "README.md": "98ed015f0d8658040790af81657680e6536137d3",
+          "README.md": "c8e389a481c6436397e723c6c96557b61769f3f1",
           "VDGoogle/webui/webroot/icon.png": "38575203ef7405150016a10c4de231e5adea0cfb",
           "docs/screenshots/en/about.png": "a4bca8f58c81ea2586be8e2319eb35bf5a06c903",
           "docs/screenshots/en/attestations.png": "837d583361932bfd60adf5738b526e32f80aa406",
@@ -25508,10 +25508,10 @@
           "images/logo-wordmark.png": "93b4938e726526692f94effe222f8c481daa9d7d",
           "module.yaml": "1d4751d328b8edb65f6f79abc67f178232b66e2a"
         },
-        "commit": "a18c5dc2c7573c36206b425aad2349716cf4d324",
-        "fetchedAt": "2026-12-28T18:14:39.174Z",
+        "commit": "d29f7fccd354d0a82e2f2b40e08c51aae5c43c9f",
+        "fetchedAt": "2026-12-31T16:49:59.238Z",
         "files": {
-          "README.md": "b6e9b196cf274ce5d2038e811cb90975ee73731c91ca6367be9e15c3f2e2ba8b",
+          "README.md": "8a3acd2a289f7a9dffd339c0fd05eeffc4f248d3f34e80b4e90f2dab8d86856b",
           "VDGoogle/webui/webroot/icon.png": "289c4e44347ccc104ee82ee992a2cf51351253b7eb8fa0a31a64d37ab6a952f2",
           "docs/screenshots/en/about.png": "306810362128b7fa6f61cd632eed12a23c10659b87388de7364ce765b04915f2",
           "docs/screenshots/en/attestations.png": "9f6953aee912c6fb1e7a26f3cffb96759af333b6eaee24c4c5a48d72a49ffcfc",
@@ -25527,17 +25527,48 @@
       "fullName": "VD171/VD-Google",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-28T18:14:39.174Z",
-        "lastSuccessAt": "2026-12-28T18:14:39.174Z",
+        "lastAttemptAt": "2026-12-31T16:49:59.238Z",
+        "lastSuccessAt": "2026-12-31T16:49:59.238Z",
         "message": null,
         "status": "ok"
       },
       "id": "vdgoogle",
       "installationId": 186637840,
-      "maxStableVersionCode": 102200,
-      "maxVersionCode": 102200,
+      "maxStableVersionCode": 102300,
+      "maxVersionCode": 102300,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:853b5cc2129d96463749a29405849c0ea3ba09754a912915cffc3236606b0a3b",
+            "id": 979148177,
+            "name": "VDGoogle-WebUI-v1.23.zip",
+            "sha256": "853b5cc2129d96463749a29405849c0ea3ba09754a912915cffc3236606b0a3b",
+            "size": 4241615,
+            "url": "https://github.com/VD171/VD-Google/releases/download/v1.23/VDGoogle-WebUI-v1.23.zip"
+          },
+          "body": "\n- Google Pay: when it has blocked your device, the Wallet tab now shows the reason and the time it saved. It also explains that the block can come back without a new check, and that it is separate from the Wallet attestation. Both values go into the exported report.\n- A reading that fails says Unknown on every row, in the app and in the WebUI, and a slow answer no longer counts as a failed one.\n- RCS: the carrier entitlement is read from the package manager and shown as Yes or No. In the exported report it is now true or false.\n- The Wallet reset keeps your other settings even when Play services stops in the middle of a write.\n- Screen readers now read each row in one stop, with the answer before the explanation, and section titles are announced as headings.\n- The app: colours, scrolling and system bars follow the chosen theme, and swiping between tabs follows right-to-left languages. Its root helper is aligned for 16 KB memory pages.\n- The WebUI: a long name wraps instead of covering its value, dialogs fit low screens, and spacing is correct on older WebViews.\n- The self-update also works on devices without curl, and on a full disk it changes nothing instead of stopping halfway. New update settings are filled in when the module is installed. The updater itself is only replaced by installing the zip, so install this version that way once.\n- The new texts are in all 22 languages, and Arabic and Persian documents keep their direction on GitHub.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+          "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.23",
+          "immutable": true,
+          "name": "VD Google v1.23",
+          "prerelease": false,
+          "prop": {
+            "author": "VD171",
+            "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. Open the WebUI from your root manager.",
+            "id": "vdgoogle",
+            "minMagisk": "20400",
+            "name": "VD Google",
+            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
+            "version": "v1.23",
+            "versionCode": "102300"
+          },
+          "publishedAt": "2026-12-31T16:49:40Z",
+          "releaseId": 505611848,
+          "tag": "v1.23",
+          "tagCommit": "d29f7fccd354d0a82e2f2b40e08c51aae5c43c9f",
+          "version": "v1.23",
+          "versionCode": 102300
+        },
         {
           "asset": {
             "digest": "sha256:063a9f0dbde05a8120c886f9e38f41d4ad0ef9b13dd3b25cb8531d3c0aec717f",
@@ -25816,37 +25847,6 @@
           "tagCommit": "ac8671546d31e3a70c4f0af94ccbcb89e426b8ec",
           "version": "v1.16.3",
           "versionCode": 101603
-        },
-        {
-          "asset": {
-            "digest": "sha256:6ce3970fbbd4f41235977f6953f3b65cdd6e431a92b25867e3eafe36fed53be4",
-            "id": 852208841,
-            "name": "VDGoogle-WebUI-v1.16.2.zip",
-            "sha256": "6ce3970fbbd4f41235977f6953f3b65cdd6e431a92b25867e3eafe36fed53be4",
-            "size": 4812700,
-            "url": "https://github.com/VD171/VD-Google/releases/download/v1.16.2/VDGoogle-WebUI-v1.16.2.zip"
-          },
-          "body": "\n- The diagnostics export now reports the real \"fresh in the last 30 days\" capability-cache count instead of always showing the total.\n- Clearing the Wallet security check now keeps the file's original owner and permissions, so it works reliably on stricter ROMs.\n- Reading your data is faster: each database is copied once per refresh instead of once per query.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-          "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.16.2",
-          "immutable": true,
-          "name": "VD Google v1.16.2",
-          "prerelease": false,
-          "prop": {
-            "author": "VD171",
-            "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. No internet. Open the WebUI from your root manager.",
-            "id": "vdgoogle",
-            "minMagisk": "20400",
-            "name": "VD Google",
-            "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
-            "version": "v1.16.2",
-            "versionCode": "101602"
-          },
-          "publishedAt": "2026-12-08T20:39:18Z",
-          "releaseId": 474306304,
-          "tag": "v1.16.2",
-          "tagCommit": "e24b8ffefb420d47ad8cbb418f551670ca1c7528",
-          "version": "v1.16.2",
-          "versionCode": 101602
         }
       ],
       "repositoryId": 1404566213,
@@ -25970,21 +25970,25 @@
         "501277434": {
           "checkedAt": "2026-12-28T18:14:39.174Z",
           "ok": true
+        },
+        "505611848": {
+          "checkedAt": "2026-12-31T16:49:59.238Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:063a9f0dbde05a8120c886f9e38f41d4ad0ef9b13dd3b25cb8531d3c0aec717f",
-          "id": 960086519,
-          "name": "VDGoogle-WebUI-v1.22.zip",
-          "sha256": "063a9f0dbde05a8120c886f9e38f41d4ad0ef9b13dd3b25cb8531d3c0aec717f",
-          "size": 4227158,
-          "url": "https://github.com/VD171/VD-Google/releases/download/v1.22/VDGoogle-WebUI-v1.22.zip"
+          "digest": "sha256:853b5cc2129d96463749a29405849c0ea3ba09754a912915cffc3236606b0a3b",
+          "id": 979148177,
+          "name": "VDGoogle-WebUI-v1.23.zip",
+          "sha256": "853b5cc2129d96463749a29405849c0ea3ba09754a912915cffc3236606b0a3b",
+          "size": 4241615,
+          "url": "https://github.com/VD171/VD-Google/releases/download/v1.23/VDGoogle-WebUI-v1.23.zip"
         },
-        "body": "\n- An app that already had root on a recent KernelSU could still open without it. It now asks for root through the current KernelSU interface as well.\n- A value that cannot be read says Unknown, with a retry, instead of an endless spinner or a No that was never read. This also applies to the exported report.\n- The Wallet reset confirms its own result: it checks that the old attestation did not come back before it reports success, in the app and in the WebUI.\n- The WebUI stays responsive while it reads, exports or resets, and a page closed halfway leaves no database copy behind.\n- The self-update is more careful. It recovers from an interrupted update or a full disk, never goes back to an older version, and with the boot check turned off it only finishes what was already prepared. The verification of each update is stricter too. The updater itself is only replaced by installing the zip, so install this version that way once.\n- The bundled sqlite3 is now compiled from the official SQLite source and carries no extra libraries. The module and the app read the same databases with a smaller, reproducible and auditable binary that also runs on Android 8.\n- Installing stops when the zip is cut short or the integrity check cannot run, and files written by the module are never writable by other users.\n- The WebUI fits narrow and low screens in every language, works on older WebViews, and can be used with a keyboard or a screen reader. The app now appears in the per-app language settings of Android 13 and later.\n- All 22 languages were reviewed, in the app, the WebUI and the documentation, and the user guide now quotes the labels exactly as the screen shows them.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
-        "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.22",
+        "body": "\n- Google Pay: when it has blocked your device, the Wallet tab now shows the reason and the time it saved. It also explains that the block can come back without a new check, and that it is separate from the Wallet attestation. Both values go into the exported report.\n- A reading that fails says Unknown on every row, in the app and in the WebUI, and a slow answer no longer counts as a failed one.\n- RCS: the carrier entitlement is read from the package manager and shown as Yes or No. In the exported report it is now true or false.\n- The Wallet reset keeps your other settings even when Play services stops in the middle of a write.\n- Screen readers now read each row in one stop, with the answer before the explanation, and section titles are announced as headings.\n- The app: colours, scrolling and system bars follow the chosen theme, and swiping between tabs follows right-to-left languages. Its root helper is aligned for 16 KB memory pages.\n- The WebUI: a long name wraps instead of covering its value, dialogs fit low screens, and spacing is correct on older WebViews.\n- The self-update also works on devices without curl, and on a full disk it changes nothing instead of stopping halfway. New update settings are filled in when the module is installed. The updater itself is only replaced by installing the zip, so install this version that way once.\n- The new texts are in all 22 languages, and Arabic and Persian documents keep their direction on GitHub.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+        "htmlUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.23",
         "immutable": true,
-        "name": "VD Google v1.22",
+        "name": "VD Google v1.23",
         "prerelease": false,
         "prop": {
           "author": "VD171",
@@ -25993,15 +25997,15 @@
           "minMagisk": "20400",
           "name": "VD Google",
           "updateJson": "https://raw.githubusercontent.com/VD171/VD-Google/main/VDGoogle/webui/update.json",
-          "version": "v1.22",
-          "versionCode": "102200"
+          "version": "v1.23",
+          "versionCode": "102300"
         },
-        "publishedAt": "2026-12-28T18:14:12Z",
-        "releaseId": 501277434,
-        "tag": "v1.22",
-        "tagCommit": "a18c5dc2c7573c36206b425aad2349716cf4d324",
-        "version": "v1.22",
-        "versionCode": 102200
+        "publishedAt": "2026-12-31T16:49:40Z",
+        "releaseId": 505611848,
+        "tag": "v1.23",
+        "tagCommit": "d29f7fccd354d0a82e2f2b40e08c51aae5c43c9f",
+        "version": "v1.23",
+        "versionCode": 102300
       },
       "stars": {
         "count": 184,
