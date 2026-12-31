@@ -1532,7 +1532,7 @@
       "stable": null
     },
     "menghua_ace5pro": {
-      "contentCommit": "c7b9e95ac30c31e65bfc5a087ba9a52acefdceb7",
+      "contentCommit": "3883cddadaefaef77ea9b71efda1edcc016961f9",
       "fullName": "Menghua-ovo/menghua-tempo",
       "health": "error",
       "installation": "present",
@@ -1541,8 +1541,8 @@
       "message": "manifest-id-mismatch: module.yaml id \"menghua_tempo\" differs from the registered id \"menghua_ace5pro\".",
       "repositoryId": 1485539387,
       "request": {
-        "checkedAt": "2026-12-31T20:04:24.708Z",
-        "commit": "c7b9e95ac30c31e65bfc5a087ba9a52acefdceb7",
+        "checkedAt": "2026-12-31T20:07:56.184Z",
+        "commit": "3883cddadaefaef77ea9b71efda1edcc016961f9",
         "issues": [
           {
             "code": "manifest-id-mismatch",
@@ -1550,14 +1550,14 @@
             "severity": "error"
           },
           {
-            "code": "asset-none",
-            "message": "Release V3.3.0 has no asset matching \"menghua-tempo-*.zip\".",
+            "code": "prop-id-mismatch",
+            "message": "module.prop id \"menghua_tempo\" does not equal the registered ID \"menghua_ace5pro\".",
             "severity": "error"
           }
         ],
-        "latestTag": "V3.3.0",
+        "latestTag": "V3.5.0",
         "ok": false,
-        "releaseId": 504247157,
+        "releaseId": 505789085,
         "repositoryId": 1485539387,
         "submissionId": "xmm3plp9fc"
       },
