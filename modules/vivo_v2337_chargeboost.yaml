@@ -1,0 +1,25 @@
+id: vivo_v2337_chargeboost
+status: pending
+request:
+  submissionId: 2fx2lvk3ql
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1519082402
+    ownerId: 88763172
+    fullName: GanFanXiang/vivo_v2337_chargeboost
+    manifestPath: module.yaml
+  submittedBy: 88763172
+  submittedByLogin: GanFanXiang
+  submittedAt: 2026-12-31T06:38:39.095Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65759
+  note: |-
+    vivo X Fold3 Pro (V2337A) 专用 KernelSU 充电调节模块。默认手动 6000mA 档，
+    WebUI 支持手动/自动电量阶段、游戏旁路供电、可调温度安全兜底；额外提供刷入即启用的
+    性能去温控（仅解除 SoC/GPU 性能温控，保留充电与电池安全）。通过 pmic-votable
+    debugfs 覆盖充电电流投票，不伪造温度，无联网、无数据收集。仅适配 V2337A。
+    源码以 GPL-3.0-only 开源。
+createdAt: 2026-12-31T06:38:39.095Z
+updatedAt: 2026-12-31T06:38:39.095Z
