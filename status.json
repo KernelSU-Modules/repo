@@ -1532,20 +1532,31 @@
       "stable": null
     },
     "menghua_ace5pro": {
-      "contentCommit": "1cf5db360fbcbd9c158c94151ba67912e29860a6",
+      "contentCommit": "e41c852e00659a93c12b274d8f99c00ecab81e4d",
       "fullName": "Menghua-ovo/ace5pro-menghua-tool",
-      "health": "ok",
+      "health": "error",
       "installation": "present",
       "lastSuccessAt": null,
       "maxVersionCode": null,
-      "message": null,
+      "message": "manifest-id-mismatch: module.yaml id \"menghua_tempo\" differs from the registered id \"menghua_ace5pro\".",
       "repositoryId": 1485539387,
       "request": {
-        "checkedAt": "2026-12-30T17:05:47.628Z",
-        "commit": "1cf5db360fbcbd9c158c94151ba67912e29860a6",
-        "issues": [],
+        "checkedAt": "2026-12-31T08:14:56.058Z",
+        "commit": "e41c852e00659a93c12b274d8f99c00ecab81e4d",
+        "issues": [
+          {
+            "code": "manifest-id-mismatch",
+            "message": "module.yaml id \"menghua_tempo\" differs from the registered id \"menghua_ace5pro\".",
+            "severity": "error"
+          },
+          {
+            "code": "asset-none",
+            "message": "Release V3.3.0 has no asset matching \"menghua-tempo-*.zip\".",
+            "severity": "error"
+          }
+        ],
         "latestTag": "V3.3.0",
-        "ok": true,
+        "ok": false,
         "releaseId": 504247157,
         "repositoryId": 1485539387,
         "submissionId": "xmm3plp9fc"
@@ -2007,7 +2018,7 @@
       "stable": null
     },
     "sog03-global-xqbc72": {
-      "contentCommit": "c48d4f044838e6320f455fbc3aee0632db8a2d9d",
+      "contentCommit": "972ca5d7db18719d292fd335ddb3ca3daed8d81c",
       "fullName": "imnurmohammad-me/sog03-global-xqbc72",
       "health": "ok",
       "installation": "present",
@@ -2016,8 +2027,8 @@
       "message": null,
       "repositoryId": 1518804979,
       "request": {
-        "checkedAt": "2026-12-31T01:28:38.885Z",
-        "commit": "c48d4f044838e6320f455fbc3aee0632db8a2d9d",
+        "checkedAt": "2026-12-31T08:14:56.058Z",
+        "commit": "972ca5d7db18719d292fd335ddb3ca3daed8d81c",
         "issues": [],
         "latestTag": "130-v1.3",
         "ok": true,
