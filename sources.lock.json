@@ -19302,7 +19302,7 @@
     "nextboard": {
       "content": {
         "blobs": {
-          "README.md": "a52885b3e2c57dea6d4caf9fb10060fd3d2a57a3",
+          "README.md": "20eddd9901cb86544ecdd625e97df20c45961e2a",
           "art/logo.png": "9d1fef9ca860810ea775d016813245861bab4498",
           "art/more/copg.png": "acfbc353d5a24bab8f3b2e809d2b9ab78388bb9d",
           "art/more/ferret.png": "bb2757923ff11f663a29b6a5e0be2f971fb853b9",
@@ -19316,10 +19316,10 @@
           "art/show/themes.png": "d3c8066e068737c37db29208a0887127a58f9b50",
           "module.yaml": "3fd205550736a46316fd368129b025baad697459"
         },
-        "commit": "26977b3548a1fc27483be3a8c9b954f9065be740",
-        "fetchedAt": "2026-12-30T14:19:40.358Z",
+        "commit": "857ee55e60fa6172e1a97f514ffecd7e8abfa742",
+        "fetchedAt": "2026-12-31T11:00:24.554Z",
         "files": {
-          "README.md": "37ae47e4db74b36773ff8e6c180f29edcbebd229b0f51213715e972743df1c4b",
+          "README.md": "ff9ef9e604d7837ea077d563d5683bd33afc1f5f501fbd60e21b14fdc47f1a76",
           "art/logo.png": "8288a90ce24a72d0c5310ad3308321dbdcf8b760bf54688a3625e22c5e597e5d",
           "art/more/copg.png": "d5621531ec704df53b4a5246e06d202fc35be1ac25917deb95782af5b2c58fe7",
           "art/more/ferret.png": "659f208b0563aa0767d12eccbd48833def21459d5e67acbf1d3b1d5bbadda7e4",
@@ -19339,17 +19339,50 @@
       "fullName": "AlirezaParsi/NextBoard",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-30T14:51:29.789Z",
-        "lastSuccessAt": "2026-12-30T14:51:29.789Z",
+        "lastAttemptAt": "2026-12-31T11:00:24.554Z",
+        "lastSuccessAt": "2026-12-31T11:00:24.554Z",
         "message": null,
         "status": "ok"
       },
       "id": "nextboard",
       "installationId": 174213522,
-      "maxStableVersionCode": 103,
-      "maxVersionCode": 103,
+      "maxStableVersionCode": 115,
+      "maxVersionCode": 115,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:84e73eba598786cdb13a53a77515a3d1f42ef5ea84b4f91afc6e3cd30e512086",
+            "id": 977540423,
+            "name": "NextBoard-1.0.9.zip",
+            "sha256": "84e73eba598786cdb13a53a77515a3d1f42ef5ea84b4f91afc6e3cd30e512086",
+            "size": 513670,
+            "url": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.9/NextBoard-1.0.9.zip"
+          },
+          "body": "### Fixed\n* The button was missing after a restart on some phones, until Gboard started again\n* While the phone is locked, nobody can open your clips, Scan or Fix it\n* Tapping \"Write a report\" many times could turn NextBoard off\n\n",
+          "htmlUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.9",
+          "immutable": true,
+          "name": "NextBoard 1.0.9",
+          "prerelease": false,
+          "prop": {
+            "author": "AlirezaParsi",
+            "banner": "banner.png",
+            "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
+            "id": "nextboard",
+            "name": "NextBoard",
+            "support": "https://github.com/AlirezaParsi/NextBoard/issues",
+            "updateJson": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/update.json",
+            "version": "1.0.9",
+            "versionCode": "115",
+            "webuiIcon": "webroot/icon.png"
+          },
+          "publishedAt": "2026-12-31T10:59:43Z",
+          "releaseId": 505248340,
+          "tag": "v1.0.9",
+          "tagCommit": "497baad552434b84f70918487dee40cd6c113ab9",
+          "version": "1.0.9",
+          "versionCode": 115
+        },
         {
           "asset": {
             "digest": "sha256:53bd1f6d70c7ab70fa66a989d7c64557218615cce2b9d10dc32826aaa3b30a61",
@@ -19561,21 +19594,25 @@
         "504078671": {
           "checkedAt": "2026-12-30T14:51:29.789Z",
           "ok": true
+        },
+        "505248340": {
+          "checkedAt": "2026-12-31T11:00:24.554Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:53bd1f6d70c7ab70fa66a989d7c64557218615cce2b9d10dc32826aaa3b30a61",
-          "id": 972272200,
-          "name": "NextBoard-1.0.8.zip",
-          "sha256": "53bd1f6d70c7ab70fa66a989d7c64557218615cce2b9d10dc32826aaa3b30a61",
-          "size": 507984,
-          "url": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.8/NextBoard-1.0.8.zip"
+          "digest": "sha256:84e73eba598786cdb13a53a77515a3d1f42ef5ea84b4f91afc6e3cd30e512086",
+          "id": 977540423,
+          "name": "NextBoard-1.0.9.zip",
+          "sha256": "84e73eba598786cdb13a53a77515a3d1f42ef5ea84b4f91afc6e3cd30e512086",
+          "size": 513670,
+          "url": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.9/NextBoard-1.0.9.zip"
         },
-        "body": "### New page: Fix it\n* **Tidy** repairs copied commands with broken lines\n* **Fix** corrects your mistakes and adds nothing\n* **Cleaner** makes your text ready to send\n* Works in every app. In Termux, turn on suggestions first\n\nTidy needs no AI. Fix and Cleaner send your text to the AI you choose, only when you tap them. You need your own key, a free one works.\n\n### Also new\n* **Dates:** type a date and tap it in your other language\n* **Scan:** copy any code, link or number it finds\n* **Clipboard:** doubles can go by themselves\n* **Short words:** their clips stay when you clean up\n\n### Fixed\n* Undo always brings back the newest clip\n\n",
-        "htmlUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.8",
+        "body": "### Fixed\n* The button was missing after a restart on some phones, until Gboard started again\n* While the phone is locked, nobody can open your clips, Scan or Fix it\n* Tapping \"Write a report\" many times could turn NextBoard off\n\n",
+        "htmlUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.9",
         "immutable": true,
-        "name": "NextBoard 1.0.8",
+        "name": "NextBoard 1.0.9",
         "prerelease": false,
         "prop": {
           "author": "AlirezaParsi",
@@ -19585,20 +19622,20 @@
           "name": "NextBoard",
           "support": "https://github.com/AlirezaParsi/NextBoard/issues",
           "updateJson": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/update.json",
-          "version": "1.0.8",
-          "versionCode": "103",
+          "version": "1.0.9",
+          "versionCode": "115",
           "webuiIcon": "webroot/icon.png"
         },
-        "publishedAt": "2026-12-30T14:51:05Z",
-        "releaseId": 504078671,
-        "tag": "v1.0.8",
-        "tagCommit": "82db650a4c8ee6acea82fe1b87f3a69581f5b723",
-        "version": "1.0.8",
-        "versionCode": 103
+        "publishedAt": "2026-12-31T10:59:43Z",
+        "releaseId": 505248340,
+        "tag": "v1.0.9",
+        "tagCommit": "497baad552434b84f70918487dee40cd6c113ab9",
+        "version": "1.0.9",
+        "versionCode": 115
       },
       "stars": {
-        "count": 19,
-        "fetchedAt": "2026-12-30T11:11:24.102Z",
+        "count": 21,
+        "fetchedAt": "2026-12-31T11:00:24.554Z",
         "fullName": "AlirezaParsi/NextBoard",
         "repositoryId": 1512765309,
         "verified": "self"
