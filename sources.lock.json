@@ -16467,17 +16467,48 @@
       "fullName": "vincentng295/Magic_V2Ray",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-30T07:04:40.735Z",
-        "lastSuccessAt": "2026-12-30T07:04:40.735Z",
+        "lastAttemptAt": "2026-12-31T09:01:47.785Z",
+        "lastSuccessAt": "2026-12-31T09:01:47.785Z",
         "message": null,
         "status": "ok"
       },
       "id": "magic_v2ray",
       "installationId": 184380681,
-      "maxStableVersionCode": 267,
-      "maxVersionCode": 267,
+      "maxStableVersionCode": 269,
+      "maxVersionCode": 269,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:ddf392f3abdb861aadd1dabc922edb96ec375e813bb69ec2d3ce31744569da18",
+            "id": 977015279,
+            "name": "magic_v2ray-v8.1.6-stub.zip",
+            "sha256": "ddf392f3abdb861aadd1dabc922edb96ec375e813bb69ec2d3ce31744569da18",
+            "size": 3451,
+            "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.6/magic_v2ray-v8.1.6-stub.zip"
+          },
+          "body": "# Magic V2Ray v8.1.6 Release Notes\n\n- Update Xray-core to v26.12.30\n\nLast update of 2026 and Happy New Year 2027!\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
+          "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.6",
+          "immutable": true,
+          "name": "v8.1.6",
+          "prerelease": false,
+          "prop": {
+            "author": "HuskyDG @vincentng295",
+            "debug": "0",
+            "description": "Installer stub: tap Action to download and install the Magic V2Ray app, which then installs the module.",
+            "id": "magic_v2ray",
+            "name": "Magic V2Ray",
+            "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
+            "version": "v8.1.6",
+            "versionCode": "269"
+          },
+          "publishedAt": "2026-12-31T09:01:46Z",
+          "releaseId": 505129788,
+          "tag": "v8.1.6",
+          "tagCommit": "c8610a999a0e3c73714e76d85eeaeea7e65b0fd9",
+          "version": "v8.1.6",
+          "versionCode": 269
+        },
         {
           "asset": {
             "digest": "sha256:3f4a4d92fd90535319a7841f65c6cb9cf7bf34983e6dadd7a23332481636fccb",
@@ -17069,21 +17100,25 @@
         "503548988": {
           "checkedAt": "2026-12-30T07:02:36.768Z",
           "ok": true
+        },
+        "505129788": {
+          "checkedAt": "2026-12-31T09:01:47.785Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:3f4a4d92fd90535319a7841f65c6cb9cf7bf34983e6dadd7a23332481636fccb",
-          "id": 970028846,
-          "name": "magic_v2ray-v8.1.5-stub.zip",
-          "sha256": "3f4a4d92fd90535319a7841f65c6cb9cf7bf34983e6dadd7a23332481636fccb",
-          "size": 3453,
-          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.5/magic_v2ray-v8.1.5-stub.zip"
+          "digest": "sha256:ddf392f3abdb861aadd1dabc922edb96ec375e813bb69ec2d3ce31744569da18",
+          "id": 977015279,
+          "name": "magic_v2ray-v8.1.6-stub.zip",
+          "sha256": "ddf392f3abdb861aadd1dabc922edb96ec375e813bb69ec2d3ce31744569da18",
+          "size": 3451,
+          "url": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.6/magic_v2ray-v8.1.6-stub.zip"
         },
-        "body": "# Magic V2Ray v8.1.5 Release Notes\n\n- **Xray-core on Android 9 and older.** Xray is now built for Android API 26, so it no longer links against system symbols that are missing on these versions (`CANNOT LINK EXECUTABLE`).\n- **TLS 1.3-only servers on Android 9 and older.** When the system TLS handshake fails, in-app requests such as subscription updates now retry with the bundled curl.\n- **Unsaved changes in the node editor.** Pressing Back now asks whether to save, discard or keep editing.\n- **Back navigation.** Going Back right after one window closes and another opens (for example menu → Edit) no longer leaves the WebUI unexpectedly.\n- **Decoy.** TLS ClientHello splitting is improved, with configurable TLS record cuts. Hop measurement and TTL caching adapt better, silent connection failures are detected, and resend and WinDivert recovery are improved on Windows.\n- Fix TPROXY & bpf2socks reply path when the link goes down or loses its address, but keeps it's rule\n- Update APKs are now downloaded into Internal storage\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
-        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.5",
+        "body": "# Magic V2Ray v8.1.6 Release Notes\n\n- Update Xray-core to v26.12.30\n\nLast update of 2026 and Happy New Year 2027!\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
+        "htmlUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.6",
         "immutable": true,
-        "name": "v8.1.5",
+        "name": "v8.1.6",
         "prerelease": false,
         "prop": {
           "author": "HuskyDG @vincentng295",
@@ -17092,15 +17127,15 @@
           "id": "magic_v2ray",
           "name": "Magic V2Ray",
           "updateJson": "https://vincentng295.github.io/magic-v2ray-site/update.json",
-          "version": "v8.1.5",
-          "versionCode": "267"
+          "version": "v8.1.6",
+          "versionCode": "269"
         },
-        "publishedAt": "2026-12-30T07:02:26Z",
-        "releaseId": 503548988,
-        "tag": "v8.1.5",
-        "tagCommit": "b6b46174e90d8adba9a0a6b47dda3830fe5ce4ee",
-        "version": "v8.1.5",
-        "versionCode": 267
+        "publishedAt": "2026-12-31T09:01:46Z",
+        "releaseId": 505129788,
+        "tag": "v8.1.6",
+        "tagCommit": "c8610a999a0e3c73714e76d85eeaeea7e65b0fd9",
+        "version": "v8.1.6",
+        "versionCode": 269
       },
       "stars": {
         "count": 115,
