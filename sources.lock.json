@@ -3267,8 +3267,8 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2027-01-01T17:11:21.222Z",
-        "lastSuccessAt": "2027-01-01T17:11:21.222Z",
+        "lastAttemptAt": "2027-01-01T17:13:13.862Z",
+        "lastSuccessAt": "2027-01-01T17:13:13.862Z",
         "message": null,
         "status": "ok"
       },
@@ -3307,36 +3307,6 @@
           "tagCommit": "021fc046813e4f4d928984ceb146289eaa669940",
           "version": "v5.4.2",
           "versionCode": 5420
-        },
-        {
-          "asset": {
-            "digest": "sha256:d2315b5219454f09015c5b6ed638a6e4a56112238cbfc7d320bd1f1afc403c48",
-            "id": 984805750,
-            "name": "Clear_Rubbish-5410-v5.4.1.zip",
-            "sha256": "d2315b5219454f09015c5b6ed638a6e4a56112238cbfc7d320bd1f1afc403c48",
-            "size": 229905,
-            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.4.1/Clear_Rubbish-5410-v5.4.1.zip"
-          },
-          "body": "## v5.4.1\n\n### KernelSU WebUI 桥接修复\n\n- **修复 WebUI 所有操作读取失败**：v5.4.0 将 `cwd` 选项作为对象直接传给 KernelSU 的 `exec`，桥接内部执行 `JSONObject(options)` 时抛出 `JSONException`，导致状态读取、清理预览以及所有按钮命令都失败。现按官方接口把 options 序列化为 JSON 字符串后再传入。\n- **补强桥接契约回归测试**：WebUI 测试假桥现在会拒绝非字符串 options、要求回调名已在 `window` 注册，并校验 options 解析后为 `{\"cwd\":\"/\"}`；防止主机测试再次把错误参数形式当成正确契约。\n- **说明**：v5.4.0 因该回归已撤回；v5.4.1 保留 v5.4.0 的其余功能与安全改动，版本码提升至 5410（高于 KernelSU 目录记录的 5400），用于恢复更新。\n\n### 兼容、文档与测试\n\n- **验证范围**：修复依据真机 KernelSU 日志和官方接口签名定位；CI 增加严格桥接契约检查，但完整 WebUI 端到端操作仍以真机复测为准。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
-          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.4.1",
-          "immutable": true,
-          "name": "v5.4.1",
-          "prerelease": false,
-          "prop": {
-            "author": "liancan",
-            "description": "KernelSU Root cleanup module: one-tap & tiered cache cleaning, recoverable quarantine, storage drill-down, smart power/thermal scheduling and WebUI",
-            "id": "Clear_Rubbish",
-            "name": "AutoPurge Pro",
-            "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
-            "version": "v5.4.1",
-            "versionCode": "5410"
-          },
-          "publishedAt": "2027-01-01T16:52:42Z",
-          "releaseId": 506685514,
-          "tag": "v5.4.1",
-          "tagCommit": "3ac18460f6cf856503f8e04dc52f6f092532df1b",
-          "version": "v5.4.1",
-          "versionCode": 5410
         },
         {
           "asset": {
@@ -10142,8 +10112,8 @@
         "versionCode": 1108
       },
       "stars": {
-        "count": 63,
-        "fetchedAt": "2026-12-28T03:18:25.518Z",
+        "count": 64,
+        "fetchedAt": "2027-01-01T17:13:13.862Z",
         "fullName": "pavelc4/auriya",
         "repositoryId": 1081222414,
         "verified": "self"
