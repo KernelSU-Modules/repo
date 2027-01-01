@@ -1,0 +1,31 @@
+id: sfhook_zygisk
+status: pending
+request:
+  submissionId: 2bj59f3h9b
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1520630116
+    ownerId: 61455938
+    fullName: ruieruigg/sfhook-zygisk
+    manifestPath: module.yaml
+  submittedBy: 61455938
+  submittedByLogin: ruieruigg
+  submittedAt: 2027-01-01T17:44:28.875Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65780
+  note: |-
+    模块用途：顺丰小哥 App（com.sgs.next）通话录音增强模块。通过 Zygisk 绕过 App 的机型与运行环境检查，实现通话真实号码显示与 48kHz 双向通话录音，并提供 WebUI 管理（http://127.0.0.1:8787，仅本机回环）。
+
+    实现方式：Hook 模式使用 LSPlant 在 com.sgs.next 进程内 Hook 系统属性与录音接口；中继模式使用系统 AudioPolicy 采集通话音频并混音后注入录音端。Zygisk 仅对 com.sgs.next 生效，其他进程不注入。
+
+    需要审核者知道的：
+    1. 安装前提：手机上须已安装顺丰小哥 App，安装脚本会复制其 APK 做 priv-app 系统化并按其 Manifest 动态生成权限白名单（含 CAPTURE_AUDIO_OUTPUT）；未安装或解析失败会中止安装。
+    2. 安装与模块更新后需重启设备。
+    3. 模块仅适用于 arm64-v8a。Hook 模式理论支持 Android 10–17（API 29–37），中继模式理论支持 Android 14+（API 34+）。
+    4. 运行时文件（token、日志、备份等）不会打进 release ZIP；卸载脚本会清理注入库、缓存与运行数据，不删除小哥 App 及其数据。
+    5. 仓库内 zygisknext/、metamodules/ 为第三方组件（Zygisk Next、Hybrid Mount）及其许可声明，见 NOTICE。
+    6. 模块仅用于个人学习研究与自有设备，不收集、不上传任何用户数据。
+createdAt: 2027-01-01T17:44:28.875Z
+updatedAt: 2027-01-01T17:44:28.875Z
