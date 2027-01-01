@@ -3267,17 +3267,47 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2027-01-01T16:53:15.166Z",
-        "lastSuccessAt": "2027-01-01T16:53:15.166Z",
+        "lastAttemptAt": "2027-01-01T17:11:21.222Z",
+        "lastSuccessAt": "2027-01-01T17:11:21.222Z",
         "message": null,
         "status": "ok"
       },
       "id": "Clear_Rubbish",
       "installationId": 179494625,
-      "maxStableVersionCode": 5410,
-      "maxVersionCode": 5410,
+      "maxStableVersionCode": 5420,
+      "maxVersionCode": 5420,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:09cb55772afc5e1831b14663b970c44212efad952fdcfb1b7452a6e7a991689c",
+            "id": 984887150,
+            "name": "Clear_Rubbish-5420-v5.4.2.zip",
+            "sha256": "09cb55772afc5e1831b14663b970c44212efad952fdcfb1b7452a6e7a991689c",
+            "size": 229910,
+            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.4.2/Clear_Rubbish-5420-v5.4.2.zip"
+          },
+          "body": "## v5.4.2\n\n- **v5.4.1**：修复 KernelSU WebUI 读取、预览和清理操作失败的问题。\n- **v5.4.0**：一键清理预览与执行统一，结果和失败提示更准确；白名单、隔离区和自动清理更安全可靠；WebUI 修复清理按钮与定时校验，提升可读性和无障碍。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
+          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.4.2",
+          "immutable": true,
+          "name": "v5.4.2",
+          "prerelease": false,
+          "prop": {
+            "author": "liancan",
+            "description": "KernelSU Root cleanup module: one-tap & tiered cache cleaning, recoverable quarantine, storage drill-down, smart power/thermal scheduling and WebUI",
+            "id": "Clear_Rubbish",
+            "name": "AutoPurge Pro",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
+            "version": "v5.4.2",
+            "versionCode": "5420"
+          },
+          "publishedAt": "2027-01-01T17:11:00Z",
+          "releaseId": 506701884,
+          "tag": "v5.4.2",
+          "tagCommit": "021fc046813e4f4d928984ceb146289eaa669940",
+          "version": "v5.4.2",
+          "versionCode": 5420
+        },
         {
           "asset": {
             "digest": "sha256:d2315b5219454f09015c5b6ed638a6e4a56112238cbfc7d320bd1f1afc403c48",
@@ -3547,36 +3577,6 @@
           "tagCommit": "2c6a2d2074c7921fe7a2c2257d79ad6de67fd062",
           "version": "v5.0.4-ui",
           "versionCode": 5005
-        },
-        {
-          "asset": {
-            "digest": "sha256:b926d2fa1fe0f9c5c95f665113c37e33afd87549542eb2e6dcc110992c302961",
-            "id": 920811780,
-            "name": "Clear_Rubbish-5004-v5.0.4.zip",
-            "sha256": "b926d2fa1fe0f9c5c95f665113c37e33afd87549542eb2e6dcc110992c302961",
-            "size": 3538211,
-            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.4/Clear_Rubbish-5004-v5.0.4.zip"
-          },
-          "body": "## v5.0.4\n\n### 修复与安全加固\n\n- 卸载残留列表的勾选框改为按序号定位条目。此前目录名会被拼进页面的脚本字符串，共享存储中带引号的目录名在用户点击该行勾选框时，可能在 WebUI 中执行脚本并调用 Root 桥接。\n- 清理结果改用随机文件名保存，文件由 Root 独占创建并在读取后删除，避免 `/data/local/tmp` 下的同名路径被符号链接抢占后由 Root 覆写其他文件。\n- C 清理执行端在删除前会核对包名型白名单。此前执行端只检查路径型白名单。\n- 缓存扫描使用 `--offset` 分页时输出的 JSON 多出一个逗号，已修正。WebUI 固定读取全量结果，此前未受影响。\n- 文件名中的连续点（如 `a..b`）不再被当作目录穿越拦截，真正的 `..` 路径段仍然拒绝。\n\n### 规则名单保护\n\n旧版 MT 与黑名单组件不读取白名单。从本版起，模块在名单或白名单发生变化后的下一次操作（包括安装、升级和执行清理）时会检查这两份名单，移除下面的规则，并把每条移除记录写入 `Clear.log`：\n\n- MT 名单中指向用户数据目录的规则：`/data/media/0/` 下的 `TWRP`、`Recordings`、`Alarms`、`Ringtones`、`Audiobooks`、`Podcasts`、`Subtitles`、`backups`，以及通配范围不明确的 `com.*`。默认 MT 名单同步去掉了这些条目，以及与默认白名单冲突的 `Tencent` 和 `Pictures/dragImgs`。\n- MT 名单和黑名单中落在白名单路径之下的规则，以及覆盖白名单路径上级目录的规则。\n- 黑名单中指向系统关键目录（`/system`、`/vendor`、`/data/adb`、`/data/system` 等）或共享存储根目录本身的规则。\n\n说明：\n\n- 通用缓存规则（如 `/data/data/*/cache/*`）保持不变。\n- 只是通过通配符替换才落到受保护目录内部的规则不会被自动移除，请自行核对带 `*` 的规则。\n- 默认黑名单因此不再包含 QQ、微信和 `Tencent` 目录下与默认白名单冲突的 31 条规则。如果确实需要清理这些位置，请先调整白名单，再重新添加规则。\n- WebUI 的规则编辑页会拦截这类规则并给出提示。\n\n### 构建与发布\n\n- `source/engine/build.sh` 改用与 CI 相同的动态 PIE 编译参数，并在产物不是 Android（Bionic）程序时报错，避免把宿主机的 glibc 产物打进模块包。\n- CI 增加版本号一致性检查、Bionic 产物检查，以及规则迁移和清理执行端的新测试。\n- 发布工作流在推送 tag 后会先等待该提交的验证与构建成功，最长等待 30 分钟。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录；升级后请在 WebUI 的规则页面核对 MT 名单和黑名单。\n\n### 验证说明\n\nCI 静态检查、规则迁移测试和 ARM64 构建通过不等于所有设备、ROM、SELinux 策略和 WebUI 桥接环境均已完成真机验证。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)",
-          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.0.4",
-          "immutable": true,
-          "name": "v5.0.4",
-          "prerelease": false,
-          "prop": {
-            "author": "liancan",
-            "description": "KernelSU Root cleanup module with WebUI, safe cache scanning and storage analysis",
-            "id": "Clear_Rubbish",
-            "name": "AutoPurge Pro",
-            "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
-            "version": "v5.0.4",
-            "versionCode": "5004"
-          },
-          "publishedAt": "2026-12-22T09:51:09Z",
-          "releaseId": 492579723,
-          "tag": "v5.0.4",
-          "tagCommit": "33985b2ce1687d12e887a2cf956512d8946bc262",
-          "version": "v5.0.4",
-          "versionCode": 5004
         }
       ],
       "repositoryId": 1442603685,
@@ -3704,21 +3704,25 @@
         "506685514": {
           "checkedAt": "2027-01-01T16:53:15.166Z",
           "ok": true
+        },
+        "506701884": {
+          "checkedAt": "2027-01-01T17:11:21.222Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:d2315b5219454f09015c5b6ed638a6e4a56112238cbfc7d320bd1f1afc403c48",
-          "id": 984805750,
-          "name": "Clear_Rubbish-5410-v5.4.1.zip",
-          "sha256": "d2315b5219454f09015c5b6ed638a6e4a56112238cbfc7d320bd1f1afc403c48",
-          "size": 229905,
-          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.4.1/Clear_Rubbish-5410-v5.4.1.zip"
+          "digest": "sha256:09cb55772afc5e1831b14663b970c44212efad952fdcfb1b7452a6e7a991689c",
+          "id": 984887150,
+          "name": "Clear_Rubbish-5420-v5.4.2.zip",
+          "sha256": "09cb55772afc5e1831b14663b970c44212efad952fdcfb1b7452a6e7a991689c",
+          "size": 229910,
+          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.4.2/Clear_Rubbish-5420-v5.4.2.zip"
         },
-        "body": "## v5.4.1\n\n### KernelSU WebUI 桥接修复\n\n- **修复 WebUI 所有操作读取失败**：v5.4.0 将 `cwd` 选项作为对象直接传给 KernelSU 的 `exec`，桥接内部执行 `JSONObject(options)` 时抛出 `JSONException`，导致状态读取、清理预览以及所有按钮命令都失败。现按官方接口把 options 序列化为 JSON 字符串后再传入。\n- **补强桥接契约回归测试**：WebUI 测试假桥现在会拒绝非字符串 options、要求回调名已在 `window` 注册，并校验 options 解析后为 `{\"cwd\":\"/\"}`；防止主机测试再次把错误参数形式当成正确契约。\n- **说明**：v5.4.0 因该回归已撤回；v5.4.1 保留 v5.4.0 的其余功能与安全改动，版本码提升至 5410（高于 KernelSU 目录记录的 5400），用于恢复更新。\n\n### 兼容、文档与测试\n\n- **验证范围**：修复依据真机 KernelSU 日志和官方接口签名定位；CI 增加严格桥接契约检查，但完整 WebUI 端到端操作仍以真机复测为准。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
-        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.4.1",
+        "body": "## v5.4.2\n\n- **v5.4.1**：修复 KernelSU WebUI 读取、预览和清理操作失败的问题。\n- **v5.4.0**：一键清理预览与执行统一，结果和失败提示更准确；白名单、隔离区和自动清理更安全可靠；WebUI 修复清理按钮与定时校验，提升可读性和无障碍。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
+        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.4.2",
         "immutable": true,
-        "name": "v5.4.1",
+        "name": "v5.4.2",
         "prerelease": false,
         "prop": {
           "author": "liancan",
@@ -3726,15 +3730,15 @@
           "id": "Clear_Rubbish",
           "name": "AutoPurge Pro",
           "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
-          "version": "v5.4.1",
-          "versionCode": "5410"
+          "version": "v5.4.2",
+          "versionCode": "5420"
         },
-        "publishedAt": "2027-01-01T16:52:42Z",
-        "releaseId": 506685514,
-        "tag": "v5.4.1",
-        "tagCommit": "3ac18460f6cf856503f8e04dc52f6f092532df1b",
-        "version": "v5.4.1",
-        "versionCode": 5410
+        "publishedAt": "2027-01-01T17:11:00Z",
+        "releaseId": 506701884,
+        "tag": "v5.4.2",
+        "tagCommit": "021fc046813e4f4d928984ceb146289eaa669940",
+        "version": "v5.4.2",
+        "versionCode": 5420
       },
       "stars": {
         "count": 51,
