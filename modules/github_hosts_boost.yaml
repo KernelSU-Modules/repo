@@ -1,0 +1,26 @@
+id: github_hosts_boost
+status: pending
+request:
+  submissionId: 3gpgbjtc15
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1491737635
+    ownerId: 67409983
+    fullName: mingyu0401/KsuGithubHosts
+    manifestPath: module.yaml
+  submittedBy: 67409983
+  submittedByLogin: mingyu0401
+  submittedAt: 2027-01-01T16:10:51.401Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65777
+  note: |-
+    优化 GitHub 访问的KernelSU模块。
+    -通过 bind 挂载 hosts + 本地 Go 中继优化 GitHub 访问；不写分区、不装证书、不解密 TLS，SELinux 保持 Enforcing，仅覆盖 /system/etc/hosts。默认每 2 小时更新规则，
+    -提供 WebUI 管理。
+    -原创代码 AGPL-3.0-only，第三方 hosts 规则遵循各来源许可。
+    -支持edge浏览器（绕过edge安卓版自己的云dns解析。）
+    -在荣耀WIN平板和一加15上（最新ksu管理器 ）测试通过。
+createdAt: 2027-01-01T16:10:51.401Z
+updatedAt: 2027-01-01T16:10:51.401Z
