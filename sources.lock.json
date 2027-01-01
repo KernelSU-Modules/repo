@@ -3267,17 +3267,47 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2027-01-01T16:36:30.605Z",
-        "lastSuccessAt": "2027-01-01T16:36:30.605Z",
-        "message": "stable-fallback: the stable release (versionCode 5400) was deleted or marked as prerelease; listing the older v5.3.3 (versionCode 5330) until a release with a versionCode above 5400 is published.",
+        "lastAttemptAt": "2027-01-01T16:53:15.166Z",
+        "lastSuccessAt": "2027-01-01T16:53:15.166Z",
+        "message": null,
         "status": "ok"
       },
       "id": "Clear_Rubbish",
       "installationId": 179494625,
-      "maxStableVersionCode": 5400,
-      "maxVersionCode": 5400,
+      "maxStableVersionCode": 5410,
+      "maxVersionCode": 5410,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:d2315b5219454f09015c5b6ed638a6e4a56112238cbfc7d320bd1f1afc403c48",
+            "id": 984805750,
+            "name": "Clear_Rubbish-5410-v5.4.1.zip",
+            "sha256": "d2315b5219454f09015c5b6ed638a6e4a56112238cbfc7d320bd1f1afc403c48",
+            "size": 229905,
+            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.4.1/Clear_Rubbish-5410-v5.4.1.zip"
+          },
+          "body": "## v5.4.1\n\n### KernelSU WebUI 桥接修复\n\n- **修复 WebUI 所有操作读取失败**：v5.4.0 将 `cwd` 选项作为对象直接传给 KernelSU 的 `exec`，桥接内部执行 `JSONObject(options)` 时抛出 `JSONException`，导致状态读取、清理预览以及所有按钮命令都失败。现按官方接口把 options 序列化为 JSON 字符串后再传入。\n- **补强桥接契约回归测试**：WebUI 测试假桥现在会拒绝非字符串 options、要求回调名已在 `window` 注册，并校验 options 解析后为 `{\"cwd\":\"/\"}`；防止主机测试再次把错误参数形式当成正确契约。\n- **说明**：v5.4.0 因该回归已撤回；v5.4.1 保留 v5.4.0 的其余功能与安全改动，版本码提升至 5410（高于 KernelSU 目录记录的 5400），用于恢复更新。\n\n### 兼容、文档与测试\n\n- **验证范围**：修复依据真机 KernelSU 日志和官方接口签名定位；CI 增加严格桥接契约检查，但完整 WebUI 端到端操作仍以真机复测为准。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
+          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.4.1",
+          "immutable": true,
+          "name": "v5.4.1",
+          "prerelease": false,
+          "prop": {
+            "author": "liancan",
+            "description": "KernelSU Root cleanup module: one-tap & tiered cache cleaning, recoverable quarantine, storage drill-down, smart power/thermal scheduling and WebUI",
+            "id": "Clear_Rubbish",
+            "name": "AutoPurge Pro",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
+            "version": "v5.4.1",
+            "versionCode": "5410"
+          },
+          "publishedAt": "2027-01-01T16:52:42Z",
+          "releaseId": 506685514,
+          "tag": "v5.4.1",
+          "tagCommit": "3ac18460f6cf856503f8e04dc52f6f092532df1b",
+          "version": "v5.4.1",
+          "versionCode": 5410
+        },
         {
           "asset": {
             "digest": "sha256:fadb150b41ffe45782276a51c1b00e461094ee35997b7f7f13b276ad9e3a8045",
@@ -3670,21 +3700,25 @@
         "506658501": {
           "checkedAt": "2027-01-01T16:23:25.533Z",
           "ok": true
+        },
+        "506685514": {
+          "checkedAt": "2027-01-01T16:53:15.166Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:fadb150b41ffe45782276a51c1b00e461094ee35997b7f7f13b276ad9e3a8045",
-          "id": 965669050,
-          "name": "Clear_Rubbish-5330-v5.3.3.zip",
-          "sha256": "fadb150b41ffe45782276a51c1b00e461094ee35997b7f7f13b276ad9e3a8045",
-          "size": 215083,
-          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.3.3/Clear_Rubbish-5330-v5.3.3.zip"
+          "digest": "sha256:d2315b5219454f09015c5b6ed638a6e4a56112238cbfc7d320bd1f1afc403c48",
+          "id": 984805750,
+          "name": "Clear_Rubbish-5410-v5.4.1.zip",
+          "sha256": "d2315b5219454f09015c5b6ed638a6e4a56112238cbfc7d320bd1f1afc403c48",
+          "size": 229905,
+          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.4.1/Clear_Rubbish-5410-v5.4.1.zip"
         },
-        "body": "## v5.3.3\n\n### 白名单全链路修复与隐私隐藏目录硬保护\n\n- **修复大文件（`storage`）与重复文件（`duplicates`）扫描绕过白名单**：扫描阶段正式接入 `--whitelist`，自动过滤白名单路径与模块自身 `.autopurge_quarantine` 隔离区。\n- **修复 4 种白名单常见写法静默失效**：自动裁剪行尾空格、规范化末尾 `/*` 通配符、修复 `/` 根目录前缀匹配，并支持直接填写共享存储根目录隐藏文件夹名（如 `.neoplayer_private`）。\n- **新增共享存储根目录隐藏隐私目录硬保护**：默认保护 `/data/media/0/` 下所有 `.xxx` 隐藏目录（如 `.neoplayer_private`、各类隐私保险箱与 `.autopurge_quarantine`），未加白也不会被手动文件或空文件清理误伤。\n- **补齐 APK 自动清理与系统规则清理的白名单复核**：`clean_apk_packages()` 与 `clean_one()` 系统规则分支均严格遵守 `白名单.conf`。\n\n### 安全隔离区打通与跨 Root/ROM 兼容性升级\n\n- **打通 WebUI「安全隔离区（可恢复回收站）」**：开启 `quarantine_enabled` 后，大文件、重复文件、卸载残留与专项清理的手动操作均先移入隔离区保留可恢复，不再直接永久删除。\n- **移除 WebUI 对 `nohup` 的强依赖**：清理后台任务与 `Timing_Settings.sh` 的 `crond` 统一改用 POSIX 原生 `trap '' HUP`，完整兼容无 BusyBox 的 KernelSU Next / APatch / 精简 ROM，并补齐常见 BusyBox 与 APatch/MMRL 模块路径探测。\n- **修复安装向导与日志轮转边界问题**：修复无 `getevent`/静默刷入时音量键向导误将默认开关全部关闭的 Bug；修复 `log_purge_size=5MB` 单位不匹配导致二次截断的问题；`auto_trigger.sh` 优先读轻量背光节点并兼容多厂商电池温度节点。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
-        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.3.3",
+        "body": "## v5.4.1\n\n### KernelSU WebUI 桥接修复\n\n- **修复 WebUI 所有操作读取失败**：v5.4.0 将 `cwd` 选项作为对象直接传给 KernelSU 的 `exec`，桥接内部执行 `JSONObject(options)` 时抛出 `JSONException`，导致状态读取、清理预览以及所有按钮命令都失败。现按官方接口把 options 序列化为 JSON 字符串后再传入。\n- **补强桥接契约回归测试**：WebUI 测试假桥现在会拒绝非字符串 options、要求回调名已在 `window` 注册，并校验 options 解析后为 `{\"cwd\":\"/\"}`；防止主机测试再次把错误参数形式当成正确契约。\n- **说明**：v5.4.0 因该回归已撤回；v5.4.1 保留 v5.4.0 的其余功能与安全改动，版本码提升至 5410（高于 KernelSU 目录记录的 5400），用于恢复更新。\n\n### 兼容、文档与测试\n\n- **验证范围**：修复依据真机 KernelSU 日志和官方接口签名定位；CI 增加严格桥接契约检查，但完整 WebUI 端到端操作仍以真机复测为准。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
+        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.4.1",
         "immutable": true,
-        "name": "v5.3.3",
+        "name": "v5.4.1",
         "prerelease": false,
         "prop": {
           "author": "liancan",
@@ -3692,15 +3726,15 @@
           "id": "Clear_Rubbish",
           "name": "AutoPurge Pro",
           "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
-          "version": "v5.3.3",
-          "versionCode": "5330"
+          "version": "v5.4.1",
+          "versionCode": "5410"
         },
-        "publishedAt": "2026-12-29T14:49:20Z",
-        "releaseId": 502540880,
-        "tag": "v5.3.3",
-        "tagCommit": "18857cc67db6765c4ddc9dd5ec615bb96099ae64",
-        "version": "v5.3.3",
-        "versionCode": 5330
+        "publishedAt": "2027-01-01T16:52:42Z",
+        "releaseId": 506685514,
+        "tag": "v5.4.1",
+        "tagCommit": "3ac18460f6cf856503f8e04dc52f6f092532df1b",
+        "version": "v5.4.1",
+        "versionCode": 5410
       },
       "stars": {
         "count": 51,
@@ -4076,8 +4110,8 @@
         "versionCode": 240
       },
       "stars": {
-        "count": 324,
-        "fetchedAt": "2026-12-31T15:16:43.514Z",
+        "count": 325,
+        "fetchedAt": "2027-01-01T16:53:15.166Z",
         "fullName": "ukriu/HyperUnlocked",
         "repositoryId": 934032610,
         "verified": "self"
@@ -5088,15 +5122,15 @@
     "MagicNet": {
       "content": {
         "blobs": {
-          "README.md": "6e1b719ce46e901e701dd2db279d341a3d5a8f76",
+          "README.md": "46964fb869ee7eb25f8f9cdf8099bb5c1a9cdd7c",
           "docs/images/jtti-banner.png": "aa87cca32fe2b9845148db7a609a5b19f6841003",
           "icon.png": "926257fcbd9316dcfe7844695071347395680fdb",
           "module.yaml": "f465bff455fc03751f2fff8d8f00b082127c0d5d"
         },
-        "commit": "0fffe9fe42d9f3be58325015201d50f5675edcdb",
-        "fetchedAt": "2027-01-01T11:03:34.273Z",
+        "commit": "0b2ba32fa9ea05504d7974f4a50c8ad6475d1076",
+        "fetchedAt": "2027-01-01T16:53:15.166Z",
         "files": {
-          "README.md": "a84997c79ca823d93623035e5712771e1c7bee03c7bd36834a429d0436d07ee8",
+          "README.md": "d80e86e335d2108e7598f27eeca49e90502879b61e859c42ddb1bfe4bdf4cd6a",
           "docs/images/jtti-banner.png": "b7b3b20af155b58ccb38db38fe4285694f6c1dca27e4ee47fd2e7c7bec904a5a",
           "icon.png": "3c34d4d23d484c3b39b56cec30a58911cb3cb01c090fb054883aa3b0dea6bf1e",
           "module.yaml": "5f9e544c585e35d408fc6484cbe95e0d74faaf923f1cb8cb2fa322da48177a48"
@@ -5107,8 +5141,8 @@
       "fullName": "LIghtJUNction/MagicNet",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2027-01-01T11:03:34.273Z",
-        "lastSuccessAt": "2027-01-01T11:03:34.273Z",
+        "lastAttemptAt": "2027-01-01T16:53:15.166Z",
+        "lastSuccessAt": "2027-01-01T16:53:15.166Z",
         "message": null,
         "status": "ok"
       },
@@ -8757,8 +8791,8 @@
         "versionCode": 28
       },
       "stars": {
-        "count": 101,
-        "fetchedAt": "2026-12-31T00:09:48.129Z",
+        "count": 102,
+        "fetchedAt": "2027-01-01T16:53:15.166Z",
         "fullName": "lihenggui/ADBlocker",
         "repositoryId": 1468163221,
         "verified": "self"
