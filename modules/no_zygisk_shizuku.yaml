@@ -1,0 +1,20 @@
+id: no_zygisk_shizuku
+status: pending
+request:
+  submissionId: sf36uu18qd
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1520261921
+    ownerId: 136591848
+    fullName: qianyidd/NoZygiskShizuku
+    manifestPath: module.yaml
+  submittedBy: 136591848
+  submittedByLogin: qianyidd
+  submittedAt: 2027-01-01T07:31:23.308Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65776
+  note: NoZygiskShizuku 是不需要 Zygisk 的 Shizuku API 兼容守护进程（非官方实现，README/NOTICE 有声明与上游署名）。app_process 以 root 运行，WebUI 列出全部 App 手动开关授权，零联网。已在华为 nova 6（临时 Root / KernelSU LKM）和荣耀 9（APatch 永久 root）真机验证，第三方客户端 AppOps 授权后可正常使用。源码与 Release 均在本仓库。
+createdAt: 2027-01-01T07:31:23.308Z
+updatedAt: 2027-01-01T07:31:23.308Z
