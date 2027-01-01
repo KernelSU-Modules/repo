@@ -1,0 +1,20 @@
+id: hyperflight
+status: pending
+request:
+  submissionId: spxu0wzu1f
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1520748358
+    ownerId: 13403258
+    fullName: ogur4ik1337/HyperFlight
+    manifestPath: module.yaml
+  submittedBy: 13403258
+  submittedByLogin: ogur4ik1337
+  submittedAt: 2027-01-01T17:13:00.265Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65779
+  note: HyperFlight hides or restores only the airplane icon in the HyperOS status bar; it never toggles airplane mode. Its KernelSU WebUI updates HyperOS's existing hidden-icon setting and preserves the other entries. The module requires Xiaomi HyperOS and refuses installation if the HyperOS version property is absent. If the hidden-icon list has not been initialized in Settings, it asks the user to initialize it instead of guessing device-specific defaults. This is the first catalog submission. Since the earlier mutable v1.0.0 release, I added the root module.yaml, enabled release immutability, and published v1.0.1 (versionCode 101) with the official KernelSU Modules release action. The release validation passed.
+createdAt: 2027-01-01T17:13:00.265Z
+updatedAt: 2027-01-01T17:13:00.265Z
