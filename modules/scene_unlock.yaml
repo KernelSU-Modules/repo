@@ -1,0 +1,24 @@
+id: scene_unlock
+status: pending
+request:
+  submissionId: astxs6un2c
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1521054251
+    ownerId: 156770968
+    fullName: 2554191057/scene-unlock
+    manifestPath: module.yaml
+  submittedBy: 156770968
+  submittedByLogin: "2554191057"
+  submittedAt: 2027-01-01T22:47:33.114Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65781
+  note: |-
+    模块用途：接管 Scene（专业版）功能。不改官方 APK、不动官方安装包内文件，只对运行中的 scene-daemon 按特征打内存补丁，并自动激活自己的 LSPosed 模块、向 KernelSU 申请授权、带 KsuWebUI 前端（首页/工具/设置）。
+    闭源说明：源码在私有仓，本仓库只是公开分发仓，仅含 module.yaml、README 与不可变 Release 里的一个 zip。
+    多用户适配：不写死机型、分辨率、路径与账号；注入版本默认跟设备上已装的版本走，没装过才用内置的版本。
+    卸载：设置页有「卸载前彻底清理」，恢复官方状态、撤回 root 授权与 XP 注入记录、删运行期目录，清完不留残留。首次提交，请审核。
+createdAt: 2027-01-01T22:47:33.114Z
+updatedAt: 2027-01-01T22:47:33.114Z
