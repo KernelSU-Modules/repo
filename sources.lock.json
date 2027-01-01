@@ -3252,14 +3252,14 @@
     "Clear_Rubbish": {
       "content": {
         "blobs": {
-          "MODULE_DESCRIPTION.md": "61ee4cd5ec966788b87cff0b927ffa3dc3da3bc8",
-          "module.yaml": "0f2230976c8a6088df077c9a9d817b3c03bfbbda"
+          "MODULE_DESCRIPTION.md": "33100bf148f0540702d8c5fcb9cf88cf690bef07",
+          "module.yaml": "2314f30a15c41b9d382a8cf1c73e4ba8391be07a"
         },
-        "commit": "d3b9feeae05277cb5b4ddebca0c74642da6e269e",
-        "fetchedAt": "2026-12-29T06:17:09.782Z",
+        "commit": "8debf724c657ae46f9ad38c7359c2117bdc93796",
+        "fetchedAt": "2027-01-01T16:23:25.533Z",
         "files": {
-          "MODULE_DESCRIPTION.md": "d073194d39627b193a42d27aa49d4f9ae5915626d3852ab6fb2fe1aff461f17f",
-          "module.yaml": "edfb548086ac64ff642e6386d2489ac9fdcdbe2c500c54db33b739760fe0e9d0"
+          "MODULE_DESCRIPTION.md": "9b6806a345066607c036884e7f486f813ee33d5a299d67761e0c05939ae6a3cb",
+          "module.yaml": "b260fdcc60adeb1f7542425e8c1731b1600f1f10d5359021f9a4c3e65c2abef1"
         },
         "manifestPath": "module.yaml",
         "ref": "main"
@@ -3267,17 +3267,47 @@
       "fullName": "yunyu614/AutoPurge-Pro",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-29T14:49:44.882Z",
-        "lastSuccessAt": "2026-12-29T14:49:44.882Z",
+        "lastAttemptAt": "2027-01-01T16:23:25.533Z",
+        "lastSuccessAt": "2027-01-01T16:23:25.533Z",
         "message": null,
         "status": "ok"
       },
       "id": "Clear_Rubbish",
       "installationId": 179494625,
-      "maxStableVersionCode": 5330,
-      "maxVersionCode": 5330,
+      "maxStableVersionCode": 5400,
+      "maxVersionCode": 5400,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:20f95681b2073ae12b924356023424dc48ef076e6ac0e57bcbd72202c9751522",
+            "id": 984675235,
+            "name": "Clear_Rubbish-5400-v5.4.0.zip",
+            "sha256": "20f95681b2073ae12b924356023424dc48ef076e6ac0e57bcbd72202c9751522",
+            "size": 229850,
+            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.4.0/Clear_Rubbish-5400-v5.4.0.zip"
+          },
+          "body": "## v5.4.0\n\n### 使用体验\n\n- **一键清理的预览与执行统一**：首页、清理页和自动任务共用同一份清理计划，按当前开关处理基础/深度清理、黑名单、MT 名单、下载目录安装包、模块备份和到期隔离区，预览不再与实际执行脱节。\n- **结果如实反馈**：修复清理摘要漏记实际删除数量的问题；明确区分完成、部分失败和致命错误，引擎失败时返回错误并停止后续删除，不再把失败显示为完成。首页显示实际释放、文件/目录数量以及失败、跳过和扫描截断提示。\n- **一键清理按钮状态修复**：预览或扫描进行中禁用按钮，超时或预览失败后恢复可用，避免重复触发和按钮悬空。\n- **定时设置更可靠**：星期选择清空后不再自动变回每天，界面会拒绝保存并提示；间隔分钟/小时/天的输入范围与后端校验统一，避免提交合法范围外的值；保存时保留未修改的第二个时间和星期。\n- **列表与无障碍**：缓存列表支持跨分页保持选择、按筛选结果全选且排除不完整项；延迟渲染与去重减少长列表切页卡顿；补充表单名称、复选框标签、页签语义、不少于 44px 的主要触摸目标和减少动画支持。\n- **可读性与控件清理**：所有亮色/深色主题与五种配色的次要文字、语义色、主按钮、首屏、应用图标白字均达到至少 4.5:1 对比度，移除会降低整行可读性的透明度；移除无效的英文切换入口和伪造的 MMRL 全局变量，不显示尚未实现的功能。\n\n### 清理正确性与安全\n\n- **白名单失败关闭**：白名单缺失、无法读取、为符号链接、格式无效或条目超限时拒绝清理，返回 `whitelist_invalid`，不再静默当作空名单；路径和包名各限制 1024 条。\n- **白名单递归生效**：清理父目录时保留白名单命中的子项；大文件、重复文件、安装包、系统规则、深度/专项清理与隔离区都执行同一套检查。\n- **隔离区安全**：新增只读的到期清理预演；移动、恢复和彻底删除校验元数据边界并拒绝覆盖已有文件，元数据损坏时保留文件而不猜测恢复路径。\n- **扫描与统计边界**：限制列表与深度扫描的条目/预算，截断或读取异常会如实标记并按界面提示限制删除；引擎只累计实际成功释放的字节和移除的目录，失败与预演不计入。\n- **自动清理**：修复手动清理忽略 MT 开关的问题；定时、间隔、熄屏和低空间自动清理统一执行电量与温度门禁；低空间触发不再依赖熄屏，冷却 1 小时。\n- **名单与日志配置**：名单固定由原生引擎执行，升级时移除无效的 `engine_lists` 开关；`log_purge_size` 接受并规范为 `5M` 等阈值，日志维护开关真正控制轮转。\n- **符号链接与目录遍历**：删除继续使用目录文件描述符相对操作，不跟随符号链接；新增和修改的删除分支都经过同一保护检查，拒绝不安全路径、特殊文件和越界目标。\n\n### 兼容、文档与测试\n\n- **Root 管理器兼容说明**：按 KernelSU 官方接口使用 JSON 形式的 `moduleInfo()` 与对象形式的 `exec` 参数；明确 APatch 需兼容桥接、MMRL 需启用其高级 KernelSU API、标准 Magisk 无模块 WebUI，且 APatch/MMRL/Magisk 与多用户环境尚未完成真机验证。\n- **版本与许可表述**：版本基线更新为 v5.4.0（5400），模块描述改为源码公开的非商业许可（PolyForm Noncommercial 1.0.0），移除已不存在的旧版二进制条目和过期文档说法。\n- **自动化回归**：CI 新增主机引擎编译与行为测试、控制脚本回归（配置迁移、计划/执行、致命失败、白名单失败关闭、MT 开关、定时、清理锁、名单净化、卸载保留）、JSDOM WebUI 回归和版本/元数据/无障碍门禁；继续使用 NDK 27.2.12479018 重建 ARM64 引擎并检查 Bionic 链接、TLS 对齐和 KernelSU 安装包结构。\n- **验证范围**：自动化结果均来自主机或构建环境，不等同于真机验收；SELinux、ROM 差异、WebUI 桥接和自动触发实际运行仍需在设备上确认。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
+          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.4.0",
+          "immutable": true,
+          "name": "v5.4.0",
+          "prerelease": false,
+          "prop": {
+            "author": "liancan",
+            "description": "KernelSU Root cleanup module: one-tap & tiered cache cleaning, recoverable quarantine, storage drill-down, smart power/thermal scheduling and WebUI",
+            "id": "Clear_Rubbish",
+            "name": "AutoPurge Pro",
+            "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
+            "version": "v5.4.0",
+            "versionCode": "5400"
+          },
+          "publishedAt": "2027-01-01T16:23:06Z",
+          "releaseId": 506658501,
+          "tag": "v5.4.0",
+          "tagCommit": "8debf724c657ae46f9ad38c7359c2117bdc93796",
+          "version": "v5.4.0",
+          "versionCode": 5400
+        },
         {
           "asset": {
             "digest": "sha256:fadb150b41ffe45782276a51c1b00e461094ee35997b7f7f13b276ad9e3a8045",
@@ -3547,36 +3577,6 @@
           "tagCommit": "33985b2ce1687d12e887a2cf956512d8946bc262",
           "version": "v5.0.4",
           "versionCode": 5004
-        },
-        {
-          "asset": {
-            "digest": "sha256:37b523dd754e9dc0fa39791caf133b2341df261da13d5b7bee2499d8f64dd4a0",
-            "id": 884504680,
-            "name": "Clear_Rubbish-5003-v5.0.3.zip",
-            "sha256": "37b523dd754e9dc0fa39791caf133b2341df261da13d5b7bee2499d8f64dd4a0",
-            "size": 3533818,
-            "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.3/Clear_Rubbish-5003-v5.0.3.zip"
-          },
-          "body": "## v5.0.3\n\n### 许可与文档\n\n- 项目新增标准许可证 **PolyForm Noncommercial License 1.0.0**（SPDX：`PolyForm-Noncommercial-1.0.0`），允许个人、学习研究、非营利组织等非商业使用、修改与分发；商业使用或收费分发须事先取得作者书面许可。\n- 根目录与模块包内新增 `LICENSE` 文件，并同步更新版权说明、README 与模块详情页的许可与分发声明。\n- `module.yaml` 补充 `license` 字段，KernelSU Modules 页面将展示对应协议。\n- 版本标识同步为 `v5.0.3`（versionCode 5003），功能与 v5.0.2 一致。\n\n### 安装与升级\n\n从本次 GitHub Release 下载唯一模块 ZIP，在 KernelSU 管理器中选择本地安装。模块 ID 保持为 `Clear_Rubbish`。覆盖升级前建议备份配置、规则与历史记录。\n\n### 验证说明\n\n本版仅涉及许可证与文档更新，清理逻辑未改动；CI 静态检查、ARM64 构建与 KernelSU 模块校验通过。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)",
-          "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.0.3",
-          "immutable": true,
-          "name": "AutoPurge Pro v5.0.3 · 许可更新",
-          "prerelease": false,
-          "prop": {
-            "author": "liancan",
-            "description": "KernelSU Root cleanup module with WebUI, safe cache scanning and storage analysis",
-            "id": "Clear_Rubbish",
-            "name": "AutoPurge Pro",
-            "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
-            "version": "v5.0.3",
-            "versionCode": "5003"
-          },
-          "publishedAt": "2026-12-15T10:11:54Z",
-          "releaseId": 483018428,
-          "tag": "v5.0.3",
-          "tagCommit": "c479bb43f2e3f0671c950379b1695595b4670b79",
-          "version": "v5.0.3",
-          "versionCode": 5003
         }
       ],
       "repositoryId": 1442603685,
@@ -3696,21 +3696,25 @@
         "502540880": {
           "checkedAt": "2026-12-29T14:49:44.882Z",
           "ok": true
+        },
+        "506658501": {
+          "checkedAt": "2027-01-01T16:23:25.533Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:fadb150b41ffe45782276a51c1b00e461094ee35997b7f7f13b276ad9e3a8045",
-          "id": 965669050,
-          "name": "Clear_Rubbish-5330-v5.3.3.zip",
-          "sha256": "fadb150b41ffe45782276a51c1b00e461094ee35997b7f7f13b276ad9e3a8045",
-          "size": 215083,
-          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.3.3/Clear_Rubbish-5330-v5.3.3.zip"
+          "digest": "sha256:20f95681b2073ae12b924356023424dc48ef076e6ac0e57bcbd72202c9751522",
+          "id": 984675235,
+          "name": "Clear_Rubbish-5400-v5.4.0.zip",
+          "sha256": "20f95681b2073ae12b924356023424dc48ef076e6ac0e57bcbd72202c9751522",
+          "size": 229850,
+          "url": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.4.0/Clear_Rubbish-5400-v5.4.0.zip"
         },
-        "body": "## v5.3.3\n\n### 白名单全链路修复与隐私隐藏目录硬保护\n\n- **修复大文件（`storage`）与重复文件（`duplicates`）扫描绕过白名单**：扫描阶段正式接入 `--whitelist`，自动过滤白名单路径与模块自身 `.autopurge_quarantine` 隔离区。\n- **修复 4 种白名单常见写法静默失效**：自动裁剪行尾空格、规范化末尾 `/*` 通配符、修复 `/` 根目录前缀匹配，并支持直接填写共享存储根目录隐藏文件夹名（如 `.neoplayer_private`）。\n- **新增共享存储根目录隐藏隐私目录硬保护**：默认保护 `/data/media/0/` 下所有 `.xxx` 隐藏目录（如 `.neoplayer_private`、各类隐私保险箱与 `.autopurge_quarantine`），未加白也不会被手动文件或空文件清理误伤。\n- **补齐 APK 自动清理与系统规则清理的白名单复核**：`clean_apk_packages()` 与 `clean_one()` 系统规则分支均严格遵守 `白名单.conf`。\n\n### 安全隔离区打通与跨 Root/ROM 兼容性升级\n\n- **打通 WebUI「安全隔离区（可恢复回收站）」**：开启 `quarantine_enabled` 后，大文件、重复文件、卸载残留与专项清理的手动操作均先移入隔离区保留可恢复，不再直接永久删除。\n- **移除 WebUI 对 `nohup` 的强依赖**：清理后台任务与 `Timing_Settings.sh` 的 `crond` 统一改用 POSIX 原生 `trap '' HUP`，完整兼容无 BusyBox 的 KernelSU Next / APatch / 精简 ROM，并补齐常见 BusyBox 与 APatch/MMRL 模块路径探测。\n- **修复安装向导与日志轮转边界问题**：修复无 `getevent`/静默刷入时音量键向导误将默认开关全部关闭的 Bug；修复 `log_purge_size=5MB` 单位不匹配导致二次截断的问题；`auto_trigger.sh` 优先读轻量背光节点并兼容多厂商电池温度节点。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
-        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.3.3",
+        "body": "## v5.4.0\n\n### 使用体验\n\n- **一键清理的预览与执行统一**：首页、清理页和自动任务共用同一份清理计划，按当前开关处理基础/深度清理、黑名单、MT 名单、下载目录安装包、模块备份和到期隔离区，预览不再与实际执行脱节。\n- **结果如实反馈**：修复清理摘要漏记实际删除数量的问题；明确区分完成、部分失败和致命错误，引擎失败时返回错误并停止后续删除，不再把失败显示为完成。首页显示实际释放、文件/目录数量以及失败、跳过和扫描截断提示。\n- **一键清理按钮状态修复**：预览或扫描进行中禁用按钮，超时或预览失败后恢复可用，避免重复触发和按钮悬空。\n- **定时设置更可靠**：星期选择清空后不再自动变回每天，界面会拒绝保存并提示；间隔分钟/小时/天的输入范围与后端校验统一，避免提交合法范围外的值；保存时保留未修改的第二个时间和星期。\n- **列表与无障碍**：缓存列表支持跨分页保持选择、按筛选结果全选且排除不完整项；延迟渲染与去重减少长列表切页卡顿；补充表单名称、复选框标签、页签语义、不少于 44px 的主要触摸目标和减少动画支持。\n- **可读性与控件清理**：所有亮色/深色主题与五种配色的次要文字、语义色、主按钮、首屏、应用图标白字均达到至少 4.5:1 对比度，移除会降低整行可读性的透明度；移除无效的英文切换入口和伪造的 MMRL 全局变量，不显示尚未实现的功能。\n\n### 清理正确性与安全\n\n- **白名单失败关闭**：白名单缺失、无法读取、为符号链接、格式无效或条目超限时拒绝清理，返回 `whitelist_invalid`，不再静默当作空名单；路径和包名各限制 1024 条。\n- **白名单递归生效**：清理父目录时保留白名单命中的子项；大文件、重复文件、安装包、系统规则、深度/专项清理与隔离区都执行同一套检查。\n- **隔离区安全**：新增只读的到期清理预演；移动、恢复和彻底删除校验元数据边界并拒绝覆盖已有文件，元数据损坏时保留文件而不猜测恢复路径。\n- **扫描与统计边界**：限制列表与深度扫描的条目/预算，截断或读取异常会如实标记并按界面提示限制删除；引擎只累计实际成功释放的字节和移除的目录，失败与预演不计入。\n- **自动清理**：修复手动清理忽略 MT 开关的问题；定时、间隔、熄屏和低空间自动清理统一执行电量与温度门禁；低空间触发不再依赖熄屏，冷却 1 小时。\n- **名单与日志配置**：名单固定由原生引擎执行，升级时移除无效的 `engine_lists` 开关；`log_purge_size` 接受并规范为 `5M` 等阈值，日志维护开关真正控制轮转。\n- **符号链接与目录遍历**：删除继续使用目录文件描述符相对操作，不跟随符号链接；新增和修改的删除分支都经过同一保护检查，拒绝不安全路径、特殊文件和越界目标。\n\n### 兼容、文档与测试\n\n- **Root 管理器兼容说明**：按 KernelSU 官方接口使用 JSON 形式的 `moduleInfo()` 与对象形式的 `exec` 参数；明确 APatch 需兼容桥接、MMRL 需启用其高级 KernelSU API、标准 Magisk 无模块 WebUI，且 APatch/MMRL/Magisk 与多用户环境尚未完成真机验证。\n- **版本与许可表述**：版本基线更新为 v5.4.0（5400），模块描述改为源码公开的非商业许可（PolyForm Noncommercial 1.0.0），移除已不存在的旧版二进制条目和过期文档说法。\n- **自动化回归**：CI 新增主机引擎编译与行为测试、控制脚本回归（配置迁移、计划/执行、致命失败、白名单失败关闭、MT 开关、定时、清理锁、名单净化、卸载保留）、JSDOM WebUI 回归和版本/元数据/无障碍门禁；继续使用 NDK 27.2.12479018 重建 ARM64 引擎并检查 Bionic 链接、TLS 对齐和 KernelSU 安装包结构。\n- **验证范围**：自动化结果均来自主机或构建环境，不等同于真机验收；SELinux、ROM 差异、WebUI 桥接和自动触发实际运行仍需在设备上确认。\n\n---\n完整历史见 [CHANGELOG.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/CHANGELOG.md)\n",
+        "htmlUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/tag/v5.4.0",
         "immutable": true,
-        "name": "v5.3.3",
+        "name": "v5.4.0",
         "prerelease": false,
         "prop": {
           "author": "liancan",
@@ -3718,15 +3722,15 @@
           "id": "Clear_Rubbish",
           "name": "AutoPurge Pro",
           "updateJson": "https://modules.kernelsu.org/api/v1/modules/Clear_Rubbish/update.json",
-          "version": "v5.3.3",
-          "versionCode": "5330"
+          "version": "v5.4.0",
+          "versionCode": "5400"
         },
-        "publishedAt": "2026-12-29T14:49:20Z",
-        "releaseId": 502540880,
-        "tag": "v5.3.3",
-        "tagCommit": "18857cc67db6765c4ddc9dd5ec615bb96099ae64",
-        "version": "v5.3.3",
-        "versionCode": 5330
+        "publishedAt": "2027-01-01T16:23:06Z",
+        "releaseId": 506658501,
+        "tag": "v5.4.0",
+        "tagCommit": "8debf724c657ae46f9ad38c7359c2117bdc93796",
+        "version": "v5.4.0",
+        "versionCode": 5400
       },
       "stars": {
         "count": 51,
