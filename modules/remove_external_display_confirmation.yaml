@@ -1,0 +1,22 @@
+id: remove_external_display_confirmation
+status: pending
+request:
+  submissionId: v84lblx4xn
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1490018450
+    ownerId: 111837046
+    fullName: Cyanide-zh/remove_external_display_confirmation
+    manifestPath: module.yaml
+  submittedBy: 111837046
+  submittedByLogin: Cyanide-zh
+  submittedAt: 2027-01-02T06:00:00.809Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65786
+  note: |-
+    1个用于在Android 14及以上自动允许外接屏幕镜像的模块。
+    模块在系统启动期间将构建类型修改为userdebug并设置一项属性允许自动镜像，并在启动完成后恢复构建类型为user以避免有些应用程序检测构建类型引发问题。
+createdAt: 2027-01-02T06:00:00.809Z
+updatedAt: 2027-01-02T06:00:00.809Z
