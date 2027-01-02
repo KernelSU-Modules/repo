@@ -1,0 +1,20 @@
+id: zygisk_gpu_driver_loader
+status: pending
+request:
+  submissionId: 62h03f7h8j
+  kind: submit
+  source:
+    host: github
+    repositoryId: 1391627084
+    ownerId: 21164383
+    fullName: NKU100/zygisk-gpu-driver-loader
+    manifestPath: module.yaml
+  submittedBy: 21164383
+  submittedByLogin: NKU100
+  submittedAt: 2027-01-02T07:43:06.841Z
+  telegram:
+    chatId: -1001860367685
+    messageId: 65787
+  note: 本模块通过 Zygisk 为指定的 64 位 ARM 应用加载用户自行导入的 Adreno Vulkan 驱动。模块不附带驱动，也不修改系统或 vendor 分区中的驱动文件。使用时需另行启用 Zygisk 实现。
+createdAt: 2027-01-02T07:43:06.841Z
+updatedAt: 2027-01-02T07:43:06.841Z
