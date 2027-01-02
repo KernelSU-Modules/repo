@@ -15493,17 +15493,47 @@
       "fullName": "NativeStar/KernelSUGrantToast",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-11T15:36:34.769Z",
-        "lastSuccessAt": "2026-12-11T15:36:34.769Z",
+        "lastAttemptAt": "2027-01-02T09:37:45.844Z",
+        "lastSuccessAt": "2027-01-02T09:37:45.844Z",
         "message": null,
         "status": "ok"
       },
       "id": "ksuGrantToast",
       "installationId": 171001753,
-      "maxStableVersionCode": 17,
-      "maxVersionCode": 17,
+      "maxStableVersionCode": 18,
+      "maxVersionCode": 18,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:7a2104fb3f44694b2d630bd04cf262c2211a61bee18140c34a3a70415c689971",
+            "id": 988799511,
+            "name": "KernelSUGrantToast.zip",
+            "sha256": "7a2104fb3f44694b2d630bd04cf262c2211a61bee18140c34a3a70415c689971",
+            "size": 643265,
+            "url": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.7/KernelSUGrantToast.zip"
+          },
+          "body": "在执行软重启时主动杀死旧进程\r\n修改模块崩溃时的WebUI弹窗文案\r\n修复特定情况下崩溃时未正确写入崩溃日志\r\n修复自定义提示消息中包含多个格式化占位符时崩溃\r\n\r\nProactively kill the old process when performing a soft reboot.\r\nChange the WebUI popup message shown when the module crashes.\r\nFix an issue where crash logs were not written correctly when the module crashes in certain cases.\r\nFix a crash when a custom toast message contains multiple format placeholders.",
+          "htmlUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/tag/2.7",
+          "immutable": true,
+          "name": "2.7",
+          "prerelease": false,
+          "prop": {
+            "author": "NativeStar",
+            "description": "(❌Disabled)Show a root granted toast like Magisk.",
+            "id": "ksuGrantToast",
+            "name": "KernelSU Grant Toast",
+            "updateJson": "https://raw.githubusercontent.com/NativeStar/KernelSUGrantToast/master/update.json",
+            "version": "2.7",
+            "versionCode": "18"
+          },
+          "publishedAt": "2027-01-02T09:37:15Z",
+          "releaseId": 507448463,
+          "tag": "2.7",
+          "tagCommit": "66d7c8515f0b26cf4b673897bb04eda37ec604e3",
+          "version": "2.7",
+          "versionCode": 18
+        },
         {
           "asset": {
             "digest": "sha256:1a229ea64ae03832621a5fbf288f902c7918cfc2177e69b9afea047222f49c87",
@@ -15696,21 +15726,25 @@
         "478424326": {
           "checkedAt": "2026-12-11T15:36:34.769Z",
           "ok": true
+        },
+        "507448463": {
+          "checkedAt": "2027-01-02T09:37:45.844Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:1a229ea64ae03832621a5fbf288f902c7918cfc2177e69b9afea047222f49c87",
-          "id": 866004889,
+          "digest": "sha256:7a2104fb3f44694b2d630bd04cf262c2211a61bee18140c34a3a70415c689971",
+          "id": 988799511,
           "name": "KernelSUGrantToast.zip",
-          "sha256": "1a229ea64ae03832621a5fbf288f902c7918cfc2177e69b9afea047222f49c87",
-          "size": 642906,
-          "url": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.6/KernelSUGrantToast.zip"
+          "sha256": "7a2104fb3f44694b2d630bd04cf262c2211a61bee18140c34a3a70415c689971",
+          "size": 643265,
+          "url": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.7/KernelSUGrantToast.zip"
         },
-        "body": "修复设备启动后 模块初始化尚未完成时收到提权事件导致崩溃\r\n修复模块崩溃后可能无法再次启动\r\n在模块崩溃时写入`/data/adb/ksu/log/grant_toast_crash.log`日志文件以便反馈\r\nFix a crash caused by privilege escalation events being received before module initialization completes after device boot.\r\nFix an issue where the module may fail to restart after crashing.\r\nWrite crash logs to `/data/adb/ksu/log/grant_toast_crash.log` when the module crashes to facilitate bug reports.",
-        "htmlUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/tag/2.6",
+        "body": "在执行软重启时主动杀死旧进程\r\n修改模块崩溃时的WebUI弹窗文案\r\n修复特定情况下崩溃时未正确写入崩溃日志\r\n修复自定义提示消息中包含多个格式化占位符时崩溃\r\n\r\nProactively kill the old process when performing a soft reboot.\r\nChange the WebUI popup message shown when the module crashes.\r\nFix an issue where crash logs were not written correctly when the module crashes in certain cases.\r\nFix a crash when a custom toast message contains multiple format placeholders.",
+        "htmlUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/tag/2.7",
         "immutable": true,
-        "name": "2.6",
+        "name": "2.7",
         "prerelease": false,
         "prop": {
           "author": "NativeStar",
@@ -15718,15 +15752,15 @@
           "id": "ksuGrantToast",
           "name": "KernelSU Grant Toast",
           "updateJson": "https://raw.githubusercontent.com/NativeStar/KernelSUGrantToast/master/update.json",
-          "version": "2.6",
-          "versionCode": "17"
+          "version": "2.7",
+          "versionCode": "18"
         },
-        "publishedAt": "2026-12-11T15:35:37Z",
-        "releaseId": 478424326,
-        "tag": "2.6",
-        "tagCommit": "8b5e3e6ff1c48315391ba02078aefc83f388b8f1",
-        "version": "2.6",
-        "versionCode": 17
+        "publishedAt": "2027-01-02T09:37:15Z",
+        "releaseId": 507448463,
+        "tag": "2.7",
+        "tagCommit": "66d7c8515f0b26cf4b673897bb04eda37ec604e3",
+        "version": "2.7",
+        "versionCode": 18
       },
       "stars": {
         "count": 70,
