@@ -3242,8 +3242,8 @@
         "versionCode": 50210
       },
       "stars": {
-        "count": 101,
-        "fetchedAt": "2027-01-01T06:12:23.236Z",
+        "count": 102,
+        "fetchedAt": "2027-01-02T06:54:56.858Z",
         "fullName": "Eikeitsu/CertBridge",
         "repositoryId": 1306329220,
         "verified": "self"
@@ -14313,8 +14313,8 @@
         "versionCode": 603000999
       },
       "stars": {
-        "count": 2029,
-        "fetchedAt": "2027-01-01T06:12:23.236Z",
+        "count": 2031,
+        "fetchedAt": "2027-01-02T06:54:56.858Z",
         "fullName": "Hybrid-Mount/meta-hybrid_mount",
         "repositoryId": 1103029590,
         "verified": "self"
@@ -18796,17 +18796,47 @@
       "fullName": "NetProxy-Project/NetProxy-KernelSU",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2026-12-29T15:12:56.172Z",
-        "lastSuccessAt": "2026-12-29T15:12:56.172Z",
+        "lastAttemptAt": "2027-01-02T06:54:56.858Z",
+        "lastSuccessAt": "2027-01-02T06:54:56.858Z",
         "message": null,
         "status": "ok"
       },
       "id": "netproxy",
       "installationId": 196395584,
-      "maxStableVersionCode": 1353,
-      "maxVersionCode": 1353,
+      "maxStableVersionCode": 1356,
+      "maxVersionCode": 1356,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:31956415e02961dfe5885e4ebe4f885dd42dcf5c1ea5ab19cf2c6e97d417b140",
+            "id": 988166548,
+            "name": "netproxy-1356-v9.2.8.zip",
+            "sha256": "31956415e02961dfe5885e4ebe4f885dd42dcf5c1ea5ab19cf2c6e97d417b140",
+            "size": 24307701,
+            "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.8/netproxy-1356-v9.2.8.zip"
+          },
+          "body": "## 版本 9.2.8\n\n### 管理器\n\n- 修复「关于」页滚动时，顶部导航栏下方的彩色背景出现明显色带的问题。\n- Android、Windows、Linux 和 Web 面板统一升级至 Miuix `0.9.5-rc08`。新建本地分组和编辑 Wi-Fi 名称时，输入框采用统一的标签与占位提示。\n- 移除元旦限定主题和烟花彩蛋，保留原有外观设置。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/ffd8ceb5e9e0f29747d4ad48f8d56b8e003be018)\n\nSHA-256: `31956415e02961dfe5885e4ebe4f885dd42dcf5c1ea5ab19cf2c6e97d417b140`\n",
+          "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.2.8",
+          "immutable": true,
+          "name": "v9.2.8",
+          "prerelease": false,
+          "prop": {
+            "author": "Fanju",
+            "description": "基于 sing-box 内核的透明代理工具",
+            "id": "netproxy",
+            "name": "NetProxy",
+            "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
+            "version": "v9.2.8",
+            "versionCode": "1356"
+          },
+          "publishedAt": "2027-01-02T06:54:36Z",
+          "releaseId": 507332623,
+          "tag": "v9.2.8",
+          "tagCommit": "55088067a4ae6a26d49db5cef95179083d356898",
+          "version": "v9.2.8",
+          "versionCode": 1356
+        },
         {
           "asset": {
             "digest": "sha256:f2f2d1abde978ccc8eb171662f6578932bec9957a4001ce3fec1bd8da23d6d31",
@@ -19076,36 +19106,6 @@
           "tagCommit": "4ff53c1931c5e17d98a7f675aa0bf5c4b6e48c14",
           "version": "v9.1.2",
           "versionCode": 1297
-        },
-        {
-          "asset": {
-            "digest": "sha256:f82aac99ef9c9bb39a200ac24db76ffcd542478ddd6e5a21bceb6827e4a72be7",
-            "id": 941401854,
-            "name": "netproxy-1294-v9.1.1.zip",
-            "sha256": "f82aac99ef9c9bb39a200ac24db76ffcd542478ddd6e5a21bceb6827e4a72be7",
-            "size": 25386829,
-            "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.1.1/netproxy-1294-v9.1.1.zip"
-          },
-          "body": "## 版本 9.1.1\n\n### 安装与更新\n\n- Windows 修复应用内更新下载完成后无法打开安装器、权限不足导致安装回滚的问题。修复覆盖升级后缺少运行库文件、首次打开触发系统修复的问题。\n- Android 在独立任务中打开模块安装器，避免更新管理器时安装页面一并关闭。\n- 简化 Android 和 Windows 安装提示。KernelSU 模块分发失败不再影响 GitHub 正式版发布。\n\n### 管理器与设备统计\n\n- 「请求」页的空状态在搜索框下方的内容区居中，统一并收紧各页面列表底部的留白。\n- [设备统计](https://www.netproxy.store/statistics)统一展示 Android、Windows 和 Linux 数据。新增应用代理开关状态，细分核心启动失败原因，不上传应用名单或错误原文。详见[隐私政策](https://www.netproxy.store/privacy)。\n\n### 升级说明\n\n从 9.1.0 升级时，若应用内更新失败，请从[发布页](https://github.com/NetProxy-Project/NetProxy/releases/tag/v9.1.1)下载对应安装包直接覆盖安装，**无需卸载或清除数据**。Windows 运行 MSI 并确认管理员授权；Android 在 KernelSU、APatch 或 Magisk 中安装模块 ZIP。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/6ac206d5aaae6fcd5ffc2c82d42fab1904af625e)\n\nSHA-256: `f82aac99ef9c9bb39a200ac24db76ffcd542478ddd6e5a21bceb6827e4a72be7`\n",
-          "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.1.1",
-          "immutable": true,
-          "name": "v9.1.1",
-          "prerelease": false,
-          "prop": {
-            "author": "Fanju",
-            "description": "基于 sing-box 内核的透明代理工具",
-            "id": "netproxy",
-            "name": "NetProxy",
-            "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
-            "version": "v9.1.1",
-            "versionCode": "1294"
-          },
-          "publishedAt": "2026-12-25T15:48:10Z",
-          "releaseId": 497470781,
-          "tag": "v9.1.1",
-          "tagCommit": "4ff53c1931c5e17d98a7f675aa0bf5c4b6e48c14",
-          "version": "v9.1.1",
-          "versionCode": 1294
         }
       ],
       "repositoryId": 1414363922,
@@ -19271,21 +19271,25 @@
         "502574548": {
           "checkedAt": "2026-12-29T15:12:56.172Z",
           "ok": true
+        },
+        "507332623": {
+          "checkedAt": "2027-01-02T06:54:56.858Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:f2f2d1abde978ccc8eb171662f6578932bec9957a4001ce3fec1bd8da23d6d31",
-          "id": 965789740,
-          "name": "netproxy-1353-v9.2.7.zip",
-          "sha256": "f2f2d1abde978ccc8eb171662f6578932bec9957a4001ce3fec1bd8da23d6d31",
-          "size": 25126948,
-          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.7/netproxy-1353-v9.2.7.zip"
+          "digest": "sha256:31956415e02961dfe5885e4ebe4f885dd42dcf5c1ea5ab19cf2c6e97d417b140",
+          "id": 988166548,
+          "name": "netproxy-1356-v9.2.8.zip",
+          "sha256": "31956415e02961dfe5885e4ebe4f885dd42dcf5c1ea5ab19cf2c6e97d417b140",
+          "size": 24307701,
+          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.8/netproxy-1356-v9.2.8.zip"
         },
-        "body": "## 版本 9.2.7\n\n### 元旦限定\n\n- 1 月 1 日零点，Android、Windows、Linux 和 Web 面板将按设备当地时间自动换上红金主题。轻点仪表盘上的灯笼，即可再次点亮烟花。1 月 2 日零点自动恢复原有外观。\n\n### Tailscale\n\n- 修复启用 Tailscale 后，手动切换直连和 Wi-Fi 黑名单自动直连可能失败的问题。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/dfa07887feae3994c6a1470ec9ed10461689054b)\n\nSHA-256: `f2f2d1abde978ccc8eb171662f6578932bec9957a4001ce3fec1bd8da23d6d31`\n",
-        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.2.7",
+        "body": "## 版本 9.2.8\n\n### 管理器\n\n- 修复「关于」页滚动时，顶部导航栏下方的彩色背景出现明显色带的问题。\n- Android、Windows、Linux 和 Web 面板统一升级至 Miuix `0.9.5-rc08`。新建本地分组和编辑 Wi-Fi 名称时，输入框采用统一的标签与占位提示。\n- 移除元旦限定主题和烟花彩蛋，保留原有外观设置。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/ffd8ceb5e9e0f29747d4ad48f8d56b8e003be018)\n\nSHA-256: `31956415e02961dfe5885e4ebe4f885dd42dcf5c1ea5ab19cf2c6e97d417b140`\n",
+        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.2.8",
         "immutable": true,
-        "name": "v9.2.7",
+        "name": "v9.2.8",
         "prerelease": false,
         "prop": {
           "author": "Fanju",
@@ -19293,19 +19297,19 @@
           "id": "netproxy",
           "name": "NetProxy",
           "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
-          "version": "v9.2.7",
-          "versionCode": "1353"
+          "version": "v9.2.8",
+          "versionCode": "1356"
         },
-        "publishedAt": "2026-12-29T15:12:27Z",
-        "releaseId": 502574548,
-        "tag": "v9.2.7",
+        "publishedAt": "2027-01-02T06:54:36Z",
+        "releaseId": 507332623,
+        "tag": "v9.2.8",
         "tagCommit": "55088067a4ae6a26d49db5cef95179083d356898",
-        "version": "v9.2.7",
-        "versionCode": 1353
+        "version": "v9.2.8",
+        "versionCode": 1356
       },
       "stars": {
-        "count": 1635,
-        "fetchedAt": "2027-01-01T15:50:36.197Z",
+        "count": 1637,
+        "fetchedAt": "2027-01-02T06:54:56.858Z",
         "fullName": "NetProxy-Project/NetProxy",
         "repositoryId": 981411467,
         "requested": "NetProxy-Project/NetProxy",
@@ -20735,8 +20739,8 @@
         "versionCode": 4100
       },
       "stars": {
-        "count": 4396,
-        "fetchedAt": "2027-01-01T06:12:23.236Z",
+        "count": 4401,
+        "fetchedAt": "2027-01-02T06:54:56.858Z",
         "fullName": "KOWX712/PlayIntegrityFix",
         "repositoryId": 908441330,
         "verified": "self"
