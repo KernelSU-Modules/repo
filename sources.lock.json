@@ -20879,28 +20879,28 @@
       "fullName": "Najip/RKP-Mfr-Auto-Match",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2027-01-02T04:39:10.772Z",
-        "lastSuccessAt": "2027-01-02T04:39:10.772Z",
+        "lastAttemptAt": "2027-01-02T04:40:54.303Z",
+        "lastSuccessAt": "2027-01-02T04:40:54.303Z",
         "message": null,
         "status": "ok"
       },
       "id": "rkp_mfr_auto",
       "installationId": 186418307,
       "maxStableVersionCode": 1799958083,
-      "maxVersionCode": 1799981077,
+      "maxVersionCode": 1799981080,
       "prerelease": {
         "asset": {
-          "digest": "sha256:4e4b0e284c6e4ec1525e2ddc7bb7ffdaee45ee2ba3484c06971b65e572f0b0b9",
-          "id": 987656334,
-          "name": "rkp-mfr-auto-canary-v0.5.0-2069b62.zip",
-          "sha256": "4e4b0e284c6e4ec1525e2ddc7bb7ffdaee45ee2ba3484c06971b65e572f0b0b9",
-          "size": 785256,
-          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.5.0-canary-242/rkp-mfr-auto-canary-v0.5.0-2069b62.zip"
+          "digest": "sha256:0724eab651131eb7aacbc01352ea8af296c36cbf09e9b47e392bfa2db3ee5f94",
+          "id": 987665157,
+          "name": "rkp-mfr-auto-v0.5.0-pre.1.zip",
+          "sha256": "0724eab651131eb7aacbc01352ea8af296c36cbf09e9b47e392bfa2db3ee5f94",
+          "size": 785252,
+          "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.5.0-pre.1/rkp-mfr-auto-v0.5.0-pre.1.zip"
         },
-        "body": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.5.0-canary-242\nversionCode: 1799981077\ncommit: 2069b621a0c086005ebc33c5c4c80a2c755da1ca\n",
-        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.5.0-canary-242",
+        "body": "The kernel part now needs [TeeKa](https://github.com/Najip/TeeKa/releases/latest): RKP loads it through TeeKa's loader and no longer brings its own. Without TeeKa, RKP falls back to Zygisk for the manufacturer and says so in the WebUI. It pairs with TeeKa instead of Oh My Keymint, and offers the switch when you come from Oh My Keymint with the OhMyKeymint-webui-addon. Coming from v0.4.8 and using the green boot state? Install TeeKa first.\n",
+        "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.5.0-pre.1",
         "immutable": true,
-        "name": "RKP Manufacturer Auto-Match v0.5.0-canary-242",
+        "name": "RKP Manufacturer Auto-Match v0.5.0-pre.1",
         "prerelease": true,
         "prop": {
           "author": "Najip",
@@ -20908,18 +20908,49 @@
           "id": "rkp_mfr_auto",
           "name": "RKP Manufacturer Auto-Match",
           "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
-          "version": "v0.5.0-canary-242",
-          "versionCode": "1799981077",
+          "version": "v0.5.0-pre.1",
+          "versionCode": "1799981080",
           "webuiIcon": "webroot/logo.png"
         },
-        "publishedAt": "2027-01-02T04:38:48Z",
-        "releaseId": 507243113,
-        "tag": "v0.5.0-canary-242",
+        "publishedAt": "2027-01-02T04:40:58Z",
+        "releaseId": 507244564,
+        "tag": "v0.5.0-pre.1",
         "tagCommit": "2069b621a0c086005ebc33c5c4c80a2c755da1ca",
-        "version": "v0.5.0-canary-242",
-        "versionCode": 1799981077
+        "version": "v0.5.0-pre.1",
+        "versionCode": 1799981080
       },
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:0724eab651131eb7aacbc01352ea8af296c36cbf09e9b47e392bfa2db3ee5f94",
+            "id": 987665157,
+            "name": "rkp-mfr-auto-v0.5.0-pre.1.zip",
+            "sha256": "0724eab651131eb7aacbc01352ea8af296c36cbf09e9b47e392bfa2db3ee5f94",
+            "size": 785252,
+            "url": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.5.0-pre.1/rkp-mfr-auto-v0.5.0-pre.1.zip"
+          },
+          "body": "The kernel part now needs [TeeKa](https://github.com/Najip/TeeKa/releases/latest): RKP loads it through TeeKa's loader and no longer brings its own. Without TeeKa, RKP falls back to Zygisk for the manufacturer and says so in the WebUI. It pairs with TeeKa instead of Oh My Keymint, and offers the switch when you come from Oh My Keymint with the OhMyKeymint-webui-addon. Coming from v0.4.8 and using the green boot state? Install TeeKa first.\n",
+          "htmlUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/tag/v0.5.0-pre.1",
+          "immutable": true,
+          "name": "RKP Manufacturer Auto-Match v0.5.0-pre.1",
+          "prerelease": true,
+          "prop": {
+            "author": "Najip",
+            "description": "Auto-detect RKP keybox manufacturer (map[3]) and match props at boot",
+            "id": "rkp_mfr_auto",
+            "name": "RKP Manufacturer Auto-Match",
+            "updateJson": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/update.json",
+            "version": "v0.5.0-pre.1",
+            "versionCode": "1799981080",
+            "webuiIcon": "webroot/logo.png"
+          },
+          "publishedAt": "2027-01-02T04:40:58Z",
+          "releaseId": 507244564,
+          "tag": "v0.5.0-pre.1",
+          "tagCommit": "2069b621a0c086005ebc33c5c4c80a2c755da1ca",
+          "version": "v0.5.0-pre.1",
+          "versionCode": 1799981080
+        },
         {
           "asset": {
             "digest": "sha256:4e4b0e284c6e4ec1525e2ddc7bb7ffdaee45ee2ba3484c06971b65e572f0b0b9",
@@ -21763,6 +21794,10 @@
         },
         "507243113": {
           "checkedAt": "2027-01-02T04:39:10.772Z",
+          "ok": true
+        },
+        "507244564": {
+          "checkedAt": "2027-01-02T04:40:54.303Z",
           "ok": true
         }
       },
