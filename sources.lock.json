@@ -18851,17 +18851,47 @@
       "fullName": "NetProxy-Project/NetProxy-KernelSU",
       "health": {
         "installation": "present",
-        "lastAttemptAt": "2027-01-02T11:59:07.257Z",
-        "lastSuccessAt": "2027-01-02T11:59:07.257Z",
+        "lastAttemptAt": "2027-01-02T15:18:49.345Z",
+        "lastSuccessAt": "2027-01-02T15:18:49.345Z",
         "message": null,
         "status": "ok"
       },
       "id": "netproxy",
       "installationId": 196395584,
-      "maxStableVersionCode": 1365,
-      "maxVersionCode": 1365,
+      "maxStableVersionCode": 1367,
+      "maxVersionCode": 1367,
       "prerelease": null,
       "releases": [
+        {
+          "asset": {
+            "digest": "sha256:35462891e1a2e30c8f8bf2a9c0c1f64e28cfa286e6a614a9c52598565c739bc1",
+            "id": 990350362,
+            "name": "netproxy-1367-v9.3.2.zip",
+            "sha256": "35462891e1a2e30c8f8bf2a9c0c1f64e28cfa286e6a614a9c52598565c739bc1",
+            "size": 24433029,
+            "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.3.2/netproxy-1367-v9.3.2.zip"
+          },
+          "body": "## 版本 9.3.2\n\n### 管理器\n\n- 修改应用代理、网络匹配或 TUN、eBPF 入站参数后，停止编辑 5 秒即自动保存。连续修改会合并提交，离开页面或切到后台时立即保存。\n- 代理页的策略组标签等宽排列，长名称自动省略，切换时选中条平滑滑动。超过四组时，可横向滑动或用鼠标拖动查看更多分组。\n- 长按或右键点击节点可复制名称，支持组链的节点还可选择「创建代理链」，不再直接跳转到编辑页。\n- 统一编辑节点与编辑订阅的标题和输入框间距，修复选择代理链节点时按压高亮只覆盖部分区域的问题。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/2ceee204a3993f36b15366a35c2b3bd66a1ed327)\n\nSHA-256: `35462891e1a2e30c8f8bf2a9c0c1f64e28cfa286e6a614a9c52598565c739bc1`\n",
+          "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.3.2",
+          "immutable": true,
+          "name": "v9.3.2",
+          "prerelease": false,
+          "prop": {
+            "author": "Fanju",
+            "description": "基于 sing-box 内核的透明代理工具",
+            "id": "netproxy",
+            "name": "NetProxy",
+            "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
+            "version": "v9.3.2",
+            "versionCode": "1367"
+          },
+          "publishedAt": "2027-01-02T15:18:25Z",
+          "releaseId": 507751084,
+          "tag": "v9.3.2",
+          "tagCommit": "55088067a4ae6a26d49db5cef95179083d356898",
+          "version": "v9.3.2",
+          "versionCode": 1367
+        },
         {
           "asset": {
             "digest": "sha256:b52f54becfee6abe1a8d3dacb82de91dd2b90171ea5b30c69fe1d9ed5b464b6f",
@@ -19131,36 +19161,6 @@
           "tagCommit": "55088067a4ae6a26d49db5cef95179083d356898",
           "version": "v9.2.2",
           "versionCode": 1322
-        },
-        {
-          "asset": {
-            "digest": "sha256:ac55777a563a2c3df578e1a527710a7a393abd8030ffca25ce1d47e63b4e2c27",
-            "id": 949955661,
-            "name": "netproxy-1312-v9.2.1.zip",
-            "sha256": "ac55777a563a2c3df578e1a527710a7a393abd8030ffca25ce1d47e63b4e2c27",
-            "size": 25463920,
-            "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.1/netproxy-1312-v9.2.1.zip"
-          },
-          "body": "## 版本 9.2.1\n\n### Lite 版与本机 Web 面板\n\n- Android、Windows 和 Linux 新增 [Lite 版](https://www.netproxy.store/guide/installation)，不附带原生管理器，后台服务和 sing-box 内核与完整版相同。两个版本都可通过本机浏览器管理，无需访问在线面板。\n- 从 9.2.0 可直接覆盖升级，保留配置、节点和订阅。Android 切换至 Lite 版时，不会卸载已安装的管理器。\n\n### 设置与 DNS\n\n- 「入站设置」移回「设置」页，位于「代理配置」首项。应用名单仍在「入站设置 → 应用代理」中管理。\n- 在「设置 → 高级配置 → [DNS 解析策略](https://www.netproxy.store/config/singbox#dns-解析策略)」中，可选择仅使用 IPv4 或 IPv6、优先使用其中一种，或使用内核默认策略。此设置不改变入站接管范围。\n- **全新安装或重置主配置时，DNS 解析策略由「IPv4 优先」改为「仅 IPv4」。覆盖升级保留原有策略。**\n\n### 诊断\n\n- 诊断包新增 `manifest.json`，记录平台、架构、版本、构建号、导出时间和省略条目数。导出的配置中，Tailscale 设备名称已脱敏。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/f5163a3aa42e812ddaf91b44477fe845e4c99b24)\n\nSHA-256: `ac55777a563a2c3df578e1a527710a7a393abd8030ffca25ce1d47e63b4e2c27`\n",
-          "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.2.1",
-          "immutable": true,
-          "name": "v9.2.1",
-          "prerelease": false,
-          "prop": {
-            "author": "Fanju",
-            "description": "基于 sing-box 内核的透明代理工具",
-            "id": "netproxy",
-            "name": "NetProxy",
-            "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
-            "version": "v9.2.1",
-            "versionCode": "1312"
-          },
-          "publishedAt": "2026-12-27T02:54:12Z",
-          "releaseId": 499112598,
-          "tag": "v9.2.1",
-          "tagCommit": "4ff53c1931c5e17d98a7f675aa0bf5c4b6e48c14",
-          "version": "v9.2.1",
-          "versionCode": 1312
         }
       ],
       "repositoryId": 1414363922,
@@ -19338,21 +19338,25 @@
         "507565932": {
           "checkedAt": "2027-01-02T11:59:07.257Z",
           "ok": true
+        },
+        "507751084": {
+          "checkedAt": "2027-01-02T15:18:49.345Z",
+          "ok": true
         }
       },
       "stable": {
         "asset": {
-          "digest": "sha256:b52f54becfee6abe1a8d3dacb82de91dd2b90171ea5b30c69fe1d9ed5b464b6f",
-          "id": 989426338,
-          "name": "netproxy-1365-v9.3.1.zip",
-          "sha256": "b52f54becfee6abe1a8d3dacb82de91dd2b90171ea5b30c69fe1d9ed5b464b6f",
-          "size": 24427041,
-          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.3.1/netproxy-1365-v9.3.1.zip"
+          "digest": "sha256:35462891e1a2e30c8f8bf2a9c0c1f64e28cfa286e6a614a9c52598565c739bc1",
+          "id": 990350362,
+          "name": "netproxy-1367-v9.3.2.zip",
+          "sha256": "35462891e1a2e30c8f8bf2a9c0c1f64e28cfa286e6a614a9c52598565c739bc1",
+          "size": 24433029,
+          "url": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.3.2/netproxy-1367-v9.3.2.zip"
         },
-        "body": "## 版本 9.3.1\n\n### 管理器\n\n- 「入站设置」将混合代理移至页面底部，所选 TUN 或 eBPF 的设置紧跟在「透明代理」下方。\n- 创建、编辑和复制代理链时，编辑页从侧面滑入，返回时保留列表位置。快速重复点击不会覆盖正在编辑的草稿。\n- 代理页的策略组栏与流量统计采用相同的分段样式。组名过长或分组较多时，可横向滑动切换。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/a67062c2d1688242ca040bf6b87e4fde81a57ce2)\n\nSHA-256: `b52f54becfee6abe1a8d3dacb82de91dd2b90171ea5b30c69fe1d9ed5b464b6f`\n",
-        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.3.1",
+        "body": "## 版本 9.3.2\n\n### 管理器\n\n- 修改应用代理、网络匹配或 TUN、eBPF 入站参数后，停止编辑 5 秒即自动保存。连续修改会合并提交，离开页面或切到后台时立即保存。\n- 代理页的策略组标签等宽排列，长名称自动省略，切换时选中条平滑滑动。超过四组时，可横向滑动或用鼠标拖动查看更多分组。\n- 长按或右键点击节点可复制名称，支持组链的节点还可选择「创建代理链」，不再直接跳转到编辑页。\n- 统一编辑节点与编辑订阅的标题和输入框间距，修复选择代理链节点时按压高亮只覆盖部分区域的问题。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n\n\n[源码提交](https://github.com/NetProxy-Project/NetProxy/commit/2ceee204a3993f36b15366a35c2b3bd66a1ed327)\n\nSHA-256: `35462891e1a2e30c8f8bf2a9c0c1f64e28cfa286e6a614a9c52598565c739bc1`\n",
+        "htmlUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/tag/v9.3.2",
         "immutable": true,
-        "name": "v9.3.1",
+        "name": "v9.3.2",
         "prerelease": false,
         "prop": {
           "author": "Fanju",
@@ -19360,19 +19364,19 @@
           "id": "netproxy",
           "name": "NetProxy",
           "updateJson": "https://github.com/NetProxy-Project/NetProxy/releases/latest/download/update.json",
-          "version": "v9.3.1",
-          "versionCode": "1365"
+          "version": "v9.3.2",
+          "versionCode": "1367"
         },
-        "publishedAt": "2027-01-02T11:58:48Z",
-        "releaseId": 507565932,
-        "tag": "v9.3.1",
+        "publishedAt": "2027-01-02T15:18:25Z",
+        "releaseId": 507751084,
+        "tag": "v9.3.2",
         "tagCommit": "55088067a4ae6a26d49db5cef95179083d356898",
-        "version": "v9.3.1",
-        "versionCode": 1365
+        "version": "v9.3.2",
+        "versionCode": 1367
       },
       "stars": {
-        "count": 1640,
-        "fetchedAt": "2027-01-02T11:48:18.564Z",
+        "count": 1639,
+        "fetchedAt": "2027-01-02T15:18:49.345Z",
         "fullName": "NetProxy-Project/NetProxy",
         "repositoryId": 981411467,
         "requested": "NetProxy-Project/NetProxy",
